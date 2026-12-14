@@ -829,6 +829,11 @@
       var ch = plats.filter(function(p){ return p.daily; }).length;
       var cap = plats.reduce(function(s,p){ return s + (p.daily||0); }, 0);
       var used = plats.reduce(function(s,p){ return s + (p.used||0); }, 0);
+      if (app.key === "world") {           /* 55 는 채널 대신 100선 파이프라인으로 잰다 */
+        ch = (S.pipe && S.pipe.items) ? S.pipe.items.length : 100;
+        used = (S.report && S.report.processed_count) || 0;
+        cap = 100;
+      }
       if (guard[app.key]) used = guard[app.key].used!=null ? guard[app.key].used : used;
       var wk = weekly[app.key] || 0;
       var live = null;
