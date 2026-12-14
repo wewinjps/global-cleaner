@@ -3,10 +3,10 @@
  "owner": "world",
  "owner_no": 55,
  "rule": "실제 외부 사이트에 상품·글·출품작으로 올라간 것만 실적. 공장이 만든 패키지는 '생성'.",
- "updated_at": "2026-12-15T07:29:56+09:00",
+ "updated_at": "2026-12-15T07:31:56+09:00",
  "totals": {
-  "generated": 5,
-  "need_human": 5,
+  "generated": 10,
+  "need_human": 10,
   "registered": 0
  },
  "items": [
@@ -87,6 +87,83 @@
    "score": 93,
    "settle": [],
    "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-093.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T07:31:56+09:00",
+   "date": "2026-12-15",
+   "no": 36,
+   "name": "DataAnnotation",
+   "title": "36. DataAnnotation — 데이터 태스크",
+   "platform": "데이터 태스크",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 100,
+   "settle": [
+    "PayPal"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-036.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T07:31:56+09:00",
+   "date": "2026-12-15",
+   "no": 62,
+   "name": "Kaggle",
+   "title": "62. Kaggle — 고상금 공모전",
+   "platform": "고상금 공모전",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-062.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T07:31:56+09:00",
+   "date": "2026-12-15",
+   "no": 2,
+   "name": "dealwork.ai",
+   "title": "2. dealwork.ai — 바운티·API",
+   "platform": "바운티·API",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-002.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T07:31:56+09:00",
+   "date": "2026-12-15",
+   "no": 17,
+   "name": "AIMarket24",
+   "title": "17. AIMarket24 — 템플릿·툴 판매",
+   "platform": "템플릿·툴 판매",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-017.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T07:31:56+09:00",
+   "date": "2026-12-15",
+   "no": 80,
+   "name": "Shutterstock",
+   "title": "80. Shutterstock — 스톡·POD·전자책",
+   "platform": "스톡·POD·전자책",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-080.md",
    "url": ""
   }
  ]
