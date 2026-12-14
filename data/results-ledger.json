@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "owner": "world",
+ "owner_no": 55,
+ "rule": "실제 외부 사이트에 상품·글·출품작으로 올라간 것만 실적. 공장이 만든 패키지는 '생성'.",
+ "updated_at": "2026-12-15T07:29:56+09:00",
+ "totals": {
+  "generated": 5,
+  "need_human": 5,
+  "registered": 0
+ },
+ "items": [
+  {
+   "at": "2026-12-15T07:29:56+09:00",
+   "date": "2026-12-15",
+   "no": 61,
+   "name": "Devpost",
+   "title": "61. Devpost — 고상금 공모전",
+   "platform": "고상금 공모전",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-061.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T07:29:56+09:00",
+   "date": "2026-12-15",
+   "no": 1,
+   "name": "make.fun",
+   "title": "1. make.fun — 바운티·API",
+   "platform": "바운티·API",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 100,
+   "settle": [
+    "USDC"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-001.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T07:29:56+09:00",
+   "date": "2026-12-15",
+   "no": 16,
+   "name": "Framer Marketplace",
+   "title": "16. Framer Marketplace — 템플릿·툴 판매",
+   "platform": "템플릿·툴 판매",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-016.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T07:29:56+09:00",
+   "date": "2026-12-15",
+   "no": 79,
+   "name": "Adobe Stock",
+   "title": "79. Adobe Stock — 스톡·POD·전자책",
+   "platform": "스톡·POD·전자책",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [
+    "로열티"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-079.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T07:29:56+09:00",
+   "date": "2026-12-15",
+   "no": 93,
+   "name": "PartnerStack",
+   "title": "93. PartnerStack — 제휴·트래픽·외주",
+   "platform": "제휴·트래픽·외주",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-093.md",
+   "url": ""
+  }
+ ]
+}

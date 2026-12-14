@@ -1,0 +1,58 @@
+/* 세계 (글로벌클리너) 서비스 워커 — 홈화면 설치형(PWA) 껍데기 캐시.
+   규칙
+   · 같은 출처(github.io)에 앱이 여러 개 살아 있다 — 다른 앱의 캐시는 절대 지우지 않는다(global-cleaner-* 만).
+   · donjul-api(게이트웨이)·github.com API 호출은 가로채지 않는다(항상 네트워크).
+   · 데이터 JSON 은 network-first(최신 우선), 실패하면 캐시로 계속한다(자기복구 3차). */
+const CACHE = "global-cleaner-1.0.0";
+const SHELL = [
+  "./", "./index.html", "./home.html", "./manifest.json",
+  "./pwa-install.js", "./icons/icon-192.png", "./icons/icon-512.png",
+  "./icons/icon-180.png", "./icons/icon-maskable-512.png",
+  "./data/pipeline-100.json", "./data/run-report.json"
+];
+
+self.addEventListener("install", (e) => {
+  e.waitUntil(
+    caches.open(CACHE).then((c) => c.addAll(SHELL).catch(() => {})).then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener("message", (e) => { if (e.data && e.data.type === "SKIP_WAITING") self.skipWaiting(); });
+
+self.addEventListener("activate", (e) => {
+  e.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(
+        keys.filter((k) => k.indexOf("global-cleaner-") === 0 && k !== CACHE).map((k) => caches.delete(k))
+      ))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener("fetch", (e) => {
+  const req = e.request;
+  if (req.method !== "GET") return;
+  let u;
+  try { u = new URL(req.url); } catch (err) { return; }
+  if (u.origin !== self.location.origin) return;          /* 다른 출처(게이트웨이·API)는 그대로 통과 */
+  const isData = u.pathname.indexOf("/data/") >= 0 || /\.json$/.test(u.pathname);
+
+  if (isData) {
+    e.respondWith(
+      fetch(req).then((res) => {
+        const cp = res.clone();
+        caches.open(CACHE).then((c) => c.put(req, cp)).catch(() => {});
+        return res;
+      }).catch(() => caches.match(req).then((r) => r || new Response("{}", { headers: { "Content-Type": "application/json" } })))
+    );
+    return;
+  }
+
+  e.respondWith(
+    caches.match(req).then((hit) => hit || fetch(req).then((res) => {
+      const cp = res.clone();
+      caches.open(CACHE).then((c) => c.put(req, cp)).catch(() => {});
+      return res;
+    }).catch(() => hit))
+  );
+});

@@ -1,0 +1,37 @@
+{
+  "name": "세계 (글로벌클리너)",
+  "short_name": "세계",
+  "description": "글로벌 0원 달러 100선을 돈 되는 순서로 순환 실행하는 55번 무인 수익 공장 — 지시·가동·결과·수리 4대 공간",
+  "id": "/global-cleaner/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "theme_color": "#070d1a",
+  "background_color": "#070d1a",
+  "lang": "ko",
+  "dir": "ltr",
+  "categories": ["productivity", "business", "finance"],
+  "icons": [
+    { "src": "icons/icon-192.png?v=20261215a", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png?v=20261215a", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png?v=20261215a", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "5종 성과 비교",
+      "short_name": "5종 비교",
+      "description": "51 캡틴 · 52 나이트 · 53 믿음 · 54 새벽 · 55 세계 실시간 비교",
+      "url": "./?tab=compare",
+      "icons": [{ "src": "icons/icon-192.png?v=20261215a", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "공개 홈피",
+      "short_name": "홈피",
+      "description": "세계 공개 홈페이지 — 100선 쇼케이스",
+      "url": "./home.html",
+      "icons": [{ "src": "icons/icon-192.png?v=20261215a", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

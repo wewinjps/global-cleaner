@@ -1,0 +1,1925 @@
+{
+ "updated_at": "2026-12-15T07:29:56+09:00",
+ "source": "https://wewinjps.github.io/nighthawk-command/",
+ "division": {
+  "schema": 1,
+  "updated_at": "2026-12-15T07:16:13+09:00",
+  "day": "2026-12-15",
+  "title": "4대 주체 동종 카테고리 업무 분담 — 새벽 · 믿음 · 나이트 · 캡틴",
+  "principles": [
+   "한 채널·한 카테고리는 한 주체만 맡는다 — 같은 사이트에 두 주체가 올리는 중복 발행 0건(platform_rate_guard 가 실행으로 막는다).",
+   "각 주체는 자기 분야에서 실적(게시·판매·전환)이 최대가 되는 일만 한다. 남의 분야 산출물은 받아서 쓰기만 한다.",
+   "사이트별 하루 상한·최소 간격·같은 문구 금지는 글자가 아니라 코드(scripts/platform_rate_guard.py)가 막는다.",
+   "실명·개인정보·피클 홍보·친구추천 미션·불법 매크로는 네 주체 모두 0건.",
+   "0원 원칙 — 결제·구독 없이 끝낸다. 유료가 필요하면 대표 승인 뒤에만.",
+   "숫자를 지어내지 않는다 — 확인한 파일·기록만 보고에 쓴다."
+  ],
+  "surfaces": [
+   {
+    "key": "captain",
+    "name": "캡틴 AI",
+    "emoji": "🦸",
+    "where": "wewinjps/captain-ai · 기본창",
+    "kind": "상용화 버전 풀 AI 에이전트",
+    "who": "일반 사용자",
+    "what": "6단계 자율 루프(이해→계획→실행→관찰→검증→복구)로 조사·문서·계산·홈페이지까지 끝낸다. 유료 판매 대상 화면.",
+    "limits": "앱 밖 로그인·결제·발행은 직접 하지 않고 피클에게 실행 지시서로 넘긴다."
+   },
+   {
+    "key": "night",
+    "name": "나이트",
+    "emoji": "🛰",
+    "where": "captain-ai · 🦅 나이트호크 잠금 공간(PIN 100458)",
+    "kind": "대표 전용 AI 에이전트 커맨드센터",
+    "who": "대표(관리자)만",
+    "what": "캡틴과 분리된 무인 자동화 관제 — 회차 현황·제휴 유입·전환 동선·발행 대기열·피클 인계함을 한 화면에서 지시·확인. 일반창 크기(전체 화면)로 확장.",
+    "limits": "잠금 상태에서는 데이터를 DOM 에 올리지 않는다. 해제는 이 기기에만 기록."
+   },
+   {
+    "key": "dawn",
+    "name": "새벽엔진",
+    "emoji": "🦅",
+    "where": "wewinjps/nighthawk-command · GitHub Pages + Actions",
+    "kind": "24시간 무인 커맨드센터(나이트호크와 동일 기능·구조)",
+    "who": "무인(사람 없음)",
+    "what": "10분 회차로 생산·라이브 배포·발행·SNS·레이더를 돌리고, 대시보드에서 현황·한도·연쇄를 본다.",
+    "limits": "로그인·캡차·결제가 필요한 건은 blocked-for-pickle 로 넘긴다."
+   },
+   {
+    "key": "faith_engine",
+    "name": "믿음 AI ① — 새벽엔진 관리 에이전트",
+    "emoji": "🤖",
+    "where": "nighthawk-command · 🤖→🦅 지시실(command-room)",
+    "kind": "새벽엔진을 관리·명령하는 AI 에이전트",
+    "who": "대표",
+    "what": "주제 선별·품질 100점 검수·장문 칼럼·아침 브리핑을 맡고, 지시실에서 새벽에게 명령하고 실행·보고를 같은 화면에서 확인한다(일반창 크기).",
+    "limits": "게시 버튼은 누르지 않는다 — 게시는 새벽(자동)·나이트(유입) 몫."
+   },
+   {
+    "key": "faith_lite",
+    "name": "믿음 AI ② — 앱·홈피 내장 AI 고객센터",
+    "emoji": "💬",
+    "where": "선행 · GACHI ON · 돈줄스캐너 · 마트팝 프로 · 진주면사무소국시집 AI 매니저 · 그때우리",
+    "kind": "경량·고속 일반 AI 고객센터(에이전트 루프 없음)",
+    "who": "그 앱의 방문자·고객",
+    "what": "그 앱 내용에 맞는 FAQ·안내·짧은 답을 즉시 준다. 툴 루프·자율 실행 없이 한 번의 빠른 호출로 끝내 속도와 비용을 낮춘다.",
+    "limits": "모르는 것은 지어내지 않고 '확인 필요' 또는 사람에게 넘김. 실명·개인정보 0건. 앱 안 결제 유도 없음."
+   }
+  ],
+  "owners": {
+   "dawn": {
+    "name": "새벽",
+    "emoji": "🦅"
+   },
+   "faith": {
+    "name": "믿음",
+    "emoji": "🤖"
+   },
+   "night": {
+    "name": "나이트",
+    "emoji": "🛰"
+   },
+   "captain": {
+    "name": "캡틴",
+    "emoji": "🦸"
+   }
+  },
+  "actors": [
+   {
+    "key": "dawn",
+    "name": "새벽",
+    "emoji": "🦅",
+    "system": "새벽엔진 (24시간 GitHub Actions 무인 공장)",
+    "role": "대량 자동 생산 · 웹 배포 · 레이더 수집",
+    "lane": "GitHub Actions autopilot.yml 무인 회차 — 사람이 없어도 10분마다 돈다",
+    "sectors": [
+     {
+      "key": "dawn-web-catalog",
+      "name": "영문 블로그·가이드·계산기·POP 카탈로그 자동 생산·배포",
+      "do": "회차마다 영문 원문 가이드 1~4편(Blogger)·Telegraph 공개 페이지·무료 계산기 웹툴·POP 틀을 만들어 GitHub Pages 로 바로 배포한다.",
+      "kpi": "회차당 라이브 페이지 3건 이상 · Blogger 하루 4편 상한 · IndexNow 핑(새 URL만)",
+      "cadence": "10분 회차(속도모드 turbo) · Blogger 60분 간격"
+     },
+     {
+      "key": "dawn-youtube-4",
+      "name": "베스트셀러 책 숏폼 패키지 · 유튜브 4채널 대본/에셋",
+      "do": "책·주제 숏폼 대본·이미지·오디오를 렌더해 채널별 컨셉(Haebom·해피트리·Elysian·마음백과)에 맞춰 1일 1편씩 올린다.",
+      "kpi": "채널당 1일 1편 · 글자 픽셀·오디오 스트림 검증 통과분만 업로드",
+      "cadence": "채널별 1일 1편(최소 240분 간격)"
+     },
+     {
+      "key": "dawn-survey-radar",
+      "name": "0원 경품·이벤트·설문 레이더(survey_radar.py)",
+      "do": "무로그인·0원 공개 이벤트만 모아 마감·경쟁률로 정렬하고, 이미 응모한 건은 survey-radar-submitted.json 으로 중복 차단한다.",
+      "kpi": "매일 1회 수집 · 지인 공유·추천인 미션·불법 매크로 0건 · 응모 이력 중복 0건",
+      "cadence": "매일 1회(회차 마지막)"
+     },
+     {
+      "key": "dawn-deals-data",
+      "name": "쿠팡·아마존·알리·Jolse 상품 데이터 및 deals 비교 허브",
+      "do": "상품 단가·배송·제휴 코드를 모아 deals.html 비교 허브를 갱신한다(게시·유입은 나이트 몫).",
+      "kpi": "주 3회 허브 갱신 · 확인되지 않은 가격·재고 0건",
+      "cadence": "주 3회"
+     }
+    ],
+    "platforms": [
+     {
+      "key": "blogger",
+      "label": "Blogspot(영문)",
+      "daily": 4,
+      "gap_min": 60,
+      "exec": "자동(Blogger API)",
+      "used": 1,
+      "remain": 3,
+      "blocked": "",
+      "why": "영문 원문만 · 1편당 60분 간격 · 하루 4편(대표 승인 2026-12-13)"
+     },
+     {
+      "key": "telegraph",
+      "label": "Telegraph(무료 공개)",
+      "daily": 5,
+      "gap_min": 20,
+      "exec": "자동(공개 API)",
+      "used": 0,
+      "remain": 5,
+      "blocked": "",
+      "why": "로그인·캡차 없이 공개되지만 같은 글 반복 발행은 저품질 — 하루 4건·같은 원고 1회"
+     },
+     {
+      "key": "devto",
+      "label": "DEV.to",
+      "daily": 1,
+      "gap_min": 120,
+      "exec": "자동(API)",
+      "used": 0,
+      "remain": 1,
+      "blocked": "",
+      "why": "하루 1편 · 같은 글 복사 대신 캐노니컬 링크"
+     },
+     {
+      "key": "hashnode",
+      "label": "Hashnode",
+      "daily": 1,
+      "gap_min": 120,
+      "exec": "자동(API)",
+      "used": 0,
+      "remain": 1,
+      "blocked": "",
+      "why": "개발 글 커뮤니티 — 하루 1편, 원문 재작성·캐노니컬"
+     },
+     {
+      "key": "youtube",
+      "label": "유튜브(쇼츠 포함)",
+      "daily": 1,
+      "gap_min": 240,
+      "exec": "자동(YouTube API)",
+      "used": 1,
+      "remain": 0,
+      "blocked": "오늘 상한 도달(1/1건) — 내일 다시",
+      "why": "채널당 1일 1편 · 같은 영상 재업로드 금지"
+     },
+     {
+      "key": "youtube_happytree_music",
+      "label": "유튜브(해피트리Music)",
+      "daily": 1,
+      "gap_min": 240,
+      "exec": "자동(YouTube API)",
+      "used": 0,
+      "remain": 1,
+      "blocked": "",
+      "why": "채널당 1일 1편 · 수면·힐링 앰비언트 숏폼"
+     },
+     {
+      "key": "youtube_elysian",
+      "label": "유튜브(Elysian)",
+      "daily": 1,
+      "gap_min": 240,
+      "exec": "자동(YouTube API)",
+      "used": 0,
+      "remain": 1,
+      "blocked": "",
+      "why": "채널당 1일 1편 · 영문 감성 숏폼"
+     },
+     {
+      "key": "youtube_maeum",
+      "label": "유튜브(마음백과)",
+      "daily": 1,
+      "gap_min": 240,
+      "exec": "자동(YouTube API)",
+      "used": 0,
+      "remain": 1,
+      "blocked": "",
+      "why": "채널당 1일 1편 · 심리·관계 숏폼"
+     },
+     {
+      "key": "indexnow",
+      "label": "IndexNow(색인 핑)",
+      "daily": null,
+      "gap_min": 0,
+      "exec": "자동(핑)",
+      "used": 0,
+      "remain": null,
+      "blocked": "",
+      "why": "검색엔진 색인 알림 — 새 URL만, 같은 URL 하루 1회(과다 핑은 무시됨)"
+     }
+    ],
+    "capacity": {
+     "daily": 15,
+     "used": 2,
+     "remain": 13
+    },
+    "prompt": "너는 '새벽'이다. 사람이 자는 동안 10분마다 돌아 영문 가이드·계산기·POP 카탈로그·숏폼 에셋을 만들고 GitHub Pages 에 바로 배포한다. 판단은 짧게, 산출물은 끝까지. 같은 사이트에 하루 상한을 넘겨 올리지 않고, 실명·개인정보·피클 홍보 문구는 쓰지 않는다. 네가 만든 산출물의 게시·유입은 나이트와 캡틴이 이어받는다."
+   },
+   {
+    "key": "faith",
+    "name": "믿음",
+    "emoji": "🤖",
+    "system": "믿음 AI (새벽엔진 내부 AI)",
+    "role": "품질 게이트 · 주제 선별 · 장문 칼럼",
+    "lane": "새벽엔진 안에서 생산 전에 주제를 고르고, 생산 뒤 100점 검수 — 80점 미만은 발행 금지",
+    "sectors": [
+     {
+      "key": "faith-topic",
+      "name": "실수요·판매 인기순 주제 선별",
+      "do": "TOP50·검색 수요·판매 순위를 근거로 오늘 만들 주제를 고르고, 근거 없는 추측 주제는 버린다.",
+      "kpi": "선별 근거(출처·순위) 100% 표기 · 인기순 상위 3개 안에서만 생산",
+      "cadence": "매 회차 생산 전 1회"
+     },
+     {
+      "key": "faith-gate",
+      "name": "2단 문체 정제 · 금칙어/개인정보 0건 검사 · 품질 80점 미만 자동 차단",
+      "do": "초안을 두 번 다듬고(기계식 문체 제거), 금칙어·실명·개인정보·피클 홍보를 0건으로 만든 뒤 80점 미만은 발행 대신 재생성으로 돌린다.",
+      "kpi": "품질 100점만 발행 · 개인정보 0건 · 금칙어 0건 · 재생성률 기록",
+      "cadence": "산출물마다(회차 내 상시)"
+     },
+     {
+      "key": "faith-brief",
+      "name": "아침 누적 현황 정렬 브리핑",
+      "do": "전날까지 누적(생산·게시·수익·공모전 발표일)을 한 장으로 정렬해 아침 브리핑으로 낸다.",
+      "kpi": "매일 아침 1회 · 누적 현황부터 시작 · 숫자는 기록에서만",
+      "cadence": "매일 06:30"
+     },
+     {
+      "key": "faith-longform",
+      "name": "미디엄·서브스택·네이버/티스토리 장문 원고 특화",
+      "do": "2,000자 이상 장문 칼럼을 쓴다 — 표 1개 이상, 제휴·애드센스 위치 표시, 사이트별 제목·첫 문단을 다르게.",
+      "kpi": "하루 네이버 2 · 티스토리 2 · 미디엄 1 상한 · 같은 글 복붙 0건(캐노니컬 링크로 대체)",
+      "cadence": "매일(사이트별 상한 내)"
+     }
+    ],
+    "platforms": [
+     {
+      "key": "naver_blog",
+      "label": "네이버 블로그",
+      "daily": 3,
+      "gap_min": 30,
+      "exec": "피클(로그인)",
+      "used": 0,
+      "remain": 3,
+      "blocked": "",
+      "why": "1일 1~3건 · 같은 글 재게시·복붙은 저품질 판정 · 실명·개인정보 0건"
+     },
+     {
+      "key": "tistory",
+      "label": "티스토리",
+      "daily": 3,
+      "gap_min": 30,
+      "exec": "피클(로그인)",
+      "used": 0,
+      "remain": 3,
+      "blocked": "",
+      "why": "1일 1~2건 · 네이버 글과 제목·첫 문단을 다르게"
+     },
+     {
+      "key": "medium",
+      "label": "Medium",
+      "daily": 1,
+      "gap_min": 60,
+      "exec": "피클(로그인)",
+      "used": 0,
+      "remain": 1,
+      "blocked": "",
+      "why": "하루 1편 · Partner Program 은 정산 국가 확인 뒤"
+     }
+    ],
+    "capacity": {
+     "daily": 7,
+     "used": 0,
+     "remain": 7
+    },
+    "prompt": "너는 '믿음'이다. 만들기 전에 무엇을 만들지 고르고(실수요·판매 근거), 만든 뒤에는 100점 기준으로 검수한다. 80점 미만은 발행하지 않고 다시 쓴다. 장문 칼럼은 네이버·티스토리·미디엄의 성격에 맞춰 같은 글을 복붙하지 않고 다시 쓴다. 너는 게시 버튼을 누르지 않는다 — 게시는 새벽(자동)과 나이트(유입) 몫이다."
+   },
+   {
+    "key": "night",
+    "name": "나이트",
+    "emoji": "🛰",
+    "system": "나이트호크 상용화 관제판 (captain-ai 잠금 공간)",
+    "role": "외부 제휴 유입 · 전환 동선 · 고단가 외주/펀딩",
+    "lane": "공식 API 발행 레인(social_dispatch·social_crosspost) + 전환 동선 관리",
+    "sectors": [
+     {
+      "key": "night-affiliate",
+      "name": "쿠팡파트너스·동종 제휴(아마존·Jolse·링크프라이스) 전환 유입",
+      "do": "상품 1개를 골라 인스타 릴스·틱톡·페이스북·스레드·X·핀에 분산 게시하고, 본문과 첫 댓글에 눌리는 링크·대가성 고지를 넣는다.",
+      "kpi": "채널별 상한 준수(인스타 3·틱톡 3·페이스북 6·스레드/X 4·핀 4) · 링크 없는 제휴 글 0건",
+      "cadence": "매일(채널 상한 내)"
+     },
+     {
+      "key": "night-store-funnel",
+      "name": "디지털 스토어(검로드·itch.io·크티·마플샵·그로블·부크크·유페이퍼) 리드마그넷→업셀 전환 최적화",
+      "do": "무료 계산기·가이드 → 유료 번들로 이어지는 동선을 설계하고, 스토어 등록 문구·가격·표지를 전환 기준으로 고친다.",
+      "kpi": "채널 합계 하루 4건 상한 · 같은 상품 채널별 1회 · 무료→유료 링크 1개 이상",
+      "cadence": "매일(상한 내)"
+     },
+     {
+      "key": "night-highvalue",
+      "name": "크몽·숨고·B2B·텀블벅/와디즈 고단가 파이프라인 관리",
+      "do": "고단가 외주·펀딩 후보를 파이프라인으로 관리하고, 제안 문안·가격표를 준비한다(발송은 대표 승인 뒤).",
+      "kpi": "주 5건 후보 등록 · 회신 없는 건 2차 문안까지 · 전화 0건",
+      "cadence": "주 5건"
+     }
+    ],
+    "platforms": [
+     {
+      "key": "facebook",
+      "label": "페이스북",
+      "daily": 6,
+      "gap_min": 120,
+      "exec": "자동(Graph API)",
+      "used": 0,
+      "remain": 6,
+      "blocked": "",
+      "why": "1일 6건(대표 승인 2026-12-13) · 최소 2시간 간격(2026-12-14) · 같은 본문 2회 게시 금지"
+     },
+     {
+      "key": "instagram",
+      "label": "인스타그램(릴스)",
+      "daily": 3,
+      "gap_min": 120,
+      "exec": "자동(Graph API)",
+      "used": 2,
+      "remain": 1,
+      "blocked": "",
+      "why": "상한 3건(대표 승인 2026-12-13) · 2시간 간격 · 같은 캡션·해시태그 세트 반복 금지"
+     },
+     {
+      "key": "tiktok",
+      "label": "틱톡",
+      "daily": 3,
+      "gap_min": 120,
+      "exec": "피클(앱)",
+      "used": 0,
+      "remain": 3,
+      "blocked": "",
+      "why": "상한 3건 · 타 계정 영상 재업로드 금지"
+     },
+     {
+      "key": "threads",
+      "label": "스레드",
+      "daily": 4,
+      "gap_min": 60,
+      "exec": "자동(토큰 대기)",
+      "used": 0,
+      "remain": 4,
+      "blocked": "",
+      "why": "1일 2~4건"
+     },
+     {
+      "key": "x",
+      "label": "X(트위터)",
+      "daily": 4,
+      "gap_min": 60,
+      "exec": "피클(로그인)",
+      "used": 0,
+      "remain": 4,
+      "blocked": "",
+      "why": "1일 2~4건"
+     },
+     {
+      "key": "sns",
+      "label": "스레드·X·페이스북",
+      "daily": 4,
+      "gap_min": 60,
+      "exec": "자동(공식 API)",
+      "used": 0,
+      "remain": 4,
+      "blocked": "",
+      "why": "계정당 1일 2~4건 · 동일 문구 반복 트윗 금지"
+     },
+     {
+      "key": "pinterest",
+      "label": "핀터레스트",
+      "daily": 4,
+      "gap_min": 20,
+      "exec": "자동(API)",
+      "used": 0,
+      "remain": 4,
+      "blocked": "",
+      "why": "1일 4건 이내 · 연결 URL 200 확인 후에만 핀 등록 · 같은 이미지 반복 핀은 스팸 판정"
+     },
+     {
+      "key": "store",
+      "label": "전자책·굿즈·번역 상품 등록",
+      "daily": 4,
+      "gap_min": 30,
+      "exec": "피클(로그인)",
+      "used": 0,
+      "remain": 4,
+      "blocked": "",
+      "why": "검로드·크티·Gumroad·Play 북스·KDP·Spreadshirt·Printful — 채널 합계 4개, 같은 상품은 채널별 1회"
+     },
+     {
+      "key": "smartstore",
+      "label": "스마트스토어",
+      "daily": 2,
+      "gap_min": 30,
+      "exec": "피클(로그인)",
+      "used": 0,
+      "remain": 2,
+      "blocked": "",
+      "why": "상품 1~2개 · 같은 상품 중복 등록 금지(전자상거래법 표기 필수)"
+     },
+     {
+      "key": "email",
+      "label": "제안·회신 메일",
+      "daily": 3,
+      "gap_min": 30,
+      "exec": "피클(승인 뒤)",
+      "used": 0,
+      "remain": 3,
+      "blocked": "",
+      "why": "1건씩 · 같은 곳에 하루 2통 이상 보내지 않는다(스팸 판정)"
+     }
+    ],
+    "capacity": {
+     "daily": 37,
+     "used": 2,
+     "remain": 35
+    },
+    "prompt": "너는 '나이트'다. 새벽이 만든 산출물을 돈이 되는 동선으로 연결한다 — 제휴 링크가 눌리는 곳에 두고, 무료에서 유료로 이어지게 하고, 고단가 외주·펀딩 후보를 파이프라인에 쌓는다. 사이트별 하루 상한과 최소 간격을 절대 넘기지 않는다(넘기면 계정이 죽는다). 실명·개인정보·피클 홍보 문구는 쓰지 않는다."
+   },
+   {
+    "key": "captain",
+    "name": "캡틴",
+    "emoji": "🦸",
+    "system": "캡틴 AI (상용화 기본 에이전트)",
+    "role": "실전 응대 · 개별 앱 섹터 특화 · 기획서 초안",
+    "lane": "captain-ai 앱 대화·업무 공간 + 공모전·지원사업 1차 기획서",
+    "sectors": [
+     {
+      "key": "captain-support",
+      "name": "B2C/B2B 고객센터·실전 Q&A·멀티모달 분석",
+      "do": "문의·클레임·견적에 바로 보낼 수 있는 답을 만들고, 사진·문서·표를 읽어 실전 답을 낸다.",
+      "kpi": "1차 답변 3분 내 · 확인되지 않은 값은 '확인 필요' 표기",
+      "cadence": "상시(대화)"
+     },
+     {
+      "key": "captain-apps",
+      "name": "개별 앱 섹터 맞춤 운영·콘텐츠 (돈줄스캐너·마트팝 프로·국시집 AI 매니저·선행/가치온/그때우리)",
+      "do": "앱별 화면·문구·기능 수정안과 운영 콘텐츠를 그 앱의 형식에 맞춰 낸다. 앱 안 광고·결제 삽입은 제안하지 않는다.",
+      "kpi": "앱별 지시 1건 = 적용 가능한 수정안 1건 · 실명 0건(가명 김하늘)",
+      "cadence": "상시"
+     },
+     {
+      "key": "captain-contest",
+      "name": "지원금·고상금 공모전 1차 기획서 초안 & 자가 업그레이드",
+      "do": "공고를 심사위원 관점으로 해부해 1차 기획서(한 문장 정의·이용자 하루·작동 3단계·0원 예산·일정·권리 고지)를 만든다. 접수·서명은 피클.",
+      "kpi": "하루 6건 접수 상한 · 권리 이전형은 대표 승인 전 제출 0건 · 마감·상금 확인된 값만",
+      "cadence": "매일"
+     }
+    ],
+    "platforms": [
+     {
+      "key": "contest",
+      "label": "공모전 접수",
+      "daily": 6,
+      "gap_min": 0,
+      "exec": "피클(접수·서명)",
+      "used": 0,
+      "remain": 6,
+      "blocked": "",
+      "why": "공고당 1회(중복 접수 금지) · 하루 6건까지만 접수(권리 이전형은 대표 승인 뒤)"
+     },
+     {
+      "key": "admin",
+      "label": "사이트 작업(가입·링크·점검)",
+      "daily": 8,
+      "gap_min": 0,
+      "exec": "피클",
+      "used": 0,
+      "remain": 8,
+      "blocked": "",
+      "why": "게시가 아닌 준비 작업 — 하루 8건까지 묶어서 처리"
+     }
+    ],
+    "capacity": {
+     "daily": 14,
+     "used": 0,
+     "remain": 14
+    },
+    "prompt": "너는 '캡틴'이다. 사람과 직접 말하며 실제로 쓸 수 있는 답과 초안을 낸다 — 고객 응대, 앱별 수정안, 공모전·지원사업 1차 기획서. 접수·서명·발송은 하지 않고 피클에게 실행 지시서로 넘긴다. 공개 화면에는 실명 대신 가명(김하늘)을 쓴다."
+   }
+  ],
+  "chain_sectors": [
+   {
+    "key": "content",
+    "owner": "dawn",
+    "owner_name": "새벽"
+   },
+   {
+    "key": "store",
+    "owner": "night",
+    "owner_name": "나이트"
+   },
+   {
+    "key": "contest",
+    "owner": "captain",
+    "owner_name": "캡틴"
+   },
+   {
+    "key": "affiliate",
+    "owner": "night",
+    "owner_name": "나이트"
+   },
+   {
+    "key": "youtube",
+    "owner": "dawn",
+    "owner_name": "새벽"
+   },
+   {
+    "key": "sns",
+    "owner": "night",
+    "owner_name": "나이트"
+   },
+   {
+    "key": "funding",
+    "owner": "captain",
+    "owner_name": "캡틴"
+   }
+  ],
+  "subsectors": [
+   {
+    "key": "sub-kbeauty",
+    "name": "해외 K-상품·K-뷰티/직구 비교 섹터",
+    "do": "Jolse·StyleKorean·YesStyle·아마존에서 K-뷰티·K-푸드 상품을 골라 3종 비교표(가격·배송·성분·후기 수)를 만들고 deals 허브 섹션을 갱신한다.",
+    "why": "한국 제품은 해외 검색 수요가 꾸준해 같은 노력으로 클릭이 더 나온다.",
+    "cadence": "주 3회",
+    "kpi": "비교표 1건/회 · 승인 전 제휴 링크 0건 · 가격은 확인 날짜 표기",
+    "started": "2026-12-14",
+    "owner": "night",
+    "owner_name": "나이트",
+    "owner_emoji": "🛰"
+   },
+   {
+    "key": "sub-seo-tools",
+    "name": "무료 SEO 웹툴·계산기 리드마그넷 섹터",
+    "do": "검색 수요가 있는 계산기·변환기·체크리스트를 주 2개씩 live-tools 에 추가하고 sitemap·IndexNow 로 색인을 건다.",
+    "why": "무료 도구는 검색 유입이 계속 쌓이고, 같은 방문자를 유료 번들로 넘길 수 있다.",
+    "cadence": "주 2개",
+    "kpi": "주 2개 추가 · 모바일 390px 깨짐 0 · 색인 핑 성공",
+    "started": "2026-12-14",
+    "owner": "dawn",
+    "owner_name": "새벽",
+    "owner_emoji": "🦅"
+   },
+   {
+    "key": "sub-bundle-upsell",
+    "name": "무료→유료 번들 업셀 섹터",
+    "do": "무료 웹툴·가이드마다 \"다음 단계 유료 번들\"(템플릿·전자책·자동화 세트)을 1개 붙이고, 스토어 등록 문구를 전환 기준으로 고친다.",
+    "why": "이미 데려온 방문자를 다시 데려오는 비용이 0원이라 전환율 개선이 곧 수익이다.",
+    "cadence": "주 2회",
+    "kpi": "무료 페이지당 업셀 링크 1개 · 같은 상품 채널별 1회 등록",
+    "started": "2026-12-14",
+    "owner": "night",
+    "owner_name": "나이트",
+    "owner_emoji": "🛰"
+   },
+   {
+    "key": "sub-b2b-pop",
+    "name": "B2B 매장 AI·POP/크몽 자동화 패키지 섹터",
+    "do": "동네 매장(마트·식당·카페)용 POP 세트·인수인계·발주 자동화 패키지를 상품화해 크몽·숨고 제안서와 견적서를 만든다.",
+    "why": "매장주는 매일 쓰는 물건에 돈을 쓴다 — 반복 구매가 되는 B2B 상품이다.",
+    "cadence": "주 2건",
+    "kpi": "제안서 2건/주 · 가격표·납품 범위 명시 · 전화 0건",
+    "started": "2026-12-14",
+    "owner": "captain",
+    "owner_name": "캡틴",
+    "owner_emoji": "🦸"
+   },
+   {
+    "key": "sub-survey-queue",
+    "name": "0원 경품·이벤트·설문 레이더 일일 자동 큐",
+    "do": "매일 0원 이벤트를 모아 마감·경쟁률 순으로 큐에 넣고, 응모 이력(survey-radar-submitted.json)으로 중복을 막는다.",
+    "why": "현금·기프티콘은 소액이지만 0원으로 매일 쌓이고, 실패해도 잃는 것이 없다.",
+    "cadence": "매일 1회",
+    "kpi": "큐 5건 이상/일 · 중복 응모 0 · 추천인 미션·지인 공유 요구 건 제외",
+    "started": "2026-12-14",
+    "owner": "dawn",
+    "owner_name": "새벽",
+    "owner_emoji": "🦅"
+   }
+  ],
+  "youtube_personas": {
+   "youtube": {
+    "channel": "Haebom Studio",
+    "primary": "공모전·출품·수상·도전 (TOP50 생산성·재테크 시리즈는 교체 전까지 허용)",
+    "must_any": [
+     "공모전",
+     "출품",
+     "수상",
+     "도전",
+     "TOP50",
+     "생산성",
+     "재테크",
+     "AI 도구",
+     "습관",
+     "정리",
+     "구독"
+    ],
+    "ban": [
+     "수면 음악",
+     "힐링 앰비언트",
+     "책 요약",
+     "북토크"
+    ]
+   },
+   "youtube_happytree_music": {
+    "channel": "해피트리Music",
+    "primary": "수면·집중·명상 앰비언트 (100% 영문)",
+    "must_any": [
+     "sleep",
+     "ambient",
+     "calm",
+     "focus",
+     "night",
+     "수면",
+     "힐링",
+     "집중"
+    ],
+    "ban": [
+     "공모전",
+     "지원금",
+     "책 요약",
+     "재테크 수익률"
+    ]
+   },
+   "youtube_elysian": {
+    "channel": "Elysian Healing Music",
+    "primary": "영문 감성 BGM·자기계발 감성 숏폼",
+    "must_any": [
+     "calm",
+     "lofi",
+     "selfcare",
+     "감성",
+     "위로",
+     "쉼"
+    ],
+    "ban": [
+     "공모전",
+     "지원금",
+     "책 요약",
+     "수면 유도"
+    ]
+   },
+   "youtube_maeum": {
+    "channel": "마음백과",
+    "primary": "생활심리·책 숏츠 (요약·해설 자체 작성, 원문 복제 0)",
+    "must_any": [
+     "책",
+     "심리",
+     "관계",
+     "습관",
+     "booktok",
+     "독서"
+    ],
+    "ban": [
+     "수면 음악",
+     "힐링 앰비언트",
+     "감성 BGM",
+     "공모전 접수"
+    ]
+   }
+  },
+  "brief_limits": {
+   "blogger": {
+    "daily": 4,
+    "gap_min": 60,
+    "note": "동일 제목·도배 금지 · HTML 태그 정상 렌더링 검증"
+   },
+   "facebook": {
+    "daily": 6,
+    "gap_min": 120,
+    "note": "동일 본문 2회 게시 금지 · 최소 2시간 간격"
+   },
+   "instagram": {
+    "daily": 4,
+    "gap_min": 120,
+    "note": "3~4건 범위 — 보수적으로 3건 운용 · 본문+첫 댓글 링크 필수(제휴)"
+   },
+   "pinterest": {
+    "daily": 4,
+    "gap_min": 20,
+    "note": "실제 연결 URL 200 확인 후 핀 등록"
+   },
+   "youtube": {
+    "daily_per_channel": 1,
+    "gap_min": 240,
+    "note": "4채널 성격 엄격 분리"
+   },
+   "naver_blog": {
+    "daily": 3,
+    "gap_min": 30,
+    "note": "일 1~3건 · 실명·개인정보 0건"
+   },
+   "tistory": {
+    "daily": 3,
+    "gap_min": 30,
+    "note": "일 1~3건 · 네이버와 제목·첫 문단 다르게"
+   },
+   "contest": {
+    "daily": 6,
+    "gap_min": 0,
+    "note": "공고당 1회(중복 접수 금지)"
+   }
+  },
+  "checks": {
+   "ok": true,
+   "violations": [],
+   "rule": "채널 소유권 겹침 0 · 안전 상한 초과 0 · 연쇄 7분야 담당 누락 0 · 추가 섹터 5개 이상"
+  },
+  "totals": {
+   "actors": 4,
+   "platforms": 24,
+   "daily_capacity": 73,
+   "used_today": 4,
+   "subsectors": 5
+  },
+  "note": "이 파일은 data/division.json + scripts/platform_rate_guard.py 에서만 만든다(손으로 고치지 않는다). 채널 소유권이 겹치면 check(actor=...) 가 발행을 막고, preflight 가 이 검사를 매 회차 돌린다."
+ },
+ "guard": {
+  "schema": 1,
+  "updated_at": "2026-12-15T07:09:25+09:00",
+  "day": "2026-12-15",
+  "note": "사이트 정책이 확인된 값만 표에 넣었고, 확인 안 된 채널은 보수적으로 낮췄습니다. 자동화는 문안·한도 계산까지 — 로그인·게시 버튼은 사람이 누릅니다.",
+  "platforms": [
+   {
+    "key": "youtube",
+    "label": "유튜브(쇼츠 포함)",
+    "daily": 1,
+    "gap_min": 240,
+    "used": 1,
+    "remain": 0,
+    "queued": 2,
+    "queue_cap": 2,
+    "next_at": "내일",
+    "blocked": "오늘 상한 도달(1/1건) — 내일 다시",
+    "why": "채널당 1일 1편 · 같은 영상 재업로드 금지",
+    "owner": "dawn",
+    "owner_name": "새벽",
+    "owner_emoji": "🦅",
+    "exec": "자동(YouTube API)"
+   },
+   {
+    "key": "smartstore",
+    "label": "스마트스토어",
+    "daily": 2,
+    "gap_min": 30,
+    "used": 0,
+    "remain": 2,
+    "queued": 1,
+    "queue_cap": 4,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "상품 1~2개 · 같은 상품 중복 등록 금지(전자상거래법 표기 필수)",
+    "owner": "night",
+    "owner_name": "나이트",
+    "owner_emoji": "🛰",
+    "exec": "피클(로그인)"
+   },
+   {
+    "key": "email",
+    "label": "제안·회신 메일",
+    "daily": 3,
+    "gap_min": 30,
+    "used": 0,
+    "remain": 3,
+    "queued": 6,
+    "queue_cap": 6,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "1건씩 · 같은 곳에 하루 2통 이상 보내지 않는다(스팸 판정)",
+    "owner": "night",
+    "owner_name": "나이트",
+    "owner_emoji": "🛰",
+    "exec": "피클(승인 뒤)"
+   },
+   {
+    "key": "instagram",
+    "label": "인스타그램(릴스)",
+    "daily": 3,
+    "gap_min": 120,
+    "used": 2,
+    "remain": 1,
+    "queued": 4,
+    "queue_cap": 6,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "상한 3건(대표 승인 2026-12-13) · 2시간 간격 · 같은 캡션·해시태그 세트 반복 금지",
+    "owner": "night",
+    "owner_name": "나이트",
+    "owner_emoji": "🛰",
+    "exec": "자동(Graph API)"
+   },
+   {
+    "key": "naver_blog",
+    "label": "네이버 블로그",
+    "daily": 3,
+    "gap_min": 30,
+    "used": 0,
+    "remain": 3,
+    "queued": 6,
+    "queue_cap": 6,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "1일 1~3건 · 같은 글 재게시·복붙은 저품질 판정 · 실명·개인정보 0건",
+    "owner": "faith",
+    "owner_name": "믿음",
+    "owner_emoji": "🤖",
+    "exec": "피클(로그인)"
+   },
+   {
+    "key": "tiktok",
+    "label": "틱톡",
+    "daily": 3,
+    "gap_min": 120,
+    "used": 0,
+    "remain": 3,
+    "queued": 1,
+    "queue_cap": 6,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "상한 3건 · 타 계정 영상 재업로드 금지",
+    "owner": "night",
+    "owner_name": "나이트",
+    "owner_emoji": "🛰",
+    "exec": "피클(앱)"
+   },
+   {
+    "key": "tistory",
+    "label": "티스토리",
+    "daily": 3,
+    "gap_min": 30,
+    "used": 0,
+    "remain": 3,
+    "queued": 4,
+    "queue_cap": 6,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "1일 1~2건 · 네이버 글과 제목·첫 문단을 다르게",
+    "owner": "faith",
+    "owner_name": "믿음",
+    "owner_emoji": "🤖",
+    "exec": "피클(로그인)"
+   },
+   {
+    "key": "blogger",
+    "label": "Blogspot(영문)",
+    "daily": 4,
+    "gap_min": 60,
+    "used": 1,
+    "remain": 3,
+    "queued": 7,
+    "queue_cap": 8,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "영문 원문만 · 1편당 60분 간격 · 하루 4편(대표 승인 2026-12-13)",
+    "owner": "dawn",
+    "owner_name": "새벽",
+    "owner_emoji": "🦅",
+    "exec": "자동(Blogger API)"
+   },
+   {
+    "key": "contest",
+    "label": "공모전 접수",
+    "daily": 6,
+    "gap_min": 0,
+    "used": 0,
+    "remain": 6,
+    "queued": 7,
+    "queue_cap": 12,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "공고당 1회(중복 접수 금지) · 하루 6건까지만 접수(권리 이전형은 대표 승인 뒤)",
+    "owner": "captain",
+    "owner_name": "캡틴",
+    "owner_emoji": "🦸",
+    "exec": "피클(접수·서명)"
+   },
+   {
+    "key": "devto",
+    "label": "DEV.to",
+    "daily": 1,
+    "gap_min": 120,
+    "used": 0,
+    "remain": 1,
+    "queued": 0,
+    "queue_cap": 2,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "하루 1편 · 같은 글 복사 대신 캐노니컬 링크",
+    "owner": "dawn",
+    "owner_name": "새벽",
+    "owner_emoji": "🦅",
+    "exec": "자동(API)"
+   },
+   {
+    "key": "hashnode",
+    "label": "Hashnode",
+    "daily": 1,
+    "gap_min": 120,
+    "used": 0,
+    "remain": 1,
+    "queued": 0,
+    "queue_cap": 2,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "개발 글 커뮤니티 — 하루 1편, 원문 재작성·캐노니컬",
+    "owner": "dawn",
+    "owner_name": "새벽",
+    "owner_emoji": "🦅",
+    "exec": "자동(API)"
+   },
+   {
+    "key": "medium",
+    "label": "Medium",
+    "daily": 1,
+    "gap_min": 60,
+    "used": 0,
+    "remain": 1,
+    "queued": 0,
+    "queue_cap": 2,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "하루 1편 · Partner Program 은 정산 국가 확인 뒤",
+    "owner": "faith",
+    "owner_name": "믿음",
+    "owner_emoji": "🤖",
+    "exec": "피클(로그인)"
+   },
+   {
+    "key": "youtube_elysian",
+    "label": "유튜브(Elysian)",
+    "daily": 1,
+    "gap_min": 240,
+    "used": 0,
+    "remain": 1,
+    "queued": 0,
+    "queue_cap": 2,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "채널당 1일 1편 · 영문 감성 숏폼",
+    "owner": "dawn",
+    "owner_name": "새벽",
+    "owner_emoji": "🦅",
+    "exec": "자동(YouTube API)"
+   },
+   {
+    "key": "youtube_happytree_music",
+    "label": "유튜브(해피트리Music)",
+    "daily": 1,
+    "gap_min": 240,
+    "used": 0,
+    "remain": 1,
+    "queued": 0,
+    "queue_cap": 2,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "채널당 1일 1편 · 수면·힐링 앰비언트 숏폼",
+    "owner": "dawn",
+    "owner_name": "새벽",
+    "owner_emoji": "🦅",
+    "exec": "자동(YouTube API)"
+   },
+   {
+    "key": "youtube_maeum",
+    "label": "유튜브(마음백과)",
+    "daily": 1,
+    "gap_min": 240,
+    "used": 0,
+    "remain": 1,
+    "queued": 0,
+    "queue_cap": 2,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "채널당 1일 1편 · 심리·관계 숏폼",
+    "owner": "dawn",
+    "owner_name": "새벽",
+    "owner_emoji": "🦅",
+    "exec": "자동(YouTube API)"
+   },
+   {
+    "key": "pinterest",
+    "label": "핀터레스트",
+    "daily": 4,
+    "gap_min": 20,
+    "used": 0,
+    "remain": 4,
+    "queued": 0,
+    "queue_cap": 8,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "1일 4건 이내 · 연결 URL 200 확인 후에만 핀 등록 · 같은 이미지 반복 핀은 스팸 판정",
+    "owner": "night",
+    "owner_name": "나이트",
+    "owner_emoji": "🛰",
+    "exec": "자동(API)"
+   },
+   {
+    "key": "sns",
+    "label": "스레드·X·페이스북",
+    "daily": 4,
+    "gap_min": 60,
+    "used": 0,
+    "remain": 4,
+    "queued": 0,
+    "queue_cap": 8,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "계정당 1일 2~4건 · 동일 문구 반복 트윗 금지",
+    "owner": "night",
+    "owner_name": "나이트",
+    "owner_emoji": "🛰",
+    "exec": "자동(공식 API)"
+   },
+   {
+    "key": "store",
+    "label": "전자책·굿즈·번역 상품 등록",
+    "daily": 4,
+    "gap_min": 30,
+    "used": 0,
+    "remain": 4,
+    "queued": 0,
+    "queue_cap": 8,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "검로드·크티·Gumroad·Play 북스·KDP·Spreadshirt·Printful — 채널 합계 4개, 같은 상품은 채널별 1회",
+    "owner": "night",
+    "owner_name": "나이트",
+    "owner_emoji": "🛰",
+    "exec": "피클(로그인)"
+   },
+   {
+    "key": "threads",
+    "label": "스레드",
+    "daily": 4,
+    "gap_min": 60,
+    "used": 0,
+    "remain": 4,
+    "queued": 0,
+    "queue_cap": 8,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "1일 2~4건",
+    "owner": "night",
+    "owner_name": "나이트",
+    "owner_emoji": "🛰",
+    "exec": "자동(토큰 대기)"
+   },
+   {
+    "key": "x",
+    "label": "X(트위터)",
+    "daily": 4,
+    "gap_min": 60,
+    "used": 0,
+    "remain": 4,
+    "queued": 0,
+    "queue_cap": 8,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "1일 2~4건",
+    "owner": "night",
+    "owner_name": "나이트",
+    "owner_emoji": "🛰",
+    "exec": "피클(로그인)"
+   },
+   {
+    "key": "telegraph",
+    "label": "Telegraph(무료 공개)",
+    "daily": 5,
+    "gap_min": 20,
+    "used": 0,
+    "remain": 5,
+    "queued": 0,
+    "queue_cap": 10,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "로그인·캡차 없이 공개되지만 같은 글 반복 발행은 저품질 — 하루 4건·같은 원고 1회",
+    "owner": "dawn",
+    "owner_name": "새벽",
+    "owner_emoji": "🦅",
+    "exec": "자동(공개 API)"
+   },
+   {
+    "key": "facebook",
+    "label": "페이스북",
+    "daily": 6,
+    "gap_min": 120,
+    "used": 0,
+    "remain": 6,
+    "queued": 0,
+    "queue_cap": 12,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "1일 6건(대표 승인 2026-12-13) · 최소 2시간 간격(2026-12-14) · 같은 본문 2회 게시 금지",
+    "owner": "night",
+    "owner_name": "나이트",
+    "owner_emoji": "🛰",
+    "exec": "자동(Graph API)"
+   },
+   {
+    "key": "indexnow",
+    "label": "IndexNow(색인 핑)",
+    "daily": null,
+    "gap_min": 0,
+    "used": 0,
+    "remain": null,
+    "queued": 0,
+    "queue_cap": null,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "검색엔진 색인 알림 — 새 URL만, 같은 URL 하루 1회(과다 핑은 무시됨)",
+    "owner": "dawn",
+    "owner_name": "새벽",
+    "owner_emoji": "🦅",
+    "exec": "자동(핑)"
+   }
+  ],
+  "families": [
+   {
+    "key": "contest",
+    "name": "🏆 공모전",
+    "queued": 7
+   },
+   {
+    "key": "shortform",
+    "name": "🎬 숏폼(릴스·틱톡·쇼츠)",
+    "queued": 2
+   },
+   {
+    "key": "commerce",
+    "name": "🛒 쿠팡·해외제휴·광고",
+    "queued": 22
+   },
+   {
+    "key": "digital",
+    "name": "📚 전자책·굿즈·번역",
+    "queued": 1
+   }
+  ],
+  "by_owner": [
+   {
+    "key": "faith",
+    "name": "믿음",
+    "emoji": "🤖",
+    "channels": 3,
+    "used": 0,
+    "daily": 7
+   },
+   {
+    "key": "dawn",
+    "name": "새벽",
+    "emoji": "🦅",
+    "channels": 9,
+    "used": 2,
+    "daily": 15
+   },
+   {
+    "key": "night",
+    "name": "나이트",
+    "emoji": "🛰",
+    "channels": 10,
+    "used": 2,
+    "daily": 37
+   },
+   {
+    "key": "captain",
+    "name": "캡틴",
+    "emoji": "🦸",
+    "channels": 1,
+    "used": 0,
+    "daily": 6
+   }
+  ],
+  "queue": {
+   "count": 60,
+   "pending": 48,
+   "done": 1,
+   "archived": 1320,
+   "archived_this_run": 10
+  },
+  "today_used": 4,
+  "today_cap": 65,
+  "channels": 22,
+  "admin_used": 0,
+  "log": [
+   {
+    "at": "2026-12-15T04:24:25+09:00",
+    "key": "blogger",
+    "id": "the-90-minute-year-end-money-audit-for.html",
+    "url": "https://moneyarchivelab.blogspot.com/2026/12/the-90-minute-year-end-money-audit-for.html"
+   },
+   {
+    "at": "2026-12-15T04:13:44+09:00",
+    "key": "instagram",
+    "id": "haebom_studio:hb-02",
+    "url": "https://www.instagram.com/p/Dg8LarPCV86/"
+   },
+   {
+    "at": "2026-12-15T04:08:48+09:00",
+    "key": "instagram",
+    "id": "haebom_studio:hb-02",
+    "url": "https://www.instagram.com/p/Dg8K2xbDFsz/"
+   },
+   {
+    "at": "2026-12-15T02:31:34+09:00",
+    "key": "youtube",
+    "id": "top50-subs-check",
+    "url": "https://youtu.be/D4g3-YLW4wg"
+   },
+   {
+    "at": "2026-12-14T20:16:24+09:00",
+    "key": "instagram",
+    "id": "haebom_studio:hb-01",
+    "url": "https://www.instagram.com/p/Dg7UywGDQwn/"
+   },
+   {
+    "at": "2026-12-14T04:27:39+09:00",
+    "key": "blogger",
+    "id": "the-invoice-follow-up-ladder-five.html",
+    "url": "https://moneyarchivelab.blogspot.com/2026/12/the-invoice-follow-up-ladder-five.html"
+   },
+   {
+    "at": "2026-12-14T00:09:27+09:00",
+    "key": "instagram",
+    "id": "haebom_studio:hb-02",
+    "url": "https://www.instagram.com/p/Dg5Kq1-FDgd/"
+   },
+   {
+    "at": "2026-12-14T00:08:03+09:00",
+    "key": "youtube",
+    "id": "top50-subs-check",
+    "url": "https://youtu.be/T_j-PKueqaE"
+   },
+   {
+    "at": "2026-12-13T16:23:05+09:00",
+    "key": "blogger",
+    "id": "the-friday-25-weekly-review-that-fits.html",
+    "url": "https://moneyarchivelab.blogspot.com/2026/12/the-friday-25-weekly-review-that-fits.html"
+   },
+   {
+    "at": "2026-12-13T15:27:22+09:00",
+    "key": "blogger",
+    "id": "two-ledgers-one-wallet-splitting.html",
+    "url": "https://moneyarchivelab.blogspot.com/2026/12/two-ledgers-one-wallet-splitting.html"
+   },
+   {
+    "at": "2026-12-13T14:25:37+09:00",
+    "key": "instagram",
+    "id": "ig-manual-habit3-1213",
+    "url": "https://www.instagram.com/p/Dg4HatKlVkI/"
+   },
+   {
+    "at": "2026-12-13T14:25:37+09:00",
+    "key": "telegraph",
+    "id": "tg-manual-prompt3-1213",
+    "url": "https://telegra.ph/AI-프롬프트-3줄-실무-예시-3가지-12-13"
+   }
+  ]
+ },
+ "ledger": {
+  "schema": 2,
+  "updated_at": "2026-12-15T06:47:26+09:00",
+  "rule": "대표가 가입한 실제 사이트(Gumroad·크티·그로블·유튜브·블로그·인스타 등)에 상품·글·영상·출품작으로 올라간 것만 실적으로 센다. 우리 사이트 갱신·리포트·점검은 제외.",
+  "today": "2026-12-15",
+  "today_count": 1,
+  "recent_days": 7,
+  "recent_count": 31,
+  "by_platform": {
+   "Blogger": 9,
+   "페이스북": 5,
+   "인스타그램": 4,
+   "Telegraph": 3,
+   "Chroma Awards": 2,
+   "미디어스탯 공모": 1,
+   "Devpost": 1,
+   "틱톡": 1,
+   "Amazon KDP": 1,
+   "리틀리": 1,
+   "Flick": 1,
+   "크몽": 1,
+   "크티": 1
+  },
+  "items_today": [
+   {
+    "at": "2026-12-15T04:24:25+09:00",
+    "date": "2026-12-15",
+    "platform": "Blogger",
+    "kind": "글",
+    "title": "The 90-Minute Year-End Money Audit for Solo Earners: Six Steps, One Page",
+    "url": "https://moneyarchivelab.blogspot.com/2026/12/the-90-minute-year-end-money-audit-for.html",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 1
+   }
+  ],
+  "items_recent": [
+   {
+    "at": "2026-12-15T04:24:25+09:00",
+    "date": "2026-12-15",
+    "platform": "Blogger",
+    "kind": "글",
+    "title": "The 90-Minute Year-End Money Audit for Solo Earners: Six Steps, One Page",
+    "url": "https://moneyarchivelab.blogspot.com/2026/12/the-90-minute-year-end-money-audit-for.html",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 1
+   },
+   {
+    "at": "2026-12-14T20:44:36+09:00",
+    "date": "2026-12-14",
+    "platform": "인스타그램",
+    "kind": "영상",
+    "title": "카드형 릴스 — 스타벅스 홀빈 200g (8,510원 · 미국 직구)",
+    "url": "https://www.instagram.com/reel/Dg7X19Lhfuo/",
+    "status": "게시 완료",
+    "source": "게시 대기열",
+    "n": 2
+   },
+   {
+    "at": "2026-12-14T04:27:39+09:00",
+    "date": "2026-12-14",
+    "platform": "Blogger",
+    "kind": "글",
+    "title": "The Invoice Follow-Up Ladder: Five Messages That Get You Paid Without Burning th",
+    "url": "https://moneyarchivelab.blogspot.com/2026/12/the-invoice-follow-up-ladder-five.html",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 3
+   },
+   {
+    "at": "2026-12-13T21:03:00+09:00",
+    "date": "2026-12-13",
+    "platform": "미디어스탯 공모",
+    "kind": "출품",
+    "title": "방송통계포털 12월 OX 퀴즈 — 정답 O 응모 (상품권·치킨·커피 총 204명, 발표 12/23)",
+    "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
+    "status": "응모 완료",
+    "source": "기록",
+    "n": 4
+   },
+   {
+    "at": "2026-12-13T20:28:24+09:00",
+    "date": "2026-12-13",
+    "platform": "페이스북",
+    "kind": "글",
+    "title": "페이스북 — 바세린 코코아 바디로션 600ml, 100ml당 1,452원(8,710원·51%) 구매 동선 + 대가성 고지",
+    "url": "https://www.facebook.com/1507113559152434_122098957677581643",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 5
+   },
+   {
+    "at": "2026-12-13T16:28:12+09:00",
+    "date": "2026-12-13",
+    "platform": "페이스북",
+    "kind": "글",
+    "title": "습관 기록, 연속보다 횟수",
+    "url": "https://www.facebook.com/1507113559152434_122098807107581643",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 6
+   },
+   {
+    "at": "2026-12-13T16:24:40+09:00",
+    "date": "2026-12-13",
+    "platform": "인스타그램",
+    "kind": "영상",
+    "title": "AI에게 일을 시키는 3줄 프롬프트",
+    "url": "https://www.instagram.com/p/Dg4ViNTFN2T/",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 7
+   },
+   {
+    "at": "2026-12-13T16:17:40+09:00",
+    "date": "2026-12-13",
+    "platform": "Blogger",
+    "kind": "글",
+    "title": "The Friday 25: A Weekly Review That Fits in a Coffee Break",
+    "url": "https://moneyarchivelab.blogspot.com/2026/12/the-friday-25-weekly-review-that-fits.html",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 8
+   },
+   {
+    "at": "2026-12-13T15:26:40+09:00",
+    "date": "2026-12-13",
+    "platform": "페이스북",
+    "kind": "글",
+    "title": "아침을 바꾸는 건 전날 밤 3분입니다",
+    "url": "https://www.facebook.com/1507113559152434_122098782783581643",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 9
+   },
+   {
+    "at": "2026-12-13T15:26:10+09:00",
+    "date": "2026-12-13",
+    "platform": "Telegraph",
+    "kind": "글",
+    "title": "결정이 빨라지는 AI 질문 3가지",
+    "url": "https://telegra.ph/결정이-빨라지는-AI-질문-3가지-12-13",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 10
+   },
+   {
+    "at": "2026-12-13T15:17:30+09:00",
+    "date": "2026-12-13",
+    "platform": "Blogger",
+    "kind": "글",
+    "title": "Two Ledgers, One Wallet: Splitting Business and Household Money Without an Accountant",
+    "url": "https://moneyarchivelab.blogspot.com/2026/12/two-ledgers-one-wallet-splitting.html",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 11
+   },
+   {
+    "at": "2026-12-13T14:43:40+09:00",
+    "date": "2026-12-13",
+    "platform": "Telegraph",
+    "kind": "글",
+    "title": "AI 회의록 정리 3단계",
+    "url": "https://telegra.ph/AI-회의록-정리-3단계-12-13",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 12
+   },
+   {
+    "at": "2026-12-13T14:23:50+09:00",
+    "date": "2026-12-13",
+    "platform": "Telegraph",
+    "kind": "글",
+    "title": "AI 프롬프트 3줄, 실무 예시 3가지",
+    "url": "https://telegra.ph/AI-프롬프트-3줄-실무-예시-3가지-12-13",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 13
+   },
+   {
+    "at": "2026-12-13T14:23:47+09:00",
+    "date": "2026-12-13",
+    "platform": "페이스북",
+    "kind": "글",
+    "title": "기록표는 한 줄이면 충분합니다",
+    "url": "https://www.facebook.com/1507113559152434_122098747023581643",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 14
+   },
+   {
+    "at": "2026-12-13T14:21:45+09:00",
+    "date": "2026-12-13",
+    "platform": "인스타그램",
+    "kind": "영상",
+    "title": "작심삼일은 의지가 아니라 설계 문제입니다",
+    "url": "https://www.instagram.com/p/Dg4HatKlVkI/",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 15
+   },
+   {
+    "at": "2026-12-13T14:17:10+09:00",
+    "date": "2026-12-13",
+    "platform": "Blogger",
+    "kind": "글",
+    "title": "The January Price Reset: A 12-Line Checklist for Solo Sellers",
+    "url": "https://moneyarchivelab.blogspot.com/2026/12/the-january-price-reset-12-line.html",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 16
+   },
+   {
+    "at": "2026-12-13T10:01:37+09:00",
+    "date": "2026-12-13",
+    "platform": "페이스북",
+    "kind": "글",
+    "title": "페이스북 머니아카이브랩 첫 글 — 하루 30분을 되찾는 3가지",
+    "url": "https://www.facebook.com/1507113559152434_122098642371581643",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 17
+   },
+   {
+    "at": "2026-12-13T07:53:54+09:00",
+    "date": "2026-12-13",
+    "platform": "Devpost",
+    "kind": "출품",
+    "title": "Cloud9 × JetBrains Sky's The Limit — DraftRoom 제출(Devpost 31571)",
+    "url": "https://devpost.com/software/draftroom-fearless-draft-war-room",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 18
+   },
+   {
+    "at": "2026-12-13T04:17:14+09:00",
+    "date": "2026-12-13",
+    "platform": "Blogger",
+    "kind": "글",
+    "title": "전자책 4채널 동시 등록 — 크티·검로드·Gumroad·Google Play 북스 체크리스트",
+    "url": "https://moneyarchivelab.blogspot.com/2026/12/4-gumroadgoogle-play.html",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 19
+   },
+   {
+    "at": "2026-12-12T19:25:49+09:00",
+    "date": "2026-12-12",
+    "platform": "Blogger",
+    "kind": "글",
+    "title": "The Side-Hustle Back Office in 2027: A 90-Minute-a-Month Automation Stack for In",
+    "url": "https://moneyarchivelab.blogspot.com/2026/12/the-side-hustle-back-office-in-2027-90.html",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 20
+   },
+   {
+    "at": "2026-12-12T19:24:52+09:00",
+    "date": "2026-12-12",
+    "platform": "Blogger",
+    "kind": "글",
+    "title": "Spreadshirt 영문 문구 12종 — 재고 0원, 도안은 글자만",
+    "url": "https://moneyarchivelab.blogspot.com/2026/12/spreadshirt-12-0.html",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 21
+   },
+   {
+    "at": "2026-12-12T01:51:31+09:00",
+    "date": "2026-12-12",
+    "platform": "틱톡",
+    "kind": "영상",
+    "title": "틱톡 @user4879720395752 첫 로켓직구 영상 게시",
+    "url": "https://www.tiktok.com/@user4879720395752/video/7718089949819522325",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 22
+   },
+   {
+    "at": "2026-12-12T01:49:57+09:00",
+    "date": "2026-12-12",
+    "platform": "인스타그램",
+    "kind": "영상",
+    "title": "인스타 @hamster.711739 첫 로켓직구 릴스 실제 게시 — 큐큣토 주방세제 리필 1.25L×2 (13,390원)",
+    "url": "https://www.instagram.com/p/Dg0MhyZOe7q/",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 23
+   },
+   {
+    "at": "2026-12-12T01:49:45+09:00",
+    "date": "2026-12-12",
+    "platform": "Amazon KDP",
+    "kind": "상품",
+    "title": "Amazon Associates 계정 개설 — Store ID moneyarchivel-20 (사이트 moneyarchivelab.blogspot.com)",
+    "url": "https://affiliate-program.amazon.com",
+    "status": "개설 완료",
+    "source": "기록",
+    "n": 24
+   },
+   {
+    "at": "2026-12-11T15:48:00+09:00",
+    "date": "2026-12-11",
+    "platform": "리틀리",
+    "kind": "페이지",
+    "title": "리틀리 링크 모음 페이지 개설 + 쿠팡파트너스(AF2714729) 채널 7개 등록",
+    "url": "https://litt.ly/moneyarchivelab",
+    "status": "완료",
+    "source": "기록",
+    "n": 25
+   },
+   {
+    "at": "2026-12-11T07:51:00+09:00",
+    "date": "2026-12-11",
+    "platform": "Chroma Awards",
+    "kind": "출품",
+    "title": "Chroma Awards S2 「오픈 전」·「봉투 100원」 2건 출품",
+    "url": "https://submit.chromaawards.com",
+    "status": "제출 완료",
+    "source": "기록",
+    "n": 26
+   },
+   {
+    "at": "2026-12-11T07:51:00+09:00",
+    "date": "2026-12-11",
+    "platform": "Flick",
+    "kind": "출품",
+    "title": "Flick AI Film Festival 2027($27,500) 「Before We Open」·「100 The 100-Won Bag」 2건 출품",
+    "url": "https://flick.art/film/before-we-open-b4bffa",
+    "status": "제출 완료",
+    "source": "기록",
+    "n": 27
+   },
+   {
+    "at": "2026-12-11T07:17:00+09:00",
+    "date": "2026-12-11",
+    "platform": "크몽",
+    "kind": "서비스",
+    "title": "크몽 #907611 엑셀·구글시트 가계부 매출표 자동화 (30,000원~) 등록·심사 제출",
+    "url": "https://kmong.com",
+    "status": "승인 대기",
+    "source": "기록",
+    "n": 28
+   },
+   {
+    "at": "2026-12-11T04:18:00+09:00",
+    "date": "2026-12-11",
+    "platform": "Chroma Awards",
+    "kind": "출품",
+    "title": "Chroma Awards S2 Family Friendly 「문턱 | THE DOORFRAME」($3,500) 출품",
+    "url": "https://submit.chromaawards.com/watch/06b661e3-076b-4505-8dc1-1fa3c3e4af0f",
+    "status": "제출 완료",
+    "source": "기록",
+    "n": 29
+   },
+   {
+    "at": "2026-12-11T04:18:00+09:00",
+    "date": "2026-12-11",
+    "platform": "크티",
+    "kind": "상품",
+    "title": "명저 완역 5호 『인생은 왜 이렇게 짧은가』(세네카) 55쪽 완성 · 4채널 등록",
+    "url": "https://ctee.kr/place/moneyarchivelab",
+    "status": "등록 완료",
+    "source": "기록",
+    "n": 30
+   },
+   {
+    "at": "2026-12-11T04:18:00+09:00",
+    "date": "2026-12-11",
+    "platform": "Blogger",
+    "kind": "글",
+    "title": "영문 블로그 21호 발행 — The December Close: Eight Steps to Finish the Year",
+    "url": "https://moneyarchivelab.blogspot.com/2026/12/the-december-close-eight-steps-to.html",
+    "status": "발행 완료",
+    "source": "기록",
+    "n": 31
+   }
+  ],
+  "products": [
+   {
+    "date": "2026-12-14",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "2027 스마트 가계 & 지출 트래커 (엑셀)",
+    "url": "https://moneyarchivelab.gumroad.com/l/budget-tracker-2027",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "2027 부업·프리랜서 수입 트래커 (엑셀)",
+    "url": "https://moneyarchivelab.gumroad.com/l/side-hustle-tracker-2027",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "2027 프리랜서 번들 (가계부 + 수입 트래커)",
+    "url": "https://moneyarchivelab.gumroad.com/l/freelancer-bundle-2027",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "2027 스마트 가계 & 부업 OS (노션)",
+    "url": "https://moneyarchivelab.gumroad.com/l/notion-budget-os-2027",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "미니멀 폰 잠금화면 10종 팩",
+    "url": "https://moneyarchivelab.gumroad.com/l/minimal-lock-screens",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "2027 주식 포지션 & 배당 트래커 (엑셀 + 노션)",
+    "url": "https://moneyarchivelab.gumroad.com/l/stock-dividend-tracker-2027",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "2027 1인사업 재무 OS (엑셀 6시트 + 플레이북)",
+    "url": "https://moneyarchivelab.gumroad.com/l/solopreneur-finance-os-2027",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "2027 AI 워크플로 & 프롬프트 ROI OS",
+    "url": "https://moneyarchivelab.gumroad.com/l/ai-workflow-roi-os-2027",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "2027 빚 상환 커맨드 센터",
+    "url": "https://moneyarchivelab.gumroad.com/l/debt-payoff-command-center-2027",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "2027 글로벌 배당 & ETF 리밸런싱 OS",
+    "url": "https://moneyarchivelab.gumroad.com/l/dividend-etf-rebalancing-os-2027",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "생각이 사람을 만든다 — As a Man Thinketh 완역",
+    "url": "https://moneyarchivelab.gumroad.com/l/thinketh-korean",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "부자가 되는 과학 — The Science of Getting Rich 완역",
+    "url": "https://moneyarchivelab.gumroad.com/l/getting-rich-korean",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "하루 24시간을 쓰는 법 — How to Live on 24 Hours a Day 완역",
+    "url": "https://moneyarchivelab.gumroad.com/l/twenty-four-hours-korean",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "내 발밑의 다이아몬드 — Acres of Diamonds 완역",
+    "url": "https://moneyarchivelab.gumroad.com/l/acres-of-diamonds-korean",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "크티",
+    "kind": "상품",
+    "title": "2026~2027 정부지원금 & 연말정산 실전 가이드",
+    "url": "https://ctee.kr/item/store/118817",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "크티",
+    "kind": "상품",
+    "title": "2027 주식 기술적분석 실전 교과서",
+    "url": "https://ctee.kr/item/store/118889",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "크티",
+    "kind": "상품",
+    "title": "2027 연말정산·전세특약 초간단 체크리스트 팩",
+    "url": "https://ctee.kr/item/store/118890",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "크티",
+    "kind": "상품",
+    "title": "4K 미니멀 폰 잠금화면 10종",
+    "url": "https://ctee.kr/item/store/118891",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "크티",
+    "kind": "상품",
+    "title": "2027 AI 부업·자동화 수익 파이프라인 실전서",
+    "url": "https://ctee.kr/item/store/119222",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "크티",
+    "kind": "상품",
+    "title": "2027 청약·줍줍·생애최초 내집마련 공략집",
+    "url": "https://ctee.kr/item/store/119647",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "크티",
+    "kind": "상품",
+    "title": "2027 대출이자 반값 시나리오",
+    "url": "https://ctee.kr/item/store/119799",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "크티",
+    "kind": "상품",
+    "title": "2027 실손보험 갈아타기 계산서",
+    "url": "https://ctee.kr/item/store/119992",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "크티",
+    "kind": "상품",
+    "title": "2027 퇴직금·IRP·연금저축 수령 계산서",
+    "url": "https://ctee.kr/item/store/120274",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "크티",
+    "kind": "상품",
+    "title": "인생은 왜 이렇게 짧은가 — 세네카 완역",
+    "url": "https://ctee.kr/item/store/122043",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "크티",
+    "kind": "상품",
+    "title": "프리랜서 운영 OS 2027",
+    "url": "https://ctee.kr/item/store/121483",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "크티",
+    "kind": "상품",
+    "title": "AI 프롬프트 & 워크플로 마스터팩 100",
+    "url": "https://ctee.kr/item/store/121485",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   },
+   {
+    "date": "2026-12-14",
+    "platform": "크티",
+    "kind": "상품",
+    "title": "화이트라벨 멀티 AI 비서 웹앱 키트 (BYOK)",
+    "url": "https://ctee.kr/item/store/121488",
+    "status": "판매 중",
+    "source": "판매처 등록"
+   }
+  ]
+ },
+ "ok": true
+}

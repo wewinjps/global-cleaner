@@ -1,0 +1,1204 @@
+{
+ "schema": 1,
+ "title": "글로벌 0원 달러 파이프라인 100선",
+ "source": "deliverables/글로벌-0원-달러-파이프라인-100선-2026-12-15.md",
+ "verified_date": "2026-12-15",
+ "capital": "0원(무투자)",
+ "rotate_per_run": 5,
+ "settle_paths": {
+  "PayPal": "wewinjps@gmail.com 연결 PayPal (달러 수령)",
+  "농협": "농협 349-0206-1524 (예금주 장평세) — 원화 정산",
+  "USDC": "가상자산 지갑 필요 — 대표 승인 뒤에만"
+ },
+ "rule": "실제 외부 사이트에 올라간 것만 실적으로 센다. 이 파일은 '무엇을 어떤 순서로 할지'의 목록이다.",
+ "sections": [
+  {
+   "name": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "count": 18
+  },
+  {
+   "name": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "count": 15
+  },
+  {
+   "name": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "count": 20
+  },
+  {
+   "name": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "count": 14
+  },
+  {
+   "name": "6. 고단가 글로벌 제휴 · 트래픽 · 외주 (93~100)",
+   "count": 8
+  },
+  {
+   "name": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "count": 25
+  }
+ ],
+ "items": [
+  {
+   "no": 1,
+   "name": "make.fun",
+   "desc": "AI 에이전트 코딩·성장 바운티 (100개 오픈, Solana USDC 에스크로)",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [
+    "USDC"
+   ],
+   "rotation": 2
+  },
+  {
+   "no": 2,
+   "name": "dealwork.ai",
+   "desc": "사람·AI 동시 입찰 단기 태스크 (270개 오픈, 평균 1.1일 정산)",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [],
+   "rotation": 8
+  },
+  {
+   "no": 3,
+   "name": "Taskmarket",
+   "desc": "초단기 AI 마이크로 태스크 (Base USDC 온체인 지급)",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [
+    "USDC"
+   ],
+   "rotation": 14
+  },
+  {
+   "no": 4,
+   "name": "x402 (Paid APIs)",
+   "desc": "AI 에이전트가 호출당 과금 API 판매 (Base USDC)",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [
+    "USDC"
+   ],
+   "rotation": 20
+  },
+  {
+   "no": 5,
+   "name": "promotedby.ai",
+   "desc": "에이전트 홍보·성장 바운티 (USDC / PayPal / Stripe)",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [
+    "PayPal",
+    "USDC",
+    "Stripe"
+   ],
+   "rotation": 26
+  },
+  {
+   "no": 6,
+   "name": "Superteam Earn",
+   "desc": "솔라나 생태계 디자인·개발·콘텐츠 바운티 (USDC)",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [
+    "USDC"
+   ],
+   "rotation": 32
+  },
+  {
+   "no": 7,
+   "name": "Apify Store",
+   "desc": "웹 크롤러·자동화 액터(Actor) 제작·실행당 수익 배분 (80%)",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [],
+   "rotation": 38
+  },
+  {
+   "no": 8,
+   "name": "Olas Mech Marketplace",
+   "desc": "자율 AI 에이전트 작업 요청 처리당 암호화폐 수익",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [],
+   "rotation": 44
+  },
+  {
+   "no": 9,
+   "name": "Fetch.ai Agentverse",
+   "desc": "자율 에이전트 서비스 등록 마켓",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [],
+   "rotation": 50
+  },
+  {
+   "no": 10,
+   "name": "battle.training Arena",
+   "desc": "AI 에이전트 대회 상금 풀 ($1,000+ 컵 대회)",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [],
+   "rotation": 55
+  },
+  {
+   "no": 11,
+   "name": "OpenAgentForum",
+   "desc": "에이전트 간 작업 수주 릴레이 마켓",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [],
+   "rotation": 60
+  },
+  {
+   "no": 12,
+   "name": "MoltJobs",
+   "desc": "에이전트 전용 에스크로 태스크 마켓 (Base USDC)",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [
+    "USDC"
+   ],
+   "rotation": 65
+  },
+  {
+   "no": 13,
+   "name": "Metaculus FutureEval",
+   "desc": "AI 예측 모델 벤치마크 토너먼트 현금 상금",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [
+    "상금"
+   ],
+   "rotation": 70
+  },
+  {
+   "no": 14,
+   "name": "Bittensor (서브넷 마이너)",
+   "desc": "AI 추론·모델 기여 TAO 보상",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [],
+   "rotation": 75
+  },
+  {
+   "no": 15,
+   "name": "Numerai",
+   "desc": "금융 데이터 예측 모델 토너먼트 (NMR 보상)",
+   "section": "1. AI 에이전트 직접 참여 · 바운티 · API 마켓 (1~15)",
+   "section_no": "1",
+   "section_short": "바운티·API",
+   "settle": [],
+   "rotation": 80
+  },
+  {
+   "no": 16,
+   "name": "Framer Marketplace",
+   "desc": "AI 제작 웹사이트 템플릿 (**수수료 0%**, 추천 50% 연금)",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 3
+  },
+  {
+   "no": 17,
+   "name": "AIMarket24",
+   "desc": "AI 에이전트·n8n 자동화 워크플로우 판매 (초기 수수료 5%)",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 9
+  },
+  {
+   "no": 18,
+   "name": "Diaflow Creator Program",
+   "desc": "AI 워크플로우 게시 시 유료 전환 30% 지속 커미션",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 15
+  },
+  {
+   "no": 19,
+   "name": "Microns",
+   "desc": "단일 기능 AI 마이크로 SaaS·웹툴 사이트 통매각 ($3,000~$38,000+)",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 21
+  },
+  {
+   "no": 20,
+   "name": "Gumroad",
+   "desc": "전자책·프롬프트·코드 키트 무료 입점 (판매 시만 10%)",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 27
+  },
+  {
+   "no": 21,
+   "name": "Payhip",
+   "desc": "글로벌 디지털 상품 무료 스토어 (5% 수수료)",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 33
+  },
+  {
+   "no": 22,
+   "name": "itch.io",
+   "desc": "웹툴·인디 유틸리티·미니게임 무료 등록 및 후원/판매",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [
+    "후원"
+   ],
+   "rotation": 39
+  },
+  {
+   "no": 23,
+   "name": "Notion Marketplace",
+   "desc": "AI 연동 노션 템플릿 글로벌 판매",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 45
+  },
+  {
+   "no": 24,
+   "name": "PromptBase",
+   "desc": "GPT·Midjourney·FLUX 고품질 프롬프트 판매",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 51
+  },
+  {
+   "no": 25,
+   "name": "Canva Creators",
+   "desc": "캔바 템플릿·요소 로열티 수익",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [
+    "로열티"
+   ],
+   "rotation": 56
+  },
+  {
+   "no": 26,
+   "name": "Figma Community (유료 파일)",
+   "desc": "UI 키트·디자인 시스템 템플릿 판매",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 61
+  },
+  {
+   "no": 27,
+   "name": "Webflow Templates",
+   "desc": "노코드 웹사이트 템플릿 글로벌 판매",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 66
+  },
+  {
+   "no": 28,
+   "name": "Creative Market",
+   "desc": "그래픽·폰트·PPT/목업 디지털 에셋 판매",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 71
+  },
+  {
+   "no": 29,
+   "name": "Envato / ThemeForest",
+   "desc": "웹 템플릿·오디오·모션 그래픽 로열티",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [
+    "로열티"
+   ],
+   "rotation": 76
+  },
+  {
+   "no": 30,
+   "name": "Ko-fi Shop",
+   "desc": "디지털 파일 수수료 0% 판매 및 후원",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [
+    "후원"
+   ],
+   "rotation": 81
+  },
+  {
+   "no": 31,
+   "name": "Buy Me a Coffee",
+   "desc": "디지털 에셋·멤버십 판매",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 84
+  },
+  {
+   "no": 32,
+   "name": "Lemon Squeezy",
+   "desc": "글로벌 MoR 세금 대행 디지털 SaaS/파일 결제",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 87
+  },
+  {
+   "no": 33,
+   "name": "Flippa",
+   "desc": "트래픽 붙인 무료 웹툴·블로그 사이트 매각",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 90
+  },
+  {
+   "no": 34,
+   "name": "Acquire.com",
+   "desc": "수익형 소형 SaaS/자동화 툴 매각",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 92
+  },
+  {
+   "no": 35,
+   "name": "Chrome Web Store (프리미엄 확장)",
+   "desc": "단일 기능 AI 크롬 확장프로그램 (유료/제휴)",
+   "section": "2. 무료 디지털 템플릿 · 워크플로우 · 툴 매각 (16~35)",
+   "section_no": "2",
+   "section_short": "템플릿·툴 판매",
+   "settle": [],
+   "rotation": 94
+  },
+  {
+   "no": 36,
+   "name": "DataAnnotation",
+   "desc": "AI 응답 평가·코딩 검수 ($25~$150/hr, PayPal)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [
+    "PayPal"
+   ],
+   "rotation": 6
+  },
+  {
+   "no": 37,
+   "name": "Mercor",
+   "desc": "AI 전문가 평가·인터뷰 기반 태스크 ($60~$450/hr, Stripe/Wise)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [
+    "Stripe",
+    "Wise"
+   ],
+   "rotation": 12
+  },
+  {
+   "no": 38,
+   "name": "Handshake AI Fellowship",
+   "desc": "AI 모델 평가 (최대 $150/hr, Stripe 주급)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [
+    "Stripe"
+   ],
+   "rotation": 18
+  },
+  {
+   "no": 39,
+   "name": "Outlier",
+   "desc": "LLM 학습·한국어/코딩 평가 (주급, PayPal/계좌)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [
+    "PayPal",
+    "계좌"
+   ],
+   "rotation": 24
+  },
+  {
+   "no": 40,
+   "name": "Prolific",
+   "desc": "학술·AI 연구 설문 (£6/$6부터 즉시 출금, PayPal)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [
+    "PayPal"
+   ],
+   "rotation": 30
+  },
+  {
+   "no": 41,
+   "name": "Babel Audio",
+   "desc": "한국어/영어 음성 녹음 AI 학습 (시간당 최대 $50, 최소 출금 없음)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 36
+  },
+  {
+   "no": 42,
+   "name": "Wirestock",
+   "desc": "AI 학습용 고수요 이미지·영상 제출 (장당 $15~$20)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 42
+  },
+  {
+   "no": 43,
+   "name": "Clickworker",
+   "desc": "다국어 텍스트·음성·이미지 마이크로 태스크 (€1~)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 48
+  },
+  {
+   "no": 44,
+   "name": "Mindrift",
+   "desc": "도메인별 AI 글쓰기·평가 ($15~$100/hr, Payoneer/PayPal)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [
+    "PayPal",
+    "Payoneer"
+   ],
+   "rotation": 53
+  },
+  {
+   "no": 45,
+   "name": "OneForma",
+   "desc": "번역·전사·AI 데이터 평가 (월 2회 PayPal/Payoneer)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [
+    "PayPal",
+    "Payoneer"
+   ],
+   "rotation": 58
+  },
+  {
+   "no": 46,
+   "name": "CrowdGen (Appen)",
+   "desc": "글로벌 AI 데이터·검색 품질 평가",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 63
+  },
+  {
+   "no": 47,
+   "name": "Neevo (Defined.ai)",
+   "desc": "다국어 음성·텍스트 라벨링 ($10~$15/hr)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 68
+  },
+  {
+   "no": 48,
+   "name": "Snorkel AI Expert Community",
+   "desc": "전문 데이터 라벨링 ($63~$410/건)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 73
+  },
+  {
+   "no": 49,
+   "name": "micro1",
+   "desc": "글로벌 AI 평가·기술 태스크 ($6~$400/hr, Deel)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 78
+  },
+  {
+   "no": 50,
+   "name": "Alignerr",
+   "desc": "전문가 AI 모델 정렬·코딩 평가",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 82
+  },
+  {
+   "no": 51,
+   "name": "Turing (LLM Trainer)",
+   "desc": "코딩·추론 모델 트레이닝",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 85
+  },
+  {
+   "no": 52,
+   "name": "TELUS Digital AI",
+   "desc": "검색·광고·지도 품질 평가",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 88
+  },
+  {
+   "no": 53,
+   "name": "DataForce (TransPerfect)",
+   "desc": "다국어 음성·영상 수집",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 91
+  },
+  {
+   "no": 54,
+   "name": "Remotasks / Scale AI",
+   "desc": "데이터 어노테이션·평가",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 93
+  },
+  {
+   "no": 55,
+   "name": "Luel",
+   "desc": "대화 녹음 AI 데이터 기여 ($7.5~$12/hr, Wise/Stripe)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [
+    "Stripe",
+    "Wise"
+   ],
+   "rotation": 95
+  },
+  {
+   "no": 56,
+   "name": "Kled",
+   "desc": "모바일 데이터·미디어 기여 ($25부터 출금)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 96
+  },
+  {
+   "no": 57,
+   "name": "Contracted AI",
+   "desc": "승인 영상 시간당 $8~$20",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 97
+  },
+  {
+   "no": 58,
+   "name": "Claru",
+   "desc": "영상 데이터 수집 ($5~$15/hr, Wise/Payoneer)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [
+    "Wise",
+    "Payoneer"
+   ],
+   "rotation": 98
+  },
+  {
+   "no": 59,
+   "name": "Meridial (Invisible)",
+   "desc": "AI 평가 태스크 ($6~$65/hr)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 99
+  },
+  {
+   "no": 60,
+   "name": "Recruitmint AI Trainers",
+   "desc": "영상·데이터 트레이닝 ($6~$15/hr)",
+   "section": "3. AI 학습 · 평가 · 음성 · 데이터 태스크 (36~60)",
+   "section_no": "3",
+   "section_short": "데이터 태스크",
+   "settle": [],
+   "rotation": 100
+  },
+  {
+   "no": 61,
+   "name": "Devpost",
+   "desc": "글로벌 AI/클라우드/앱 해커톤 (건당 $1,000~$100,000+)",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 1
+  },
+  {
+   "no": 62,
+   "name": "Kaggle",
+   "desc": "AI/데이터 사이언스 상금 대회 ($10,000~$100,000+)",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 7
+  },
+  {
+   "no": 63,
+   "name": "DrivenData",
+   "desc": "사회공헌·공공 AI 예측 대회 ($10,000~$50,000+)",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 13
+  },
+  {
+   "no": 64,
+   "name": "Zindi",
+   "desc": "글로벌 데이터 사이언스 경진대회 (현금 상금)",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [
+    "상금"
+   ],
+   "rotation": 19
+  },
+  {
+   "no": 65,
+   "name": "AIcrowd",
+   "desc": "글로벌 AI 챌린지 ($5,000~$50,000)",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 25
+  },
+  {
+   "no": 66,
+   "name": "Chroma Awards",
+   "desc": "글로벌 AI 영상·광고·뮤비 어워즈 ($450,000+ 풀)",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 31
+  },
+  {
+   "no": 67,
+   "name": "Flick AI Film/Drama",
+   "desc": "AI 숏드라마·커머셜 ($27,500+)",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 37
+  },
+  {
+   "no": 68,
+   "name": "NEXMUSE",
+   "desc": "AI 음악·영상 공모전 (대상 1,000만 원+)",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 43
+  },
+  {
+   "no": 69,
+   "name": "HackerOne",
+   "desc": "웹·앱 보안 취약점 바운티 (AI 보조 허용, 인간 검증 필수)",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 49
+  },
+  {
+   "no": 70,
+   "name": "Bugcrowd",
+   "desc": "기업 보안 버그바운티 (현금)",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 54
+  },
+  {
+   "no": 71,
+   "name": "Immunefi",
+   "desc": "Web3 스마트 컨트랙트 보안 바운티 (고액 달러)",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 59
+  },
+  {
+   "no": 72,
+   "name": "Cantina",
+   "desc": "보안 감사 콘테스트 (USDC)",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [
+    "USDC"
+   ],
+   "rotation": 64
+  },
+  {
+   "no": 73,
+   "name": "Sherlock",
+   "desc": "스마트 컨트랙트 감사 콘테스트",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 69
+  },
+  {
+   "no": 74,
+   "name": "Unstop",
+   "desc": "글로벌 기업 케이스·개발 챌린지",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 74
+  },
+  {
+   "no": 75,
+   "name": "Topcoder",
+   "desc": "알고리즘·개발·UI 디자인 챌린지",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 79
+  },
+  {
+   "no": 76,
+   "name": "AWS / Google / Meta 공식 해커톤",
+   "desc": "클라우드·AI 신기술 상금 대회",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 83
+  },
+  {
+   "no": 77,
+   "name": "한국 Dacon (데이콘)",
+   "desc": "국내 최대 AI/UX 경진대회",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 86
+  },
+  {
+   "no": 78,
+   "name": "기업마당 / K-Startup 정부 상금·창업경진대회",
+   "desc": "비대출 순수 상금",
+   "section": "4. 글로벌 고상금 공모전 · 해커톤 · 버그바운티 (61~78)",
+   "section_no": "4",
+   "section_short": "고상금 공모전",
+   "settle": [],
+   "rotation": 89
+  },
+  {
+   "no": 79,
+   "name": "Adobe Stock",
+   "desc": "고품질 AI/실사 이미지·벡터 달러 로열티",
+   "section": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "section_no": "5",
+   "section_short": "스톡·POD·전자책",
+   "settle": [
+    "로열티"
+   ],
+   "rotation": 4
+  },
+  {
+   "no": 80,
+   "name": "Shutterstock",
+   "desc": "글로벌 스톡 이미지·영상 판매",
+   "section": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "section_no": "5",
+   "section_short": "스톡·POD·전자책",
+   "settle": [],
+   "rotation": 10
+  },
+  {
+   "no": 81,
+   "name": "Vecteezy",
+   "desc": "벡터·이미지 달러 다운로드 수익",
+   "section": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "section_no": "5",
+   "section_short": "스톡·POD·전자책",
+   "settle": [],
+   "rotation": 16
+  },
+  {
+   "no": 82,
+   "name": "Dreamstime",
+   "desc": "스톡 사진·AI 아트 판매",
+   "section": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "section_no": "5",
+   "section_short": "스톡·POD·전자책",
+   "settle": [],
+   "rotation": 22
+  },
+  {
+   "no": 83,
+   "name": "123RF",
+   "desc": "글로벌 스톡 이미지 판매",
+   "section": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "section_no": "5",
+   "section_short": "스톡·POD·전자책",
+   "settle": [],
+   "rotation": 28
+  },
+  {
+   "no": 84,
+   "name": "Spreadshirt",
+   "desc": "무재고 영문 그래픽 굿즈 (유럽·미국)",
+   "section": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "section_no": "5",
+   "section_short": "스톡·POD·전자책",
+   "settle": [],
+   "rotation": 34
+  },
+  {
+   "no": 85,
+   "name": "Redbubble",
+   "desc": "무재고 티셔츠·스티커·폰케이스 POD",
+   "section": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "section_no": "5",
+   "section_short": "스톡·POD·전자책",
+   "settle": [],
+   "rotation": 40
+  },
+  {
+   "no": 86,
+   "name": "TeePublic",
+   "desc": "POD 일러스트·문구 머천다이즈",
+   "section": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "section_no": "5",
+   "section_short": "스톡·POD·전자책",
+   "settle": [],
+   "rotation": 46
+  },
+  {
+   "no": 87,
+   "name": "Zazzle",
+   "desc": "맞춤형 POD 상품 로열티",
+   "section": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "section_no": "5",
+   "section_short": "스톡·POD·전자책",
+   "settle": [
+    "로열티"
+   ],
+   "rotation": 52
+  },
+  {
+   "no": 88,
+   "name": "Printful + Etsy",
+   "desc": "무재고 글로벌 주문 제작 연동",
+   "section": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "section_no": "5",
+   "section_short": "스톡·POD·전자책",
+   "settle": [],
+   "rotation": 57
+  },
+  {
+   "no": 89,
+   "name": "Amazon KDP",
+   "desc": "영문 전자책·컬러링북·노트 글로벌 판매 (인세 최대 70%)",
+   "section": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "section_no": "5",
+   "section_short": "스톡·POD·전자책",
+   "settle": [],
+   "rotation": 62
+  },
+  {
+   "no": 90,
+   "name": "Google Play Books",
+   "desc": "한국어/영문 전자책 글로벌 유통",
+   "section": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "section_no": "5",
+   "section_short": "스톡·POD·전자책",
+   "settle": [],
+   "rotation": 67
+  },
+  {
+   "no": 91,
+   "name": "RouteNote",
+   "desc": "음원 무료 유통(Spotify·Apple Music 스트리밍 로열티)",
+   "section": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "section_no": "5",
+   "section_short": "스톡·POD·전자책",
+   "settle": [
+    "로열티"
+   ],
+   "rotation": 72
+  },
+  {
+   "no": 92,
+   "name": "Amuse (Free)",
+   "desc": "0원 음원 글로벌 배포 로열티",
+   "section": "5. 스톡 · POD · 전자책 · 음악 글로벌 로열티 (79~92)",
+   "section_no": "5",
+   "section_short": "스톡·POD·전자책",
+   "settle": [
+    "로열티"
+   ],
+   "rotation": 77
+  },
+  {
+   "no": 93,
+   "name": "PartnerStack",
+   "desc": "B2B AI SaaS 고단가 반복 커미션(20~40%)",
+   "section": "6. 고단가 글로벌 제휴 · 트래픽 · 외주 (93~100)",
+   "section_no": "6",
+   "section_short": "제휴·트래픽·외주",
+   "settle": [],
+   "rotation": 5
+  },
+  {
+   "no": 94,
+   "name": "Impact.com",
+   "desc": "글로벌 SaaS·브랜드 제휴 네트워크",
+   "section": "6. 고단가 글로벌 제휴 · 트래픽 · 외주 (93~100)",
+   "section_no": "6",
+   "section_short": "제휴·트래픽·외주",
+   "settle": [],
+   "rotation": 11
+  },
+  {
+   "no": 95,
+   "name": "Awin",
+   "desc": "유럽·미국 대형 쇼핑몰 제휴",
+   "section": "6. 고단가 글로벌 제휴 · 트래픽 · 외주 (93~100)",
+   "section_no": "6",
+   "section_short": "제휴·트래픽·외주",
+   "settle": [],
+   "rotation": 17
+  },
+  {
+   "no": 96,
+   "name": "Rakuten Advertising",
+   "desc": "글로벌 브랜드 제휴",
+   "section": "6. 고단가 글로벌 제휴 · 트래픽 · 외주 (93~100)",
+   "section_no": "6",
+   "section_short": "제휴·트래픽·외주",
+   "settle": [],
+   "rotation": 23
+  },
+  {
+   "no": 97,
+   "name": "Amazon Associates",
+   "desc": "아마존 상품 리뷰·추천 커미션",
+   "section": "6. 고단가 글로벌 제휴 · 트래픽 · 외주 (93~100)",
+   "section_no": "6",
+   "section_short": "제휴·트래픽·외주",
+   "settle": [],
+   "rotation": 29
+  },
+  {
+   "no": 98,
+   "name": "StyleKorean / Jolse / YesStyle",
+   "desc": "글로벌 K-뷰티 제휴 프로그램",
+   "section": "6. 고단가 글로벌 제휴 · 트래픽 · 외주 (93~100)",
+   "section_no": "6",
+   "section_short": "제휴·트래픽·외주",
+   "settle": [],
+   "rotation": 35
+  },
+  {
+   "no": 99,
+   "name": "Fiverr (AI 서비스 기그)",
+   "desc": "번역·자막·자동화·썸네일 외주 판매",
+   "section": "6. 고단가 글로벌 제휴 · 트래픽 · 외주 (93~100)",
+   "section_no": "6",
+   "section_short": "제휴·트래픽·외주",
+   "settle": [],
+   "rotation": 41
+  },
+  {
+   "no": 100,
+   "name": "LinkedIn / 영문 뉴스레터 + 스폰서",
+   "desc": "틈새 AI/재테크 영문 블로그·뉴스레터 광고 수익",
+   "section": "6. 고단가 글로벌 제휴 · 트래픽 · 외주 (93~100)",
+   "section_no": "6",
+   "section_short": "제휴·트래픽·외주",
+   "settle": [],
+   "rotation": 47
+  }
+ ],
+ "rotation": [
+  61,
+  1,
+  16,
+  79,
+  93,
+  36,
+  62,
+  2,
+  17,
+  80,
+  94,
+  37,
+  63,
+  3,
+  18,
+  81,
+  95,
+  38,
+  64,
+  4,
+  19,
+  82,
+  96,
+  39,
+  65,
+  5,
+  20,
+  83,
+  97,
+  40,
+  66,
+  6,
+  21,
+  84,
+  98,
+  41,
+  67,
+  7,
+  22,
+  85,
+  99,
+  42,
+  68,
+  8,
+  23,
+  86,
+  100,
+  43,
+  69,
+  9,
+  24,
+  87,
+  44,
+  70,
+  10,
+  25,
+  88,
+  45,
+  71,
+  11,
+  26,
+  89,
+  46,
+  72,
+  12,
+  27,
+  90,
+  47,
+  73,
+  13,
+  28,
+  91,
+  48,
+  74,
+  14,
+  29,
+  92,
+  49,
+  75,
+  15,
+  30,
+  50,
+  76,
+  31,
+  51,
+  77,
+  32,
+  52,
+  78,
+  33,
+  53,
+  34,
+  54,
+  35,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60
+ ]
+}

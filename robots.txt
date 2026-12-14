@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wewinjps.github.io/global-cleaner/sitemap.xml
