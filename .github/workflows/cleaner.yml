@@ -1,0 +1,52 @@
+name: cleaner
+
+# 세계(글로벌클리너) — 0원 무인 공장
+# 2시간마다: 100선을 돈 되는 순서로 5건 꺼내 패키지 생성 → 원장 기록 → 5종 라이브 점검 → 커밋.
+# 결제·구독·유료 API 없음. 로그인·캡차가 필요한 일은 '사람 손 필요'로 남기고 넘어간다.
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cleaner
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 저장소 가져오기
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 파이썬 준비
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 회차 실행 (100선 순환 · 패키지 · 원장 · 라이브 점검)
+        run: python scripts/cleaner_run.py
+
+      - name: 색인 알림 (IndexNow · 하루 1회)
+        continue-on-error: true
+        run: python scripts/indexnow.py
+
+      - name: 결과 커밋 · 푸시
+        run: |
+          git config user.name "global-cleaner[bot]"
+          git config user.email "global-cleaner@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "바뀐 것이 없습니다(같은 슬롯 재실행)."
+            exit 0
+          fi
+          git commit -m "chore(cleaner): $(date -u +%Y-%m-%dT%H:%MZ) 회차 — 100선 5건 순환 · 원장 · 라이브 점검"
+          git pull --rebase --autostash origin main || true
+          git push origin HEAD:main
