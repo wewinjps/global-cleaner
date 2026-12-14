@@ -208,6 +208,9 @@
   .adm .err{color:var(--red);font-size:11.5px;font-weight:700;min-height:16px;margin-top:7px}
   .admin-only{display:none}
   body.adm .admin-only{display:block}
+  /* 설치 띠가 상단에 떠 있는 동안 머리를 가리지 않게 아래로 비켜 준다 */
+  body.has-install-bar header.top{padding-top:58px}
+  body.has-install-bar nav.tabs{top:118px}
   footer{text-align:center;font-size:10.5px;color:var(--dim);padding:16px 0 4px;line-height:1.6}
   @media (max-width:430px){
     .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -876,6 +879,16 @@
 
   $("#ver").textContent = CFG.ver;
   $("#badge55").textContent = "[55 세계]";
+  /* 설치 띠(.pi-bar)가 떠 있는 동안만 머리를 비켜 준다 */
+  try {
+    var mo = new MutationObserver(function(){
+      var b = document.querySelector(".pi-bar");
+      document.body.classList.toggle("has-install-bar", !!(b && b.classList.contains("in")));
+    });
+    mo.observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:["class"]});
+    setTimeout(function(){ var b=document.querySelector(".pi-bar"); document.body.classList.toggle("has-install-bar", !!(b && b.classList.contains("in"))); }, 1600);
+  } catch(e){}
+
   renderCmds();
   var qtab = (/[?&]tab=([a-z]+)/.exec(location.search)||[])[1];
   if (qtab && ["order","run","result","repair","compare"].indexOf(qtab)>=0) setTab(qtab);
