@@ -3,10 +3,10 @@
  "owner": "world",
  "owner_no": 55,
  "rule": "실제 외부 사이트에 상품·글·출품작으로 올라간 것만 실적. 공장이 만든 패키지는 '생성'.",
- "updated_at": "2026-12-15T17:06:33+09:00",
+ "updated_at": "2026-12-15T19:10:03+09:00",
  "totals": {
-  "generated": 35,
-  "need_human": 35,
+  "generated": 40,
+  "need_human": 40,
   "registered": 0
  },
  "items": [
@@ -561,6 +561,83 @@
    "score": 86,
    "settle": [],
    "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-098.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T19:10:03+09:00",
+   "date": "2026-12-15",
+   "no": 41,
+   "name": "Babel Audio",
+   "title": "41. Babel Audio — 데이터 태스크",
+   "platform": "데이터 태스크",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-041.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T19:10:03+09:00",
+   "date": "2026-12-15",
+   "no": 67,
+   "name": "Flick AI Film/Drama",
+   "title": "67. Flick AI Film/Drama — 고상금 공모전",
+   "platform": "고상금 공모전",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-067.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T19:10:03+09:00",
+   "date": "2026-12-15",
+   "no": 7,
+   "name": "Apify Store",
+   "title": "7. Apify Store — 바운티·API",
+   "platform": "바운티·API",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-007.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T19:10:03+09:00",
+   "date": "2026-12-15",
+   "no": 22,
+   "name": "itch.io",
+   "title": "22. itch.io — 템플릿·툴 판매",
+   "platform": "템플릿·툴 판매",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 100,
+   "settle": [
+    "후원"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-022.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T19:10:03+09:00",
+   "date": "2026-12-15",
+   "no": 85,
+   "name": "Redbubble",
+   "title": "85. Redbubble — 스톡·POD·전자책",
+   "platform": "스톡·POD·전자책",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-085.md",
    "url": ""
   }
  ]
