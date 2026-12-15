@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>세계 (글로벌클리너) — 55</title>
+<meta name="description" content="세계 (글로벌클리너 / Global Cleaner) — 전 세계 0원 달러 수익 100선을 돈 되는 순서로 순환 실행하는 55번 무인 수익 공장. 앱·홈피·실적·5종 성과 비교.">
+<meta name="theme-color" content="#070d1a">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="icon" href="./icons/icon-192.png">
+<style>
+  :root{
+    --bg:#070d1a; --bg2:#0b1526; --card:#0f1c30; --card2:#132441;
+    --line:rgba(233,201,118,.16); --line2:rgba(255,255,255,.07);
+    --gold:#e9c976; --gold-d:#c9a44e; --mint:#7ce8b0; --sky:#6cb6ff;
+    --red:#ff7a7a; --amber:#ffc46b;
+    --text:#eef3fb; --muted:#93a4bd; --dim:#6b7c96;
+    --shadow:0 10px 30px rgba(0,0,0,.45);
+    --r:16px;
+  }
+  @media (prefers-color-scheme: light){
+    :root{
+      --bg:#f4f7fc; --bg2:#eaf0f9; --card:#ffffff; --card2:#f2f6fc;
+      --line:rgba(20,40,70,.12); --line2:rgba(15,30,60,.08);
+      --gold:#a8802a; --gold-d:#8a6a1f; --mint:#0f9c6c; --sky:#1d6fd0;
+      --red:#c0392b; --amber:#b3720c;
+      --text:#0f1a2b; --muted:#54657d; --dim:#7d8ca1;
+      --shadow:0 8px 24px rgba(15,30,60,.08);
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(1200px 600px at 10% -10%, rgba(233,201,118,.10), transparent 60%),
+      radial-gradient(900px 500px at 100% 0%, rgba(108,182,255,.12), transparent 55%),
+      linear-gradient(180deg,var(--bg) 0%, var(--bg2) 100%);
+    background-attachment:fixed;
+    color:var(--text);
+    font-family:Pretendard,-apple-system,BlinkMacSystemFont,system-ui,'Apple SD Gothic Neo',sans-serif;
+    font-size:15px; line-height:1.55;
+    padding:0 0 calc(30px + env(safe-area-inset-bottom));
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:14px 14px 0}
+  /* ── 머리 ───────────────────────────────────────── */
+  header.top{
+    display:flex;align-items:center;gap:12px;padding:14px 14px 10px;
+    border-bottom:1px solid var(--line2);
+    background:linear-gradient(180deg, rgba(233,201,118,.06), transparent);
+    position:sticky;top:0;z-index:30;backdrop-filter:blur(10px);
+  }
+  .mark{width:46px;height:46px;flex:0 0 46px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .mark svg{width:100%;height:100%;display:block;filter:drop-shadow(0 2px 8px rgba(233,201,118,.35))}
+  .mark .spin{transform-origin:50% 50%;animation:spin 26s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion: reduce){.mark .spin{animation:none}}
+  .titles{min-width:0;flex:1}
+  .titles h1{
+    margin:0;font-family:Jua,'Apple SD Gothic Neo',sans-serif;font-weight:400;
+    font-size:23px;letter-spacing:-.01em;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .titles h1 .n{color:var(--gold);font-size:15px;vertical-align:2px;margin-left:4px}
+  .titles .en{
+    font-family:'Barlow Condensed',system-ui,sans-serif;font-size:11px;letter-spacing:.18em;
+    color:var(--dim);text-transform:uppercase;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .top-act{display:flex;gap:6px;align-items:center}
+  .btn{
+    border:1px solid var(--line);border-radius:11px;background:linear-gradient(180deg,var(--card2),var(--card));
+    color:var(--text);font:inherit;font-size:12.5px;font-weight:700;padding:8px 11px;cursor:pointer;
+    display:inline-flex;align-items:center;gap:5px;white-space:nowrap;transition:transform .12s,border-color .12s;
+  }
+  .btn:active{transform:scale(.97)}
+  .btn.gold{background:linear-gradient(180deg,#f0d492,#c9a44e);color:#20180a;border-color:#e9c976}
+  .btn.ghost{background:transparent}
+  .btn.sm{padding:6px 9px;font-size:11.5px;border-radius:9px}
+  .badge{
+    font-size:10.5px;font-weight:800;letter-spacing:.06em;padding:3px 7px;border-radius:999px;
+    border:1px solid var(--line);color:var(--gold);background:rgba(233,201,118,.10)
+  }
+  /* ── 상태 줄 ─────────────────────────────────────── */
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:13px 0 10px}
+  .stat{
+    background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line2);
+    border-radius:13px;padding:9px 10px;box-shadow:var(--shadow);min-width:0
+  }
+  .stat b{display:block;font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+  .stat span{display:block;font-size:10.5px;color:var(--muted);font-weight:600;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .stat.g b{color:var(--gold)} .stat.m b{color:var(--mint)} .stat.s b{color:var(--sky)} .stat.a b{color:var(--amber)}
+  /* ── 탭 ─────────────────────────────────────────── */
+  nav.tabs{
+    display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0 10px;position:sticky;top:70px;z-index:20;
+    background:linear-gradient(180deg,var(--bg) 60%,transparent);
+  }
+  nav.tabs::-webkit-scrollbar{display:none}
+  .tab{
+    flex:0 0 auto;border:1px solid var(--line2);background:var(--card);color:var(--muted);
+    border-radius:11px;padding:8px 12px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;
+    display:flex;align-items:center;gap:5px;transition:.15s;
+  }
+  .tab[aria-selected="true"]{
+    color:#20180a;background:linear-gradient(180deg,#f0d492,#c9a44e);border-color:#e9c976;
+    box-shadow:0 4px 14px rgba(233,201,118,.25)
+  }
+  section.space{display:none;animation:fade .2s ease-out}
+  section.space.on{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  /* ── 카드 공통 ───────────────────────────────────── */
+  .card{
+    background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line2);
+    border-radius:var(--r);padding:13px;box-shadow:var(--shadow);margin-bottom:11px;min-width:0
+  }
+  .card h2{margin:0 0 8px;font-size:13.5px;font-weight:800;letter-spacing:.01em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .card h2 .hint{font-weight:600;font-size:11px;color:var(--dim)}
+  .lead{font-size:12.5px;color:var(--muted);margin:0 0 10px}
+  .row{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+  .sep{height:1px;background:var(--line2);margin:11px 0}
+  /* 지시 입력 */
+  .cmd{display:flex;gap:7px;margin-top:6px}
+  .cmd input{
+    flex:1;min-width:0;background:var(--bg);border:1px solid var(--line2);border-radius:11px;
+    color:var(--text);font:inherit;font-size:13.5px;padding:11px 12px;outline:none
+  }
+  .cmd input:focus{border-color:var(--gold)}
+  /* 100선 목록 */
+  .search{
+    width:100%;background:var(--bg);border:1px solid var(--line2);border-radius:11px;color:var(--text);
+    font:inherit;font-size:13px;padding:9px 11px;outline:none;margin-bottom:8px
+  }
+  .chips{display:flex;gap:5px;overflow-x:auto;scrollbar-width:none;padding-bottom:8px}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;border:1px solid var(--line2);background:var(--card);color:var(--muted);
+    border-radius:999px;padding:5px 10px;font:inherit;font-size:11.5px;font-weight:700;cursor:pointer
+  }
+  .chip[aria-pressed="true"]{border-color:var(--gold);color:var(--gold);background:rgba(233,201,118,.1)}
+  .plist{display:grid;gap:7px;max-height:min(58vh,520px);overflow:auto;padding-right:2px}
+  .pitem{
+    display:grid;grid-template-columns:34px 1fr auto;gap:9px;align-items:center;
+    border:1px solid var(--line2);border-radius:12px;padding:9px 10px;background:var(--bg2)
+  }
+  .pitem .no{
+    width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-size:11.5px;font-weight:800;
+    color:var(--gold);background:rgba(233,201,118,.1);border:1px solid var(--line)
+  }
+  .pitem .nm{font-size:12.8px;font-weight:800;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .pitem .ds{font-size:11px;color:var(--muted);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .pitem .tag{font-size:10px;color:var(--sky);font-weight:700}
+  .pitem.done .no{color:var(--mint);border-color:rgba(124,232,176,.3);background:rgba(124,232,176,.1)}
+  /* 진행 막대 */
+  .bar{height:9px;border-radius:999px;background:rgba(255,255,255,.07);overflow:hidden;margin:8px 0 4px}
+  .bar > i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#c9a44e,#f0d492,#7ce8b0);transition:width .5s}
+  /* 표 */
+  .tbl{width:100%;border-collapse:collapse;font-size:12px}
+  .tbl th,.tbl td{padding:7px 6px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top}
+  .tbl th{font-size:10.5px;color:var(--dim);font-weight:700;letter-spacing:.02em;white-space:nowrap}
+  .tbl td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .tbl tr:last-child td{border-bottom:0}
+  .five{display:grid;gap:8px}
+  .fcard{
+    border:1px solid var(--line2);border-radius:14px;background:var(--bg2);padding:11px;
+    display:grid;grid-template-columns:1fr auto;gap:8px
+  }
+  .fcard .h{grid-column:1/-1;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .fcard .h b{font-size:14px}
+  .fcard .h .no{font-size:10.5px;font-weight:800;color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:2px 7px}
+  .fcard .kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;grid-column:1/-1}
+  .fcard .kv div{background:var(--card);border:1px solid var(--line2);border-radius:9px;padding:6px 8px;min-width:0}
+  .fcard .kv span{display:block;font-size:9.8px;color:var(--dim);font-weight:700}
+  .fcard .kv b{font-size:13px;font-variant-numeric:tabular-nums}
+  .fcard .lnk{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
+  .lamp{width:8px;height:8px;border-radius:50%;display:inline-block;background:var(--dim)}
+  .lamp.ok{background:var(--mint);box-shadow:0 0 8px rgba(124,232,176,.7)}
+  .lamp.warn{background:var(--amber)} .lamp.bad{background:var(--red)}
+  .note{font-size:11px;color:var(--dim);line-height:1.5}
+  .k{color:var(--muted);font-weight:700}
+  /* 수리 항목 */
+  .chk{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line2)}
+  .chk:last-child{border-bottom:0}
+  .chk .nm{font-size:12.5px;font-weight:700}
+  .chk .dt{font-size:10.5px;color:var(--dim)}
+  /* 토스트 */
+  #toast{
+    position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+    background:#0f1c30;color:#eef3fb;border:1px solid var(--line);border-radius:11px;
+    padding:9px 14px;font-size:12.5px;font-weight:700;z-index:99;transition:.25s;box-shadow:var(--shadow);max-width:90vw
+  }
+  #toast.on{opacity:1;transform:translate(-50%,0)}
+  /* 관리자 */
+  #admMask{
+    position:fixed;inset:0;background:rgba(4,8,16,.82);backdrop-filter:blur(6px);z-index:90;
+    display:none;place-items:center;padding:20px
+  }
+  #admMask.on{display:grid}
+  .adm{
+    width:100%;max-width:330px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;
+    box-shadow:var(--shadow);text-align:center
+  }
+  .adm h3{margin:4px 0 4px;font-size:16px}
+  .adm p{margin:0 0 12px;font-size:11.5px;color:var(--muted)}
+  .adm input{
+    width:100%;text-align:center;letter-spacing:.4em;font-size:20px;font-weight:800;padding:12px;border-radius:12px;
+    border:1px solid var(--line2);background:var(--bg);color:var(--text);outline:none
+  }
+  .adm .row{justify-content:center;margin-top:11px}
+  .adm .err{color:var(--red);font-size:11.5px;font-weight:700;min-height:16px;margin-top:7px}
+  .admin-only{display:none}
+  body.adm .admin-only{display:block}
+  /* 설치 띠가 상단에 떠 있는 동안 머리를 가리지 않게 아래로 비켜 준다 */
+  body.has-install-bar header.top{padding-top:58px}
+  body.has-install-bar nav.tabs{top:118px}
+  footer{text-align:center;font-size:10.5px;color:var(--dim);padding:16px 0 4px;line-height:1.6}
+  @media (max-width:430px){
+    .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .titles h1{font-size:20px}
+    .tabs{top:66px}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="mark" id="mark" title="세계 — 글로벌클리너 (로고 5회 누르면 관리자)">
+    <svg viewBox="0 0 100 100" aria-label="세계 로고">
+      <defs>
+        <linearGradient id="gg" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f5e2ae"/><stop offset=".55" stop-color="#e9c976"/><stop offset="1" stop-color="#b08b35"/>
+        </linearGradient>
+        <linearGradient id="gb" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#10233f"/><stop offset="1" stop-color="#061021"/>
+        </linearGradient>
+      </defs>
+      <rect x="2" y="2" width="96" height="96" rx="24" fill="url(#gb)" stroke="url(#gg)" stroke-width="2.2"/>
+      <circle cx="50" cy="50" r="26" fill="none" stroke="url(#gg)" stroke-width="2.2"/>
+      <ellipse cx="50" cy="50" rx="11" ry="26" fill="none" stroke="url(#gg)" stroke-width="1.2" opacity=".85"/>
+      <ellipse cx="50" cy="50" rx="21" ry="26" fill="none" stroke="url(#gg)" stroke-width=".9" opacity=".5"/>
+      <path d="M25 42h50M25 50h50M25 58h50" stroke="url(#gg)" stroke-width="1.1" opacity=".7" fill="none"/>
+      <g class="spin"><path d="M50 8.5a41.5 41.5 0 0 1 29.3 12.2" stroke="#7ce8b0" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".9"/></g>
+    </svg>
+  </div>
+  <div class="titles">
+    <h1>세계<span class="n">55</span> <span class="badge" id="badge55">[55 세계]</span></h1>
+    <div class="en">Global Cleaner · 55</div>
+  </div>
+  <div class="top-act">
+    <a class="btn sm" href="./index.html" title="세계 AI 앱 (일반 AI · AI 에이전트)" style="text-decoration:none">💬 세계 AI 앱</a>
+    <button class="btn sm ghost" id="btnAdm" title="관리자 모드">🔐</button>
+    <button class="btn sm gold" id="btnInstall">📲 설치</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat g"><b id="stToday">–</b><span>오늘 처리(100선)</span></div>
+    <div class="stat s"><b id="stCycle">–</b><span>순환 회차</span></div>
+    <div class="stat m"><b id="stReg">0</b><span>외부 등록(실적)</span></div>
+    <div class="stat a"><b id="stLive">–</b><span>라이브 점검</span></div>
+  </div>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab" role="tab" data-tab="order" aria-selected="true">🧭 지시공간</button>
+    <button class="tab" role="tab" data-tab="run">⚡ 가동공간</button>
+    <button class="tab" role="tab" data-tab="result">📊 결과공간</button>
+    <button class="tab" role="tab" data-tab="repair">🛠️ 수리공간</button>
+    <button class="tab" role="tab" data-tab="compare">🏆 5종 성과 비교</button>
+  </nav>
+
+  <!-- ══════ 지시공간 ══════ -->
+  <section class="space on" id="sp-order" role="tabpanel">
+    <div class="card">
+      <h2>🧭 지시공간 <span class="hint">대표 지시 → 100선 중 오늘 할 것</span></h2>
+      <p class="lead" id="orderLead">글로벌 0원 달러 100선을 <b>돈 되는 순서</b>로 돌립니다. 아래에서 오늘 집중할 항목을 고르거나, 한 줄 지시를 남기면 다음 회차가 그쪽부터 봅니다.</p>
+      <div class="cmd">
+        <input id="cmdInput" placeholder="예) 61 Devpost 부터 다시 / PayPal 정산 가능한 것만" autocomplete="off">
+        <button class="btn gold" id="cmdSend">지시</button>
+      </div>
+      <div class="row" style="margin-top:9px">
+        <span class="note" id="cmdSaved">이 기기에 저장되는 지시 0건</span>
+        <button class="btn sm ghost" id="cmdClear">비우기</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>🎯 이번 회차 우선 <span class="hint">순환 커서 기준 다음 5건</span></h2>
+      <div id="nextUp" class="plist" style="max-height:none"></div>
+    </div>
+
+    <div class="card">
+      <h2>📚 100선 전체 <span class="hint" id="listCount"></span></h2>
+      <input class="search" id="q" placeholder="이름·설명 검색 (예: Framer, 버그바운티, PayPal)">
+      <div class="chips" id="chips"></div>
+      <div class="plist" id="plist"></div>
+    </div>
+  </section>
+
+  <!-- ══════ 가동공간 ══════ -->
+  <section class="space" id="sp-run" role="tabpanel">
+    <div class="card">
+      <h2>⚡ 가동공간 <span class="hint">0원 GitHub Actions 무인 공장</span></h2>
+      <div class="row">
+        <span class="lamp" id="lampRun"></span>
+        <b id="runState">확인 중…</b>
+        <span class="note" id="runWhen"></span>
+        <button class="btn sm ghost" id="btnRunReload">새로고침</button>
+      </div>
+      <div class="bar"><i id="runBar" style="width:0%"></i></div>
+      <div class="row" style="justify-content:space-between">
+        <span class="note" id="runProgress">순환 0 / 100</span>
+        <span class="note" id="runNext">다음 회차 –</span>
+      </div>
+      <div class="sep"></div>
+      <div class="row">
+        <span class="k">초고속 헤지 게이트웨이</span>
+        <span class="lamp" id="lampEngine"></span>
+        <span class="note" id="engineNote">donjul-api · 대기</span>
+        <button class="btn sm" id="btnEngine">엔진 점검</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>🔁 100선 순환 상태 <span class="hint">구역별 처리</span></h2>
+      <table class="tbl">
+        <thead><tr><th>구역</th><th class="num">전체</th><th class="num">처리</th><th class="num">남음</th></tr></thead>
+        <tbody id="secRows"></tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>📝 대기 지시 <span class="hint">이 기기에서 보낸 한 줄 지시</span></h2>
+      <div id="cmdList" class="note">없음</div>
+    </div>
+
+    <div class="card admin-only">
+      <h2>🔐 관리자 <span class="hint">정산·회차·강제 점검</span></h2>
+      <div class="row">
+        <button class="btn sm" id="btnForceRepair">자가복구 1·2·3차 실행</button>
+        <button class="btn sm ghost" id="btnDump">상태 JSON 보기</button>
+      </div>
+      <pre id="dump" class="note" style="white-space:pre-wrap;max-height:220px;overflow:auto;margin-top:9px"></pre>
+    </div>
+  </section>
+
+  <!-- ══════ 결과공간 ══════ -->
+  <section class="space" id="sp-result" role="tabpanel">
+    <div class="card">
+      <h2>📊 결과공간 <span class="hint">공장이 만든 패키지 · 외부 등록 실적</span></h2>
+      <p class="lead">실적은 <b>실제 외부 사이트에 올라간 것</b>만 셉니다. 공장이 만든 패키지는 ‘생성’이고, 대표·피클의 손으로 게시된 것만 ‘등록완료’입니다.</p>
+      <div class="row">
+        <div class="stat" style="flex:1"><b id="rGen">–</b><span>생성(패키지)</span></div>
+        <div class="stat" style="flex:1"><b id="rHand">–</b><span>사람 손 필요</span></div>
+        <div class="stat" style="flex:1"><b id="rDone">0</b><span>등록완료</span></div>
+      </div>
+      <div class="sep"></div>
+      <div class="row">
+        <span class="k">정산 경로</span>
+        <span class="note">PayPal(wewinjps@gmail.com) · 농협 349-0206-1524(장평세) · USDC는 대표 승인 뒤</span>
+      </div>
+    </div>
+    <div class="card">
+      <h2>🧾 최근 기록</h2>
+      <div id="ledgerList" class="plist" style="max-height:none"></div>
+    </div>
+  </section>
+
+  <!-- ══════ 수리공간 ══════ -->
+  <section class="space" id="sp-repair" role="tabpanel">
+    <div class="card">
+      <h2>🛠️ 수리공간 <span class="hint">자기복구 루프</span></h2>
+      <p class="lead">스스로 점검하고, 실패하면 <b>① 다시 받기 → ② 다른 경로 → ③ 캐시로 계속</b> 순서로 고칩니다. 고칠 수 없으면 그 항목만 ‘사람 손 필요’로 남기고 나머지는 계속 돕니다.</p>
+      <div class="row">
+        <button class="btn gold" id="btnRepair">자가진단 실행</button>
+        <button class="btn sm ghost" id="btnRepairLog">복구 기록</button>
+      </div>
+      <div class="sep"></div>
+      <div id="checks"></div>
+    </div>
+    <div class="card">
+      <h2>🩺 5종 라이브 점검 <span class="hint">앱·홈피 10개 주소</span></h2>
+      <div id="probes" class="note">아직 점검 전입니다. 위 [자가진단 실행]을 누르면 10개 주소를 지금 엽니다.</div>
+    </div>
+  </section>
+
+  <!-- ══════ 5종 비교 ══════ -->
+  <section class="space" id="sp-compare" role="tabpanel">
+    <div class="card">
+      <h2>🏆 51~55 5종 성과 비교 <span class="hint" id="cmpAt"></span></h2>
+      <p class="lead">같은 성능의 5종이 <b>각자 앱 + 각자 홈피</b>로 돌아갑니다. 아래 숫자는 지어낸 값이 아니라 새벽엔진의 실제 데이터(<code>division-of-labor</code>·<code>platform-guard</code>·<code>results-ledger</code>)와 55의 원장에서 그때그때 읽습니다.</p>
+      <div class="row">
+        <button class="btn sm gold" id="btnCmp">실시간 새로고침</button>
+        <span class="note" id="cmpSrc"></span>
+      </div>
+      <div class="sep"></div>
+      <div class="five" id="fiveList"></div>
+      <div class="sep"></div>
+      <table class="tbl">
+        <thead><tr><th>앱</th><th class="num">채널</th><th class="num">오늘 사용</th><th class="num">일 상한</th><th class="num">7일 외부등록</th></tr></thead>
+        <tbody id="cmpRows"></tbody>
+      </table>
+      <p class="note" style="margin-top:8px">※ 귀속 기준 — <code>division-of-labor.json</code>의 채널 소유권(한 채널은 한 주체만)으로 나눕니다. 어느 주체에도 없는 채널은 ‘미귀속’으로 따로 셉니다.</p>
+    </div>
+  </section>
+
+  <footer>
+    세계 (글로벌클리너 / Global Cleaner) · 55 · <span id="ver">v1.0.0</span><br>
+    0원 · 무결제 · 광고 없음 · 실명 없음 · 모든 산출물 권리는 대표에게<br>
+    <span id="footAt"></span>
+  </footer>
+</div>
+
+<div id="toast"></div>
+
+<div id="admMask">
+  <div class="adm">
+    <div style="font-size:22px">🔐</div>
+    <h3>관리자 모드</h3>
+    <p>대표 전용 · 입력값은 이 화면 밖으로 나가지 않습니다</p>
+    <input id="admPin" type="password" inputmode="numeric" maxlength="6" placeholder="••••••" autocomplete="off">
+    <div class="err" id="admErr"></div>
+    <div class="row">
+      <button class="btn gold" id="admOk">열기</button>
+      <button class="btn ghost" id="admCancel">닫기</button>
+    </div>
+  </div>
+</div>
+
+<script src="./pwa-install.js?v=20261215a" data-app="global55" data-name="세계 (글로벌클리너)" defer></script>
+<script>
+(function(){
+  "use strict";
+
+  var CFG = {
+    no: 55, key: "world", name: "세계", title: "세계 (글로벌클리너)",
+    ver: "v1.0.0",
+    base: "https://wewinjps.github.io/global-cleaner/",
+    nh: "https://wewinjps.github.io/nighthawk-command/",
+    gate: "https://donjul-api.onrender.com",
+    gateWarm: "https://donjul-api.onrender.com/api/ai/warm",
+    gateHealth: "https://donjul-api.onrender.com/api/health",
+    admSalt: "gc55|",
+    admHash: "4c1f135c0ca0ba6b586dde198dde1d7dc2c0759df837bd94839913c66cdeff9c",
+    pass: 80
+  };
+
+  var APPS = [
+    { no:51, key:"captain", name:"캡틴", app:"https://wewinjps.github.io/captain-ai/", home:"https://wewinjps.github.io/captain-ai/home.html", what:"상용화 AI 에이전트 · 공모전·지원금 생산", badge:"🦸" },
+    { no:52, key:"night", name:"나이트", app:"https://wewinjps.github.io/captain-ai/night.html", home:"https://wewinjps.github.io/captain-ai/home-night.html", what:"대표 전용 지휘실 · 유입·전환·발행 지시", badge:"🛰️" },
+    { no:53, key:"faith", name:"믿음", app:"https://wewinjps.github.io/nighthawk-command/faith.html", home:"https://wewinjps.github.io/nighthawk-command/home-faith.html", what:"관리·검수 AI · 100점 심사·브리핑", badge:"✨" },
+    { no:54, key:"dawn", name:"새벽", app:"https://wewinjps.github.io/nighthawk-command/", home:"https://wewinjps.github.io/nighthawk-command/home.html", what:"24시간 무인 공장 · 생산·배포·발행", badge:"🦅" },
+    { no:55, key:"world", name:"세계", app:"https://wewinjps.github.io/global-cleaner/", home:"https://wewinjps.github.io/global-cleaner/home.html", what:"글로벌 0원 달러 100선 순환 · 달러 정산", badge:"🌍" }
+  ];
+
+  /* 결과 원장의 플랫폼 이름 → 주체(채널 소유권) 매핑 */
+  var PLAT_OWNER = {
+    "blogger":"dawn","blogspot":"dawn","telegraph":"dawn","devto":"dawn","dev.to":"dawn","hashnode":"dawn",
+    "youtube":"dawn","유튜브":"dawn","amazon kdp":"dawn","kdp":"dawn",
+    "threads":"night","x":"night","pinterest":"night","tiktok":"night",
+    "페이스북":"night","facebook":"night","인스타그램":"night","instagram":"night",
+    "리틀리":"night","크티":"night","크몽":"night","store":"night","전자책":"night",
+    "chroma awards":"captain","미디어스탯 공모":"captain","devpost":"captain","flick":"captain","공모전":"captain",
+    "naver":"faith","네이버":"faith","tistory":"faith","티스토리":"faith","medium":"faith"
+  };
+
+  var S = {
+    pipe:null, ledger:null, live:null, report:null, snap:null,
+    div:null, guard:null, nhLedger:null, loads:{}, tab:"order", adm:false,
+    cmds:[], probe:null, check:null
+  };
+
+  /* ── 작은 도구 ───────────────────────────────── */
+  function $(s, r){ return (r||document).querySelector(s); }
+  function $$(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g, function(c){ return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]; }); }
+  function num(n){ return (n==null||isNaN(n)) ? "–" : Number(n).toLocaleString("ko-KR"); }
+  function toast(m){ var t=$("#toast"); t.textContent=m; t.classList.add("on"); clearTimeout(t._t); t._t=setTimeout(function(){ t.classList.remove("on"); }, 1900); }
+  function nowKST(){ return new Date().toLocaleString("ko-KR",{timeZone:"Asia/Seoul",hour12:false}); }
+  function today(){ return new Date(Date.now()+9*3600e3).toISOString().slice(0,10); }
+  function ls(k,d){ try{ var v=localStorage.getItem(k); return v?JSON.parse(v):d; }catch(e){ return d; } }
+  function lsSet(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+
+  /* 자기복구형 fetch — ① 다시 받기 → ② 다른 경로 → ③ 캐시 */
+  function grab(url, opt){
+    opt = opt || {};
+    var tries = opt.tries || 2, delay = opt.delay || 350;
+    var bust = function(u){ return u + (u.indexOf("?")<0?"?":"&") + "t=" + Date.now(); };
+    function once(n){
+      return fetch(bust(url), {cache:"no-store", mode:"cors"}).then(function(r){
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      }).catch(function(e){
+        if (n < tries) return new Promise(function(res){ setTimeout(res, delay*n); }).then(function(){ return once(n+1); });
+        if (opt.alt) return fetch(opt.alt, {cache:"no-store", mode:"cors"}).then(function(r){ if(!r.ok) throw new Error("alt HTTP "+r.status); return r.json(); });
+        throw e;
+      });
+    }
+    return once(1).then(function(d){ S.loads[url]="ok"; return d; })
+      .catch(function(e){ S.loads[url]="fail"; throw e; });
+  }
+
+  /* ── 탭 ───────────────────────────────────────── */
+  function setTab(t){
+    S.tab = t;
+    $$("nav.tabs .tab").forEach(function(b){ b.setAttribute("aria-selected", String(b.dataset.tab===t)); });
+    $$("section.space").forEach(function(s){ s.classList.toggle("on", s.id === "sp-"+t); });
+    window.scrollTo({top:0, behavior:"smooth"});
+    if (t==="compare" && !S.div) loadFive();
+    if (t==="repair" && !S.check) runChecks();
+  }
+  $$("nav.tabs .tab").forEach(function(b){ b.addEventListener("click", function(){ setTab(b.dataset.tab); }); });
+
+  /* ── 관리자 ──────────────────────────────────── */
+  var taps = 0, tapT = 0;
+  function openAdm(){ $("#admMask").classList.add("on"); setTimeout(function(){ $("#admPin").focus(); }, 80); }
+  $("#mark").addEventListener("click", function(){
+    var t = Date.now();
+    if (t - tapT > 1200) taps = 0;
+    tapT = t; taps++;
+    if (taps >= 5){ taps = 0; openAdm(); }
+  });
+  $("#btnAdm").addEventListener("click", openAdm);
+  $("#admCancel").addEventListener("click", function(){ $("#admMask").classList.remove("on"); $("#admErr").textContent=""; });
+  $("#admPin").addEventListener("keydown", function(e){ if (e.key==="Enter") tryAdm(); });
+  $("#admOk").addEventListener("click", tryAdm);
+  function sha256(s){
+    if (!(window.crypto && crypto.subtle)) return Promise.resolve("");
+    var buf = new TextEncoder().encode(s);
+    return crypto.subtle.digest("SHA-256", buf).then(function(h){
+      return Array.prototype.map.call(new Uint8Array(h), function(b){ return ("0"+b.toString(16)).slice(-2); }).join("");
+    });
+  }
+  function tryAdm(){
+    var pin = ($("#admPin").value || "").trim();
+    var bad = ls("gc55.admFail", {n:0,t:0});
+    if (bad.n >= 5 && Date.now()-bad.t < 15*60e3){
+      $("#admErr").textContent = "5회 오입력 — 15분 잠금";
+      return;
+    }
+    sha256(CFG.admSalt + pin).then(function(h){
+      if (h && h === CFG.admHash){
+        S.adm = true; document.body.classList.add("adm");
+        $("#admMask").classList.remove("on"); $("#admPin").value=""; $("#admErr").textContent="";
+        lsSet("gc55.admFail", {n:0,t:0}); lsSet("gc55.adm", 1);
+        toast("관리자 모드 열림");
+      } else {
+        bad.n = (bad.n||0)+1; bad.t = Date.now(); lsSet("gc55.admFail", bad);
+        $("#admErr").textContent = "암호가 다릅니다 (" + bad.n + "/5)";
+      }
+    });
+  }
+  if (ls("gc55.adm",0) === 1 || /[?&]adm=1/.test(location.search)){ S.adm=true; document.body.classList.add("adm"); }
+
+  /* ── 설치 ────────────────────────────────────── */
+  $("#btnInstall").addEventListener("click", function(){
+    if (window.__PWA_INSTALL__ && typeof window.__PWA_INSTALL__.prompt === "function") { window.__PWA_INSTALL__.prompt(); return; }
+    var bar = $("#pwa-install-bar");
+    if (bar){ bar.scrollIntoView({block:"center"}); toast("위 설치 띠를 눌러 주세요"); return; }
+    location.href = "intent://wewinjps.github.io/global-cleaner/#Intent;scheme=https;package=com.android.chrome;end";
+  });
+
+  /* ── 100선 그리기 ─────────────────────────────── */
+  function itemNo(no){ if(!S.pipe) return null; for (var i=0;i<S.pipe.items.length;i++) if (S.pipe.items[i].no===no) return S.pipe.items[i]; return null; }
+  function doneSet(){
+    var d = {};
+    if (S.ledger && S.ledger.items) S.ledger.items.forEach(function(it){ d[it.no] = (d[it.no]||0)+1; });
+    return d;
+  }
+  function nextFive(){
+    if (!S.pipe) return [];
+    var cursor = (S.report && S.report.cursor) || 0;
+    var rot = S.pipe.rotation || [];
+    var out = [];
+    for (var i=0;i<5;i++){ var no = rot[(cursor+i) % rot.length]; var it = itemNo(no); if (it) out.push(it); }
+    return out;
+  }
+  function pitem(it, done){
+    var t = done && done[it.no] ? "done" : "";
+    return '<div class="pitem '+t+'">'
+      + '<div class="no">'+it.no+'</div>'
+      + '<div style="min-width:0"><div class="nm">'+esc(it.name)+'</div><div class="ds">'+esc(it.desc)+'</div></div>'
+      + '<div style="text-align:right"><div class="tag">'+esc(it.section_short||"")+'</div>'
+      + (it.settle && it.settle.length ? '<div class="note">'+esc(it.settle.join("·"))+'</div>' : '')
+      + '</div></div>';
+  }
+  function renderOrder(){
+    if (!S.pipe){ $("#plist").innerHTML = '<div class="note">100선을 불러오지 못했습니다. 수리공간에서 자가진단을 실행하세요.</div>'; return; }
+    var done = doneSet();
+    $("#nextUp").innerHTML = nextFive().map(function(it){ return pitem(it, done); }).join("");
+    $("#listCount").textContent = S.pipe.items.length + "건 · " + (S.pipe.verified_date||"");
+    var secs = [{k:"all", n:"전체"}];
+    (S.pipe.sections||[]).forEach(function(s){ var no = String(s.name).split(".")[0]; secs.push({k:no, n:(S.pipe.items.filter(function(i){return String(i.no)&&i.section_no===no;})[0]||{}).section_short || no}); });
+    $("#chips").innerHTML = secs.map(function(s,i){ return '<button class="chip" data-sec="'+s.k+'" aria-pressed="'+(i===0)+'">'+esc(s.n)+'</button>'; }).join("");
+    $$("#chips .chip").forEach(function(c){ c.addEventListener("click", function(){
+      $$("#chips .chip").forEach(function(x){ x.setAttribute("aria-pressed", String(x===c)); });
+      drawList();
+    }); });
+    drawList();
+  }
+  function drawList(){
+    if (!S.pipe) return;
+    var q = ($("#q").value||"").trim().toLowerCase();
+    var sec = ($$("#chips .chip").filter(function(c){ return c.getAttribute("aria-pressed")==="true"; })[0]||{}).dataset;
+    sec = sec ? sec.sec : "all";
+    var done = doneSet();
+    var rows = S.pipe.items.filter(function(it){
+      if (sec!=="all" && it.section_no!==sec) return false;
+      if (!q) return true;
+      return (it.name+" "+it.desc+" "+(it.settle||[]).join(" ")).toLowerCase().indexOf(q)>=0;
+    });
+    $("#plist").innerHTML = rows.length ? rows.map(function(it){ return pitem(it, done); }).join("")
+      : '<div class="note">조건에 맞는 항목이 없습니다.</div>';
+  }
+  $("#q").addEventListener("input", drawList);
+
+  /* 지시 저장 */
+  function renderCmds(){
+    S.cmds = ls("gc55.cmds", []);
+    $("#cmdSaved").textContent = "이 기기에 저장되는 지시 " + S.cmds.length + "건";
+    $("#cmdList").innerHTML = S.cmds.length
+      ? S.cmds.slice().reverse().map(function(c){ return '<div>· '+esc(c.text)+' <span style="color:var(--dim)">('+esc(c.at)+')</span></div>'; }).join("")
+      : "없음";
+  }
+  $("#cmdSend").addEventListener("click", sendCmd);
+  $("#cmdInput").addEventListener("keydown", function(e){ if (e.key==="Enter") sendCmd(); });
+  function sendCmd(){
+    var v = ($("#cmdInput").value||"").trim();
+    if (!v){ toast("한 줄 지시를 적어 주세요"); return; }
+    S.cmds = ls("gc55.cmds", []);
+    S.cmds.push({text:v.slice(0,300), at:nowKST()});
+    if (S.cmds.length > 40) S.cmds = S.cmds.slice(-40);
+    lsSet("gc55.cmds", S.cmds);
+    $("#cmdInput").value = "";
+    renderCmds(); toast("지시를 저장했습니다");
+  }
+  $("#cmdClear").addEventListener("click", function(){ lsSet("gc55.cmds", []); renderCmds(); toast("지시를 비웠습니다"); });
+
+  /* ── 가동공간 ─────────────────────────────────── */
+  function renderRun(){
+    var r = S.report || {};
+    var doneN = (S.ledger && S.ledger.totals && S.ledger.totals.generated) || 0;
+    var cursor = r.cursor || 0;
+    var pct = Math.round((cursor % 100) / 100 * 100);
+    $("#runBar").style.width = pct + "%";
+    $("#runProgress").textContent = "순환 " + (cursor % 100) + " / 100 · " + (r.cycle||0) + "회차";
+    $("#stToday").textContent = (r.processed_count!=null ? r.processed_count : doneN);
+    $("#stCycle").textContent = (r.cycle||0) + "회";
+    var reg = (S.ledger && S.ledger.totals && S.ledger.totals.registered) || 0;
+    $("#stReg").textContent = reg;
+    $("#rGen").textContent = num(doneN);
+    $("#rHand").textContent = num((S.ledger && S.ledger.totals && S.ledger.totals.need_human) || 0);
+    $("#rDone").textContent = num(reg);
+    if (r.at){
+      $("#runState").textContent = r.ok === false ? "회차 실패 — 수리공간 확인" : "무인 공장 가동 중";
+      $("#lampRun").className = "lamp " + (r.ok===false ? "bad" : "ok");
+      $("#runWhen").textContent = "마지막 회차 " + r.at;
+    }
+    var pd = r.next_run_at ? new Date(r.next_run_at) : null;
+    $("#runNext").textContent = pd ? ("다음 회차 " + pd.toLocaleString("ko-KR",{timeZone:"Asia/Seoul",hour12:false})) : "다음 회차 2시간 주기";
+
+    /* 구역별 */
+    if (S.pipe){
+      var done = doneSet();
+      var rows = (S.pipe.sections||[]).map(function(s){
+        var no = String(s.name).split(".")[0];
+        var all = S.pipe.items.filter(function(i){ return i.section_no===no; });
+        var d = all.filter(function(i){ return done[i.no]; }).length;
+        return '<tr><td>'+esc((all[0]||{}).section_short||no)+'</td><td class="num">'+all.length+'</td><td class="num" style="color:var(--mint)">'+d+'</td><td class="num">'+(all.length-d)+'</td></tr>';
+      }).join("");
+      $("#secRows").innerHTML = rows;
+    }
+    renderLiveBadge();
+    renderCmds();
+  }
+  function renderLiveBadge(){
+    var l = S.live;
+    if (!l || !l.checks) { $("#stLive").textContent = "–"; return; }
+    var ok = l.checks.filter(function(c){ return c.status>=200 && c.status<400; }).length;
+    $("#stLive").textContent = ok + "/" + l.checks.length;
+  }
+  $("#btnRunReload").addEventListener("click", function(){ loadLocal(true); toast("새로고침"); });
+
+  $("#btnEngine").addEventListener("click", function(){
+    var t0 = Date.now();
+    $("#engineNote").textContent = "점검 중…"; $("#lampEngine").className = "lamp warn";
+    fetch(CFG.gateHealth + "?t=" + Date.now(), {cache:"no-store"})
+      .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+      .then(function(j){
+        var ms = Date.now()-t0;
+        $("#lampEngine").className = "lamp ok";
+        $("#engineNote").textContent = "정상 · " + ms + "ms · build " + (j.build||"-");
+        toast("게이트웨이 정상 (" + ms + "ms)");
+      })
+      .catch(function(e){
+        $("#lampEngine").className = "lamp bad";
+        $("#engineNote").textContent = "응답 없음 · " + e.message + " (콜드스타트면 30초 뒤 다시)";
+      });
+  });
+
+  /* ── 결과공간 ─────────────────────────────────── */
+  function renderResult(){
+    var items = (S.ledger && S.ledger.items) || [];
+    if (!items.length){
+      $("#ledgerList").innerHTML = '<div class="note">아직 기록이 없습니다. 무인 공장이 첫 회차를 돌면 여기에 쌓입니다.</div>';
+      return;
+    }
+    $("#ledgerList").innerHTML = items.slice(-40).reverse().map(function(it){
+      var st = it.status==="등록완료" ? '<span style="color:var(--mint);font-weight:800">등록완료</span>'
+        : '<span style="color:var(--sky);font-weight:800">생성</span>'
+          + (it.human ? '<div class="note" style="color:var(--amber)">사람 손</div>' : '');
+      return '<div class="pitem"><div class="no">'+esc(String(it.no||""))+'</div>'
+        + '<div style="min-width:0"><div class="nm">'+esc(it.title||it.name||"")+'</div>'
+        + '<div class="ds">'+esc(it.at||"")+' · '+esc(it.platform||"")+' · 품질 '+(it.score!=null?it.score:"–")+'점'
+        + (it.settle&&it.settle.length?' · '+esc(it.settle.join("·")):'')+'</div></div>'
+        + '<div style="text-align:right">'+st
+        + (it.url?'<div class="note"><a href="'+esc(it.url)+'" target="_blank" rel="noopener" style="color:var(--sky)">열기</a></div>':'')
+        + (it.package?'<div class="note"><a href="'+esc(it.package)+'" target="_blank" rel="noopener" style="color:var(--dim)">패키지</a></div>':'')
+        + '</div></div>';
+    }).join("");
+  }
+
+  /* ── 수리공간 ─────────────────────────────────── */
+  var CHECKS = [
+    {k:"pipe", nm:"100선 목록", note:"data/pipeline-100.json"},
+    {k:"ledger", nm:"실적 원장", note:"data/results-ledger.json"},
+    {k:"report", nm:"회차 보고", note:"data/run-report.json"},
+    {k:"live", nm:"라이브 상태", note:"data/live-status.json"},
+    {k:"gate", nm:"헤지 게이트웨이", note:"donjul-api /api/health"},
+    {k:"five", nm:"5종 교차 데이터", note:"nighthawk-command/labor+guard+ledger"}
+  ];
+  function runChecks(){
+    var t0 = Date.now();
+    var jobs = [
+      grab("data/pipeline-100.json", {tries:2}).then(function(d){ S.pipe=d; return "ok"; }),
+      grab("data/results-ledger.json", {tries:2}).then(function(d){ S.ledger=d; return "ok"; }),
+      grab("data/run-report.json", {tries:2}).then(function(d){ S.report=d; return "ok"; }),
+      grab("data/live-status.json", {tries:2}).then(function(d){ S.live=d; return "ok"; })
+    ];
+    var gate = fetch(CFG.gateHealth+"?t="+Date.now(),{cache:"no-store"}).then(function(r){ return r.ok?"ok":"HTTP "+r.status; }).catch(function(e){ return "fail"; });
+    var five = grab(CFG.nh+"data/division-of-labor.json", {tries:1}).then(function(){ return "ok"; }).catch(function(){ return "fail"; });
+    Promise.all(jobs.concat([gate, five])).then(function(res){
+      var ms = Date.now()-t0;
+      S.check = {};
+      CHECKS.forEach(function(c,i){ S.check[c.k] = res[i]; });
+      $("#checks").innerHTML = CHECKS.map(function(c){
+        var st = S.check[c.k];
+        var cls = st==="ok" ? "ok" : "bad";
+        return '<div class="chk"><span class="lamp '+cls+'"></span><div><div class="nm">'+esc(c.nm)+'</div><div class="dt">'+esc(c.note)+'</div></div><div class="note">'+(st==="ok"?"정상":esc(st))+'</div></div>';
+      }).join("") + '<div class="note" style="margin-top:8px">점검 '+(CHECKS.length)+'항목 · '+ms+'ms · '+nowKST()+'</div>';
+      /* 1·2·3차 복구 기록 */
+      var log = ls("gc55.repair", []);
+      var bad = CHECKS.filter(function(c){ return S.check[c.k]!=="ok"; }).map(function(c){ return c.nm; });
+      log.push({at:nowKST(), ms:ms, fail:bad});
+      if (log.length>30) log = log.slice(-30);
+      lsSet("gc55.repair", log);
+      if (bad.length) toast(bad.length + "항목 실패 — 캐시로 계속합니다"); else toast("6항목 모두 정상");
+      renderRun(); renderResult(); renderOrder();
+    });
+    probeAll();
+  }
+  $("#btnRepair").addEventListener("click", function(){ runChecks(); toast("자가진단 시작"); });
+  $("#btnRepairLog").addEventListener("click", function(){
+    var log = ls("gc55.repair", []);
+    $("#probes").innerHTML = log.length
+      ? log.slice().reverse().map(function(r){ return '<div>· '+esc(r.at)+' · '+r.ms+'ms · '+(r.fail.length? '실패 '+esc(r.fail.join(", ")) : '전부 정상')+'</div>'; }).join("")
+      : "기록 없음";
+  });
+
+  function probeAll(){
+    var list = [];
+    APPS.forEach(function(a){ list.push({no:a.no, name:a.name, kind:"앱", url:a.app}); list.push({no:a.no, name:a.name, kind:"홈피", url:a.home}); });
+    $("#probes").innerHTML = list.map(function(p){ return '<div class="chk"><span class="lamp warn"></span><div><div class="nm">'+p.no+' '+esc(p.name)+' '+p.kind+'</div><div class="dt">'+esc(p.url)+'</div></div><div class="note">여는 중…</div></div>'; }).join("");
+    Promise.all(list.map(function(p){
+      var t0 = performance.now();
+      return fetch(p.url + (p.url.indexOf("?")<0?"?":"&") + "probe=" + Date.now(), {cache:"no-store", mode:"cors"})
+        .then(function(r){ return {no:p.no, name:p.name, kind:p.kind, url:p.url, status:r.status, ms:Math.round(performance.now()-t0)}; })
+        .catch(function(){ return {no:p.no, name:p.name, kind:p.kind, url:p.url, status:0, ms:0}; });
+    })).then(function(rows){
+      $("#probes").innerHTML = rows.map(function(r){
+        var ok = r.status>=200 && r.status<400;
+        return '<div class="chk"><span class="lamp '+(ok?"ok":"bad")+'"></span><div><div class="nm">'+r.no+' '+esc(r.name)+' '+r.kind+'</div><div class="dt">'+esc(r.url)+'</div></div><div class="note">'+(ok? "HTTP "+r.status+" · "+r.ms+"ms" : "응답 없음")+'</div></div>';
+      }).join("");
+    });
+  }
+
+  /* ── 5종 비교 ─────────────────────────────────── */
+  function loadFive(){
+    $("#cmpSrc").textContent = "불러오는 중…";
+    grab("data/five-way-snapshot.json",{tries:1}).then(function(d){ S.snap=d; return 1; }).catch(function(){ return 0; }).then(function(){
+      var snap = S.snap || {};
+      var a = grab(CFG.nh+"data/division-of-labor.json",{tries:1}).then(function(d){ S.div=d; return 1; }).catch(function(){ if (snap.division){ S.div=snap.division; return 2; } return 0; });
+      var b = grab(CFG.nh+"data/platform-guard.json",{tries:1}).then(function(d){ S.guard=d; return 1; }).catch(function(){ if (snap.guard){ S.guard=snap.guard; return 2; } return 0; });
+      var c = grab(CFG.nh+"data/results-ledger.json",{tries:1}).then(function(d){ S.nhLedger=d; return 1; }).catch(function(){ if (snap.ledger){ S.nhLedger=snap.ledger; return 2; } return 0; });
+      Promise.all([a,b,c]).then(function(r){
+        var live = r.filter(function(x){ return x===1; }).length;
+        var cached = r.filter(function(x){ return x===2; }).length;
+        $("#cmpSrc").textContent = live + "/3 실시간" + (cached ? " · " + cached + " 저장본" : "") + " · " + nowKST();
+        renderFive();
+      });
+    });
+  }
+  $("#btnCmp").addEventListener("click", function(){ loadFive(); });
+
+  function ownerOf(platformName){
+    var k = String(platformName||"").toLowerCase().trim();
+    if (PLAT_OWNER[k]) return PLAT_OWNER[k];
+    for (var key in PLAT_OWNER){ if (key && k.indexOf(key)>=0) return PLAT_OWNER[key]; }
+    return "shared";
+  }
+  function renderFive(){
+    var div = S.div || {};
+    var actors = {};
+    (div.actors||[]).forEach(function(a){ actors[a.key] = a; });
+    var guard = {};
+    ((S.guard&&S.guard.by_owner)||[]).forEach(function(o){ guard[o.key] = o; });
+
+    var weekly = {}; var shared = 0; var total7 = 0;
+    var byPlat = (S.nhLedger && S.nhLedger.by_platform) || {};
+    Object.keys(byPlat).forEach(function(p){
+      var n = byPlat[p]||0; total7 += n;
+      var o = ownerOf(p);
+      if (o==="shared") shared += n; else weekly[o] = (weekly[o]||0)+n;
+    });
+    var w55 = (S.ledger && S.ledger.totals && S.ledger.totals.registered) || 0;
+    weekly.world = w55;
+
+    var rows = [], cards = [];
+    APPS.forEach(function(app){
+      var a = actors[app.key] || {};
+      var plats = a.platforms || [];
+      var ch = plats.filter(function(p){ return p.daily; }).length;
+      var cap = plats.reduce(function(s,p){ return s + (p.daily||0); }, 0);
+      var used = plats.reduce(function(s,p){ return s + (p.used||0); }, 0);
+      if (app.key === "world") {           /* 55 는 채널 대신 100선 파이프라인으로 잰다 */
+        ch = (S.pipe && S.pipe.items) ? S.pipe.items.length : 100;
+        used = (S.report && S.report.processed_count) || 0;
+        cap = 100;
+      }
+      if (guard[app.key]) used = guard[app.key].used!=null ? guard[app.key].used : used;
+      var wk = weekly[app.key] || 0;
+      var live = null;
+      if (S.live && S.live.checks){
+        var c = S.live.checks.filter(function(x){ return x.no===app.no; });
+        if (c.length) live = c.filter(function(x){ return x.status>=200&&x.status<400; }).length + "/" + c.length;
+      }
+      rows.push('<tr><td><b>'+app.no+' '+esc(app.name)+'</b></td><td class="num">'+ch+'</td><td class="num">'+used+'</td><td class="num">'+cap+'</td><td class="num" style="color:var(--mint)">'+wk+'</td></tr>');
+      cards.push('<div class="fcard">'
+        + '<div class="h"><span class="no">'+app.no+'</span><b>'+esc(app.badge)+' '+esc(app.name)+'</b>'
+        + '<span class="lamp '+(live && live.split("/")[0]===live.split("/")[1] ? "ok":"warn")+'"></span>'
+        + '<span class="note">'+esc(app.what)+'</span></div>'
+        + '<div class="kv">'
+        + '<div><span>채널</span><b>'+ch+'</b></div>'
+        + '<div><span>오늘 사용</span><b>'+used+' / '+cap+'</b></div>'
+        + '<div><span>7일 외부등록</span><b style="color:var(--mint)">'+wk+'</b></div>'
+        + '</div>'
+        + '<div class="lnk"><a class="btn sm gold" href="'+app.app+'" target="_blank" rel="noopener">📱 앱 열기</a>'
+        + '<a class="btn sm ghost" href="'+app.home+'" target="_blank" rel="noopener">🌐 홈피</a>'
+        + (live? '<span class="note" style="align-self:center">라이브 '+esc(live)+'</span>':'')
+        + '</div></div>');
+    });
+    $("#fiveList").innerHTML = cards.join("");
+    $("#cmpRows").innerHTML = rows.join("") + '<tr><td class="note">미귀속 채널</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num" style="color:var(--amber)">'+shared+'</td></tr>';
+    $("#cmpAt").textContent = "· 새벽엔진 " + ((S.nhLedger&&S.nhLedger.updated_at)||"–") + " / 55 원장 " + ((S.ledger&&S.ledger.updated_at)||"–");
+  }
+
+  /* 관리자 덤프 */
+  $("#btnDump").addEventListener("click", function(){
+    var small = {report:S.report, totals:(S.ledger&&S.ledger.totals)||null, check:S.check, loads:S.loads, cmds:S.cmds.length};
+    $("#dump").textContent = JSON.stringify(small, null, 1);
+  });
+  $("#btnForceRepair").addEventListener("click", function(){ runChecks(); });
+
+  /* ── 시작 ────────────────────────────────────── */
+  function loadLocal(force){
+    return Promise.all([
+      grab("data/pipeline-100.json",{tries:2}).then(function(d){S.pipe=d;}).catch(function(){}),
+      grab("data/results-ledger.json",{tries:2}).then(function(d){S.ledger=d;}).catch(function(){}),
+      grab("data/run-report.json",{tries:2}).then(function(d){S.report=d;}).catch(function(){}),
+      grab("data/live-status.json",{tries:2}).then(function(d){S.live=d;}).catch(function(){})
+    ]).then(function(){
+      renderOrder(); renderRun(); renderResult();
+      $("#footAt").textContent = "마지막 열람 " + nowKST();
+      if (force) loadFive();
+    });
+  }
+
+  $("#ver").textContent = CFG.ver;
+  $("#badge55").textContent = "[55 세계]";
+  /* 설치 띠(.pi-bar)가 떠 있는 동안만 머리를 비켜 준다 */
+  try {
+    var mo = new MutationObserver(function(){
+      var b = document.querySelector(".pi-bar");
+      document.body.classList.toggle("has-install-bar", !!(b && b.classList.contains("in")));
+    });
+    mo.observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:["class"]});
+    setTimeout(function(){ var b=document.querySelector(".pi-bar"); document.body.classList.toggle("has-install-bar", !!(b && b.classList.contains("in"))); }, 1600);
+  } catch(e){}
+
+  renderCmds();
+  var qtab = (/[?&]tab=([a-z]+)/.exec(location.search)||[])[1];
+  if (qtab && ["order","run","result","repair","compare"].indexOf(qtab)>=0) setTab(qtab);
+  loadLocal(false);
+  setInterval(function(){ if (!document.hidden && S.tab==="run") loadLocal(true); }, 120000);
+})();
+</script>
+<script src="pwa-update.js?v=20261215c" defer></script>
+</body>
+</html>

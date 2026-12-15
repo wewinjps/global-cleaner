@@ -1,7 +1,7 @@
 {
   "name": "세계 (글로벌클리너)",
   "short_name": "세계",
-  "description": "글로벌 0원 달러 100선을 돈 되는 순서로 순환 실행하는 55번 무인 수익 공장 — 지시·가동·결과·수리 4대 공간",
+  "description": "세계(글로벌클리너 / Global Cleaner) — 전 세계 0원 달러 수익 100선. 1번 일반 AI창 · 2번 AI 에이전트창 · 100선 현황판.",
   "id": "/global-cleaner/",
   "start_url": "./",
   "scope": "./",
@@ -14,24 +14,31 @@
   "dir": "ltr",
   "categories": ["productivity", "business", "finance"],
   "icons": [
-    { "src": "icons/icon-192.png?v=20261215a", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png?v=20261215a", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-maskable-512.png?v=20261215a", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "icons/icon-192.png?v=20261216a", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png?v=20261216a", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png?v=20261216a", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
     {
-      "name": "5종 성과 비교",
-      "short_name": "5종 비교",
-      "description": "51 캡틴 · 52 나이트 · 53 믿음 · 54 새벽 · 55 세계 실시간 비교",
-      "url": "./?tab=compare",
-      "icons": [{ "src": "icons/icon-192.png?v=20261215a", "sizes": "192x192", "type": "image/png" }]
+      "name": "일반 AI",
+      "short_name": "일반 AI",
+      "description": "질문·기획·번역·코딩 — 회원 무료 무제한",
+      "url": "./?win=free",
+      "icons": [{ "src": "icons/icon-192.png?v=20261216a", "sizes": "192x192", "type": "image/png" }]
     },
     {
-      "name": "공개 홈피",
-      "short_name": "홈피",
-      "description": "세계 공개 홈페이지 — 100선 쇼케이스",
-      "url": "./home.html",
-      "icons": [{ "src": "icons/icon-192.png?v=20261215a", "sizes": "192x192", "type": "image/png" }]
+      "name": "AI 에이전트",
+      "short_name": "에이전트",
+      "description": "실제 브라우저 실행·결과물까지 (1회 0.033 크레딧)",
+      "url": "./?win=agent",
+      "icons": [{ "src": "icons/icon-192.png?v=20261216a", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "세계 현황판",
+      "short_name": "현황판",
+      "description": "100선 순환·실적·5종 성과 비교",
+      "url": "./dashboard.html",
+      "icons": [{ "src": "icons/icon-192.png?v=20261216a", "sizes": "192x192", "type": "image/png" }]
     }
   ]
 }
