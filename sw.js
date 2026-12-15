@@ -4,7 +4,7 @@
    · donjul-api(게이트웨이)·github.com API 호출은 가로채지 않는다(항상 네트워크).
    · 데이터 JSON 은 network-first(최신 우선), 실패하면 캐시로 계속한다(자기복구 3차).
    · 2026-12-16 v1.1.0: 2창(일반 AI · AI 에이전트) 앱 껍데기로 교체 — 캐시 이름을 올려 새 화면이 바로 뜬다. */
-const CACHE = "global-cleaner-1.1.0-u1216b";
+const CACHE = "global-cleaner-1.1.0-u1216c";
 const SHELL = [
   "./", "./index.html", "./dashboard.html", "./home.html", "./manifest.json", "./version.json",
   "./pwa-update.js", "./share.html",
@@ -20,8 +20,13 @@ const SHELL = [
 ];
 
 self.addEventListener("install", (e) => {
+  /* cache:"reload" — 브라우저 HTTP 캐시(깃허브 Pages 10분)에 갇힌 옛 파일을 새 캐시에 담지 않는다. */
   e.waitUntil(
-    caches.open(CACHE).then((c) => c.addAll(SHELL).catch(() => {})).then(() => self.skipWaiting())
+    caches.open(CACHE)
+      .then((c) => Promise.all(SHELL.map((u) =>
+        c.add(new Request(u, { cache: "reload" })).catch(() => {})
+      )))
+      .then(() => self.skipWaiting())
   );
 });
 
