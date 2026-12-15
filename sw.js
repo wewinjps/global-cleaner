@@ -3,7 +3,7 @@
    · 같은 출처(github.io)에 앱이 여러 개 살아 있다 — 다른 앱의 캐시는 절대 지우지 않는다(global-cleaner-* 만).
    · donjul-api(게이트웨이)·github.com API 호출은 가로채지 않는다(항상 네트워크).
    · 데이터 JSON 은 network-first(최신 우선), 실패하면 캐시로 계속한다(자기복구 3차). */
-const CACHE = "global-cleaner-1.0.0-u1215";
+const CACHE = "global-cleaner-1.0.0-u1215b";
 const SHELL = [
   "./", "./index.html", "./home.html", "./manifest.json",
   "./pwa-install.js", "./icons/icon-192.png", "./icons/icon-512.png",
