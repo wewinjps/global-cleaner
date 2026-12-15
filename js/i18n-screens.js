@@ -10,8 +10,8 @@
 
   var S = {
     ko: {
-      bootTagline: "한 줄 지시로 기획 · 작성 · 브라우저 실행 · PDF까지 끝내는 무인 AI 에이전트",
-      bootChip1: "5일 무료",
+      bootTagline: "전 세계 0원 달러 수익 100선 — 조사 · 기획 · 실행 · 결과물까지 한 줄 지시로 끝내는 무인 AI 수익 공장",
+      bootChip1: "0원 달러 수익 100선",
       bootChip2: "7개 언어",
       bootChip3: "앱처럼 설치",
       gateHero: "가입하면 5일 무료 · 무제한 사용",
@@ -37,7 +37,7 @@
       templatesSub: "탭하면 채팅창에 지시문이 채워집니다. 내용만 고쳐 보내면 됩니다."
     },
     en: {
-      bootTagline: "One instruction — planning, writing, browser work and a PDF, finished by an autonomous AI agent",
+      bootTagline: "100 zero-cost dollar income routes worldwide — research, planning, execution and the deliverable, finished from one instruction",
       bootChip1: "5 free days",
       bootChip2: "7 languages",
       bootChip3: "Installs as an app",
@@ -64,7 +64,7 @@
       templatesSub: "Tap one to fill the chat box, edit it and send."
     },
     ja: {
-      bootTagline: "ひと言の指示で、企画・作成・ブラウザ実行・PDFまで終える無人のAIエージェント",
+      bootTagline: "世界の0円ドル収益100選 — 調査・企画・実行・成果物まで、ひと言の指示で終える無人のAI収益工場",
       bootChip1: "5日間無料",
       bootChip2: "7言語",
       bootChip3: "アプリのように導入",
@@ -91,7 +91,7 @@
       templatesSub: "押すとチャット欄に指示文が入ります。内容を直して送信してください。"
     },
     zh: {
-      bootTagline: "一句指令，从策划、写作、浏览器执行到 PDF 全部完成的无人工智能体",
+      bootTagline: "全球0元美元收益100选 — 从调查、策划、执行到成果物，一句指令完成的无人工智能收益工厂",
       bootChip1: "免费5天",
       bootChip2: "7种语言",
       bootChip3: "像应用一样安装",
