@@ -3,10 +3,10 @@
  "owner": "world",
  "owner_no": 55,
  "rule": "실제 외부 사이트에 상품·글·출품작으로 올라간 것만 실적. 공장이 만든 패키지는 '생성'.",
- "updated_at": "2026-12-15T14:54:02+09:00",
+ "updated_at": "2026-12-15T17:06:33+09:00",
  "totals": {
-  "generated": 30,
-  "need_human": 30,
+  "generated": 35,
+  "need_human": 35,
   "registered": 0
  },
  "items": [
@@ -484,6 +484,83 @@
     "PayPal"
    ],
    "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-040.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T17:06:33+09:00",
+   "date": "2026-12-15",
+   "no": 66,
+   "name": "Chroma Awards",
+   "title": "66. Chroma Awards — 고상금 공모전",
+   "platform": "고상금 공모전",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-066.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T17:06:33+09:00",
+   "date": "2026-12-15",
+   "no": 6,
+   "name": "Superteam Earn",
+   "title": "6. Superteam Earn — 바운티·API",
+   "platform": "바운티·API",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 100,
+   "settle": [
+    "USDC"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-006.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T17:06:33+09:00",
+   "date": "2026-12-15",
+   "no": 21,
+   "name": "Payhip",
+   "title": "21. Payhip — 템플릿·툴 판매",
+   "platform": "템플릿·툴 판매",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-021.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T17:06:33+09:00",
+   "date": "2026-12-15",
+   "no": 84,
+   "name": "Spreadshirt",
+   "title": "84. Spreadshirt — 스톡·POD·전자책",
+   "platform": "스톡·POD·전자책",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-084.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-15T17:06:33+09:00",
+   "date": "2026-12-15",
+   "no": 98,
+   "name": "StyleKorean / Jolse / YesStyle",
+   "title": "98. StyleKorean / Jolse / YesStyle — 제휴·트래픽·외주",
+   "platform": "제휴·트래픽·외주",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-098.md",
    "url": ""
   }
  ]
