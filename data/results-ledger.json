@@ -3,10 +3,10 @@
  "owner": "world",
  "owner_no": 55,
  "rule": "실제 외부 사이트에 상품·글·출품작으로 올라간 것만 실적. 공장이 만든 패키지는 '생성'.",
- "updated_at": "2026-12-15T22:52:35+09:00",
+ "updated_at": "2026-12-16T00:47:42+09:00",
  "totals": {
-  "generated": 50,
-  "need_human": 50,
+  "generated": 55,
+  "need_human": 55,
   "registered": 0
  },
  "items": [
@@ -788,6 +788,86 @@
    "score": 86,
    "settle": [],
    "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-15-009.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T00:47:42+09:00",
+   "date": "2026-12-16",
+   "no": 24,
+   "name": "PromptBase",
+   "title": "24. PromptBase — 템플릿·툴 판매",
+   "platform": "템플릿·툴 판매",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-024.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T00:47:42+09:00",
+   "date": "2026-12-16",
+   "no": 87,
+   "name": "Zazzle",
+   "title": "87. Zazzle — 스톡·POD·전자책",
+   "platform": "스톡·POD·전자책",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [
+    "로열티"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-087.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T00:47:42+09:00",
+   "date": "2026-12-16",
+   "no": 44,
+   "name": "Mindrift",
+   "title": "44. Mindrift — 데이터 태스크",
+   "platform": "데이터 태스크",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 100,
+   "settle": [
+    "PayPal",
+    "Payoneer"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-044.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T00:47:42+09:00",
+   "date": "2026-12-16",
+   "no": 70,
+   "name": "Bugcrowd",
+   "title": "70. Bugcrowd — 고상금 공모전",
+   "platform": "고상금 공모전",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-070.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T00:47:42+09:00",
+   "date": "2026-12-16",
+   "no": 10,
+   "name": "battle.training Arena",
+   "title": "10. battle.training Arena — 바운티·API",
+   "platform": "바운티·API",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-010.md",
    "url": ""
   }
  ]
