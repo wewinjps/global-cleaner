@@ -3,10 +3,10 @@
  "owner": "world",
  "owner_no": 55,
  "rule": "실제 외부 사이트에 상품·글·출품작으로 올라간 것만 실적. 공장이 만든 패키지는 '생성'.",
- "updated_at": "2026-12-16T02:39:06+09:00",
+ "updated_at": "2026-12-16T04:36:31+09:00",
  "totals": {
-  "generated": 60,
-  "need_human": 60,
+  "generated": 65,
+  "need_human": 65,
   "registered": 0
  },
  "items": [
@@ -948,6 +948,85 @@
    "score": 86,
    "settle": [],
    "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-011.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T04:36:31+09:00",
+   "date": "2026-12-16",
+   "no": 26,
+   "name": "Figma Community (유료 파일)",
+   "title": "26. Figma Community (유료 파일) — 템플릿·툴 판매",
+   "platform": "템플릿·툴 판매",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-026.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T04:36:31+09:00",
+   "date": "2026-12-16",
+   "no": 89,
+   "name": "Amazon KDP",
+   "title": "89. Amazon KDP — 스톡·POD·전자책",
+   "platform": "스톡·POD·전자책",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-089.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T04:36:31+09:00",
+   "date": "2026-12-16",
+   "no": 46,
+   "name": "CrowdGen (Appen)",
+   "title": "46. CrowdGen (Appen) — 데이터 태스크",
+   "platform": "데이터 태스크",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-046.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T04:36:31+09:00",
+   "date": "2026-12-16",
+   "no": 72,
+   "name": "Cantina",
+   "title": "72. Cantina — 고상금 공모전",
+   "platform": "고상금 공모전",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [
+    "USDC"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-072.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T04:36:31+09:00",
+   "date": "2026-12-16",
+   "no": 12,
+   "name": "MoltJobs",
+   "title": "12. MoltJobs — 바운티·API",
+   "platform": "바운티·API",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 100,
+   "settle": [
+    "USDC"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-012.md",
    "url": ""
   }
  ]
