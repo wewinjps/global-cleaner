@@ -688,14 +688,15 @@
     add("app.boot", !!document.getElementById("boot"), "boot screen");
     add("app.first-screen-chat", !!document.querySelector("#app .chat-panel"), "general AI first");
     add("app.sheets", !!(document.getElementById("pricingSheet") && document.getElementById("helpSheet")), "pricing · help");
-    add("app.tabs", document.querySelectorAll(".app-tab").length === 3,
-      document.querySelectorAll(".app-tab").length + " tabs");
+    add("app.tabs", document.querySelectorAll(".app-tab").length === 2,
+      document.querySelectorAll(".app-tab").length + " tabs (일반 AI · AI 에이전트)");
     add("app.chat", !!(document.getElementById("chatLog") && document.getElementById("chatForm") && document.getElementById("chatInput")));
     add("app.attach", !!(document.getElementById("fileImage") && document.getElementById("fileDoc") && document.getElementById("fileVideo")),
       "photo · file · video");
     add("app.auto", !!(document.getElementById("autoMode") && document.getElementById("autoOut") &&
       document.getElementById("autoPresets") && document.getElementById("autoSheet")));
-    add("app.ops", !!(document.getElementById("boardJobs") && document.getElementById("kpiRun") && document.getElementById("selfRepair")));
+    /* 세계는 3번 커맨드센터 창이 없다 — 현황판은 dashboard.html 로 연결되어 있는지로 본다. */
+    add("app.board-link", !!document.querySelector('a[href="dashboard.html"]'), "dashboard.html");
     add("app.jobs", !!(global_jobs() && typeof global_jobs().counts === "function"));
     var missApp = [];
     ["bootLoading", "introHeadline", "gateFree", "gateSubmit", "chatPlaceholder", "chatHint",
