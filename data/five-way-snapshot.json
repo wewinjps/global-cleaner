@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-16T22:24:59+09:00",
+ "updated_at": "2026-12-16T23:57:37+09:00",
  "source": "https://wewinjps.github.io/nighthawk-command/",
  "division": {
   "schema": 1,
-  "updated_at": "2026-12-16T22:18:32+09:00",
+  "updated_at": "2026-12-16T23:48:57+09:00",
   "day": "2026-12-16",
   "title": "4종 분야별 전담 — 대빵 · 믿음 · 나이트호크 · 새벽엔진 (캡틴 상용화 제외)",
   "principles": [
@@ -96,7 +96,7 @@
     "role": "전자책 · 명저 완역 · 고단가 문서/사업계획서/템플릿",
     "lane": "전자책·굿즈·번역 상품 등록 · 스마트스토어",
     "daily_target": 10,
-    "produced_today": 10,
+    "produced_today": 12,
     "sectors": [
      {
       "key": "dbg-ebook",
@@ -159,7 +159,7 @@
     "role": "블로그 · 웹툴 · SEO/제휴 가이드",
     "lane": "네이버 블로그 · 티스토리 · Blogspot(영문) · Medium · Telegraph · DEV.to · Hashnode · IndexNow(색인 핑)",
     "daily_target": 10,
-    "produced_today": 10,
+    "produced_today": 12,
     "sectors": [
      {
       "key": "fa-blog",
@@ -288,7 +288,7 @@
     "role": "영상 · 음원 · 숏폼/릴스/유튜브 · 쿠팡/아마존 제휴",
     "lane": "유튜브(Haebom) · 유튜브(해피트리Music) · 유튜브(Elysian) · 유튜브(마음백과) · 인스타그램(릴스) · 틱톡 · 페이스북 · 스레드 · X(트위터) · SNS 묶음 · 핀터레스트",
     "daily_target": 10,
-    "produced_today": 10,
+    "produced_today": 12,
     "sectors": [
      {
       "key": "nh-video",
@@ -450,7 +450,7 @@
     "role": "글로벌 달러 상품 · 스톡 · 이모티콘 · 공모전/외주 패키지",
     "lane": "공모전 접수 · 사이트 작업(가입·링크·점검) · 제안·회신 메일",
     "daily_target": 10,
-    "produced_today": 10,
+    "produced_today": 12,
     "sectors": [
      {
       "key": "dw-contest",
@@ -759,31 +759,31 @@
   "field_budget": {
    "schema": 1,
    "day": "2026-12-16",
-   "updated_at": "2026-12-16T22:18:32+09:00",
+   "updated_at": "2026-12-16T23:48:57+09:00",
    "daily_per_field": 10,
    "daily_total": 40,
-   "used_total": 40,
+   "used_total": 48,
    "rule": "분야당 하루 10건 · 총 40건 상한. 예산이 없으면 생산하지 않고(0건), 발행도 막는다. 만든 뒤 버리는 낭비 생성 금지.",
    "contests": {
     "available": true,
-    "priority": 6,
-    "ready_for_creation": 4,
-    "awaiting_approval": 2,
+    "priority": 19,
+    "ready_for_creation": 16,
+    "awaiting_approval": 1,
     "by_app": {
-     "daebbang": 0,
-     "faith": 0,
-     "nighthawk": 6,
-     "dawn": 6
+     "daebbang": 5,
+     "faith": 5,
+     "nighthawk": 10,
+     "dawn": 9
     },
     "top": {
-     "id": "busan-ai-video-2026",
-     "title": "2026 부산 미래 직업·평생교육 AI 영상 공모전",
-     "status": "completed_awaiting_approval",
-     "deadline_iso": "2026-12-23T18:00:00+09:00",
-     "prize_krw": 2100000,
-     "next_action": "대표 승인 → 구글폼 제출(03-제출문안-구글폼.md) → 완료 캡처",
-     "status_label": "완제품·검수 완료, 대표 승인 대기 (제출 금지)",
-     "d_day": "D-7"
+     "id": "redbutton-boardgame-2027",
+     "title": "2027년 제1차 레드버튼 보드게임 공모전",
+     "status": "ready_for_submission",
+     "deadline_iso": "2027-02-28T23:59:00+09:00",
+     "prize_krw": 2000000,
+     "next_action": "기획서·규칙서·카드 시안 최종 검수 → 대표 승인 → 2027-01-01 접수 시작 후 실물 발송",
+     "status_label": "기존 작품 등으로 즉시 제출 가능 — 승인 대기",
+     "d_day": "D-74"
     },
     "rule": "승인 대기 → 제작 순 1순위 · 승인 전 제출·발송·게시 금지"
    },
@@ -802,14 +802,15 @@
      ],
      "kpi": "유료 상품 등록(가격·구성·미리보기 완비) 10건",
      "limit": 10,
-     "used": 10,
+     "used": 12,
      "remain": 0,
      "percent": 100,
      "by_category": {
       "content": 5,
-      "storefront": 5
+      "storefront": 5,
+      "contest": 2
      },
-     "last_at": "2026-12-16T14:57:58+09:00"
+     "last_at": "2026-12-16T23:38:09+09:00"
     },
     {
      "key": "faith",
@@ -824,13 +825,14 @@
      ],
      "kpi": "본문 1,500자·링크 3개 이상 공개 글 10건",
      "limit": 10,
-     "used": 10,
+     "used": 12,
      "remain": 0,
      "percent": 100,
      "by_category": {
-      "content": 10
+      "content": 10,
+      "contest": 2
      },
-     "last_at": "2026-12-16T14:57:58+09:00"
+     "last_at": "2026-12-16T23:38:09+09:00"
     },
     {
      "key": "nighthawk",
@@ -845,15 +847,16 @@
      ],
      "kpi": "업로드 완료 영상·숏폼·제휴 게시물 10건",
      "limit": 10,
-     "used": 10,
+     "used": 12,
      "remain": 0,
      "percent": 100,
      "by_category": {
       "affiliate": 4,
       "youtube": 3,
-      "coupang": 3
+      "coupang": 3,
+      "contest": 2
      },
-     "last_at": "2026-12-16T15:18:38+09:00"
+     "last_at": "2026-12-16T23:38:09+09:00"
     },
     {
      "key": "dawn",
@@ -869,14 +872,14 @@
      ],
      "kpi": "달러 상품·출품 패키지 제출 10건",
      "limit": 10,
-     "used": 10,
+     "used": 12,
      "remain": 0,
      "percent": 100,
      "by_category": {
-      "contest": 5,
+      "contest": 7,
       "growth": 5
      },
-     "last_at": "2026-12-16T15:18:38+09:00"
+     "last_at": "2026-12-16T23:38:09+09:00"
     }
    ]
   },
@@ -884,7 +887,7 @@
    "actors": 4,
    "platforms": 24,
    "daily_target": 40,
-   "produced_today": 40,
+   "produced_today": 48,
    "daily_capacity": 73,
    "used_today": 19,
    "subsectors": 6
@@ -893,7 +896,7 @@
  },
  "guard": {
   "schema": 1,
-  "updated_at": "2026-12-16T22:18:30+09:00",
+  "updated_at": "2026-12-16T23:48:56+09:00",
   "day": "2026-12-16",
   "note": "사이트 정책이 확인된 값만 표에 넣었고, 확인 안 된 채널은 보수적으로 낮췄습니다. 자동화는 문안·한도 계산까지 — 로그인·게시 버튼은 사람이 누릅니다.",
   "platforms": [
@@ -947,23 +950,6 @@
     "owner_name": "나이트호크",
     "owner_emoji": "🛰",
     "exec": "피클(앱)"
-   },
-   {
-    "key": "tistory",
-    "label": "티스토리",
-    "daily": 3,
-    "gap_min": 30,
-    "used": 0,
-    "remain": 3,
-    "queued": 1,
-    "queue_cap": 6,
-    "next_at": "지금",
-    "blocked": "",
-    "why": "1일 1~2건 · 네이버 글과 제목·첫 문단을 다르게",
-    "owner": "faith",
-    "owner_name": "믿음",
-    "owner_emoji": "🤖",
-    "exec": "피클(로그인)"
    },
    {
     "key": "blogger",
@@ -1147,6 +1133,23 @@
     "next_at": "지금",
     "blocked": "",
     "why": "1일 1~3건 · 같은 글 재게시·복붙은 저품질 판정 · 실명·개인정보 0건",
+    "owner": "faith",
+    "owner_name": "믿음",
+    "owner_emoji": "🤖",
+    "exec": "피클(로그인)"
+   },
+   {
+    "key": "tistory",
+    "label": "티스토리",
+    "daily": 3,
+    "gap_min": 30,
+    "used": 0,
+    "remain": 3,
+    "queued": 0,
+    "queue_cap": 6,
+    "next_at": "지금",
+    "blocked": "",
+    "why": "1일 1~2건 · 네이버 글과 제목·첫 문단을 다르게",
     "owner": "faith",
     "owner_name": "믿음",
     "owner_emoji": "🤖",
@@ -1346,8 +1349,8 @@
    }
   ],
   "queue": {
-   "count": 50,
-   "pending": 21,
+   "count": 52,
+   "pending": 20,
    "done": 2,
    "archived": 2752,
    "archived_this_run": 0
@@ -1433,7 +1436,7 @@
  },
  "ledger": {
   "schema": 2,
-  "updated_at": "2026-12-16T22:18:39+09:00",
+  "updated_at": "2026-12-16T23:49:05+09:00",
   "rule": "대표가 가입한 실제 사이트(Gumroad·크티·그로블·유튜브·블로그·인스타 등)에 상품·글·영상·출품작으로 올라간 것만 실적으로 센다. 우리 사이트 갱신·리포트·점검은 제외.",
   "today": "2026-12-16",
   "today_count": 17,
