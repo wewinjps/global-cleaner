@@ -3,10 +3,10 @@
  "owner": "world",
  "owner_no": 55,
  "rule": "실제 외부 사이트에 상품·글·출품작으로 올라간 것만 실적. 공장이 만든 패키지는 '생성'.",
- "updated_at": "2026-12-16T10:23:03+09:00",
+ "updated_at": "2026-12-16T11:51:06+09:00",
  "totals": {
-  "generated": 80,
-  "need_human": 80,
+  "generated": 85,
+  "need_human": 85,
   "registered": 0
  },
  "items": [
@@ -1260,6 +1260,83 @@
    "score": 93,
    "settle": [],
    "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-015.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T11:51:06+09:00",
+   "date": "2026-12-16",
+   "no": 30,
+   "name": "Ko-fi Shop",
+   "title": "30. Ko-fi Shop — 템플릿·툴 판매",
+   "platform": "템플릿·툴 판매",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [
+    "후원"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-030.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T11:51:06+09:00",
+   "date": "2026-12-16",
+   "no": 50,
+   "name": "Alignerr",
+   "title": "50. Alignerr — 데이터 태스크",
+   "platform": "데이터 태스크",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-050.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T11:51:06+09:00",
+   "date": "2026-12-16",
+   "no": 76,
+   "name": "AWS / Google / Meta 공식 해커톤",
+   "title": "76. AWS / Google / Meta 공식 해커톤 — 고상금 공모전",
+   "platform": "고상금 공모전",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-076.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T11:51:06+09:00",
+   "date": "2026-12-16",
+   "no": 31,
+   "name": "Buy Me a Coffee",
+   "title": "31. Buy Me a Coffee — 템플릿·툴 판매",
+   "platform": "템플릿·툴 판매",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-031.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T11:51:06+09:00",
+   "date": "2026-12-16",
+   "no": 51,
+   "name": "Turing (LLM Trainer)",
+   "title": "51. Turing (LLM Trainer) — 데이터 태스크",
+   "platform": "데이터 태스크",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-051.md",
    "url": ""
   }
  ]
