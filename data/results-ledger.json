@@ -3,10 +3,10 @@
  "owner": "world",
  "owner_no": 55,
  "rule": "실제 외부 사이트에 상품·글·출품작으로 올라간 것만 실적. 공장이 만든 패키지는 '생성'.",
- "updated_at": "2026-12-16T16:06:06+09:00",
+ "updated_at": "2026-12-16T17:09:09+09:00",
  "totals": {
-  "generated": 95,
-  "need_human": 95,
+  "generated": 100,
+  "need_human": 100,
   "registered": 0
  },
  "items": [
@@ -1490,6 +1490,84 @@
     "Wise"
    ],
    "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-055.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T17:09:09+09:00",
+   "date": "2026-12-16",
+   "no": 56,
+   "name": "Kled",
+   "title": "56. Kled — 데이터 태스크",
+   "platform": "데이터 태스크",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-056.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T17:09:09+09:00",
+   "date": "2026-12-16",
+   "no": 57,
+   "name": "Contracted AI",
+   "title": "57. Contracted AI — 데이터 태스크",
+   "platform": "데이터 태스크",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-057.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T17:09:09+09:00",
+   "date": "2026-12-16",
+   "no": 58,
+   "name": "Claru",
+   "title": "58. Claru — 데이터 태스크",
+   "platform": "데이터 태스크",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 100,
+   "settle": [
+    "Wise",
+    "Payoneer"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-058.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T17:09:09+09:00",
+   "date": "2026-12-16",
+   "no": 59,
+   "name": "Meridial (Invisible)",
+   "title": "59. Meridial (Invisible) — 데이터 태스크",
+   "platform": "데이터 태스크",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-059.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T17:09:09+09:00",
+   "date": "2026-12-16",
+   "no": 60,
+   "name": "Recruitmint AI Trainers",
+   "title": "60. Recruitmint AI Trainers — 데이터 태스크",
+   "platform": "데이터 태스크",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-060.md",
    "url": ""
   }
  ]
