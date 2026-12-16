@@ -3,10 +3,10 @@
  "owner": "world",
  "owner_no": 55,
  "rule": "실제 외부 사이트에 상품·글·출품작으로 올라간 것만 실적. 공장이 만든 패키지는 '생성'.",
- "updated_at": "2026-12-17T01:50:55+09:00",
+ "updated_at": "2026-12-17T03:53:36+09:00",
  "totals": {
-  "generated": 115,
-  "need_human": 115,
+  "generated": 120,
+  "need_human": 120,
   "registered": 0
  },
  "items": [
@@ -1872,6 +1872,113 @@
    "premium_ok": false,
    "settle": [],
    "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-17-071.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-17T03:53:36+09:00",
+   "date": "2026-12-17",
+   "no": 900,
+   "name": "Dobogó AI Series Awards 2027 (도보고 AI 드라마 어워즈)",
+   "title": "900. Dobogó AI Series Awards 2027 (도보고 AI 드라마 어워즈) — 공모전",
+   "platform": "공모전",
+   "kind": "패키지",
+   "status": "생성·승인대기",
+   "approval_required": true,
+   "focus_mode": true,
+   "human": true,
+   "score": 100,
+   "premium_rule": "1st-place premium quality only, zero generic filler — no sloppy drafts, vague praise or placeholders; match the host's scoring rubric, brief and real evidence 1:1.",
+   "premium_ok": true,
+   "settle": [
+    "PayPal",
+    "농협"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-17-900.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-17T03:53:36+09:00",
+   "date": "2026-12-17",
+   "no": 901,
+   "name": "2026 LangChain Personal Agent Hackathon",
+   "title": "901. 2026 LangChain Personal Agent Hackathon — 공모전",
+   "platform": "공모전",
+   "kind": "패키지",
+   "status": "생성·승인대기",
+   "approval_required": true,
+   "focus_mode": true,
+   "human": true,
+   "score": 100,
+   "premium_rule": "1st-place premium quality only, zero generic filler — no sloppy drafts, vague praise or placeholders; match the host's scoring rubric, brief and real evidence 1:1.",
+   "premium_ok": true,
+   "settle": [
+    "PayPal",
+    "농협"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-17-901.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-17T03:53:36+09:00",
+   "date": "2026-12-17",
+   "no": 902,
+   "name": "NORC Fact Forward Awards 2027 — 데이터 저널리즘 공모",
+   "title": "902. NORC Fact Forward Awards 2027 — 데이터 저널리즘 공모 — 공모전",
+   "platform": "공모전",
+   "kind": "패키지",
+   "status": "생성·승인대기",
+   "approval_required": true,
+   "focus_mode": true,
+   "human": true,
+   "score": 100,
+   "premium_rule": "1st-place premium quality only, zero generic filler — no sloppy drafts, vague praise or placeholders; match the host's scoring rubric, brief and real evidence 1:1.",
+   "premium_ok": true,
+   "settle": [
+    "PayPal",
+    "농협"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-17-902.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-17T03:53:36+09:00",
+   "date": "2026-12-17",
+   "no": 903,
+   "name": "OMNI AI FILM FESTIVAL TOKYO 2027",
+   "title": "903. OMNI AI FILM FESTIVAL TOKYO 2027 — 공모전",
+   "platform": "공모전",
+   "kind": "패키지",
+   "status": "생성·승인대기",
+   "approval_required": true,
+   "focus_mode": true,
+   "human": true,
+   "score": 100,
+   "premium_rule": "1st-place premium quality only, zero generic filler — no sloppy drafts, vague praise or placeholders; match the host's scoring rubric, brief and real evidence 1:1.",
+   "premium_ok": true,
+   "settle": [
+    "PayPal",
+    "농협"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-17-903.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-17T03:53:36+09:00",
+   "date": "2026-12-17",
+   "no": 76,
+   "name": "AWS / Google / Meta 공식 해커톤",
+   "title": "76. AWS / Google / Meta 공식 해커톤 — 고상금 공모전",
+   "platform": "고상금 공모전",
+   "kind": "패키지",
+   "status": "생성·보완대기",
+   "approval_required": true,
+   "focus_mode": true,
+   "human": true,
+   "score": 90,
+   "premium_rule": "1st-place premium quality only, zero generic filler — no sloppy drafts, vague praise or placeholders; match the host's scoring rubric, brief and real evidence 1:1.",
+   "premium_ok": false,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-17-076.md",
    "url": ""
   }
  ]
