@@ -1,32 +1,37 @@
 {
  "schema": 1,
- "at": "2026-12-16T22:03:46+09:00",
+ "at": "2026-12-16T22:24:59+09:00",
  "date": "2026-12-16",
- "cycle": 23,
- "cursor": 15,
- "processed_count": 65,
+ "cycle": 21,
+ "cursor": 5,
+ "processed_count": 55,
  "run_count": 5,
- "avg_score": 94.4,
+ "avg_score": 95.8,
  "need_human": 5,
  "picks": [
-  94,
-  37,
+  900,
+  61,
+  62,
   63,
-  3,
-  18
+  64
  ],
  "next_picks": [
-  81,
-  95,
-  38,
-  64,
-  4
+  66,
+  67,
+  68,
+  69,
+  70
  ],
- "next_run_at": "2026-12-17T00:03:46+09:00",
+ "next_run_at": "2026-12-17T00:24:59+09:00",
  "live": {
   "ok": 10,
   "total": 10
  },
  "five_way": true,
- "ok": true
+ "ok": true,
+ "focus": {
+  "contest_only": true,
+  "banner": "🏆 전 앱 공모전 100% 집중 가동 중 (일반 작업 일시 중지)",
+  "rule": "집중 모드: 글로벌 공모전 구역만 · 산출물은 승인대기(자동 제출 0건)"
+ }
 }

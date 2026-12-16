@@ -40,6 +40,47 @@ APPS = [
 PER_RUN = 5
 KEEP_ITEMS = 600
 
+# ── 🏆 공모전 집중 모드 (2026-12-16 대표 지시 #43238·#43256·#43281·#43292) ──────────────
+#   data/focus-mode.json 의 contest_only=true 이면 세계는 100선 일반 구역(바운티·템플릿·학습·
+#   스톡·제휴)을 멈추고 **글로벌 고상금 공모전 구역(섹션 4)** 과 새벽엔진의 글로벌 공모전
+#   목록(dawn-contests.json 의 scope=global)만 돈다. 산출물은 '생성·승인대기'로만 쌓인다.
+FOCUS = os.path.join(DATA, "focus-mode.json")
+NH_CONTESTS = NH + "data/dawn-contests.json"
+CONTEST_SECTION = "4"
+
+
+def focus_on():
+    d = read_json(FOCUS, {})
+    return bool(isinstance(d, dict) and d.get("contest_only") is True)
+
+
+def remote_global_contests():
+    """새벽엔진의 공모전 목록에서 글로벌·1순위(승인대기/제작착수)만 가져온다.
+    실패하면 빈 목록 — 그때는 로컬 100선의 글로벌 공모전 구역으로 내려간다."""
+    doc = fetch_json(NH_CONTESTS) or {}
+    out = []
+    for x in (doc.get("items") or []):
+        if not isinstance(x, dict):
+            continue
+        if str(x.get("scope") or "") != "global":
+            continue
+        if str(x.get("status") or "") not in ("ready_for_creation", "ready_for_submission",
+                                              "completed_awaiting_approval"):
+            continue
+        out.append({
+            "no": 0, "name": str(x.get("title") or x.get("id") or "")[:80],
+            "desc": (f"{x.get('organizer', '')} · 마감 {(x.get('deadline_iso') or '')[:10]} · "
+                     f"{(x.get('prize_text') or '')[:60]} · {(x.get('deliverables') or '')[:80]}"),
+            "section": "4. 글로벌 고상금 공모전", "section_no": CONTEST_SECTION,
+            "section_short": "공모전", "settle": ["PayPal", "농협"], "rotation": 0,
+            "url": x.get("submission_url") or x.get("source") or "",
+            "dawn_id": x.get("id"), "status": x.get("status"),
+            "approval_required": True,
+            "next_action": x.get("next_action") or "",
+        })
+    out.sort(key=lambda a: str(a.get("desc")))     # 마감 정보가 앞에 오므로 빠른 순으로 정렬
+    return out
+
 # 구역별 '오늘 30분' — 원문 정보만 가지고 실제로 할 수 있는 순서
 STEPS = {
     "1": [
@@ -226,17 +267,40 @@ def main():
     cursor = int(report_old.get("cursor") or 0)
     cycle = int(report_old.get("cycle") or 0) + 1
     rot = pipe["rotation"]
-    picks = [rot[(cursor + i) % len(rot)] for i in range(PER_RUN)]
     by_no = {i["no"]: i for i in pipe["items"]}
+    focus = focus_on()
+    if focus:
+        # 🏆 집중 모드 — 글로벌 공모전 구역 + 새벽엔진 글로벌 공모전만 PER_RUN 건 돌린다.
+        remote = remote_global_contests()
+        local = [i["no"] for i in pipe["items"] if str(i.get("section_no")) == CONTEST_SECTION]
+        rot = local
+        picks = [rot[(cursor + i) % len(rot)] for i in range(min(PER_RUN, len(rot)))] if rot else []
+        focus_pool = remote
+    else:
+        picks = [rot[(cursor + i) % len(rot)] for i in range(PER_RUN)]
+        focus_pool = []
 
     made, human_n, total_score = [], 0, 0
     os.makedirs(PKG, exist_ok=True)
+    if focus:
+        # 원격(dawn-contests) 글로벌 공모전을 900번대 가상 번호로 붙인다 — 같은 회차에 함께 돌린다.
+        for k, it in enumerate(focus_pool):
+            vno = 900 + k
+            it["no"] = vno
+            by_no[vno] = it
+        pool = [900 + k for k in range(len(focus_pool))] + list(picks)
+        picks = pool[:PER_RUN] if pool else picks
     for no in picks:
-        item = by_no[no]
+        item = by_no.get(no)
+        if not item:
+            continue
         sec = item["section_no"]
         steps = STEPS.get(sec, STEPS["2"])
         form = FORMS.get(sec, "")
         human = need_human(item)
+        if focus:
+            steps = STEPS.get(CONTEST_SECTION, STEPS["4"])
+            form = FORMS.get(CONTEST_SECTION, "")
         score, rubric = score_package(item, steps, form)
         total_score += score
         human_n += 1 if human else 0
@@ -252,7 +316,9 @@ def main():
             "title": f"{no}. {item['name']} — {item.get('section_short','')}",
             "platform": item.get("section_short", ""),
             "kind": "패키지",
-            "status": "생성",
+            "status": "생성·승인대기" if (focus or item.get("approval_required")) else "생성",
+            "approval_required": True if (focus or item.get("approval_required")) else False,
+            "focus_mode": focus,
             "human": bool(human),
             "score": score,
             "settle": item.get("settle") or [],
@@ -312,7 +378,12 @@ def main():
     }
     write_json(os.path.join(DATA, "run-report.json"), report)
 
-    print(f"✅ {cycle}회차 · 커서 {cursor}→{report['cursor']} · 생성 {len(made)}건 · 평균 {report['avg_score']}점 · 사람손 {human_n}")
+    report["focus"] = {"contest_only": focus,
+                       "banner": read_json(FOCUS, {}).get("banner", "") if focus else "",
+                       "rule": "집중 모드: 글로벌 공모전 구역만 · 산출물은 승인대기(자동 제출 0건)"}
+    write_json(os.path.join(DATA, "run-report.json"), report)
+    print(f"✅ {cycle}회차 · 커서 {cursor}→{report['cursor']} · 생성 {len(made)}건 · 평균 {report['avg_score']}점 · 사람손 {human_n}"
+          + (" · 🏆 공모전 집중 모드" if focus else ""))
     print(f"   라이브 {report['live']['ok']}/{report['live']['total']} · 5종 교차 {'OK' if snap['ok'] else '일부 실패'}")
     for m in made:
         print(f"   - {m['no']:>3} {m['name']} ({m['score']}점, {m['status']})")
