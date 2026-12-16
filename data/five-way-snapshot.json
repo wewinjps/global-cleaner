@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-16T11:51:06+09:00",
+ "updated_at": "2026-12-16T13:53:04+09:00",
  "source": "https://wewinjps.github.io/nighthawk-command/",
  "division": {
   "schema": 1,
-  "updated_at": "2026-12-16T11:48:03+09:00",
+  "updated_at": "2026-12-16T13:48:08+09:00",
   "day": "2026-12-16",
   "title": "4종 분야별 전담 — 대빵 · 믿음 · 나이트호크 · 새벽엔진 (캡틴 상용화 제외)",
   "principles": [
@@ -96,7 +96,7 @@
     "role": "전자책 · 명저 완역 · 고단가 문서/사업계획서/템플릿",
     "lane": "전자책·굿즈·번역 상품 등록 · 스마트스토어",
     "daily_target": 10,
-    "produced_today": 7,
+    "produced_today": 9,
     "sectors": [
      {
       "key": "dbg-ebook",
@@ -127,8 +127,8 @@
       "daily": 4,
       "gap_min": 30,
       "exec": "피클(로그인)",
-      "used": 0,
-      "remain": 4,
+      "used": 1,
+      "remain": 3,
       "blocked": "",
       "why": "검로드·크티·Gumroad·Play 북스·KDP·Spreadshirt·Printful — 채널 합계 4개, 같은 상품은 채널별 1회"
      },
@@ -146,8 +146,8 @@
     ],
     "capacity": {
      "daily": 6,
-     "used": 0,
-     "remain": 6
+     "used": 1,
+     "remain": 5
     },
     "prompt": "대빵 AI — 하루 10건. 전자책 · 명저 완역 · 고단가 문서/사업계획서/템플릿. 입점처: 부크크, 유페이퍼, 검로드, 리틀리, 그로블. 기준: 유료 상품 등록(가격·구성·미리보기 완비) 10건. 100점 미만·실명 노출·본문 1,500자 미만은 발행하지 않는다."
    },
@@ -159,7 +159,7 @@
     "role": "블로그 · 웹툴 · SEO/제휴 가이드",
     "lane": "네이버 블로그 · 티스토리 · Blogspot(영문) · Medium · Telegraph · DEV.to · Hashnode · IndexNow(색인 핑)",
     "daily_target": 10,
-    "produced_today": 7,
+    "produced_today": 9,
     "sectors": [
      {
       "key": "fa-blog",
@@ -288,7 +288,7 @@
     "role": "영상 · 음원 · 숏폼/릴스/유튜브 · 쿠팡/아마존 제휴",
     "lane": "유튜브(Haebom) · 유튜브(해피트리Music) · 유튜브(Elysian) · 유튜브(마음백과) · 인스타그램(릴스) · 틱톡 · 페이스북 · 스레드 · X(트위터) · SNS 묶음 · 핀터레스트",
     "daily_target": 10,
-    "produced_today": 7,
+    "produced_today": 8,
     "sectors": [
      {
       "key": "nh-video",
@@ -363,9 +363,9 @@
       "daily": 3,
       "gap_min": 120,
       "exec": "자동(Graph API)",
-      "used": 2,
-      "remain": 1,
-      "blocked": "간격 대기 — 12:08 이후 가능(최소 120분)",
+      "used": 3,
+      "remain": 0,
+      "blocked": "오늘 상한 도달(3/3건) — 내일 다시",
       "why": "상한 3건(대표 승인 2026-12-13) · 2시간 간격 · 같은 캡션·해시태그 세트 반복 금지"
      },
      {
@@ -385,9 +385,9 @@
       "daily": 6,
       "gap_min": 120,
       "exec": "자동(Graph API)",
-      "used": 0,
-      "remain": 6,
-      "blocked": "",
+      "used": 2,
+      "remain": 4,
+      "blocked": "간격 대기 — 15:27 이후 가능(최소 120분)",
       "why": "1일 6건(대표 승인 2026-12-13) · 최소 2시간 간격(2026-12-14) · 같은 본문 2회 게시 금지"
      },
      {
@@ -437,8 +437,8 @@
     ],
     "capacity": {
      "daily": 32,
-     "used": 3,
-     "remain": 29
+     "used": 6,
+     "remain": 26
     },
     "prompt": "나이트호크 — 하루 10건. 영상 · 음원 · 숏폼/릴스/유튜브 · 쿠팡/아마존 제휴. 입점처: 유튜브 4채널, 인스타 릴스, 틱톡, 핀터레스트. 기준: 업로드 완료 영상·숏폼·제휴 게시물 10건. 100점 미만·실명 노출·본문 1,500자 미만은 발행하지 않는다."
    },
@@ -450,7 +450,7 @@
     "role": "글로벌 달러 상품 · 스톡 · 이모티콘 · 공모전/외주 패키지",
     "lane": "공모전 접수 · 사이트 작업(가입·링크·점검) · 제안·회신 메일",
     "daily_target": 10,
-    "produced_today": 7,
+    "produced_today": 8,
     "sectors": [
      {
       "key": "dw-contest",
@@ -759,10 +759,10 @@
   "field_budget": {
    "schema": 1,
    "day": "2026-12-16",
-   "updated_at": "2026-12-16T11:48:03+09:00",
+   "updated_at": "2026-12-16T13:48:08+09:00",
    "daily_per_field": 10,
    "daily_total": 40,
-   "used_total": 28,
+   "used_total": 34,
    "rule": "분야당 하루 10건 · 총 40건 상한. 예산이 없으면 생산하지 않고(0건), 발행도 막는다. 만든 뒤 버리는 낭비 생성 금지.",
    "fields": [
     {
@@ -779,14 +779,14 @@
      ],
      "kpi": "유료 상품 등록(가격·구성·미리보기 완비) 10건",
      "limit": 10,
-     "used": 7,
-     "remain": 3,
-     "percent": 70,
+     "used": 9,
+     "remain": 1,
+     "percent": 90,
      "by_category": {
-      "content": 4,
-      "storefront": 3
+      "content": 5,
+      "storefront": 4
      },
-     "last_at": "2026-12-16T11:30:11+09:00"
+     "last_at": "2026-12-16T13:47:51+09:00"
     },
     {
      "key": "faith",
@@ -801,13 +801,13 @@
      ],
      "kpi": "본문 1,500자·링크 3개 이상 공개 글 10건",
      "limit": 10,
-     "used": 7,
-     "remain": 3,
-     "percent": 70,
+     "used": 9,
+     "remain": 1,
+     "percent": 90,
      "by_category": {
-      "content": 7
+      "content": 9
      },
-     "last_at": "2026-12-16T11:30:11+09:00"
+     "last_at": "2026-12-16T13:47:51+09:00"
     },
     {
      "key": "nighthawk",
@@ -822,15 +822,15 @@
      ],
      "kpi": "업로드 완료 영상·숏폼·제휴 게시물 10건",
      "limit": 10,
-     "used": 7,
-     "remain": 3,
-     "percent": 70,
+     "used": 8,
+     "remain": 2,
+     "percent": 80,
      "by_category": {
       "affiliate": 3,
-      "youtube": 2,
+      "youtube": 3,
       "coupang": 2
      },
-     "last_at": "2026-12-16T11:47:45+09:00"
+     "last_at": "2026-12-16T12:57:49+09:00"
     },
     {
      "key": "dawn",
@@ -846,14 +846,14 @@
      ],
      "kpi": "달러 상품·출품 패키지 제출 10건",
      "limit": 10,
-     "used": 7,
-     "remain": 3,
-     "percent": 70,
+     "used": 8,
+     "remain": 2,
+     "percent": 80,
      "by_category": {
       "contest": 4,
-      "growth": 3
+      "growth": 4
      },
-     "last_at": "2026-12-16T11:47:45+09:00"
+     "last_at": "2026-12-16T12:57:49+09:00"
     }
    ]
   },
@@ -861,36 +861,19 @@
    "actors": 4,
    "platforms": 24,
    "daily_target": 40,
-   "produced_today": 28,
+   "produced_today": 34,
    "daily_capacity": 73,
-   "used_today": 8,
+   "used_today": 12,
    "subsectors": 6
   },
   "note": "이 파일은 data/division.json + scripts/platform_rate_guard.py 에서만 만든다(손으로 고치지 않는다). 채널 소유권이 겹치면 check(actor=...) 가 발행을 막고, preflight 가 이 검사를 매 회차 돌린다."
  },
  "guard": {
   "schema": 1,
-  "updated_at": "2026-12-16T11:48:02+09:00",
+  "updated_at": "2026-12-16T13:48:07+09:00",
   "day": "2026-12-16",
   "note": "사이트 정책이 확인된 값만 표에 넣었고, 확인 안 된 채널은 보수적으로 낮췄습니다. 자동화는 문안·한도 계산까지 — 로그인·게시 버튼은 사람이 누릅니다.",
   "platforms": [
-   {
-    "key": "youtube",
-    "label": "유튜브(쇼츠 포함)",
-    "daily": 1,
-    "gap_min": 240,
-    "used": 1,
-    "remain": 0,
-    "queued": 2,
-    "queue_cap": 2,
-    "next_at": "내일",
-    "blocked": "오늘 상한 도달(1/1건) — 내일 다시",
-    "why": "채널당 1일 1편 · 같은 영상 재업로드 금지",
-    "owner": "nighthawk",
-    "owner_name": "나이트호크",
-    "owner_emoji": "🛰",
-    "exec": "자동(YouTube API)"
-   },
    {
     "key": "smartstore",
     "label": "스마트스토어",
@@ -898,7 +881,7 @@
     "gap_min": 30,
     "used": 0,
     "remain": 2,
-    "queued": 2,
+    "queued": 1,
     "queue_cap": 4,
     "next_at": "지금",
     "blocked": "",
@@ -915,7 +898,7 @@
     "gap_min": 30,
     "used": 0,
     "remain": 3,
-    "queued": 4,
+    "queued": 3,
     "queue_cap": 6,
     "next_at": "지금",
     "blocked": "",
@@ -932,7 +915,7 @@
     "gap_min": 30,
     "used": 0,
     "remain": 3,
-    "queued": 5,
+    "queued": 6,
     "queue_cap": 6,
     "next_at": "지금",
     "blocked": "",
@@ -949,7 +932,7 @@
     "gap_min": 120,
     "used": 0,
     "remain": 3,
-    "queued": 2,
+    "queued": 1,
     "queue_cap": 6,
     "next_at": "지금",
     "blocked": "",
@@ -966,7 +949,7 @@
     "gap_min": 30,
     "used": 0,
     "remain": 3,
-    "queued": 3,
+    "queued": 5,
     "queue_cap": 6,
     "next_at": "지금",
     "blocked": "",
@@ -1062,6 +1045,23 @@
     "exec": "피클(로그인)"
    },
    {
+    "key": "youtube",
+    "label": "유튜브(쇼츠 포함)",
+    "daily": 1,
+    "gap_min": 240,
+    "used": 1,
+    "remain": 0,
+    "queued": 0,
+    "queue_cap": 2,
+    "next_at": "내일",
+    "blocked": "오늘 상한 도달(1/1건) — 내일 다시",
+    "why": "채널당 1일 1편 · 같은 영상 재업로드 금지",
+    "owner": "nighthawk",
+    "owner_name": "나이트호크",
+    "owner_emoji": "🛰",
+    "exec": "자동(YouTube API)"
+   },
+   {
     "key": "youtube_elysian",
     "label": "유튜브(Elysian)",
     "daily": 1,
@@ -1117,12 +1117,12 @@
     "label": "인스타그램(릴스)",
     "daily": 3,
     "gap_min": 120,
-    "used": 2,
-    "remain": 1,
+    "used": 3,
+    "remain": 0,
     "queued": 0,
     "queue_cap": 6,
-    "next_at": "12:08",
-    "blocked": "간격 대기 — 12:08 이후 가능(최소 120분)",
+    "next_at": "내일",
+    "blocked": "오늘 상한 도달(3/3건) — 내일 다시",
     "why": "상한 3건(대표 승인 2026-12-13) · 2시간 간격 · 같은 캡션·해시태그 세트 반복 금지",
     "owner": "nighthawk",
     "owner_name": "나이트호크",
@@ -1168,8 +1168,8 @@
     "label": "전자책·굿즈·번역 상품 등록",
     "daily": 4,
     "gap_min": 30,
-    "used": 0,
-    "remain": 4,
+    "used": 1,
+    "remain": 3,
     "queued": 0,
     "queue_cap": 8,
     "next_at": "지금",
@@ -1236,12 +1236,12 @@
     "label": "페이스북",
     "daily": 6,
     "gap_min": 120,
-    "used": 0,
-    "remain": 6,
+    "used": 2,
+    "remain": 4,
     "queued": 0,
     "queue_cap": 12,
-    "next_at": "지금",
-    "blocked": "",
+    "next_at": "15:27",
+    "blocked": "간격 대기 — 15:27 이후 가능(최소 120분)",
     "why": "1일 6건(대표 승인 2026-12-13) · 최소 2시간 간격(2026-12-14) · 같은 본문 2회 게시 금지",
     "owner": "nighthawk",
     "owner_name": "나이트호크",
@@ -1275,17 +1275,17 @@
    {
     "key": "shortform",
     "name": "🎬 숏폼(릴스·틱톡·쇼츠)",
-    "queued": 2
+    "queued": 0
    },
    {
     "key": "commerce",
     "name": "🛒 쿠팡·해외제휴·광고",
-    "queued": 27
+    "queued": 23
    },
    {
     "key": "digital",
     "name": "📚 전자책·굿즈·번역",
-    "queued": 2
+    "queued": 3
    }
   ],
   "by_owner": [
@@ -1302,7 +1302,7 @@
     "name": "나이트호크",
     "emoji": "🛰",
     "channels": 11,
-    "used": 3,
+    "used": 6,
     "daily": 32
    },
    {
@@ -1310,7 +1310,7 @@
     "name": "대빵",
     "emoji": "📦",
     "channels": 2,
-    "used": 0,
+    "used": 1,
     "daily": 6
    },
    {
@@ -1323,17 +1323,41 @@
    }
   ],
   "queue": {
-   "count": 60,
-   "pending": 44,
-   "done": 1,
-   "archived": 2732,
+   "count": 57,
+   "pending": 39,
+   "done": 2,
+   "archived": 2741,
    "archived_this_run": 0
   },
-  "today_used": 8,
+  "today_used": 12,
   "today_cap": 65,
   "channels": 22,
   "admin_used": 0,
   "log": [
+   {
+    "at": "2026-12-16T13:27:47+09:00",
+    "key": "facebook",
+    "id": "haebom_studio:hb-03",
+    "url": "https://www.facebook.com/1507113559152434_122101514757581643"
+   },
+   {
+    "at": "2026-12-16T13:25:37+09:00",
+    "key": "facebook",
+    "id": "haebom_studio:hb-03",
+    "url": "https://www.facebook.com/1507113559152434_122101513839581643"
+   },
+   {
+    "at": "2026-12-16T13:15:49+09:00",
+    "key": "instagram",
+    "id": "haebom_studio:hb-04",
+    "url": "https://www.instagram.com/p/Dg_uQWLEbxA/"
+   },
+   {
+    "at": "2026-12-16T13:11:59+09:00",
+    "key": "store",
+    "id": "gm-insurance-switch-2027",
+    "url": "https://moneyarchivelab.gumroad.com/l/insurance-switch-2027-ebook"
+   },
    {
     "at": "2026-12-16T10:08:48+09:00",
     "key": "instagram",
@@ -1381,48 +1405,25 @@
     "key": "telegraph",
     "id": "pp-20261215-1278-cont-0-gn121521",
     "url": "https://telegra.ph/하루-24시간-설계-워크시트--30분-되찾는-4장-12-15"
-   },
-   {
-    "at": "2026-12-15T17:58:25+09:00",
-    "key": "telegraph",
-    "id": "pp-20261215-1069-cont-0-ck121517",
-    "url": "https://telegra.ph/부가세-신고-준비-체크리스트--1월-25일-전-18항목-12-15"
-   },
-   {
-    "at": "2026-12-15T17:37:58+09:00",
-    "key": "telegraph",
-    "id": "pp-20261215-1040-cont-0-t3121517",
-    "url": "https://telegra.ph/가계부-3칸-템플릿--주-5분-엑셀노션-두-판-12-15"
-   },
-   {
-    "at": "2026-12-15T17:17:34+09:00",
-    "key": "telegraph",
-    "id": "pp-20261215-0999-cont-0-me121516",
-    "url": "https://telegra.ph/부업-수입-장부--플랫폼별-수수료실수령-자동-12-15"
-   },
-   {
-    "at": "2026-12-15T16:54:51+09:00",
-    "key": "telegraph",
-    "id": "pp-20261215-0858-cont-1-le121514",
-    "url": "https://telegra.ph/월세-정산-계산-시트--관리비공과금중개수수료-한-번에-12-15"
    }
   ]
  },
  "ledger": {
   "schema": 2,
-  "updated_at": "2026-12-16T11:48:24+09:00",
+  "updated_at": "2026-12-16T13:48:17+09:00",
   "rule": "대표가 가입한 실제 사이트(Gumroad·크티·그로블·유튜브·블로그·인스타 등)에 상품·글·영상·출품작으로 올라간 것만 실적으로 센다. 우리 사이트 갱신·리포트·점검은 제외.",
   "today": "2026-12-16",
-  "today_count": 8,
+  "today_count": 11,
   "recent_days": 7,
-  "recent_count": 56,
+  "recent_count": 59,
   "by_platform": {
    "Telegraph": 14,
-   "인스타그램": 11,
+   "인스타그램": 12,
    "Blogger": 10,
-   "페이스북": 6,
+   "페이스북": 7,
    "유튜브": 4,
    "Chroma Awards": 2,
+   "Gumroad": 1,
    "DEV.to": 1,
    "미디어스탯 공모": 1,
    "Devpost": 1,
@@ -1436,13 +1437,24 @@
   "by_app": {
    "nighthawk": {
     "key": "nighthawk",
-    "today": 3,
-    "recent": 22,
+    "today": 5,
+    "recent": 24,
     "platforms": {
-     "인스타그램": 11,
+     "페이스북": 7,
+     "인스타그램": 12,
      "유튜브": 4,
-     "페이스북": 6,
      "틱톡": 1
+    }
+   },
+   "daebbang": {
+    "key": "daebbang",
+    "today": 1,
+    "recent": 4,
+    "platforms": {
+     "Gumroad": 1,
+     "Amazon KDP": 1,
+     "리틀리": 1,
+     "크티": 1
     }
    },
    "faith": {
@@ -1466,21 +1478,44 @@
      "Flick": 1,
      "크몽": 1
     }
-   },
-   "daebbang": {
-    "key": "daebbang",
-    "today": 0,
-    "recent": 3,
-    "platforms": {
-     "Amazon KDP": 1,
-     "리틀리": 1,
-     "크티": 1
-    }
    }
   },
   "by_app_rule": "분야별 실적은 자기 사이트에 올린 것만 센다(합산하지 않는다).",
   "items_today": [
    {
+    "at": "2026-12-16T13:27:47+09:00",
+    "date": "2026-12-16",
+    "platform": "페이스북",
+    "kind": "글",
+    "title": "AI 도구, 시간을 줄이는 순서",
+    "url": "https://www.facebook.com/1507113559152434_122101514757581643",
+    "status": "게시 확인",
+    "source": "발행 장부(facebook)",
+    "n": 1
+   },
+   {
+    "at": "2026-12-16T13:15:49+09:00",
+    "date": "2026-12-16",
+    "platform": "인스타그램",
+    "kind": "영상",
+    "title": "구독료 새는 곳 15분 점검",
+    "url": "https://www.instagram.com/p/Dg_uQWLEbxA/",
+    "status": "게시 확인",
+    "source": "발행 장부(instagram)",
+    "n": 2
+   },
+   {
+    "at": "2026-12-16T13:11:59+09:00",
+    "date": "2026-12-16",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "2027 실손보험 갈아타기 계산서 (PDF 전자책)",
+    "url": "https://moneyarchivelab.gumroad.com/l/insurance-switch-2027-ebook",
+    "status": "게시 확인",
+    "source": "발행 장부(store)",
+    "n": 3
+   },
+   {
     "at": "2026-12-16T10:08:48+09:00",
     "date": "2026-12-16",
     "platform": "인스타그램",
@@ -1489,7 +1524,7 @@
     "url": "https://www.instagram.com/p/Dg_Y22gDWfV/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 1
+    "n": 4
    },
    {
     "at": "2026-12-16T01:48:12+09:00",
@@ -1500,7 +1535,7 @@
     "url": "https://telegra.ph/알바-인건비-계산-시트--주휴4대보험-포함-총비용-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 2
+    "n": 5
    },
    {
     "at": "2026-12-16T01:19:10+09:00",
@@ -1511,7 +1546,7 @@
     "url": "https://telegra.ph/배달앱-수수료-정산-시트--매출-100만원의-실입금-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 3
+    "n": 6
    },
    {
     "at": "2026-12-16T00:53:55+09:00",
@@ -1522,7 +1557,7 @@
     "url": "https://telegra.ph/카드-수수료-실입금-계산-시트--우대수수료율-반영-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 4
+    "n": 7
    },
    {
     "at": "2026-12-16T00:32:39+09:00",
@@ -1533,7 +1568,7 @@
     "url": "https://www.instagram.com/p/Dg-W6jSj_I6/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 5
+    "n": 8
    },
    {
     "at": "2026-12-16T00:30:12+09:00",
@@ -1544,7 +1579,7 @@
     "url": "https://telegra.ph/연말정산-환급-계산-엑셀--소득공제-넣으면-환급액이-바로-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 6
+    "n": 9
    },
    {
     "at": "2026-12-16T00:09:24+09:00",
@@ -1555,7 +1590,7 @@
     "url": "https://youtu.be/O-W5DbHCkk0",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 7
+    "n": 10
    },
    {
     "at": "2026-12-16T00:08:35+09:00",
@@ -1566,11 +1601,44 @@
     "url": "https://telegra.ph/하루-24시간-설계-워크시트--30분-되찾는-4장-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 8
+    "n": 11
    }
   ],
   "items_recent": [
    {
+    "at": "2026-12-16T13:27:47+09:00",
+    "date": "2026-12-16",
+    "platform": "페이스북",
+    "kind": "글",
+    "title": "AI 도구, 시간을 줄이는 순서",
+    "url": "https://www.facebook.com/1507113559152434_122101514757581643",
+    "status": "게시 확인",
+    "source": "발행 장부(facebook)",
+    "n": 1
+   },
+   {
+    "at": "2026-12-16T13:15:49+09:00",
+    "date": "2026-12-16",
+    "platform": "인스타그램",
+    "kind": "영상",
+    "title": "구독료 새는 곳 15분 점검",
+    "url": "https://www.instagram.com/p/Dg_uQWLEbxA/",
+    "status": "게시 확인",
+    "source": "발행 장부(instagram)",
+    "n": 2
+   },
+   {
+    "at": "2026-12-16T13:11:59+09:00",
+    "date": "2026-12-16",
+    "platform": "Gumroad",
+    "kind": "상품",
+    "title": "2027 실손보험 갈아타기 계산서 (PDF 전자책)",
+    "url": "https://moneyarchivelab.gumroad.com/l/insurance-switch-2027-ebook",
+    "status": "게시 확인",
+    "source": "발행 장부(store)",
+    "n": 3
+   },
+   {
     "at": "2026-12-16T10:08:48+09:00",
     "date": "2026-12-16",
     "platform": "인스타그램",
@@ -1579,7 +1647,7 @@
     "url": "https://www.instagram.com/p/Dg_Y22gDWfV/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 1
+    "n": 4
    },
    {
     "at": "2026-12-16T01:48:12+09:00",
@@ -1590,7 +1658,7 @@
     "url": "https://telegra.ph/알바-인건비-계산-시트--주휴4대보험-포함-총비용-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 2
+    "n": 5
    },
    {
     "at": "2026-12-16T01:19:10+09:00",
@@ -1601,7 +1669,7 @@
     "url": "https://telegra.ph/배달앱-수수료-정산-시트--매출-100만원의-실입금-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 3
+    "n": 6
    },
    {
     "at": "2026-12-16T00:53:55+09:00",
@@ -1612,7 +1680,7 @@
     "url": "https://telegra.ph/카드-수수료-실입금-계산-시트--우대수수료율-반영-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 4
+    "n": 7
    },
    {
     "at": "2026-12-16T00:32:39+09:00",
@@ -1623,7 +1691,7 @@
     "url": "https://www.instagram.com/p/Dg-W6jSj_I6/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 5
+    "n": 8
    },
    {
     "at": "2026-12-16T00:30:12+09:00",
@@ -1634,7 +1702,7 @@
     "url": "https://telegra.ph/연말정산-환급-계산-엑셀--소득공제-넣으면-환급액이-바로-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 6
+    "n": 9
    },
    {
     "at": "2026-12-16T00:09:24+09:00",
@@ -1645,7 +1713,7 @@
     "url": "https://youtu.be/O-W5DbHCkk0",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 7
+    "n": 10
    },
    {
     "at": "2026-12-16T00:08:35+09:00",
@@ -1656,7 +1724,7 @@
     "url": "https://telegra.ph/하루-24시간-설계-워크시트--30분-되찾는-4장-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 8
+    "n": 11
    },
    {
     "at": "2026-12-15T17:58:25+09:00",
@@ -1667,7 +1735,7 @@
     "url": "https://telegra.ph/부가세-신고-준비-체크리스트--1월-25일-전-18항목-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 9
+    "n": 12
    },
    {
     "at": "2026-12-15T17:37:58+09:00",
@@ -1678,7 +1746,7 @@
     "url": "https://telegra.ph/가계부-3칸-템플릿--주-5분-엑셀노션-두-판-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 10
+    "n": 13
    },
    {
     "at": "2026-12-15T17:17:34+09:00",
@@ -1689,7 +1757,7 @@
     "url": "https://telegra.ph/부업-수입-장부--플랫폼별-수수료실수령-자동-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 11
+    "n": 14
    },
    {
     "at": "2026-12-15T16:54:51+09:00",
@@ -1700,7 +1768,7 @@
     "url": "https://telegra.ph/월세-정산-계산-시트--관리비공과금중개수수료-한-번에-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 12
+    "n": 15
    },
    {
     "at": "2026-12-15T16:39:06+09:00",
@@ -1711,7 +1779,7 @@
     "url": "https://dev.to/moneyarchivelab/i-built-an-ai-agent-that-runs-a-real-browser-because-a-chat-reply-is-not-a-deliverable-5c8h",
     "status": "게시 완료",
     "source": "기록",
-    "n": 13
+    "n": 16
    },
    {
     "at": "2026-12-15T16:32:24+09:00",
@@ -1722,7 +1790,7 @@
     "url": "https://telegra.ph/프리랜서-33-실수령-계산-시트--5월에-더-낼-세금까지-12-15",
     "status": "게시 완료",
     "source": "기록",
-    "n": 14
+    "n": 17
    },
    {
     "at": "2026-12-15T09:38:47+09:00",
@@ -1733,7 +1801,7 @@
     "url": "https://moneyarchivelab.blogspot.com/2026/12/captain-ai-command-center-one.html",
     "status": "게시 완료",
     "source": "기록",
-    "n": 15
+    "n": 18
    },
    {
     "at": "2026-12-15T04:24:25+09:00",
@@ -1744,7 +1812,7 @@
     "url": "https://moneyarchivelab.blogspot.com/2026/12/the-90-minute-year-end-money-audit-for.html",
     "status": "게시 완료",
     "source": "기록",
-    "n": 16
+    "n": 19
    },
    {
     "at": "2026-12-15T04:13:44+09:00",
@@ -1755,7 +1823,7 @@
     "url": "https://www.instagram.com/p/Dg8LarPCV86/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 17
+    "n": 20
    },
    {
     "at": "2026-12-15T02:31:34+09:00",
@@ -1766,7 +1834,7 @@
     "url": "https://youtu.be/D4g3-YLW4wg",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 18
+    "n": 21
    },
    {
     "at": "2026-12-14T20:44:36+09:00",
@@ -1777,7 +1845,7 @@
     "url": "https://www.instagram.com/reel/Dg7X19Lhfuo/",
     "status": "게시 완료",
     "source": "게시 대기열",
-    "n": 19
+    "n": 22
    },
    {
     "at": "2026-12-14T20:16:24+09:00",
@@ -1788,7 +1856,7 @@
     "url": "https://www.instagram.com/p/Dg7UywGDQwn/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 20
+    "n": 23
    },
    {
     "at": "2026-12-14T04:27:39+09:00",
@@ -1799,7 +1867,7 @@
     "url": "https://moneyarchivelab.blogspot.com/2026/12/the-invoice-follow-up-ladder-five.html",
     "status": "게시 완료",
     "source": "기록",
-    "n": 21
+    "n": 24
    },
    {
     "at": "2026-12-14T00:09:27+09:00",
@@ -1810,7 +1878,7 @@
     "url": "https://www.instagram.com/p/Dg5Kq1-FDgd/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 22
+    "n": 25
    },
    {
     "at": "2026-12-14T00:08:03+09:00",
@@ -1821,7 +1889,7 @@
     "url": "https://youtu.be/T_j-PKueqaE",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 23
+    "n": 26
    },
    {
     "at": "2026-12-13T21:03:00+09:00",
@@ -1832,7 +1900,7 @@
     "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
     "status": "응모 완료",
     "source": "기록",
-    "n": 24
+    "n": 27
    },
    {
     "at": "2026-12-13T20:28:24+09:00",
@@ -1843,7 +1911,7 @@
     "url": "https://www.facebook.com/1507113559152434_122098957677581643",
     "status": "게시 완료",
     "source": "기록",
-    "n": 25
+    "n": 28
    },
    {
     "at": "2026-12-13T16:28:12+09:00",
@@ -1854,7 +1922,7 @@
     "url": "https://www.facebook.com/1507113559152434_122098807107581643",
     "status": "게시 완료",
     "source": "기록",
-    "n": 26
+    "n": 29
    },
    {
     "at": "2026-12-13T16:24:40+09:00",
@@ -1865,7 +1933,7 @@
     "url": "https://www.instagram.com/p/Dg4ViNTFN2T/",
     "status": "게시 완료",
     "source": "기록",
-    "n": 27
+    "n": 30
    },
    {
     "at": "2026-12-13T16:17:40+09:00",
@@ -1876,7 +1944,7 @@
     "url": "https://moneyarchivelab.blogspot.com/2026/12/the-friday-25-weekly-review-that-fits.html",
     "status": "게시 완료",
     "source": "기록",
-    "n": 28
+    "n": 31
    },
    {
     "at": "2026-12-13T15:26:40+09:00",
@@ -1887,7 +1955,7 @@
     "url": "https://www.facebook.com/1507113559152434_122098782783581643",
     "status": "게시 완료",
     "source": "기록",
-    "n": 29
+    "n": 32
    },
    {
     "at": "2026-12-13T15:26:10+09:00",
@@ -1898,7 +1966,7 @@
     "url": "https://telegra.ph/결정이-빨라지는-AI-질문-3가지-12-13",
     "status": "게시 완료",
     "source": "기록",
-    "n": 30
+    "n": 33
    },
    {
     "at": "2026-12-13T15:17:30+09:00",
@@ -1909,7 +1977,7 @@
     "url": "https://moneyarchivelab.blogspot.com/2026/12/two-ledgers-one-wallet-splitting.html",
     "status": "게시 완료",
     "source": "기록",
-    "n": 31
+    "n": 34
    },
    {
     "at": "2026-12-13T15:05:30+09:00",
@@ -1920,7 +1988,7 @@
     "url": "https://telegra.ph/주-1회-25분-점검--바쁜-사람의-주간-리뷰-12-13",
     "status": "게시 확인",
     "source": "발행 장부(telegraph)",
-    "n": 32
+    "n": 35
    },
    {
     "at": "2026-12-13T14:43:40+09:00",
@@ -1931,7 +1999,7 @@
     "url": "https://telegra.ph/AI-회의록-정리-3단계-12-13",
     "status": "게시 완료",
     "source": "기록",
-    "n": 33
+    "n": 36
    },
    {
     "at": "2026-12-13T14:24:30+09:00",
@@ -1942,7 +2010,7 @@
     "url": "https://www.instagram.com/p/Dg4HujnDEMk/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 34
+    "n": 37
    },
    {
     "at": "2026-12-13T14:23:50+09:00",
@@ -1953,7 +2021,7 @@
     "url": "https://telegra.ph/AI-프롬프트-3줄-실무-예시-3가지-12-13",
     "status": "게시 완료",
     "source": "기록",
-    "n": 35
+    "n": 38
    },
    {
     "at": "2026-12-13T14:23:47+09:00",
@@ -1964,7 +2032,7 @@
     "url": "https://www.facebook.com/1507113559152434_122098747023581643",
     "status": "게시 완료",
     "source": "기록",
-    "n": 36
+    "n": 39
    },
    {
     "at": "2026-12-13T14:21:45+09:00",
@@ -1975,7 +2043,7 @@
     "url": "https://www.instagram.com/p/Dg4HatKlVkI/",
     "status": "게시 완료",
     "source": "기록",
-    "n": 37
+    "n": 40
    },
    {
     "at": "2026-12-13T14:17:10+09:00",
@@ -1986,7 +2054,7 @@
     "url": "https://moneyarchivelab.blogspot.com/2026/12/the-january-price-reset-12-line.html",
     "status": "게시 완료",
     "source": "기록",
-    "n": 38
+    "n": 41
    },
    {
     "at": "2026-12-13T11:09:46+09:00",
@@ -1997,7 +2065,7 @@
     "url": "https://www.facebook.com/1507113559152434_122098663725581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 39
+    "n": 42
    },
    {
     "at": "2026-12-13T10:01:37+09:00",
@@ -2008,7 +2076,7 @@
     "url": "https://www.facebook.com/1507113559152434_122098642371581643",
     "status": "게시 완료",
     "source": "기록",
-    "n": 40
+    "n": 43
    },
    {
     "at": "2026-12-13T09:57:32+09:00",
@@ -2019,7 +2087,7 @@
     "url": "https://youtu.be/-W6gKit5OH0",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 41
+    "n": 44
    },
    {
     "at": "2026-12-13T09:36:56+09:00",
@@ -2030,7 +2098,7 @@
     "url": "https://www.instagram.com/p/Dg3m0SHladd/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 42
+    "n": 45
    },
    {
     "at": "2026-12-13T07:53:54+09:00",
@@ -2041,7 +2109,7 @@
     "url": "https://devpost.com/software/draftroom-fearless-draft-war-room",
     "status": "게시 완료",
     "source": "기록",
-    "n": 43
+    "n": 46
    },
    {
     "at": "2026-12-13T04:17:14+09:00",
@@ -2052,7 +2120,7 @@
     "url": "https://moneyarchivelab.blogspot.com/2026/12/4-gumroadgoogle-play.html",
     "status": "게시 완료",
     "source": "기록",
-    "n": 44
+    "n": 47
    },
    {
     "at": "2026-12-12T19:25:49+09:00",
@@ -2063,7 +2131,7 @@
     "url": "https://moneyarchivelab.blogspot.com/2026/12/the-side-hustle-back-office-in-2027-90.html",
     "status": "게시 완료",
     "source": "기록",
-    "n": 45
+    "n": 48
    },
    {
     "at": "2026-12-12T19:24:52+09:00",
@@ -2074,7 +2142,7 @@
     "url": "https://moneyarchivelab.blogspot.com/2026/12/spreadshirt-12-0.html",
     "status": "게시 완료",
     "source": "기록",
-    "n": 46
+    "n": 49
    },
    {
     "at": "2026-12-12T01:51:31+09:00",
@@ -2085,7 +2153,7 @@
     "url": "https://www.tiktok.com/@user4879720395752/video/7718089949819522325",
     "status": "게시 완료",
     "source": "기록",
-    "n": 47
+    "n": 50
    },
    {
     "at": "2026-12-12T01:49:57+09:00",
@@ -2096,7 +2164,7 @@
     "url": "https://www.instagram.com/p/Dg0MhyZOe7q/",
     "status": "게시 완료",
     "source": "기록",
-    "n": 48
+    "n": 51
    },
    {
     "at": "2026-12-12T01:49:45+09:00",
@@ -2107,7 +2175,7 @@
     "url": "https://affiliate-program.amazon.com",
     "status": "개설 완료",
     "source": "기록",
-    "n": 49
+    "n": 52
    },
    {
     "at": "2026-12-11T15:48:00+09:00",
@@ -2118,7 +2186,7 @@
     "url": "https://litt.ly/moneyarchivelab",
     "status": "완료",
     "source": "기록",
-    "n": 50
+    "n": 53
    },
    {
     "at": "2026-12-11T07:51:00+09:00",
@@ -2129,7 +2197,7 @@
     "url": "https://submit.chromaawards.com",
     "status": "제출 완료",
     "source": "기록",
-    "n": 51
+    "n": 54
    },
    {
     "at": "2026-12-11T07:51:00+09:00",
@@ -2140,7 +2208,7 @@
     "url": "https://flick.art/film/before-we-open-b4bffa",
     "status": "제출 완료",
     "source": "기록",
-    "n": 52
+    "n": 55
    },
    {
     "at": "2026-12-11T07:17:00+09:00",
@@ -2151,7 +2219,7 @@
     "url": "https://kmong.com",
     "status": "승인 대기",
     "source": "기록",
-    "n": 53
+    "n": 56
    },
    {
     "at": "2026-12-11T04:18:00+09:00",
@@ -2162,7 +2230,7 @@
     "url": "https://submit.chromaawards.com/watch/06b661e3-076b-4505-8dc1-1fa3c3e4af0f",
     "status": "제출 완료",
     "source": "기록",
-    "n": 54
+    "n": 57
    },
    {
     "at": "2026-12-11T04:18:00+09:00",
@@ -2173,7 +2241,7 @@
     "url": "https://ctee.kr/place/moneyarchivelab",
     "status": "등록 완료",
     "source": "기록",
-    "n": 55
+    "n": 58
    },
    {
     "at": "2026-12-11T04:18:00+09:00",
@@ -2184,7 +2252,7 @@
     "url": "https://moneyarchivelab.blogspot.com/2026/12/the-december-close-eight-steps-to.html",
     "status": "발행 완료",
     "source": "기록",
-    "n": 56
+    "n": 59
    }
   ],
   "products": [
