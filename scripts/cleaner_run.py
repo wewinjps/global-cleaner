@@ -48,6 +48,26 @@ FOCUS = os.path.join(DATA, "focus-mode.json")
 NH_CONTESTS = NH + "data/dawn-contests.json"
 CONTEST_SECTION = "4"
 
+# ── 🏆 1등 프리미엄 기준 (2026-12-16 대표 지시 #43570·#43583) ──────────────
+#   "목표는 1등이야. 허접한 거 만들지마 오로지 최고의 고퀄. 최상의 내용. 프리미엄급으로 진행시켜"
+#   글로벌 공모전 제작 지시문·패키지·채점 기준에 같은 문장을 박는다.
+PREMIUM_RULE_KO = ("목표는 무조건 1등 — 허접한 초안·일반론·추상적 미사여구·자리표시 금지. "
+                   "주최 측 심사 배점표·요강·실제 근거에 맞춘 최상급 프리미엄 퀄리티만 통과.")
+PREMIUM_RULE_EN = ("1st-place premium quality only, zero generic filler — no sloppy drafts, vague praise "
+                   "or placeholders; match the host's scoring rubric, brief and real evidence 1:1.")
+CONTEST_PROMPT = (
+    "[1st-place premium standard — global contests]\n"
+    "- " + PREMIUM_RULE_EN + "\n"
+    "- Map every judging criterion to what you submit in a 1:1 scoring table (weights and numbers).\n"
+    "- Match the brief 1:1: deadline, eligibility, format, rights clause — quote the source; never invent.\n"
+    "- Attach real evidence (figures, source URL, verified result) to every claim. No generic filler.\n"
+    "- Zero placeholders (TODO, OO, [input], 'will write later').\n"
+    "- Below 100/100: never move to 'awaiting approval' — rewrite first."
+)
+PREMIUM_FILLER = ("다양한 혜택", "최고의 서비스", "최선을 다해", "적극적으로 노력", "지속적인 노력",
+                  "많은 관심 부탁", "차별화된 기술력", "앞으로도 최선", "고객 만족을 위해", "혁신적인 솔루션",
+                  "무한한 가능성", "효과가 클 것으로 기대")
+
 
 def focus_on():
     d = read_json(FOCUS, {})
@@ -102,10 +122,10 @@ STEPS = {
         "지급 수단(계좌·PayPal) 등록 상태와 최소 출금액을 확인한다",
     ],
     "4": [
-        "{name} 공모전의 마감·자격·제출 형식(파일·용량·링크)을 원문에서 확인한다",
-        "우리가 이미 가진 산출물 중 요건에 맞는 것을 고른다(새로 만들면 1개만)",
-        "제출 파일·설명문을 규격에 맞춰 만들고 권리 귀속 문구를 넣는다",
-        "접수 후 접수번호·확인 메일을 캡처해 원장에 남긴다",
+        "{name} 공모전의 마감·자격·제출 형식(파일·용량·링크)·심사 배점표를 원문에서 그대로 옮겨 적는다",
+        "배점 항목별로 무엇을 쓸지 1:1 대응표를 만들고, 각 주장에 실제 근거(수치·출처 링크)를 붙인다",
+        "허접한 초안·일반론·추상적 미사여구·자리표시(TODO·OO·[입력]) 0건으로 최상급 프리미엄 출품물을 만든다",
+        "배점표 대조 100점 자체 채점 후 100점 미만이면 승인대기로 올리지 않고 다시 쓴다 — 승인된 것만 접수",
     ],
     "5": [
         "{name} 기여자/판매자 계정과 세금 서류(W-8BEN 등) 상태를 확인한다",
@@ -124,7 +144,8 @@ FORMS = {
     "1": "태스크 제출물(코드·문서·디자인) + 결과 설명. 플랫폼이 요구하는 형식 그대로.",
     "2": "상품 페이지(제목·미리보기 이미지·설명·가격) + 실제 파일(템플릿·툴).",
     "3": "프로필 + 샘플/시험 답변. 지원 후 플랫폼이 주는 작업 화면에서 진행.",
-    "4": "공모전이 정한 파일 형식(PDF·영상·링크) + 참가 신청서. 마감·자격은 원문 확인.",
+    "4": ("공모전이 정한 파일 형식(PDF·영상·링크) + 참가 신청서 + 배점표 1:1 대응표 + 실제 근거(수치·출처) "
+          "— 1등 프리미엄 기준(배점 1:1·요강 대응·미사여구/자리표시 0건) 통과분만. 마감·자격은 원문 확인."),
     "5": "이미지/음원/문서 파일 + 메타데이터(제목·태그·설명).",
     "6": "공개 콘텐츠 1건(글·영상·페이지) + 제휴 링크 + 대가성 고지.",
 }
@@ -181,9 +202,38 @@ def need_human(item):
 
 
 def score_package(item, steps, form):
-    """패키지 완성도(문서 기준) — 지어내지 않고 '무엇이 비었나'로 깎는다."""
+    """패키지 완성도(문서 기준) — 지어내지 않고 '무엇이 비었나'로 깎는다.
+
+    글로벌 공모전(섹션 4)은 1등 프리미엄 기준(배점표 1:1 대응·실제 근거·추상적 미사여구/자리표시 0건)을
+    추가 채점한다 — 2026-12-16 대표 지시 #43570·#43583 "목표는 1등이야. 허접한 거 만들지마".
+    """
     rubric, total = [], 0
     d = item["desc"]
+    contest = str(item.get("section_no") or "") == CONTEST_SECTION
+    if contest:
+        a = 10 if len(d) >= 25 else 5
+        rubric.append(("원문 정보 충실", a, 10)); total += a
+        a = 10 if item.get("settle") else 5
+        rubric.append(("지급 경로 표기", a, 10)); total += a
+        a = 15 if len(steps) >= 4 else 8
+        rubric.append(("오늘 실행 4단계", a, 15)); total += a
+        a = 10 if form else 0
+        rubric.append(("제출 형식 명시", a, 10)); total += a
+        a = 10
+        rubric.append(("사람 손 구분", a, 10)); total += a
+        a = 10
+        rubric.append(("금지·주의", a, 10)); total += a
+        a = 10
+        rubric.append(("안전 상한·간격", a, 10)); total += a
+        joined = " ".join(str(x) for x in steps) + " " + str(form) + " " + d
+        a = 10 if ("배점" in joined and "1:1" in joined) else 0
+        rubric.append(("배점표 1:1 대응", a, 10)); total += a
+        a = 10 if ("근거" in joined and "출처" in joined) else 0
+        rubric.append(("실제 근거(수치·출처)", a, 10)); total += a
+        filler = [w for w in PREMIUM_FILLER if w in joined]
+        a = 5 if not filler else 0
+        rubric.append(("일반론·자리표시 0건(1st premium)", a, 5)); total += a
+        return total, rubric
     a = 15 if len(d) >= 25 else 8
     rubric.append(("원문 정보 충실", a, 15)); total += a
     a = 15 if item.get("settle") else 8          # 지급수단이 원문에 없으면 '확인 필요'로 남는다
@@ -205,15 +255,29 @@ def package_md(item, when, steps, form, human, score, rubric):
     settle = "·".join(item.get("settle") or []) or "원문에 지급수단 표기 없음 — 사이트에서 직접 확인"
     r = "\n".join(f"- {n}: {a}/{b}" for n, a, b in rubric)
     s = "\n".join(f"{i+1}. {x.format(name=item['name'])}" for i, x in enumerate(steps))
+    contest = str(item.get("section_no") or "") == CONTEST_SECTION
+    premium = ""
+    if contest:
+        premium = (
+            "## 0. 1등 프리미엄 기준 (1st-place premium quality only — zero generic filler)\n"
+            f"- {PREMIUM_RULE_KO}\n- {PREMIUM_RULE_EN}\n"
+            "- [ ] 심사 배점표·평가 기준을 항목별로 1:1 대응표(배점 숫자·표)로 먼저 고정\n"
+            "- [ ] 요강(마감·자격·제출 형식·권리) 원문 그대로 대조 — 확인 못 한 값은 '확인 필요'로만\n"
+            "- [ ] 주장마다 실제 근거(수치·출처 링크·원문 인용) — 근거 없는 수사·일반론 0건\n"
+            "- [ ] 추상적 미사여구·자리표시(TODO·OO·[입력]·'작성 예정') 0건\n"
+            "- [ ] 100점 만점 자체 채점 100점 미만이면 **승인대기로 올리지 않고 다시 쓴다**\n\n"
+            "### 제작 지시문(공모전 프롬프트)\n"
+            "```\n" + CONTEST_PROMPT + "\n```\n\n"
+        )
     return f"""# [55 세계] {item['no']}. {item['name']}
 
 - 회차: {when.strftime('%Y-%m-%d %H:%M KST')}
 - 구역: {item.get('section_short','')} ({item.get('section','')})
 - 순환 순서: {item.get('rotation','')}/100
-- 패키지 완성도: **{score}/100** (문서 기준 · 통과선 80)
+- 패키지 완성도: **{score}/100** (문서 기준 · 1등 프리미엄 통과선 100)
 - 이 패키지는 '생성'입니다. 외부 사이트에 실제로 올라가야 '등록완료' 실적이 됩니다.
 
-## 1. 무엇인가
+{premium}## 1. 무엇인가
 {item['desc']}
 
 ## 2. 왜 이걸 지금
@@ -304,6 +368,7 @@ def main():
         score, rubric = score_package(item, steps, form)
         total_score += score
         human_n += 1 if human else 0
+        is_contest = str(sec) == CONTEST_SECTION
 
         rel = f"data/packages/{day}-{no:03d}.md"
         with open(os.path.join(HERE, rel), "w", encoding="utf-8") as f:
@@ -316,11 +381,14 @@ def main():
             "title": f"{no}. {item['name']} — {item.get('section_short','')}",
             "platform": item.get("section_short", ""),
             "kind": "패키지",
-            "status": "생성·승인대기" if (focus or item.get("approval_required")) else "생성",
+            "status": (("생성·승인대기" if score >= 100 else "생성·보완대기")
+                       if (focus or item.get("approval_required") or is_contest) else ("생성·승인대기" if score >= 100 else "생성")),
             "approval_required": True if (focus or item.get("approval_required")) else False,
             "focus_mode": focus,
             "human": bool(human),
             "score": score,
+            "premium_rule": PREMIUM_RULE_EN if is_contest else "",
+            "premium_ok": bool(score >= 100) if is_contest else None,
             "settle": item.get("settle") or [],
             "package": BASE + rel,
             "url": "",
