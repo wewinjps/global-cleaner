@@ -3,10 +3,10 @@
  "owner": "world",
  "owner_no": 55,
  "rule": "실제 외부 사이트에 상품·글·출품작으로 올라간 것만 실적. 공장이 만든 패키지는 '생성'.",
- "updated_at": "2026-12-16T13:53:04+09:00",
+ "updated_at": "2026-12-16T16:06:06+09:00",
  "totals": {
-  "generated": 90,
-  "need_human": 90,
+  "generated": 95,
+  "need_human": 95,
   "registered": 0
  },
  "items": [
@@ -1412,6 +1412,84 @@
    "score": 86,
    "settle": [],
    "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-033.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T16:06:06+09:00",
+   "date": "2026-12-16",
+   "no": 53,
+   "name": "DataForce (TransPerfect)",
+   "title": "53. DataForce (TransPerfect) — 데이터 태스크",
+   "platform": "데이터 태스크",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-053.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T16:06:06+09:00",
+   "date": "2026-12-16",
+   "no": 34,
+   "name": "Acquire.com",
+   "title": "34. Acquire.com — 템플릿·툴 판매",
+   "platform": "템플릿·툴 판매",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-034.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T16:06:06+09:00",
+   "date": "2026-12-16",
+   "no": 54,
+   "name": "Remotasks / Scale AI",
+   "title": "54. Remotasks / Scale AI — 데이터 태스크",
+   "platform": "데이터 태스크",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 86,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-054.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T16:06:06+09:00",
+   "date": "2026-12-16",
+   "no": 35,
+   "name": "Chrome Web Store (프리미엄 확장)",
+   "title": "35. Chrome Web Store (프리미엄 확장) — 템플릿·툴 판매",
+   "platform": "템플릿·툴 판매",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 93,
+   "settle": [],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-035.md",
+   "url": ""
+  },
+  {
+   "at": "2026-12-16T16:06:06+09:00",
+   "date": "2026-12-16",
+   "no": 55,
+   "name": "Luel",
+   "title": "55. Luel — 데이터 태스크",
+   "platform": "데이터 태스크",
+   "kind": "패키지",
+   "status": "생성",
+   "human": true,
+   "score": 100,
+   "settle": [
+    "Stripe",
+    "Wise"
+   ],
+   "package": "https://wewinjps.github.io/global-cleaner/data/packages/2026-12-16-055.md",
    "url": ""
   }
  ]
