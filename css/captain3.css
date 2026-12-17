@@ -456,3 +456,11 @@ html:not([data-booting]) .boot-emblem .shield-half { animation-delay: 0s; }
 .vault-apps a span{font-size:11.5px;opacity:.72}
 .vault-key{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0;padding:10px 12px;border-radius:12px;background:rgba(0,0,0,.28);font-size:12.5px}
 .vault-key code{flex:1 1 auto;word-break:break-all;font-size:13px;letter-spacing:.5px}
+
+/* 🔑 상황판단 레이어 — 후보 사이트 칩·무엇부터 할까요 카드 (#47251·#47271) */
+.agx-chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 4px}
+.agx-chip{padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);
+  color:inherit;font-size:12.5px;cursor:pointer;line-height:1.2}
+.agx-chip.on{border-color:rgba(240,180,41,.9);background:rgba(240,180,41,.18);color:#ffe3a6;font-weight:700}
+.agx-choose .agx-acts{margin-top:8px}
+.agx-choose .agx-btn{margin-top:0}

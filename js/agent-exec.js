@@ -179,9 +179,17 @@
     if (!na.type || na.type === "none") return "";
     if (na.type === "vault_add") {
       /* 이론으로 끝내지 않는다 — 그 자리에서 아이디·비밀번호를 받아 저장하고 바로 이어서 로그인한다 */
+      var opts = (na.options || []).filter(function (o) { return o && (o.name || o.site); });
+      var chips = opts.length ? '<div class="agx-chips">' + opts.map(function (o, i) {
+          var nm = o.name || o.site || "";
+          return '<button type="button" class="agx-chip' + (i === 0 && !na.site ? " on" : "") + '"' +
+            ' data-picksite="' + esc(o.site || "") + '" data-pickname="' + esc(nm) + '">' + esc(nm) + "</button>";
+        }).join("") + "</div>" : "";
       return '<div class="agx-next agx-login" data-login="' + m.id + '">' +
-        '<b>🔐 ' + esc(na.site || "대상 사이트") + ' 로그인이 필요해요</b>' +
+        '<b>🔐 ' + esc(na.site || (opts[0] && (opts[0].name || opts[0].site)) || "대상 사이트") + ' 로그인이 필요해요</b>' +
         '<span>' + esc(na.message || "") + "</span>" +
+        (opts.length > 1 ? '<span class="agx-hint">아래에서 사이트를 먼저 고르세요 — 고른 사이트로 금고에 저장하고 바로 로그인합니다.</span>' : "") +
+        chips +
         '<label>아이디·이메일 <input class="agx-in" data-f="user" type="text" autocomplete="username" ' +
           'placeholder="아이디 또는 이메일"></label>' +
         '<label>비밀번호 <input class="agx-in" data-f="pw" type="password" autocomplete="current-password" ' +
@@ -196,6 +204,17 @@
         '이 화면·기록에는 원문이 남지 않아요.</span>' +
         '<span class="agx-err" data-loginerr="' + m.id + '" hidden></span></div>';
     }
+    if (na.type === "choose") {
+      /* 금고에 계정이 있을 때 — 무엇부터 할지 그 자리에서 고르면 바로 실행한다 (#47251) */
+      var rows = (na.options || []).filter(function (o) { return o && (o.name || o.instruction); });
+      return '<div class="agx-next agx-choose" data-choose="' + m.id + '">' +
+        '<b>' + esc(na.site ? na.site + " — 무엇부터 할까요?" : (na.message || "무엇부터 할까요?")) + "</b>" +
+        (na.site ? '<span>' + esc(na.message || "") + "</span>" : "") +
+        '<div class="agx-acts">' + rows.map(function (o, i) {
+          return '<button type="button" class="agx-btn' + (i ? " ghost" : "") + '" data-agxrun="' +
+            esc(o.instruction || o.name || "") + '" data-agxmsg="' + m.id + '">' + esc(o.name || o.instruction) + "</button>";
+        }).join("") + "</div></div>";
+    }
     if (na.type === "approval" || na.type === "human") {
       return '<div class="agx-next"><b>🛑 여기서 멈췄어요</b><span>' + esc(na.message || "") + "</span>" +
         (na.url ? '<a class="agx-link" href="' + esc(na.url) + '" target="_blank" rel="noopener">사이트 열기</a>' : "") +
@@ -208,6 +227,54 @@
     Array.prototype.forEach.call(root.querySelectorAll("[data-vaultadd]"), function (b) {
       b.addEventListener("click", function () {
         vaultOpen({ site: b.getAttribute("data-site"), label: b.getAttribute("data-label") });
+      });
+    });
+    /* 후보 사이트 칩 — 고르면 카드의 사이트·라벨을 그 플랫폼으로 바꾼다 (#47251) */
+    Array.prototype.forEach.call(root.querySelectorAll("[data-picksite]"), function (chip) {
+      chip.addEventListener("click", function () {
+        var card = chip.closest(".agx-login") || root;
+        var site = chip.getAttribute("data-picksite") || "";
+        var nm = chip.getAttribute("data-pickname") || site;
+        Array.prototype.forEach.call(card.querySelectorAll("[data-picksite]"), function (c) {
+          c.classList.toggle("on", c === chip);
+        });
+        var save = card.querySelector("[data-loginsave]");
+        if (save) { save.setAttribute("data-site", site); save.setAttribute("data-label", nm + " 로그인"); }
+        var vault = card.querySelector("[data-vaultadd]");
+        if (vault) { vault.setAttribute("data-site", site); vault.setAttribute("data-label", nm + " 로그인"); }
+        var head = card.querySelector("b");
+        if (head) head.textContent = "🔐 " + nm + " 로그인이 필요해요";
+        var u = card.querySelector('[data-f="user"]');
+        if (u) u.focus();
+      });
+    });
+    /* 무엇부터 할까요 — 고른 항목을 그대로 다시 실행한다 (#47251) */
+    Array.prototype.forEach.call(root.querySelectorAll("[data-agxrun]"), function (b) {
+      b.addEventListener("click", function () {
+        var instr = b.getAttribute("data-agxrun") || "";
+        if (!instr) return;
+        var id = b.getAttribute("data-agxmsg");
+        var m = getMsg && getMsg(id);
+        Array.prototype.forEach.call(root.querySelectorAll("[data-agxrun]"), function (x) { x.disabled = true; });
+        b.textContent = "실행 중…";
+        if (m) { m.nextAction = { type: "note", message: instr + " — 진행 중입니다." }; }
+        if (global.CPT_AGENT && global.CPT_AGENT.paint) global.CPT_AGENT.paint();
+        run({ instruction: instr, onStep: function (st) {
+          if (!m) return;
+          m.steps = st.steps || m.steps;
+          if (global.CPT_AGENT && global.CPT_AGENT.paint) global.CPT_AGENT.paint();
+        } }).then(function (fin) {
+          if (!m || !fin) return;
+          m.steps = fin.steps || m.steps;
+          if (fin.reply) m.text = fin.reply;
+          m.artifacts = fin.artifacts && fin.artifacts.length ? fin.artifacts : m.artifacts;
+          m.screenshots = fin.screenshots && fin.screenshots.length ? fin.screenshots : m.screenshots;
+          m.nextAction = fin.next_action || null;
+          if (global.CPT_AGENT && global.CPT_AGENT.paint) global.CPT_AGENT.paint();
+        }).catch(function () {
+          if (m) m.nextAction = { type: "note", message: "이번엔 실행을 끝내지 못했어요 — 한 번 더 눌러 주세요." };
+          if (global.CPT_AGENT && global.CPT_AGENT.paint) global.CPT_AGENT.paint();
+        });
       });
     });
     Array.prototype.forEach.call(root.querySelectorAll("[data-loginsave]"), function (b) {
