@@ -4,7 +4,7 @@
    · donjul-api(게이트웨이)·github.com API 호출은 가로채지 않는다(항상 네트워크).
    · 데이터 JSON 은 network-first(최신 우선), 실패하면 캐시로 계속한다(자기복구 3차).
    · 2026-12-16 v1.1.0: 2창(일반 AI · AI 에이전트) 앱 껍데기로 교체 — 캐시 이름을 올려 새 화면이 바로 뜬다. */
-const CACHE = "global-cleaner-1.1.0-u1217d";
+const CACHE = "global-cleaner-1.1.0-u1217e";
 const SHELL = [
   "./", "./index.html", "./dashboard.html", "./home.html", "./manifest.json", "./version.json",
   "./pwa-update.js", "./share.html",
