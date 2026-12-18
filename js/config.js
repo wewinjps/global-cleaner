@@ -7,7 +7,7 @@
  * active 를 바꾸면 화면의 결제 버튼이 그쪽으로 붙는다. 비어 있는 쪽은 자동으로 다른 쪽을 쓴다.
  */
 window.CPT_CONFIG = {
-  version: "1.1.0",
+  version: "1.2.0",
   build: "2026-12-16",
 
   brand: {

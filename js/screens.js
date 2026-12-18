@@ -16,7 +16,7 @@
   "use strict";
 
   var $ = function (id) { return document.getElementById(id); };
-  var SCREEN = { free: "app", agent: "panelAgent" };   /* 세계 = 1·2번 2창(3번 커맨드센터 없음) */
+  var SCREEN = { free: "app", agent: "panelAgent", ops: "panelOps" };   /* 세계 = 1·2·3번 3창 통일 (2026-12-18) */
   /* 예전 이름(chat·auto)도 그대로 받아 준다 — 저장된 링크·스크립트 호환 */
   var ALIAS = { chat: "free", auto: "auto", instr: "auto", browser: "auto", templates: "auto", tpl: "auto", work: "free", top: "free" };
   var SUBS = { instr: "subInstr", browser: "subBrowser", tpl: "subTpl", out: "subOut" };
