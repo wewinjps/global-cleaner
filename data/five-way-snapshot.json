@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-18T10:05:38+09:00",
+ "updated_at": "2026-12-18T11:54:20+09:00",
  "source": "https://wewinjps.github.io/nighthawk-command/",
  "division": {
   "schema": 1,
-  "updated_at": "2026-12-18T09:59:07+09:00",
+  "updated_at": "2026-12-18T11:48:48+09:00",
   "day": "2026-12-18",
   "title": "4종 분야별 전담 — 대빵 · 믿음 · 나이트호크 · 새벽엔진 (캡틴 상용화 제외)",
   "principles": [
@@ -96,7 +96,7 @@
     "role": "전자책 · 명저 완역 · 고단가 문서/사업계획서/템플릿",
     "lane": "전자책·굿즈·번역 상품 등록 · 스마트스토어",
     "daily_target": 30,
-    "produced_today": 13,
+    "produced_today": 25,
     "sectors": [
      {
       "key": "dbg-ebook",
@@ -450,7 +450,7 @@
     "role": "글로벌 달러 상품 · 스톡 · 이모티콘 · 공모전/외주 패키지",
     "lane": "공모전 접수 · 사이트 작업(가입·링크·점검) · 제안·회신 메일",
     "daily_target": 30,
-    "produced_today": 99,
+    "produced_today": 111,
     "sectors": [
      {
       "key": "dw-contest",
@@ -759,10 +759,10 @@
   "field_budget": {
    "schema": 1,
    "day": "2026-12-18",
-   "updated_at": "2026-12-18T09:59:07+09:00",
+   "updated_at": "2026-12-18T11:48:48+09:00",
    "daily_per_field": 30,
    "daily_total": 120,
-   "used_total": 145,
+   "used_total": 169,
    "rule": "분야당 하루 30건 · 총 120건 상한(2026-12-17 #46716 제한 해제). 예산이 없으면 생산하지 않고(0건), 발행도 막는다. 만든 뒤 버리는 낭비 생성 금지.",
    "contests": {
     "available": true,
@@ -805,13 +805,13 @@
      ],
      "kpi": "유료 상품 등록(가격·구성·미리보기 완비) 30건",
      "limit": 30,
-     "used": 13,
-     "remain": 17,
-     "percent": 43,
+     "used": 25,
+     "remain": 5,
+     "percent": 83,
      "by_category": {
-      "content": 13
+      "content": 25
      },
-     "last_at": "2026-12-18T09:58:25+09:00"
+     "last_at": "2026-12-18T11:48:17+09:00"
     },
     {
      "key": "faith",
@@ -877,14 +877,14 @@
      ],
      "kpi": "달러 상품·출품 패키지 제출 30건",
      "limit": 30,
-     "used": 99,
+     "used": 111,
      "remain": 0,
      "percent": 100,
      "by_category": {
       "contest": 3,
-      "growth": 96
+      "growth": 108
      },
-     "last_at": "2026-12-18T09:58:25+09:00"
+     "last_at": "2026-12-18T11:48:17+09:00"
     }
    ]
   },
@@ -892,7 +892,7 @@
    "actors": 4,
    "platforms": 24,
    "daily_target": 120,
-   "produced_today": 145,
+   "produced_today": 169,
    "daily_capacity": 73,
    "used_today": 9,
    "subsectors": 6
@@ -901,7 +901,7 @@
  },
  "guard": {
   "schema": 1,
-  "updated_at": "2026-12-18T09:59:06+09:00",
+  "updated_at": "2026-12-18T11:48:47+09:00",
   "day": "2026-12-18",
   "note": "사이트 정책이 확인된 값만 표에 넣었고, 확인 안 된 채널은 보수적으로 낮췄습니다. 자동화는 문안·한도 계산까지 — 로그인·게시 버튼은 사람이 누릅니다.",
   "platforms": [
@@ -1441,7 +1441,7 @@
  },
  "ledger": {
   "schema": 2,
-  "updated_at": "2026-12-18T09:59:16+09:00",
+  "updated_at": "2026-12-18T11:48:55+09:00",
   "rule": "대표가 가입한 실제 사이트(Gumroad·크티·그로블·유튜브·블로그·인스타 등)에 상품·글·영상·출품작으로 올라간 것만 실적으로 센다. 우리 사이트 갱신·리포트·점검은 제외.",
   "today": "2026-12-18",
   "today_count": 8,
