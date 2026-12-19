@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-19T10:05:14+09:00",
+ "updated_at": "2026-12-19T11:51:20+09:00",
  "source": "https://wewinjps.github.io/nighthawk-command/",
  "division": {
   "schema": 1,
-  "updated_at": "2026-12-19T10:01:08+09:00",
+  "updated_at": "2026-12-19T11:48:51+09:00",
   "day": "2026-12-19",
   "title": "4종 분야별 전담 — 대빵 · 믿음 · 나이트호크 · 새벽엔진 (캡틴 상용화 제외)",
   "principles": [
@@ -96,7 +96,7 @@
     "role": "전자책 · 명저 완역 · 고단가 문서/사업계획서/템플릿",
     "lane": "전자책·굿즈·번역 상품 등록 · 스마트스토어",
     "daily_target": 6,
-    "produced_today": 126,
+    "produced_today": 148,
     "sectors": [
      {
       "key": "dbg-ebook",
@@ -759,10 +759,10 @@
   "field_budget": {
    "schema": 1,
    "day": "2026-12-19",
-   "updated_at": "2026-12-19T10:01:08+09:00",
+   "updated_at": "2026-12-19T11:48:51+09:00",
    "daily_per_field": 6,
    "daily_total": 24,
-   "used_total": 141,
+   "used_total": 163,
    "rule": "분야당 하루 6건 · 총 24건 상한(2026-12-18 #49916·#49930 — 실제 발행 가능량에 맞춘 제작=발매 균형). 예산이 없거나 대기열이 차면 생산하지 않고(0건), 발행도 막는다. 만든 뒤 버리는 낭비 생성 금지.",
    "backpressure": {
     "pending": 0,
@@ -811,14 +811,14 @@
      ],
      "kpi": "유료 상품 등록(가격·구성·미리보기 완비) 6건",
      "limit": 6,
-     "used": 126,
+     "used": 148,
      "remain": 0,
      "percent": 100,
      "by_category": {
-      "content": 124,
+      "content": 146,
       "storefront": 2
      },
-     "last_at": "2026-12-19T10:00:42+09:00"
+     "last_at": "2026-12-19T11:48:31+09:00"
     },
     {
      "key": "faith",
@@ -901,7 +901,7 @@
    "actors": 4,
    "platforms": 24,
    "daily_target": 24,
-   "produced_today": 141,
+   "produced_today": 163,
    "daily_capacity": 73,
    "used_today": 13,
    "subsectors": 6
@@ -910,7 +910,7 @@
  },
  "guard": {
   "schema": 1,
-  "updated_at": "2026-12-19T10:01:03+09:00",
+  "updated_at": "2026-12-19T11:48:47+09:00",
   "day": "2026-12-19",
   "note": "사이트 정책이 확인된 값만 표에 넣었고, 확인 안 된 채널은 보수적으로 낮췄습니다. 자동화는 문안·한도 계산까지 — 로그인·게시 버튼은 사람이 누릅니다.",
   "platforms": [
@@ -1363,9 +1363,9 @@
    }
   ],
   "queue": {
-   "count": 54,
+   "count": 60,
    "pending": 0,
-   "done": 32,
+   "done": 39,
    "archived": 2774,
    "archived_this_run": 0
   },
@@ -1450,7 +1450,7 @@
  },
  "ledger": {
   "schema": 2,
-  "updated_at": "2026-12-19T09:57:33+09:00",
+  "updated_at": "2026-12-19T11:49:13+09:00",
   "rule": "대표가 가입한 실제 사이트(Gumroad·크티·그로블·유튜브·블로그·인스타 등)에 상품·글·영상·출품작으로 올라간 것만 실적으로 센다. 우리 사이트 갱신·리포트·점검은 제외.",
   "today": "2026-12-19",
   "today_count": 12,
