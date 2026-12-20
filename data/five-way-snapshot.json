@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-20T17:51:17+09:00",
+ "updated_at": "2026-12-20T19:42:14+09:00",
  "source": "https://wewinjps.github.io/nighthawk-command/",
  "division": {
   "schema": 1,
-  "updated_at": "2026-12-20T17:49:46+09:00",
+  "updated_at": "2026-12-20T19:39:59+09:00",
   "day": "2026-12-20",
   "title": "4종 분야별 전담 — 대빵 · 믿음 · 나이트호크 · 새벽엔진 (캡틴 상용화 제외)",
   "principles": [
@@ -759,7 +759,7 @@
   "field_budget": {
    "schema": 1,
    "day": "2026-12-20",
-   "updated_at": "2026-12-20T17:49:46+09:00",
+   "updated_at": "2026-12-20T19:39:59+09:00",
    "daily_per_field": 6,
    "daily_total": 24,
    "used_total": 140,
@@ -774,24 +774,24 @@
    },
    "contests": {
     "available": true,
-    "priority": 21,
-    "ready_for_creation": 1,
-    "awaiting_approval": 18,
+    "priority": 26,
+    "ready_for_creation": 0,
+    "awaiting_approval": 24,
     "by_app": {
-     "daebbang": 4,
+     "daebbang": 6,
      "faith": 2,
-     "nighthawk": 15,
-     "dawn": 13
+     "nighthawk": 18,
+     "dawn": 16
     },
     "top": {
-     "id": "dobogo-ai-series-ep02-2027",
-     "title": "「태엽 검안관」 EP.02 제작 (Dobogó AI Series 2화)",
+     "id": "gling-christmas-female-2026",
+     "title": "크리스마스 캐릭터챗 시나리오 공모전 — 여성향 「성탄 전야, 이름을 부르면 사라지는 남자」",
      "status": "completed_awaiting_approval",
-     "deadline_iso": "2026-12-30T23:59:00+09:00",
-     "prize_krw": 39000000,
-     "next_action": "완성본 — EP02 「거꾸로 가는 시계」 v5(series_v5/EP02_거꾸로가는시계_1920x1080.mp4, 299.6초·1920×1080 30fps·-15.1 LUFS·무음 0) Drive 교체 완료 · 대표 승인 대기. Dobogó 출품은 EP01 v5(「열두 시의 이름」 314.2초, Drive 1cKlvOsnpYnHETlEB0ab9peZRPigiG7z-) + 시놉시스(02-본편-시놉시스.md v5) 1화 출품이 본선 요건. EP06~08은 Typecast 403 해소 시 tc_seq.py 6 7 8 로 이어서 완성. 2026-12-20 09:05 KST 재확인: Typecast API TTS 여전히 403 UNUSUAL_ACTIVITY_DETECTED(약 10시간 지속, 계정 plan free·잔여 크레딧 4,821로 57세그먼트 1,969자 충분) → 대표 '계속 대기' 선택. 30분 주기 감시 액션(🎬-태엽-검안관-typecast-차단-해제-감시, check.sh=Typecast TTS 1건 프로브) 준비, 등록되면 해제 시 EP06~08 자동 완결.",
+     "deadline_iso": "2026-12-23T23:59:00+09:00",
+     "prize_krw": 3000000,
+     "next_action": "대표 승인 후 chat.gling.co.kr에서 플레이뷰 전문가 모드 11단계 입력 → 전체공개·여성향·전체이용가·태그 ‘2026크리스마스’ → 등록(자동 응모). 자동 업로드 API 없음(사람 손 40~60분). 두 번째 작품 등록 시 PASS 재요구 여부 확인. 승인 전 등록·게시 금지.",
      "status_label": "완제품·검수 완료, 대표 승인 대기 (제출 금지)",
-     "d_day": "D-10"
+     "d_day": "D-3"
     },
     "rule": "승인 대기 → 제작 순 1순위 · 승인 전 제출·발송·게시 금지"
    },
@@ -914,7 +914,7 @@
  },
  "guard": {
   "schema": 1,
-  "updated_at": "2026-12-20T17:49:18+09:00",
+  "updated_at": "2026-12-20T19:39:29+09:00",
   "day": "2026-12-20",
   "note": "사이트 정책이 확인된 값만 표에 넣었고, 확인 안 된 채널은 보수적으로 낮췄습니다. 자동화는 문안·한도 계산까지 — 로그인·게시 버튼은 사람이 누릅니다.",
   "platforms": [
@@ -1454,7 +1454,7 @@
  },
  "ledger": {
   "schema": 2,
-  "updated_at": "2026-12-20T17:41:57+09:00",
+  "updated_at": "2026-12-20T19:32:49+09:00",
   "rule": "대표가 가입한 실제 사이트(Gumroad·크티·그로블·유튜브·블로그·인스타 등)에 상품·글·영상·출품작으로 올라간 것만 실적으로 센다. 우리 사이트 갱신·리포트·점검은 제외.",
   "today": "2026-12-20",
   "today_count": 13,
