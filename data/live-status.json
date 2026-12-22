@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T01:57:58+09:00",
+ "updated_at": "2026-12-23T03:59:25+09:00",
  "checks": [
   {
    "no": 51,
@@ -7,7 +7,7 @@
    "kind": "앱",
    "url": "https://wewinjps.github.io/captain-ai/",
    "status": 200,
-   "ms": 150
+   "ms": 114
   },
   {
    "no": 51,
@@ -15,7 +15,7 @@
    "kind": "홈피",
    "url": "https://wewinjps.github.io/captain-ai/home.html",
    "status": 200,
-   "ms": 49
+   "ms": 61
   },
   {
    "no": 52,
@@ -23,7 +23,7 @@
    "kind": "앱",
    "url": "https://wewinjps.github.io/captain-ai/night.html",
    "status": 200,
-   "ms": 43
+   "ms": 78
   },
   {
    "no": 52,
@@ -31,7 +31,7 @@
    "kind": "홈피",
    "url": "https://wewinjps.github.io/captain-ai/home-night.html",
    "status": 200,
-   "ms": 58
+   "ms": 48
   },
   {
    "no": 53,
@@ -39,7 +39,7 @@
    "kind": "앱",
    "url": "https://wewinjps.github.io/nighthawk-command/faith.html",
    "status": 200,
-   "ms": 40
+   "ms": 42
   },
   {
    "no": 53,
@@ -47,7 +47,7 @@
    "kind": "홈피",
    "url": "https://wewinjps.github.io/nighthawk-command/home-faith.html",
    "status": 200,
-   "ms": 43
+   "ms": 48
   },
   {
    "no": 54,
@@ -55,7 +55,7 @@
    "kind": "앱",
    "url": "https://wewinjps.github.io/nighthawk-command/",
    "status": 200,
-   "ms": 157
+   "ms": 57
   },
   {
    "no": 54,
@@ -63,7 +63,7 @@
    "kind": "홈피",
    "url": "https://wewinjps.github.io/nighthawk-command/home.html",
    "status": 200,
-   "ms": 112
+   "ms": 113
   },
   {
    "no": 55,
@@ -71,7 +71,7 @@
    "kind": "앱",
    "url": "https://wewinjps.github.io/global-cleaner/",
    "status": 200,
-   "ms": 172
+   "ms": 150
   },
   {
    "no": 55,
@@ -79,7 +79,7 @@
    "kind": "홈피",
    "url": "https://wewinjps.github.io/global-cleaner/home.html",
    "status": 200,
-   "ms": 54
+   "ms": 131
   }
  ]
 }
