@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-24T07:48:23+09:00",
+ "updated_at": "2026-12-24T10:11:05+09:00",
  "source": "https://wewinjps.github.io/nighthawk-command/",
  "division": {
   "schema": 1,
-  "updated_at": "2026-12-24T07:40:41+09:00",
+  "updated_at": "2026-12-24T10:00:50+09:00",
   "day": "2026-12-24",
   "title": "4종 분야별 전담 — 대빵 · 믿음 · 나이트호크 · 새벽엔진 (캡틴 상용화 제외)",
   "principles": [
@@ -231,13 +231,13 @@
      {
       "key": "telegraph",
       "label": "Telegraph(무료 공개)",
-      "daily": 5,
+      "daily": 0,
       "gap_min": 20,
       "exec": "자동(공개 API)",
       "used": 1,
-      "remain": 4,
-      "blocked": "",
-      "why": "로그인·캡차 없이 공개되지만 같은 글 반복 발행은 저품질 — 하루 4건·같은 원고 1회"
+      "remain": 0,
+      "blocked": "2026-12-24 대표 승인: 무유입 페이지 대량 발행 중단(최근 7일 55건 중 47건 헛일)",
+      "why": "무유입 중단(0건/일) — 검색·구매 유입 거의 없는 페이지 대량 발행 중단(2026-12-24 대표 승인)"
      },
      {
       "key": "devto",
@@ -248,7 +248,7 @@
       "used": 0,
       "remain": 1,
       "blocked": "",
-      "why": "하루 1편 · 같은 글 복사 대신 캐노니컬 링크"
+      "why": "대표 08:11 보정: 도메인 누적 SEO는 소량 고품질 1/일 유지 · 같은 글 복사 대신 캐노니컬 링크"
      },
      {
       "key": "hashnode",
@@ -275,19 +275,19 @@
      {
       "key": "cloudflare_pages",
       "label": "Cloudflare Pages(무료 정적 블로그)",
-      "daily": 5,
-      "gap_min": 20,
+      "daily": 1,
+      "gap_min": 120,
       "exec": "자동(Pages Direct Upload API)",
       "used": 0,
-      "remain": 5,
+      "remain": 1,
       "blocked": "",
-      "why": "0원 Direct Upload — 하루 5건·20분 간격·같은 원고 1회(정적 호스팅 중복 게시는 저품질)"
+      "why": "대표 08:11 보정: 도메인 누적 SEO는 소량 고품질 1/일 유지 — 20분 간격 5건 덤프 중단"
      }
     ],
     "capacity": {
-     "daily": 23,
+     "daily": 14,
      "used": 1,
-     "remain": 22
+     "remain": 13
     },
     "prompt": "믿음 AI — 하루 10건. 블로그 · 웹툴 · SEO/제휴 가이드. 입점처: 영문 Blogger, 티스토리, 네이버 블로그, 웹툴 허브. 기준: 본문 1,500자·링크 3개 이상 공개 글 10건. 100점 미만·실명 노출·본문 1,500자 미만은 발행하지 않는다."
    },
@@ -377,7 +377,7 @@
       "used": 3,
       "remain": 0,
       "blocked": "오늘 상한 도달(3/3건) — 내일 다시",
-      "why": "상한 3건(대표 승인 2026-12-13) · 2시간 간격 · 같은 캡션·해시태그 세트 반복 금지"
+      "why": "상한 3건(대표 승인 2026-12-13) · 2시간 간격 · 같은 캡션·해시태그 세트 반복 금지 · crosspost 레인 2건 상한(쿠팡 릴스 몫 1건 확보)"
      },
      {
       "key": "tiktok",
@@ -396,9 +396,9 @@
       "daily": 6,
       "gap_min": 120,
       "exec": "자동(Graph API)",
-      "used": 3,
-      "remain": 3,
-      "blocked": "간격 대기 — 08:54 이후 가능(최소 120분)",
+      "used": 4,
+      "remain": 2,
+      "blocked": "간격 대기 — 10:56 이후 가능(최소 120분)",
       "why": "1일 6건(대표 승인 2026-12-13) · 최소 2시간 간격(2026-12-14) · 같은 본문 2회 게시 금지"
      },
      {
@@ -448,8 +448,8 @@
     ],
     "capacity": {
      "daily": 32,
-     "used": 7,
-     "remain": 25
+     "used": 8,
+     "remain": 24
     },
     "prompt": "나이트호크 — 하루 10건. 영상 · 음원 · 숏폼/릴스/유튜브 · 쿠팡/아마존 제휴. 입점처: 유튜브 4채널, 인스타 릴스, 틱톡, 핀터레스트. 기준: 업로드 완료 영상·숏폼·제휴 게시물 10건. 100점 미만·실명 노출·본문 1,500자 미만은 발행하지 않는다."
    },
@@ -775,16 +775,16 @@
   "field_budget": {
    "schema": 1,
    "day": "2026-12-24",
-   "updated_at": "2026-12-24T07:40:41+09:00",
+   "updated_at": "2026-12-24T10:00:50+09:00",
    "daily_per_field": 6,
    "daily_total": 24,
    "used_total": 24,
    "rule": "분야당 하루 6건 · 총 24건 상한(2026-12-18 #49916·#49930 — 실제 발행 가능량에 맞춘 제작=발매 균형). 예산이 없거나 대기열이 차면 생산하지 않고(0건), 발행도 막는다. 만든 뒤 버리는 낭비 생성 금지.",
    "backpressure": {
-    "pending": 1,
+    "pending": 2,
     "limit": 15,
     "by_status": {
-     "대기": 1
+     "대기": 2
     },
     "limited": false
    },
@@ -921,18 +921,39 @@
    "platforms": 25,
    "daily_target": 24,
    "produced_today": 24,
-   "daily_capacity": 78,
-   "used_today": 8,
+   "daily_capacity": 69,
+   "used_today": 9,
    "subsectors": 6
   },
   "note": "이 파일은 data/division.json + scripts/platform_rate_guard.py 에서만 만든다(손으로 고치지 않는다). 채널 소유권이 겹치면 check(actor=...) 가 발행을 막고, preflight 가 이 검사를 매 회차 돌린다."
  },
  "guard": {
   "schema": 1,
-  "updated_at": "2026-12-24T07:40:25+09:00",
+  "updated_at": "2026-12-24T10:00:28+09:00",
   "day": "2026-12-24",
   "note": "사이트 정책이 확인된 값만 표에 넣었고, 확인 안 된 채널은 보수적으로 낮췄습니다. 자동화는 문안·한도 계산까지 — 로그인·게시 버튼은 사람이 누릅니다.",
   "platforms": [
+   {
+    "key": "email",
+    "label": "제안·회신 메일",
+    "daily": 3,
+    "gap_min": 30,
+    "used": 0,
+    "remain": 3,
+    "queued": 1,
+    "queue_cap": 6,
+    "next_at": "지금",
+    "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
+    "why": "1건씩 · 같은 곳에 하루 2통 이상 보내지 않는다(스팸 판정)",
+    "owner": "dawn",
+    "owner_name": "새벽엔진",
+    "owner_emoji": "🌅",
+    "exec": "피클(승인 뒤)"
+   },
    {
     "key": "naver_blog",
     "label": "네이버 블로그",
@@ -944,11 +965,36 @@
     "queue_cap": 6,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "1일 1~3건 · 같은 글 재게시·복붙은 저품질 판정 · 실명·개인정보 0건",
     "owner": "faith",
     "owner_name": "믿음",
     "owner_emoji": "🤖",
     "exec": "피클(로그인)"
+   },
+   {
+    "key": "cloudflare_pages",
+    "label": "Cloudflare Pages(무료 정적 블로그)",
+    "daily": 1,
+    "gap_min": 120,
+    "used": 0,
+    "remain": 1,
+    "queued": 0,
+    "queue_cap": 2,
+    "next_at": "지금",
+    "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
+    "why": "대표 08:11 보정: 도메인 누적 SEO는 소량 고품질 1/일 유지 — 20분 간격 5건 덤프 중단",
+    "owner": "faith",
+    "owner_name": "믿음",
+    "owner_emoji": "🤖",
+    "exec": "자동(Pages Direct Upload API)"
    },
    {
     "key": "devto",
@@ -961,7 +1007,11 @@
     "queue_cap": 2,
     "next_at": "지금",
     "blocked": "",
-    "why": "하루 1편 · 같은 글 복사 대신 캐노니컬 링크",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
+    "why": "대표 08:11 보정: 도메인 누적 SEO는 소량 고품질 1/일 유지 · 같은 글 복사 대신 캐노니컬 링크",
     "owner": "faith",
     "owner_name": "믿음",
     "owner_emoji": "🤖",
@@ -978,6 +1028,10 @@
     "queue_cap": 2,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "개발 글 커뮤니티 — 하루 1편, 원문 재작성·캐노니컬",
     "owner": "faith",
     "owner_name": "믿음",
@@ -995,6 +1049,10 @@
     "queue_cap": 2,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "하루 1편 · Partner Program 은 정산 국가 확인 뒤",
     "owner": "faith",
     "owner_name": "믿음",
@@ -1012,6 +1070,10 @@
     "queue_cap": 2,
     "next_at": "내일",
     "blocked": "오늘 상한 도달(1/1건) — 내일 다시",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "채널당 1일 1편 · 같은 영상 재업로드 금지",
     "owner": "nighthawk",
     "owner_name": "나이트호크",
@@ -1029,6 +1091,10 @@
     "queue_cap": 2,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "채널당 1일 1편 · 실버버튼 도전 글로벌 AI 반전·미스터리 숏폼(25~40초·영문+다국어 자막)",
     "owner": "nighthawk",
     "owner_name": "나이트호크",
@@ -1046,6 +1112,10 @@
     "queue_cap": 2,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "채널당 1일 1편 · 음악 전량 통합(수면·힐링 앰비언트 + 3~4분 창작곡 + 리릭 비디오)",
     "owner": "nighthawk",
     "owner_name": "나이트호크",
@@ -1063,6 +1133,10 @@
     "queue_cap": 2,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "채널당 1일 1편 · 심리·관계 숏폼",
     "owner": "nighthawk",
     "owner_name": "나이트호크",
@@ -1080,28 +1154,15 @@
     "queue_cap": 4,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "상품 1~2개 · 같은 상품 중복 등록 금지(전자상거래법 표기 필수)",
     "owner": "daebbang",
     "owner_name": "대빵",
     "owner_emoji": "📦",
     "exec": "피클(로그인)"
-   },
-   {
-    "key": "email",
-    "label": "제안·회신 메일",
-    "daily": 3,
-    "gap_min": 30,
-    "used": 0,
-    "remain": 3,
-    "queued": 0,
-    "queue_cap": 6,
-    "next_at": "지금",
-    "blocked": "",
-    "why": "1건씩 · 같은 곳에 하루 2통 이상 보내지 않는다(스팸 판정)",
-    "owner": "dawn",
-    "owner_name": "새벽엔진",
-    "owner_emoji": "🌅",
-    "exec": "피클(승인 뒤)"
    },
    {
     "key": "instagram",
@@ -1114,7 +1175,15 @@
     "queue_cap": 6,
     "next_at": "내일",
     "blocked": "오늘 상한 도달(3/3건) — 내일 다시",
-    "why": "상한 3건(대표 승인 2026-12-13) · 2시간 간격 · 같은 캡션·해시태그 세트 반복 금지",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {
+     "crosspost": 2
+    },
+    "reserved_lanes": {
+     "coupang_reel": 1
+    },
+    "why": "상한 3건(대표 승인 2026-12-13) · 2시간 간격 · 같은 캡션·해시태그 세트 반복 금지 · crosspost 레인 2건 상한(쿠팡 릴스 몫 1건 확보)",
     "owner": "nighthawk",
     "owner_name": "나이트호크",
     "owner_emoji": "🛰",
@@ -1131,6 +1200,10 @@
     "queue_cap": 6,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "상한 3건 · 타 계정 영상 재업로드 금지",
     "owner": "nighthawk",
     "owner_name": "나이트호크",
@@ -1148,6 +1221,10 @@
     "queue_cap": 6,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "1일 1~2건 · 네이버 글과 제목·첫 문단을 다르게",
     "owner": "faith",
     "owner_name": "믿음",
@@ -1165,6 +1242,10 @@
     "queue_cap": 8,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "영문 원문만 · 1편당 60분 간격 · 하루 4편(대표 승인 2026-12-13)",
     "owner": "faith",
     "owner_name": "믿음",
@@ -1182,6 +1263,10 @@
     "queue_cap": 8,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "1일 4건 이내 · 연결 URL 200 확인 후에만 핀 등록 · 같은 이미지 반복 핀은 스팸 판정",
     "owner": "nighthawk",
     "owner_name": "나이트호크",
@@ -1199,6 +1284,10 @@
     "queue_cap": 8,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "계정당 1일 2~4건 · 동일 문구 반복 트윗 금지",
     "owner": "nighthawk",
     "owner_name": "나이트호크",
@@ -1216,6 +1305,10 @@
     "queue_cap": 8,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "검로드·크티·Gumroad·Play 북스·KDP·Spreadshirt·Printful — 채널 합계 4개, 같은 상품은 채널별 1회",
     "owner": "daebbang",
     "owner_name": "대빵",
@@ -1233,6 +1326,10 @@
     "queue_cap": 8,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "1일 2~4건",
     "owner": "nighthawk",
     "owner_name": "나이트호크",
@@ -1250,45 +1347,15 @@
     "queue_cap": 8,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "1일 2~4건",
     "owner": "nighthawk",
     "owner_name": "나이트호크",
     "owner_emoji": "🛰",
     "exec": "피클(로그인)"
-   },
-   {
-    "key": "cloudflare_pages",
-    "label": "Cloudflare Pages(무료 정적 블로그)",
-    "daily": 5,
-    "gap_min": 20,
-    "used": 0,
-    "remain": 5,
-    "queued": 0,
-    "queue_cap": 10,
-    "next_at": "지금",
-    "blocked": "",
-    "why": "0원 Direct Upload — 하루 5건·20분 간격·같은 원고 1회(정적 호스팅 중복 게시는 저품질)",
-    "owner": "faith",
-    "owner_name": "믿음",
-    "owner_emoji": "🤖",
-    "exec": "자동(Pages Direct Upload API)"
-   },
-   {
-    "key": "telegraph",
-    "label": "Telegraph(무료 공개)",
-    "daily": 5,
-    "gap_min": 20,
-    "used": 1,
-    "remain": 4,
-    "queued": 0,
-    "queue_cap": 10,
-    "next_at": "지금",
-    "blocked": "",
-    "why": "로그인·캡차 없이 공개되지만 같은 글 반복 발행은 저품질 — 하루 4건·같은 원고 1회",
-    "owner": "faith",
-    "owner_name": "믿음",
-    "owner_emoji": "🤖",
-    "exec": "자동(공개 API)"
    },
    {
     "key": "contest",
@@ -1301,6 +1368,10 @@
     "queue_cap": 12,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "공고당 1회(중복 접수 금지) · 하루 6건까지만 접수(권리 이전형은 대표 승인 뒤)",
     "owner": "dawn",
     "owner_name": "새벽엔진",
@@ -1312,12 +1383,16 @@
     "label": "페이스북",
     "daily": 6,
     "gap_min": 120,
-    "used": 3,
-    "remain": 3,
+    "used": 4,
+    "remain": 2,
     "queued": 0,
     "queue_cap": 12,
-    "next_at": "08:54",
-    "blocked": "간격 대기 — 08:54 이후 가능(최소 120분)",
+    "next_at": "10:56",
+    "blocked": "간격 대기 — 10:56 이후 가능(최소 120분)",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "1일 6건(대표 승인 2026-12-13) · 최소 2시간 간격(2026-12-14) · 같은 본문 2회 게시 금지",
     "owner": "nighthawk",
     "owner_name": "나이트호크",
@@ -1335,11 +1410,36 @@
     "queue_cap": null,
     "next_at": "지금",
     "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
     "why": "검색엔진 색인 알림 — 새 URL만, 같은 URL 하루 1회(과다 핑은 무시됨)",
     "owner": "faith",
     "owner_name": "믿음",
     "owner_emoji": "🤖",
     "exec": "자동(핑)"
+   },
+   {
+    "key": "telegraph",
+    "label": "Telegraph(무료 공개)",
+    "daily": 0,
+    "gap_min": 20,
+    "used": 1,
+    "remain": 0,
+    "queued": 0,
+    "queue_cap": 0,
+    "next_at": "내일",
+    "blocked": "2026-12-24 대표 승인: 무유입 페이지 대량 발행 중단(최근 7일 55건 중 47건 헛일)",
+    "paused": true,
+    "paused_reason": "2026-12-24 대표 승인: 무유입 페이지 대량 발행 중단(최근 7일 55건 중 47건 헛일)",
+    "lane_caps": {},
+    "reserved_lanes": {},
+    "why": "무유입 중단(0건/일) — 검색·구매 유입 거의 없는 페이지 대량 발행 중단(2026-12-24 대표 승인)",
+    "owner": "faith",
+    "owner_name": "믿음",
+    "owner_emoji": "🤖",
+    "exec": "자동(공개 API)"
    }
   ],
   "families": [
@@ -1371,14 +1471,14 @@
     "emoji": "🤖",
     "channels": 9,
     "used": 1,
-    "daily": 23
+    "daily": 14
    },
    {
     "key": "nighthawk",
     "name": "나이트호크",
     "emoji": "🛰",
     "channels": 11,
-    "used": 7,
+    "used": 8,
     "daily": 32
    },
    {
@@ -1400,16 +1500,26 @@
   ],
   "queue": {
    "count": 60,
-   "pending": 1,
+   "pending": 2,
    "done": 1,
    "archived": 2776,
    "archived_this_run": 0
   },
-  "today_used": 8,
-  "today_cap": 70,
+  "today_used": 9,
+  "today_cap": 61,
   "channels": 23,
+  "paused_channels": [
+   "telegraph"
+  ],
+  "paused_note": "telegraph 일회성 덤프 중단(0건/일) — 2026-12-24 대표 승인 · cloudflare_pages·devto 는 고품질 1/일 유지(08:11 보정)",
   "admin_used": 0,
   "log": [
+   {
+    "at": "2026-12-24T08:56:56+09:00",
+    "key": "facebook",
+    "id": "maeum:mb-brainrules-1215-37",
+    "url": "https://www.facebook.com/1507113559152434_122108140893581643"
+   },
    {
     "at": "2026-12-24T06:54:01+09:00",
     "key": "facebook",
@@ -1462,27 +1572,27 @@
  },
  "ledger": {
   "schema": 2,
-  "updated_at": "2026-12-24T07:41:21+09:00",
+  "updated_at": "2026-12-24T10:02:52+09:00",
   "rule": "대표가 가입한 실제 사이트(Gumroad·크티·그로블·유튜브·블로그·인스타 등)에 상품·글·영상·출품작으로 올라간 것만 실적으로 센다. 우리 사이트 갱신·리포트·점검은 제외.",
   "today": "2026-12-24",
-  "today_count": 12,
+  "today_count": 13,
   "recent_days": 7,
-  "recent_count": 57,
+  "recent_count": 58,
   "by_platform": {
    "Telegraph": 34,
    "Cloudflare Pages": 9,
+   "페이스북": 4,
    "유튜브": 4,
    "DEV.to": 4,
-   "페이스북": 3,
    "인스타그램": 3
   },
   "by_app": {
    "nighthawk": {
     "key": "nighthawk",
-    "today": 7,
-    "recent": 10,
+    "today": 8,
+    "recent": 11,
     "platforms": {
-     "페이스북": 3,
+     "페이스북": 4,
      "인스타그램": 3,
      "유튜브": 4
     }
@@ -1501,6 +1611,17 @@
   "by_app_rule": "분야별 실적은 자기 사이트에 올린 것만 센다(합산하지 않는다).",
   "items_today": [
    {
+    "at": "2026-12-24T08:56:56+09:00",
+    "date": "2026-12-24",
+    "platform": "페이스북",
+    "kind": "글",
+    "title": "머리가 안 돌아가는 건 뇌가 게을러서가 아닙니다 — 브레인 룰",
+    "url": "https://www.facebook.com/1507113559152434_122108140893581643",
+    "status": "게시 확인",
+    "source": "발행 장부(facebook)",
+    "n": 1
+   },
+   {
     "at": "2026-12-24T06:54:01+09:00",
     "date": "2026-12-24",
     "platform": "페이스북",
@@ -1509,7 +1630,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108118993581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 1
+    "n": 2
    },
    {
     "at": "2026-12-24T06:33:56+09:00",
@@ -1520,7 +1641,7 @@
     "url": "https://www.instagram.com/p/DhTmniqjZSA/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 2
+    "n": 3
    },
    {
     "at": "2026-12-24T04:47:16+09:00",
@@ -1531,7 +1652,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108089293581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 3
+    "n": 4
    },
    {
     "at": "2026-12-24T04:33:19+09:00",
@@ -1542,7 +1663,7 @@
     "url": "https://www.instagram.com/p/DhTY0M3H5I0/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 4
+    "n": 5
    },
    {
     "at": "2026-12-24T04:19:07+09:00",
@@ -1553,7 +1674,7 @@
     "url": "https://youtu.be/m6S28aehQFs",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 5
+    "n": 6
    },
    {
     "at": "2026-12-24T02:44:43+09:00",
@@ -1564,7 +1685,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108061267581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 6
+    "n": 7
    },
    {
     "at": "2026-12-24T02:31:11+09:00",
@@ -1575,7 +1696,7 @@
     "url": "https://telegra.ph/수분-세럼-30ml--what-to-check-before-buying-3-point-comparison-12-23",
     "status": "게시 완료",
     "source": "기록",
-    "n": 7
+    "n": 8
    },
    {
     "at": "2026-12-24T02:23:00+09:00",
@@ -1586,7 +1707,7 @@
     "url": "https://www.instagram.com/p/DhTJ6SgHMei/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 8
+    "n": 9
    },
    {
     "at": "2026-12-24T00:46:51+09:00",
@@ -1597,7 +1718,7 @@
     "url": "https://moneyarchivelab.pages.dev/p/20261224-a1f67c22",
     "status": "게시 완료",
     "source": "기록",
-    "n": 9
+    "n": 10
    },
    {
     "at": "2026-12-24T00:46:47+09:00",
@@ -1608,7 +1729,7 @@
     "url": "https://telegra.ph/영문-블로그로-해외-유입-만들기--첫-10편-계획-12-23",
     "status": "게시 완료",
     "source": "기록",
-    "n": 10
+    "n": 11
    },
    {
     "at": "2026-12-24T00:21:22+09:00",
@@ -1619,7 +1740,7 @@
     "url": "https://telegra.ph/배달앱-수수료-정산-시트--매출-100만원의-실입금-12-23",
     "status": "게시 완료",
     "source": "기록",
-    "n": 11
+    "n": 12
    },
    {
     "at": "2026-12-24T00:21:21+09:00",
@@ -1630,11 +1751,22 @@
     "url": "https://dev.to/moneyarchivelab/eobmue-sseuneun-peurompeuteu-3dan-gujo-yeoghaljaryohyeongsig-cekeuriseuteu-poham-552g",
     "status": "게시 완료",
     "source": "기록",
-    "n": 12
+    "n": 13
    }
   ],
   "items_recent": [
    {
+    "at": "2026-12-24T08:56:56+09:00",
+    "date": "2026-12-24",
+    "platform": "페이스북",
+    "kind": "글",
+    "title": "머리가 안 돌아가는 건 뇌가 게을러서가 아닙니다 — 브레인 룰",
+    "url": "https://www.facebook.com/1507113559152434_122108140893581643",
+    "status": "게시 확인",
+    "source": "발행 장부(facebook)",
+    "n": 1
+   },
+   {
     "at": "2026-12-24T06:54:01+09:00",
     "date": "2026-12-24",
     "platform": "페이스북",
@@ -1643,7 +1775,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108118993581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 1
+    "n": 2
    },
    {
     "at": "2026-12-24T06:33:56+09:00",
@@ -1654,7 +1786,7 @@
     "url": "https://www.instagram.com/p/DhTmniqjZSA/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 2
+    "n": 3
    },
    {
     "at": "2026-12-24T04:47:16+09:00",
@@ -1665,7 +1797,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108089293581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 3
+    "n": 4
    },
    {
     "at": "2026-12-24T04:33:19+09:00",
@@ -1676,7 +1808,7 @@
     "url": "https://www.instagram.com/p/DhTY0M3H5I0/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 4
+    "n": 5
    },
    {
     "at": "2026-12-24T04:19:07+09:00",
@@ -1687,7 +1819,7 @@
     "url": "https://youtu.be/m6S28aehQFs",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 5
+    "n": 6
    },
    {
     "at": "2026-12-24T02:44:43+09:00",
@@ -1698,7 +1830,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108061267581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 6
+    "n": 7
    },
    {
     "at": "2026-12-24T02:31:11+09:00",
@@ -1709,7 +1841,7 @@
     "url": "https://telegra.ph/수분-세럼-30ml--what-to-check-before-buying-3-point-comparison-12-23",
     "status": "게시 완료",
     "source": "기록",
-    "n": 7
+    "n": 8
    },
    {
     "at": "2026-12-24T02:23:00+09:00",
@@ -1720,7 +1852,7 @@
     "url": "https://www.instagram.com/p/DhTJ6SgHMei/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 8
+    "n": 9
    },
    {
     "at": "2026-12-24T00:46:51+09:00",
@@ -1731,7 +1863,7 @@
     "url": "https://moneyarchivelab.pages.dev/p/20261224-a1f67c22",
     "status": "게시 완료",
     "source": "기록",
-    "n": 9
+    "n": 10
    },
    {
     "at": "2026-12-24T00:46:47+09:00",
@@ -1742,7 +1874,7 @@
     "url": "https://telegra.ph/영문-블로그로-해외-유입-만들기--첫-10편-계획-12-23",
     "status": "게시 완료",
     "source": "기록",
-    "n": 10
+    "n": 11
    },
    {
     "at": "2026-12-24T00:21:22+09:00",
@@ -1753,7 +1885,7 @@
     "url": "https://telegra.ph/배달앱-수수료-정산-시트--매출-100만원의-실입금-12-23",
     "status": "게시 완료",
     "source": "기록",
-    "n": 11
+    "n": 12
    },
    {
     "at": "2026-12-24T00:21:21+09:00",
@@ -1764,7 +1896,7 @@
     "url": "https://dev.to/moneyarchivelab/eobmue-sseuneun-peurompeuteu-3dan-gujo-yeoghaljaryohyeongsig-cekeuriseuteu-poham-552g",
     "status": "게시 완료",
     "source": "기록",
-    "n": 12
+    "n": 13
    },
    {
     "at": "2026-12-23T02:01:46+09:00",
@@ -1775,7 +1907,7 @@
     "url": "https://telegra.ph/수분-세럼-30ml--what-to-check-before-buying-3-point-comparison-12-22",
     "status": "게시 완료",
     "source": "기록",
-    "n": 13
+    "n": 14
    },
    {
     "at": "2026-12-23T01:30:29+09:00",
@@ -1786,7 +1918,7 @@
     "url": "https://telegra.ph/구독고정비-정리-시트--연-40만원-찾는-30분-12-22",
     "status": "게시 완료",
     "source": "기록",
-    "n": 14
+    "n": 15
    },
    {
     "at": "2026-12-23T01:04:49+09:00",
@@ -1797,7 +1929,7 @@
     "url": "https://telegra.ph/블로그-글-검색에-걸리게-쓰는-법--제목첫-문단링크-12-22",
     "status": "게시 완료",
     "source": "기록",
-    "n": 15
+    "n": 16
    },
    {
     "at": "2026-12-23T00:42:16+09:00",
@@ -1808,7 +1940,7 @@
     "url": "https://telegra.ph/쿠팡파트너스-처음-시작--고지-문구부터-첫-링크까지-12-22",
     "status": "게시 완료",
     "source": "기록",
-    "n": 16
+    "n": 17
    },
    {
     "at": "2026-12-23T00:13:05+09:00",
@@ -1819,7 +1951,7 @@
     "url": "https://dev.to/moneyarchivelab/maejang-weonga-gyesan-palsurog-namneunji-3bun-mane-hwagin-48cc",
     "status": "게시 완료",
     "source": "기록",
-    "n": 17
+    "n": 18
    },
    {
     "at": "2026-12-22T01:12:26+09:00",
@@ -1830,7 +1962,7 @@
     "url": "https://moneyarchivelab.pages.dev/p/20261222-687eb281",
     "status": "게시 완료",
     "source": "기록",
-    "n": 18
+    "n": 19
    },
    {
     "at": "2026-12-22T01:12:22+09:00",
@@ -1841,7 +1973,7 @@
     "url": "https://telegra.ph/실손보험-갈아타기-전-확인--세대별로-달라지는-것-12-21",
     "status": "게시 완료",
     "source": "기록",
-    "n": 19
+    "n": 20
    },
    {
     "at": "2026-12-22T00:42:18+09:00",
@@ -1852,7 +1984,7 @@
     "url": "https://moneyarchivelab.pages.dev/p/20261222-e54941e8",
     "status": "게시 완료",
     "source": "기록",
-    "n": 20
+    "n": 21
    },
    {
     "at": "2026-12-22T00:42:12+09:00",
@@ -1863,7 +1995,7 @@
     "url": "https://telegra.ph/첫-디지털-상품-올리기--3일-안에-팔-수-있는-형태로-12-21",
     "status": "게시 완료",
     "source": "기록",
-    "n": 21
+    "n": 22
    },
    {
     "at": "2026-12-22T00:21:05+09:00",
@@ -1874,7 +2006,7 @@
     "url": "https://moneyarchivelab.pages.dev/p/20261222-9bffd049",
     "status": "게시 완료",
     "source": "기록",
-    "n": 22
+    "n": 23
    },
    {
     "at": "2026-12-21T01:49:16+09:00",
@@ -1885,7 +2017,7 @@
     "url": "https://telegra.ph/수분-세럼-30ml--what-to-check-before-buying-3-point-comparison-12-20",
     "status": "게시 완료",
     "source": "기록",
-    "n": 23
+    "n": 24
    },
    {
     "at": "2026-12-21T01:09:11+09:00",
@@ -1896,7 +2028,7 @@
     "url": "https://moneyarchivelab.pages.dev/p/20261221-dd848513",
     "status": "게시 완료",
     "source": "기록",
-    "n": 24
+    "n": 25
    },
    {
     "at": "2026-12-21T01:09:05+09:00",
@@ -1907,7 +2039,7 @@
     "url": "https://telegra.ph/전기요금-줄이는-순서--누진구간을-알아야-방법이-보인다-12-20",
     "status": "게시 완료",
     "source": "기록",
-    "n": 25
+    "n": 26
    },
    {
     "at": "2026-12-21T00:48:50+09:00",
@@ -1918,7 +2050,7 @@
     "url": "https://moneyarchivelab.pages.dev/p/20261221-4a07e6e4",
     "status": "게시 완료",
     "source": "기록",
-    "n": 26
+    "n": 27
    },
    {
     "at": "2026-12-21T00:48:46+09:00",
@@ -1929,7 +2061,7 @@
     "url": "https://telegra.ph/무료-웹툴로-반복-업무-줄이기--설치-없이-쓰는-계산기-5종-12-20",
     "status": "게시 완료",
     "source": "기록",
-    "n": 27
+    "n": 28
    },
    {
     "at": "2026-12-21T00:20:14+09:00",
@@ -1940,7 +2072,7 @@
     "url": "https://moneyarchivelab.pages.dev/p/20261221-829c4db5",
     "status": "게시 완료",
     "source": "기록",
-    "n": 28
+    "n": 29
    },
    {
     "at": "2026-12-21T00:20:09+09:00",
@@ -1951,7 +2083,7 @@
     "url": "https://telegra.ph/중고거래-사기-예방--돈을-보내기-전에-확인하는-5가지-12-20",
     "status": "게시 완료",
     "source": "기록",
-    "n": 29
+    "n": 30
    },
    {
     "at": "2026-12-21T00:02:18+09:00",
@@ -1962,7 +2094,7 @@
     "url": "https://dev.to/moneyarchivelab/etf-ribaelreonsing-siteu-mogpyo-bijung-ital-gyeonggo-fc1",
     "status": "게시 완료",
     "source": "기록",
-    "n": 30
+    "n": 31
    },
    {
     "at": "2026-12-21T00:02:18+09:00",
@@ -1973,7 +2105,7 @@
     "url": "https://telegra.ph/자영업-마진-대시보드--메뉴별로-남는-돈이-보이는-시트-12-20",
     "status": "게시 완료",
     "source": "기록",
-    "n": 31
+    "n": 32
    },
    {
     "at": "2026-12-20T23:29:16+09:00",
@@ -1984,7 +2116,7 @@
     "url": "https://moneyarchivelab.pages.dev/p/20261220-93d66efa",
     "status": "게시 완료",
     "source": "기록",
-    "n": 32
+    "n": 33
    },
    {
     "at": "2026-12-20T23:06:17+09:00",
@@ -1995,7 +2127,7 @@
     "url": "https://moneyarchivelab.pages.dev/p/20261220-62272230",
     "status": "게시 완료",
     "source": "기록",
-    "n": 33
+    "n": 34
    },
    {
     "at": "2026-12-20T11:29:35+09:00",
@@ -2006,7 +2138,7 @@
     "url": "https://dev.to/moneyarchivelab/eobmu-peurompeuteu-100-imeilhoeyirogsangsepeiji-bogsayong-mk5",
     "status": "게시 완료",
     "source": "기록",
-    "n": 34
+    "n": 35
    },
    {
     "at": "2026-12-20T03:22:43+09:00",
@@ -2017,7 +2149,7 @@
     "url": "https://youtu.be/tgdAyql-sXw",
     "status": "게시 완료",
     "source": "기록",
-    "n": 35
+    "n": 36
    },
    {
     "at": "2026-12-20T02:15:43+09:00",
@@ -2028,7 +2160,7 @@
     "url": "https://telegra.ph/가계부-3칸-템플릿--주-5분-엑셀노션-두-판-12-19",
     "status": "게시 완료",
     "source": "기록",
-    "n": 36
+    "n": 37
    },
    {
     "at": "2026-12-20T01:18:34+09:00",
@@ -2039,7 +2171,7 @@
     "url": "https://telegra.ph/청약-가점-84점-계산-시트--내-점수와-남은-점수-12-19",
     "status": "게시 완료",
     "source": "기록",
-    "n": 37
+    "n": 38
    },
    {
     "at": "2026-12-20T00:58:24+09:00",
@@ -2050,7 +2182,7 @@
     "url": "https://telegra.ph/주휴수당연차수당-계산--알바생과-사장님-모두-같은-공식-12-19",
     "status": "게시 완료",
     "source": "기록",
-    "n": 38
+    "n": 39
    },
    {
     "at": "2026-12-20T00:29:32+09:00",
@@ -2061,7 +2193,7 @@
     "url": "https://telegra.ph/연말정산-12월-준비--1월에-두-번-일하지-않는-순서-12-19",
     "status": "게시 완료",
     "source": "기록",
-    "n": 39
+    "n": 40
    },
    {
     "at": "2026-12-20T00:09:00+09:00",
@@ -2072,7 +2204,7 @@
     "url": "https://telegra.ph/상세페이지-카피-프롬프트-30--문제증거구성FAQ-12-19",
     "status": "게시 완료",
     "source": "기록",
-    "n": 40
+    "n": 41
    },
    {
     "at": "2026-12-19T09:43:21+09:00",
@@ -2083,7 +2215,7 @@
     "url": "https://youtu.be/rQ26piK63rI",
     "status": "게시 완료",
     "source": "기록",
-    "n": 41
+    "n": 42
    },
    {
     "at": "2026-12-19T09:43:21+09:00",
@@ -2094,7 +2226,7 @@
     "url": "https://youtube.com/shorts/4ovM4yQpkTk",
     "status": "게시 완료",
     "source": "기록",
-    "n": 42
+    "n": 43
    },
    {
     "at": "2026-12-19T01:49:22+09:00",
@@ -2105,7 +2237,7 @@
     "url": "https://telegra.ph/13월의-월급-체크리스트-A4--12월에-할-일-12개-12-18",
     "status": "게시 완료",
     "source": "기록",
-    "n": 43
+    "n": 44
    },
    {
     "at": "2026-12-19T01:23:15+09:00",
@@ -2116,7 +2248,7 @@
     "url": "https://telegra.ph/견적서거래명세서-자동-생성-엑셀-3종--부가세-자동-12-18",
     "status": "게시 완료",
     "source": "기록",
-    "n": 44
+    "n": 45
    },
    {
     "at": "2026-12-19T01:00:39+09:00",
@@ -2127,7 +2259,7 @@
     "url": "https://telegra.ph/월세-세액공제--계약서에-없는-한-줄이-결정한다-12-18",
     "status": "게시 완료",
     "source": "기록",
-    "n": 45
+    "n": 46
    },
    {
     "at": "2026-12-19T00:38:58+09:00",
@@ -2138,7 +2270,7 @@
     "url": "https://telegra.ph/카드-vs-체크카드--공제율보다-중요한-것-체크리스트-포함-12-18",
     "status": "게시 완료",
     "source": "기록",
-    "n": 46
+    "n": 47
    },
    {
     "at": "2026-12-19T00:08:56+09:00",
@@ -2149,7 +2281,7 @@
     "url": "https://telegra.ph/배당-현금흐름-시트--월별-입금-달력-12-18",
     "status": "게시 완료",
     "source": "기록",
-    "n": 47
+    "n": 48
    },
    {
     "at": "2026-12-18T01:38:22+09:00",
@@ -2160,7 +2292,7 @@
     "url": "https://telegra.ph/공모전-출품-패키지--배점표를-읽으면-준비-순서가-보인다-12-17",
     "status": "게시 완료",
     "source": "기록",
-    "n": 48
+    "n": 49
    },
    {
     "at": "2026-12-18T01:08:38+09:00",
@@ -2171,7 +2303,7 @@
     "url": "https://telegra.ph/스톡-이미지로-달러-버는-법--승인되는-사진의-조건-12-17",
     "status": "게시 완료",
     "source": "기록",
-    "n": 49
+    "n": 50
    },
    {
     "at": "2026-12-18T00:48:28+09:00",
@@ -2182,7 +2314,7 @@
     "url": "https://telegra.ph/영문-블로그로-해외-유입-만들기--첫-10편-계획-12-17",
     "status": "게시 완료",
     "source": "기록",
-    "n": 50
+    "n": 51
    },
    {
     "at": "2026-12-18T00:28:17+09:00",
@@ -2193,7 +2325,7 @@
     "url": "https://telegra.ph/업무에-쓰는-프롬프트-3단-구조--역할자료형식-체크리스트-포함-12-17",
     "status": "게시 완료",
     "source": "기록",
-    "n": 51
+    "n": 52
    },
    {
     "at": "2026-12-18T00:00:49+09:00",
@@ -2204,7 +2336,7 @@
     "url": "https://telegra.ph/업무에-쓰는-프롬프트-3단-구조--역할자료형식-12-17",
     "status": "게시 완료",
     "source": "기록",
-    "n": 52
+    "n": 53
    },
    {
     "at": "2026-12-17T22:28:34+09:00",
@@ -2215,7 +2347,7 @@
     "url": "https://telegra.ph/블로그-글-검색에-걸리게-쓰는-법--제목첫-문단링크-12-17",
     "status": "게시 완료",
     "source": "기록",
-    "n": 53
+    "n": 54
    },
    {
     "at": "2026-12-17T21:59:37+09:00",
@@ -2226,7 +2358,7 @@
     "url": "https://telegra.ph/쿠팡파트너스-처음-시작--고지-문구부터-첫-링크까지-12-17",
     "status": "게시 완료",
     "source": "기록",
-    "n": 54
+    "n": 55
    },
    {
     "at": "2026-12-17T21:38:11+09:00",
@@ -2237,7 +2369,7 @@
     "url": "https://telegra.ph/매장-원가-계산--팔수록-남는지-3분-만에-확인-12-17",
     "status": "게시 완료",
     "source": "기록",
-    "n": 55
+    "n": 56
    },
    {
     "at": "2026-12-17T00:37:56+09:00",
@@ -2248,7 +2380,7 @@
     "url": "https://telegra.ph/신용점수-관리-체크리스트--점수-오르는-순서-12-16",
     "status": "게시 완료",
     "source": "기록",
-    "n": 56
+    "n": 57
    },
    {
     "at": "2026-12-17T00:07:56+09:00",
@@ -2259,7 +2391,7 @@
     "url": "https://telegra.ph/배당-현금흐름-시트--월별-입금-달력-12-16",
     "status": "게시 완료",
     "source": "기록",
-    "n": 57
+    "n": 58
    }
   ],
   "products": [
