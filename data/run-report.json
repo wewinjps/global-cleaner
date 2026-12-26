@@ -1,28 +1,28 @@
 {
  "schema": 1,
- "at": "2026-12-26T13:54:05+09:00",
+ "at": "2026-12-26T16:05:19+09:00",
  "date": "2026-12-26",
- "cycle": 137,
- "cursor": 49,
- "processed_count": 35,
+ "cycle": 138,
+ "cursor": 54,
+ "processed_count": 40,
  "run_count": 5,
- "avg_score": 90.6,
+ "avg_score": 92.4,
  "need_human": 5,
  "picks": [
-  23,
-  86,
-  100,
-  43,
-  69
- ],
- "next_picks": [
   9,
   24,
   87,
   44,
   70
  ],
- "next_run_at": "2026-12-26T15:54:05+09:00",
+ "next_picks": [
+  10,
+  25,
+  88,
+  45,
+  71
+ ],
+ "next_run_at": "2026-12-26T18:05:19+09:00",
  "live": {
   "ok": 10,
   "total": 10
