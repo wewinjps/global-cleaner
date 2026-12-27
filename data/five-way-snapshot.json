@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-27T19:44:23+09:00",
+ "updated_at": "2026-12-27T21:57:57+09:00",
  "source": "https://wewinjps.github.io/nighthawk-command/",
  "division": {
   "schema": 1,
-  "updated_at": "2026-12-27T19:30:32+09:00",
+  "updated_at": "2026-12-27T21:52:59+09:00",
   "day": "2026-12-27",
   "title": "4종 분야별 전담 — 대빵 · 믿음 · 나이트호크 · 새벽엔진 (캡틴 상용화 제외)",
   "principles": [
@@ -242,13 +242,13 @@
      {
       "key": "devto",
       "label": "DEV.to",
-      "daily": 1,
+      "daily": 0,
       "gap_min": 120,
       "exec": "자동(API)",
       "used": 1,
       "remain": 0,
-      "blocked": "오늘 상한 도달(1/1건) — 내일 다시",
-      "why": "대표 08:11 보정: 도메인 누적 SEO는 소량 고품질 1/일 유지 · 같은 글 복사 대신 캐노니컬 링크"
+      "blocked": "2026-12-27 대표 지시 #72281: 빈 템플릿 헛발행 중지 — 완제품 승인 전 0건 유지",
+      "why": "0건/일 중단 — 빈 껍데기 템플릿 덤프(요약·본문 중복 복붙·수익 링크 0개) 차단(2026-12-27 대표 지시 #72281)"
      },
      {
       "key": "hashnode",
@@ -275,19 +275,19 @@
      {
       "key": "cloudflare_pages",
       "label": "Cloudflare Pages(무료 정적 블로그)",
-      "daily": 1,
+      "daily": 0,
       "gap_min": 120,
       "exec": "자동(Pages Direct Upload API)",
       "used": 1,
       "remain": 0,
-      "blocked": "오늘 상한 도달(1/1건) — 내일 다시",
-      "why": "대표 08:11 보정: 도메인 누적 SEO는 소량 고품질 1/일 유지 — 20분 간격 5건 덤프 중단"
+      "blocked": "2026-12-27 대표 지시 #72281: 빈 템플릿 헛발행 중지 — 완제품 승인 전 0건 유지",
+      "why": "0건/일 중단 — 계산기·파일·구매 링크 0개 빈 껍데기 템플릿(조사 깨짐·복붙 문구) 차단(2026-12-27 대표 지시 #72281)"
      }
     ],
     "capacity": {
-     "daily": 14,
+     "daily": 12,
      "used": 2,
-     "remain": 12
+     "remain": 10
     },
     "prompt": "믿음 AI — 하루 10건. 블로그 · 웹툴 · SEO/제휴 가이드. 입점처: 영문 Blogger, 티스토리, 네이버 블로그, 웹툴 허브. 기준: 본문 1,500자·링크 3개 이상 공개 글 10건. 100점 미만·실명 노출·본문 1,500자 미만은 발행하지 않는다."
    },
@@ -775,15 +775,17 @@
   "field_budget": {
    "schema": 1,
    "day": "2026-12-27",
-   "updated_at": "2026-12-27T19:30:32+09:00",
+   "updated_at": "2026-12-27T21:52:59+09:00",
    "daily_per_field": 6,
    "daily_total": 24,
    "used_total": 24,
    "rule": "분야당 하루 6건 · 총 24건 상한(2026-12-18 #49916·#49930 — 실제 발행 가능량에 맞춘 제작=발매 균형). 예산이 없거나 대기열이 차면 생산하지 않고(0건), 발행도 막는다. 만든 뒤 버리는 낭비 생성 금지.",
    "backpressure": {
-    "pending": 0,
+    "pending": 1,
     "limit": 15,
-    "by_status": {},
+    "by_status": {
+     "대기": 1
+    },
     "limited": false
    },
    "contests": {
@@ -922,7 +924,7 @@
    "platforms": 25,
    "daily_target": 24,
    "produced_today": 24,
-   "daily_capacity": 69,
+   "daily_capacity": 67,
    "used_today": 15,
    "subsectors": 6
   },
@@ -930,51 +932,30 @@
  },
  "guard": {
   "schema": 1,
-  "updated_at": "2026-12-27T19:30:21+09:00",
+  "updated_at": "2026-12-27T21:52:47+09:00",
   "day": "2026-12-27",
   "note": "사이트 정책이 확인된 값만 표에 넣었고, 확인 안 된 채널은 보수적으로 낮췄습니다. 자동화는 문안·한도 계산까지 — 로그인·게시 버튼은 사람이 누릅니다.",
   "platforms": [
    {
-    "key": "cloudflare_pages",
-    "label": "Cloudflare Pages(무료 정적 블로그)",
-    "daily": 1,
-    "gap_min": 120,
-    "used": 1,
-    "remain": 0,
-    "queued": 0,
-    "queue_cap": 2,
-    "next_at": "내일",
-    "blocked": "오늘 상한 도달(1/1건) — 내일 다시",
+    "key": "email",
+    "label": "제안·회신 메일",
+    "daily": 3,
+    "gap_min": 30,
+    "used": 0,
+    "remain": 3,
+    "queued": 1,
+    "queue_cap": 6,
+    "next_at": "지금",
+    "blocked": "",
     "paused": false,
     "paused_reason": "",
     "lane_caps": {},
     "reserved_lanes": {},
-    "why": "대표 08:11 보정: 도메인 누적 SEO는 소량 고품질 1/일 유지 — 20분 간격 5건 덤프 중단",
-    "owner": "faith",
-    "owner_name": "믿음",
-    "owner_emoji": "🤖",
-    "exec": "자동(Pages Direct Upload API)"
-   },
-   {
-    "key": "devto",
-    "label": "DEV.to",
-    "daily": 1,
-    "gap_min": 120,
-    "used": 1,
-    "remain": 0,
-    "queued": 0,
-    "queue_cap": 2,
-    "next_at": "내일",
-    "blocked": "오늘 상한 도달(1/1건) — 내일 다시",
-    "paused": false,
-    "paused_reason": "",
-    "lane_caps": {},
-    "reserved_lanes": {},
-    "why": "대표 08:11 보정: 도메인 누적 SEO는 소량 고품질 1/일 유지 · 같은 글 복사 대신 캐노니컬 링크",
-    "owner": "faith",
-    "owner_name": "믿음",
-    "owner_emoji": "🤖",
-    "exec": "자동(API)"
+    "why": "1건씩 · 같은 곳에 하루 2통 이상 보내지 않는다(스팸 판정)",
+    "owner": "dawn",
+    "owner_name": "새벽엔진",
+    "owner_emoji": "🌅",
+    "exec": "피클(승인 뒤)"
    },
    {
     "key": "hashnode",
@@ -1122,27 +1103,6 @@
     "owner_name": "대빵",
     "owner_emoji": "📦",
     "exec": "피클(로그인)"
-   },
-   {
-    "key": "email",
-    "label": "제안·회신 메일",
-    "daily": 3,
-    "gap_min": 30,
-    "used": 0,
-    "remain": 3,
-    "queued": 0,
-    "queue_cap": 6,
-    "next_at": "지금",
-    "blocked": "",
-    "paused": false,
-    "paused_reason": "",
-    "lane_caps": {},
-    "reserved_lanes": {},
-    "why": "1건씩 · 같은 곳에 하루 2통 이상 보내지 않는다(스팸 판정)",
-    "owner": "dawn",
-    "owner_name": "새벽엔진",
-    "owner_emoji": "🌅",
-    "exec": "피클(승인 뒤)"
    },
    {
     "key": "instagram",
@@ -1401,6 +1361,48 @@
     "exec": "자동(Graph API)"
    },
    {
+    "key": "cloudflare_pages",
+    "label": "Cloudflare Pages(무료 정적 블로그)",
+    "daily": 0,
+    "gap_min": 120,
+    "used": 1,
+    "remain": 0,
+    "queued": 0,
+    "queue_cap": 0,
+    "next_at": "내일",
+    "blocked": "2026-12-27 대표 지시 #72281: 빈 템플릿 헛발행 중지 — 완제품 승인 전 0건 유지",
+    "paused": true,
+    "paused_reason": "2026-12-27 대표 지시 #72281: 빈 템플릿 헛발행 중지 — 완제품 승인 전 0건 유지",
+    "lane_caps": {},
+    "reserved_lanes": {},
+    "why": "0건/일 중단 — 계산기·파일·구매 링크 0개 빈 껍데기 템플릿(조사 깨짐·복붙 문구) 차단(2026-12-27 대표 지시 #72281)",
+    "owner": "faith",
+    "owner_name": "믿음",
+    "owner_emoji": "🤖",
+    "exec": "자동(Pages Direct Upload API)"
+   },
+   {
+    "key": "devto",
+    "label": "DEV.to",
+    "daily": 0,
+    "gap_min": 120,
+    "used": 1,
+    "remain": 0,
+    "queued": 0,
+    "queue_cap": 0,
+    "next_at": "내일",
+    "blocked": "2026-12-27 대표 지시 #72281: 빈 템플릿 헛발행 중지 — 완제품 승인 전 0건 유지",
+    "paused": true,
+    "paused_reason": "2026-12-27 대표 지시 #72281: 빈 템플릿 헛발행 중지 — 완제품 승인 전 0건 유지",
+    "lane_caps": {},
+    "reserved_lanes": {},
+    "why": "0건/일 중단 — 빈 껍데기 템플릿 덤프(요약·본문 중복 복붙·수익 링크 0개) 차단(2026-12-27 대표 지시 #72281)",
+    "owner": "faith",
+    "owner_name": "믿음",
+    "owner_emoji": "🤖",
+    "exec": "자동(API)"
+   },
+   {
     "key": "indexnow",
     "label": "IndexNow(색인 핑)",
     "daily": null,
@@ -1472,7 +1474,7 @@
     "emoji": "🤖",
     "channels": 9,
     "used": 2,
-    "daily": 14
+    "daily": 12
    },
    {
     "key": "nighthawk",
@@ -1501,18 +1503,20 @@
   ],
   "queue": {
    "count": 60,
-   "pending": 0,
+   "pending": 1,
    "done": 1,
    "archived": 2776,
    "archived_this_run": 0
   },
   "today_used": 15,
-  "today_cap": 61,
+  "today_cap": 59,
   "channels": 23,
   "paused_channels": [
+   "cloudflare_pages",
+   "devto",
    "telegraph"
   ],
-  "paused_note": "telegraph 일회성 덤프 중단(0건/일) — 2026-12-24 대표 승인 · cloudflare_pages·devto 는 고품질 1/일 유지(08:11 보정)",
+  "paused_note": "telegraph 일회성 덤프 중단(0건/일) — 2026-12-24 대표 승인 · cloudflare_pages·devto 0건/일 중단(2026-12-27 #72281 빈 템플릿 헛발행 중지, 완제품 승인 전 0건)",
   "admin_used": 0,
   "log": [
    {
@@ -1591,7 +1595,7 @@
  },
  "ledger": {
   "schema": 2,
-  "updated_at": "2026-12-27T19:30:40+09:00",
+  "updated_at": "2026-12-27T21:53:40+09:00",
   "rule": "대표가 가입한 실제 사이트(Gumroad·크티·그로블·유튜브·블로그·인스타 등)에 상품·글·영상·출품작으로 올라간 것만 실적으로 센다. 우리 사이트 갱신·리포트·점검은 제외.",
   "today": "2026-12-27",
   "today_count": 11,
