@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-27T07:42:27+09:00",
+ "updated_at": "2026-12-27T10:09:54+09:00",
  "source": "https://wewinjps.github.io/nighthawk-command/",
  "division": {
   "schema": 1,
-  "updated_at": "2026-12-27T07:30:33+09:00",
+  "updated_at": "2026-12-27T10:01:17+09:00",
   "day": "2026-12-27",
   "title": "4종 분야별 전담 — 대빵 · 믿음 · 나이트호크 · 새벽엔진 (캡틴 상용화 제외)",
   "principles": [
@@ -385,9 +385,9 @@
       "daily": 3,
       "gap_min": 120,
       "exec": "피클(앱)",
-      "used": 2,
-      "remain": 1,
-      "blocked": "",
+      "used": 3,
+      "remain": 0,
+      "blocked": "오늘 상한 도달(3/3건) — 내일 다시",
       "why": "상한 3건 · 타 계정 영상 재업로드 금지"
      },
      {
@@ -398,7 +398,7 @@
       "exec": "자동(Graph API)",
       "used": 5,
       "remain": 1,
-      "blocked": "간격 대기 — 08:41 이후 가능(최소 120분)",
+      "blocked": "",
       "why": "1일 6건(대표 승인 2026-12-13) · 최소 2시간 간격(2026-12-14) · 같은 본문 2회 게시 금지"
      },
      {
@@ -448,8 +448,8 @@
     ],
     "capacity": {
      "daily": 32,
-     "used": 11,
-     "remain": 21
+     "used": 12,
+     "remain": 20
     },
     "prompt": "나이트호크 — 하루 10건. 영상 · 음원 · 숏폼/릴스/유튜브 · 쿠팡/아마존 제휴. 입점처: 유튜브 4채널, 인스타 릴스, 틱톡, 핀터레스트. 기준: 업로드 완료 영상·숏폼·제휴 게시물 10건. 100점 미만·실명 노출·본문 1,500자 미만은 발행하지 않는다."
    },
@@ -775,7 +775,7 @@
   "field_budget": {
    "schema": 1,
    "day": "2026-12-27",
-   "updated_at": "2026-12-27T07:30:33+09:00",
+   "updated_at": "2026-12-27T10:01:17+09:00",
    "daily_per_field": 6,
    "daily_total": 24,
    "used_total": 24,
@@ -925,14 +925,14 @@
    "daily_target": 24,
    "produced_today": 24,
    "daily_capacity": 69,
-   "used_today": 13,
+   "used_today": 14,
    "subsectors": 6
   },
   "note": "이 파일은 data/division.json + scripts/platform_rate_guard.py 에서만 만든다(손으로 고치지 않는다). 채널 소유권이 겹치면 check(actor=...) 가 발행을 막고, preflight 가 이 검사를 매 회차 돌린다."
  },
  "guard": {
   "schema": 1,
-  "updated_at": "2026-12-27T07:30:02+09:00",
+  "updated_at": "2026-12-27T10:01:04+09:00",
   "day": "2026-12-27",
   "note": "사이트 정책이 확인된 값만 표에 넣었고, 확인 안 된 채널은 보수적으로 낮췄습니다. 자동화는 문안·한도 계산까지 — 로그인·게시 버튼은 사람이 누릅니다.",
   "platforms": [
@@ -1197,12 +1197,12 @@
     "label": "틱톡",
     "daily": 3,
     "gap_min": 120,
-    "used": 2,
-    "remain": 1,
+    "used": 3,
+    "remain": 0,
     "queued": 0,
     "queue_cap": 6,
-    "next_at": "지금",
-    "blocked": "",
+    "next_at": "내일",
+    "blocked": "오늘 상한 도달(3/3건) — 내일 다시",
     "paused": false,
     "paused_reason": "",
     "lane_caps": {},
@@ -1390,8 +1390,8 @@
     "remain": 1,
     "queued": 0,
     "queue_cap": 12,
-    "next_at": "08:41",
-    "blocked": "간격 대기 — 08:41 이후 가능(최소 120분)",
+    "next_at": "지금",
+    "blocked": "",
     "paused": false,
     "paused_reason": "",
     "lane_caps": {},
@@ -1481,7 +1481,7 @@
     "name": "나이트호크",
     "emoji": "🛰",
     "channels": 11,
-    "used": 11,
+    "used": 12,
     "daily": 32
    },
    {
@@ -1508,7 +1508,7 @@
    "archived": 2776,
    "archived_this_run": 0
   },
-  "today_used": 13,
+  "today_used": 14,
   "today_cap": 61,
   "channels": 23,
   "paused_channels": [
@@ -1517,6 +1517,12 @@
   "paused_note": "telegraph 일회성 덤프 중단(0건/일) — 2026-12-24 대표 승인 · cloudflare_pages·devto 는 고품질 1/일 유지(08:11 보정)",
   "admin_used": 0,
   "log": [
+   {
+    "at": "2026-12-27T07:54:12+09:00",
+    "key": "tiktok",
+    "id": "omni-ytc-elysian-ely-02-axcxsgdtuug",
+    "url": ""
+   },
    {
     "at": "2026-12-27T06:41:59+09:00",
     "key": "facebook",
@@ -1582,18 +1588,12 @@
     "key": "devto",
     "id": "fb-secondhand-safe-12270001",
     "url": "https://dev.to/moneyarchivelab/junggogeorae-sagi-yebang-doneul-bonaegi-jeone-hwaginhaneun-5gaji-51pl"
-   },
-   {
-    "at": "2026-12-27T00:07:57+09:00",
-    "key": "instagram",
-    "id": "maeum:mb-nvc-1214-43",
-    "url": "https://www.instagram.com/p/Dhao1gZDmdB/"
    }
   ]
  },
  "ledger": {
   "schema": 2,
-  "updated_at": "2026-12-27T07:30:41+09:00",
+  "updated_at": "2026-12-27T10:01:24+09:00",
   "rule": "대표가 가입한 실제 사이트(Gumroad·크티·그로블·유튜브·블로그·인스타 등)에 상품·글·영상·출품작으로 올라간 것만 실적으로 센다. 우리 사이트 갱신·리포트·점검은 제외.",
   "today": "2026-12-27",
   "today_count": 10,
