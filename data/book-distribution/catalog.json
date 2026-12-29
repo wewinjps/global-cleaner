@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T15:56:33+09:00",
+ "generated_at": "2026-12-29T16:21:28+09:00",
  "source": {
   "pack": "deliverables/classics-100/extracted/classics-100-master-catalog/classics_100_catalog.csv",
   "tracker": "deliverables/classics-100/TRACKER.md",
@@ -3025,6 +3025,116 @@
     "usd": 2.99
    },
    "file": "data/book-distribution/acquired/vol010-kim-yujeong.json"
+  },
+  {
+   "book_id": "vol011-dostoevsky",
+   "title_kr": "도스토옙스키 베스트 단편선",
+   "review_status": "passed",
+   "pages": 102,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol011-dostoevsky.json"
+  },
+  {
+   "book_id": "vol012-wells",
+   "title_kr": "H. G. 웰스 SF 베스트 단편선",
+   "review_status": "passed",
+   "pages": 118,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol012-wells.json"
+  },
+  {
+   "book_id": "vol013-lovecraft",
+   "title_kr": "러브크래프트 공포 단편선",
+   "review_status": "passed",
+   "pages": 114,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol013-lovecraft.json"
+  },
+  {
+   "book_id": "vol014-stevenson",
+   "title_kr": "스티븐슨 미스터리·모험 단편선",
+   "review_status": "passed",
+   "pages": 126,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol014-stevenson.json"
+  },
+  {
+   "book_id": "vol015-hawthorne",
+   "title_kr": "나다니엘 호손 고전 단편선",
+   "review_status": "passed",
+   "pages": 135,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol015-hawthorne.json"
+  },
+  {
+   "book_id": "vol016-verne",
+   "title_kr": "쥘 베른 모험·SF 단편선",
+   "review_status": "passed",
+   "pages": 112,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol016-verne.json"
+  },
+  {
+   "book_id": "vol017-akutagawa",
+   "title_kr": "아쿠타가와 류노스케 걸작 단편선",
+   "review_status": "passed",
+   "pages": 117,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol017-akutagawa.json"
+  },
+  {
+   "book_id": "vol018-gogol",
+   "title_kr": "고골 환상·풍자 단편선",
+   "review_status": "passed",
+   "pages": 124,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol018-gogol.json"
+  },
+  {
+   "book_id": "vol019-pushkin-turgenev",
+   "title_kr": "푸시킨·투르게네프 러시아 고전 단편선",
+   "review_status": "passed",
+   "pages": 112,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol019-pushkin-turgenev.json"
+  },
+  {
+   "book_id": "vol020-saki-mansfield",
+   "title_kr": "사키·캐서린 맨스필드 반전·일상 단편선",
+   "review_status": "passed",
+   "pages": 138,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol020-saki-mansfield.json"
   }
  ],
  "acquired_books": [
@@ -5771,6 +5881,3888 @@
    "live_urls": {},
    "platform_product_ids": {},
    "last_attempt_at": null
+  },
+  {
+   "book_id": "vol011-dostoevsky",
+   "series": "고전 명작 단편선",
+   "series_no": 11,
+   "vol_no": "vol011",
+   "batch": "고전 명작 단편선 시리즈 vol011 (제미나이 제작)",
+   "genre_group": "세계 문학",
+   "title_kr": "도스토옙스키 베스트 단편선",
+   "title_en": "Best Short Stories of Fyodor Dostoevsky (Korean Edition)",
+   "original_title": "Белые ночи и другие рассказы / Best Short Stories",
+   "author_kr": "표도르 도스토옙스키",
+   "author_en": "Fyodor Dostoevsky",
+   "death_year": 1881,
+   "is_pd": true,
+   "pd_basis": "표도르 도스토옙스키(Fyodor Dostoevsky, 1821–1881) 1881년 별세 — 대한민국 사후 70년 기준 PD(1951년 만료). 저본 영역자는 콘스탄스 가넷(Constance Garnett, 1861–1946)으로 1916~1919년 출간본 → 미국 1931년 이전 발행 PD·한국 2017년 만료. 수록 5편 초판 1848~1877년(모두 1930년 이전) → 미국 95년 룰에서도 PD.",
+   "pd_notes": "KR: 사후 70년 만료(1951년). US: 전 수록작 초판 1848~1877년(≤1930), 가넷 영역 1916~1919년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 102,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 102쪽 · 2,001,437 B · sha256 a0b88a7ef1238d63… · 추출 55,270자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(29항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 102,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "102쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic_vol011_dostoevsky_kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol011-dostoevsky/extracted/classic_vol011_dostoevsky_kr.pdf",
+     "bytes": 2001437,
+     "sha256": "a0b88a7ef1238d63a4b758dc4241da85abb57f7c0c84a95af1b341bd6cecf953",
+     "available": true,
+     "public_path": null,
+     "pages": 102,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol011_dostoevsky.png",
+     "workspace_path": "deliverables/classics-100/vol011-dostoevsky/extracted/cover_vol011_dostoevsky.png",
+     "bytes": 505052,
+     "sha256": "8c9f587c15c2d6645ef4e0505a775ed6e8bb6e136687d2595d3bd80fe347bfd1",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol011-dostoevsky/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 5676,
+     "sha256": "b54973a46d5cda544a4c8217ded51b48b274d35aeb986b03ea45e7ec8a19396c",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic_vol011_dostoevsky_kr.pdf",
+   "cover": "cover_vol011_dostoevsky.png",
+   "editions": [
+    {
+     "edition_id": "vol011-dostoevsky-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic_vol011_dostoevsky_kr.pdf",
+      "cover_vol011_dostoevsky.png"
+     ],
+     "note": "국문 PDF 102쪽(2,001,437 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol011-dostoevsky-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol011-dostoevsky-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "머리말 — 어둠 속에서 빛을 찾은 영혼의 기록",
+     "original_title": "Preface",
+     "page": 4
+    },
+    {
+     "no": 2,
+     "title_kr": "제1편. 백야 (1848)",
+     "original_title": "White Nights",
+     "page": 6
+    },
+    {
+     "no": 3,
+     "title_kr": "첫째 밤",
+     "original_title": "Night One",
+     "page": 7
+    },
+    {
+     "no": 4,
+     "title_kr": "둘째 밤",
+     "original_title": "Night Two",
+     "page": 29
+    },
+    {
+     "no": 5,
+     "title_kr": "나스텐카의 이야기",
+     "original_title": "Nastenka's Story",
+     "page": 33
+    },
+    {
+     "no": 6,
+     "title_kr": "셋째 밤",
+     "original_title": "Night Three",
+     "page": 37
+    },
+    {
+     "no": 7,
+     "title_kr": "넷째 밤",
+     "original_title": "Night Four",
+     "page": 40
+    },
+    {
+     "no": 8,
+     "title_kr": "아침",
+     "original_title": "Morning",
+     "page": 44
+    },
+    {
+     "no": 9,
+     "title_kr": "작품 해설 · 어휘 · 독서 질문",
+     "original_title": "Commentary & Questions",
+     "page": 46
+    },
+    {
+     "no": 10,
+     "title_kr": "제2편. 정직한 도둑 (1848)",
+     "original_title": "An Honest Thief",
+     "page": 49
+    },
+    {
+     "no": 11,
+     "title_kr": "어느 미지인의 이야기",
+     "original_title": "A Stranger's Story",
+     "page": 50
+    },
+    {
+     "no": 12,
+     "title_kr": "작품 해설 · 어휘 · 독서 질문",
+     "original_title": "Commentary & Questions",
+     "page": 57
+    },
+    {
+     "no": 13,
+     "title_kr": "제3편. 보복 (1873)",
+     "original_title": "Bobok",
+     "page": 59
+    },
+    {
+     "no": 14,
+     "title_kr": "어느 인물의 일기에서",
+     "original_title": "From a Certain Person's Diary",
+     "page": 60
+    },
+    {
+     "no": 15,
+     "title_kr": "작품 해설 · 어휘 · 독서 질문",
+     "original_title": "Commentary & Questions",
+     "page": 66
+    },
+    {
+     "no": 16,
+     "title_kr": "제4편. 농부 마레이 (1876)",
+     "original_title": "The Peasant Marey",
+     "page": 68
+    },
+    {
+     "no": 17,
+     "title_kr": "부활절의 기억",
+     "original_title": "An Easter Memory",
+     "page": 69
+    },
+    {
+     "no": 18,
+     "title_kr": "작품 해설 · 어휘 · 독서 질문",
+     "original_title": "Commentary & Questions",
+     "page": 74
+    },
+    {
+     "no": 19,
+     "title_kr": "제5편. 우스운 사람의 꿈 (1877)",
+     "original_title": "The Dream of a Ridiculous Man",
+     "page": 76
+    },
+    {
+     "no": 20,
+     "title_kr": "제1장 · 별빛과 권총",
+     "original_title": "Chapter 1",
+     "page": 77
+    },
+    {
+     "no": 21,
+     "title_kr": "제2장 · 기이한 질문들과 잠",
+     "original_title": "Chapter 2",
+     "page": 82
+    },
+    {
+     "no": 22,
+     "title_kr": "제3장 · 우주 비행과 낙원의 지구",
+     "original_title": "Chapter 3",
+     "page": 85
+    },
+    {
+     "no": 23,
+     "title_kr": "제4장 · 죄 없는 사람들의 사랑",
+     "original_title": "Chapter 4",
+     "page": 88
+    },
+    {
+     "no": 24,
+     "title_kr": "제5장 · 타락과 진리의 전도",
+     "original_title": "Chapter 5",
+     "page": 90
+    },
+    {
+     "no": 25,
+     "title_kr": "작품 해설 · 어휘 · 독서 질문",
+     "original_title": "Commentary & Questions",
+     "page": 93
+    },
+    {
+     "no": 26,
+     "title_kr": "작가 소개 및 연보 (1821–1881)",
+     "original_title": "Dostoevsky (1821–1881)",
+     "page": 95
+    },
+    {
+     "no": 27,
+     "title_kr": "문학 세계의 핵심 주제",
+     "original_title": "Major Themes",
+     "page": 98
+    },
+    {
+     "no": 28,
+     "title_kr": "검증된 퍼블릭 도메인 원전 목록 (KR · US PD)",
+     "original_title": "Public Domain Sources",
+     "page": 100
+    },
+    {
+     "no": 29,
+     "title_kr": "판권지 및 AI 보조 번역·편집 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 102
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "작가 소개 및 연보 (1821–1881)",
+     "original_title": "Dostoevsky (1821–1881)",
+     "page": 95
+    },
+    {
+     "title_kr": "문학 세계의 핵심 주제",
+     "original_title": "Major Themes",
+     "page": 98
+    },
+    {
+     "title_kr": "검증된 퍼블릭 도메인 원전 목록 (KR · US PD)",
+     "original_title": "Public Domain Sources",
+     "page": 100
+    },
+    {
+     "title_kr": "판권지 및 AI 보조 번역·편집 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 102
+    }
+   ],
+   "listing": {
+    "headline_ko": "어둠 속에서 빛을 찾은 영혼의 기록 — 도스토옙스키 대표 단편 5편 신규 완역본",
+    "blurb_ko": "『죄와 벌』과 『카라마조프 가의 형제들』의 작가 표도르 도스토옙스키의 문학적 정수는 짧은 호흡의 단편 속에 보석처럼 응축되어 있습니다. 《도스토옙스키 베스트 단편선》은 「백야」, 「정직한 도둑」, 「보복」, 「농부 마레이」, 「우스운 사람의 꿈」까지 초기 낭만주의부터 후기 철학적 환상소설에 이르는 대표 단편 5편을 검증된 퍼블릭 도메인 영문 원전(Project Gutenberg·Wikisource, 콘스탄스 가넷 역)에서 새로 번역한 완역본입니다. 기존 한국어 번역본은 일절 참조하지 않았습니다.",
+    "highlights_ko": [
+     "대표 단편 5편 전편 완역 — 백야 · 정직한 도둑 · 보복 · 농부 마레이 · 우스운 사람의 꿈",
+     "작품별 해설 · 어휘 · 독서 질문, 등장인물 안내 수록",
+     "A5 조판(102쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+     "부록 — 작가 소개 및 연보(1821–1881), 문학 세계의 핵심 주제, 원전 목록, 판권지(AI 고지)"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 102 pages, 5 complete stories in Korean. Fyodor Dostoevsky's essential short fiction — White Nights, An Honest Thief, Bobok, The Peasant Marey and The Dream of a Ridiculous Man — freshly translated from verified public-domain English sources (Constance Garnett, 1916–1919; Project Gutenberg, Wikisource).",
+    "highlights_en": [
+     "5 complete stories: White Nights, An Honest Thief, Bobok, The Peasant Marey, The Dream of a Ridiculous Man",
+     "Story-by-story commentary, vocabulary and reading questions",
+     "Clean A5 layout (102 pages) with verified table of contents",
+     "Appendices: author chronology, themes, public-domain sources, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "머리말 — 어둠 속에서 빛을 찾은 영혼의 기록",
+      "original_title": "Preface",
+      "page": 4
+     },
+     {
+      "no": 2,
+      "title_kr": "제1편. 백야 (1848)",
+      "original_title": "White Nights",
+      "page": 6
+     },
+     {
+      "no": 3,
+      "title_kr": "첫째 밤",
+      "original_title": "Night One",
+      "page": 7
+     },
+     {
+      "no": 4,
+      "title_kr": "둘째 밤",
+      "original_title": "Night Two",
+      "page": 29
+     },
+     {
+      "no": 5,
+      "title_kr": "나스텐카의 이야기",
+      "original_title": "Nastenka's Story",
+      "page": 33
+     },
+     {
+      "no": 6,
+      "title_kr": "셋째 밤",
+      "original_title": "Night Three",
+      "page": 37
+     },
+     {
+      "no": 7,
+      "title_kr": "넷째 밤",
+      "original_title": "Night Four",
+      "page": 40
+     },
+     {
+      "no": 8,
+      "title_kr": "아침",
+      "original_title": "Morning",
+      "page": 44
+     },
+     {
+      "no": 9,
+      "title_kr": "작품 해설 · 어휘 · 독서 질문",
+      "original_title": "Commentary & Questions",
+      "page": 46
+     },
+     {
+      "no": 10,
+      "title_kr": "제2편. 정직한 도둑 (1848)",
+      "original_title": "An Honest Thief",
+      "page": 49
+     },
+     {
+      "no": 11,
+      "title_kr": "어느 미지인의 이야기",
+      "original_title": "A Stranger's Story",
+      "page": 50
+     },
+     {
+      "no": 12,
+      "title_kr": "작품 해설 · 어휘 · 독서 질문",
+      "original_title": "Commentary & Questions",
+      "page": 57
+     },
+     {
+      "no": 13,
+      "title_kr": "제3편. 보복 (1873)",
+      "original_title": "Bobok",
+      "page": 59
+     },
+     {
+      "no": 14,
+      "title_kr": "어느 인물의 일기에서",
+      "original_title": "From a Certain Person's Diary",
+      "page": 60
+     },
+     {
+      "no": 15,
+      "title_kr": "작품 해설 · 어휘 · 독서 질문",
+      "original_title": "Commentary & Questions",
+      "page": 66
+     },
+     {
+      "no": 16,
+      "title_kr": "제4편. 농부 마레이 (1876)",
+      "original_title": "The Peasant Marey",
+      "page": 68
+     },
+     {
+      "no": 17,
+      "title_kr": "부활절의 기억",
+      "original_title": "An Easter Memory",
+      "page": 69
+     },
+     {
+      "no": 18,
+      "title_kr": "작품 해설 · 어휘 · 독서 질문",
+      "original_title": "Commentary & Questions",
+      "page": 74
+     },
+     {
+      "no": 19,
+      "title_kr": "제5편. 우스운 사람의 꿈 (1877)",
+      "original_title": "The Dream of a Ridiculous Man",
+      "page": 76
+     },
+     {
+      "no": 20,
+      "title_kr": "제1장 · 별빛과 권총",
+      "original_title": "Chapter 1",
+      "page": 77
+     },
+     {
+      "no": 21,
+      "title_kr": "제2장 · 기이한 질문들과 잠",
+      "original_title": "Chapter 2",
+      "page": 82
+     },
+     {
+      "no": 22,
+      "title_kr": "제3장 · 우주 비행과 낙원의 지구",
+      "original_title": "Chapter 3",
+      "page": 85
+     },
+     {
+      "no": 23,
+      "title_kr": "제4장 · 죄 없는 사람들의 사랑",
+      "original_title": "Chapter 4",
+      "page": 88
+     },
+     {
+      "no": 24,
+      "title_kr": "제5장 · 타락과 진리의 전도",
+      "original_title": "Chapter 5",
+      "page": 90
+     },
+     {
+      "no": 25,
+      "title_kr": "작품 해설 · 어휘 · 독서 질문",
+      "original_title": "Commentary & Questions",
+      "page": 93
+     },
+     {
+      "no": 26,
+      "title_kr": "작가 소개 및 연보 (1821–1881)",
+      "original_title": "Dostoevsky (1821–1881)",
+      "page": 95
+     },
+     {
+      "no": 27,
+      "title_kr": "문학 세계의 핵심 주제",
+      "original_title": "Major Themes",
+      "page": 98
+     },
+     {
+      "no": 28,
+      "title_kr": "검증된 퍼블릭 도메인 원전 목록 (KR · US PD)",
+      "original_title": "Public Domain Sources",
+      "page": 100
+     },
+     {
+      "no": 29,
+      "title_kr": "판권지 및 AI 보조 번역·편집 고지",
+      "original_title": "Colophon & AI Disclosure",
+      "page": 102
+     }
+    ],
+    "keywords_ko": [
+     "도스토옙스키",
+     "백야",
+     "정직한 도둑",
+     "보복",
+     "농부 마레이",
+     "우스운 사람의 꿈",
+     "러시아 문학",
+     "세계문학",
+     "고전 명작 단편선",
+     "완역본",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Fyodor Dostoevsky",
+     "White Nights",
+     "An Honest Thief",
+     "Bobok",
+     "The Peasant Marey",
+     "The Dream of a Ridiculous Man",
+     "Russian literature",
+     "classic short stories",
+     "Korean edition",
+     "public domain",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 세계문학 / 러시아문학 / 고전 단편소설",
+    "category_en": "Fiction > World Literature / Russian Literature / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol011, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol012-wells",
+   "series": "고전 명작 단편선",
+   "series_no": 12,
+   "vol_no": "vol012",
+   "batch": "고전 명작 단편선 시리즈 vol012 (제미나이 제작)",
+   "genre_group": "SF/환상",
+   "title_kr": "H. G. 웰스 SF 베스트 단편선",
+   "title_en": "The Best Science Fiction Short Stories of H. G. Wells (Korean Edition)",
+   "original_title": "The Best Science Fiction Short Stories of H. G. Wells",
+   "author_kr": "허버트 조지 웰스",
+   "author_en": "H. G. Wells",
+   "death_year": 1946,
+   "is_pd": true,
+   "pd_basis": "허버트 조지 웰스(H. G. Wells, 1866–1946) 1946년 별세 — 대한민국 사후 70년 기준 PD(2017년 만료). 수록 6편 초판 1894~1906년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원문(Wikisource·Project Gutenberg)만 기초로 신규 완역.",
+   "pd_notes": "KR: 사후 70년 만료(2017년). US: 전 수록작 초판 1894~1906년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 118,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 118쪽 · 2,860,940 B · sha256 a6f6b16ec58aa83f… · 추출 105,042자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(16항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 118,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "118쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic_vol012_hgwells_kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol012-wells/extracted/classic_vol012_hgwells_kr.pdf",
+     "bytes": 2860940,
+     "sha256": "a6f6b16ec58aa83f736bdc806cdd7fcda54a5fec221b168215303849646b2a5b",
+     "available": true,
+     "public_path": null,
+     "pages": 118,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol012_hgwells.png",
+     "workspace_path": "deliverables/classics-100/vol012-wells/extracted/cover_vol012_hgwells.png",
+     "bytes": 551886,
+     "sha256": "12bc5f36ab2a01543ff14e9eb82adf87af6bb670084abe8b9cb44dd7ec0e5678",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol012-wells/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 7409,
+     "sha256": "160ffd18f68a1801c8816e5983787807f49c026d9ffe9dce1dd4dc33b2834248",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic_vol012_hgwells_kr.pdf",
+   "cover": "cover_vol012_hgwells.png",
+   "editions": [
+    {
+     "edition_id": "vol012-wells-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic_vol012_hgwells_kr.pdf",
+      "cover_vol012_hgwells.png"
+     ],
+     "note": "국문 PDF 118쪽(2,860,940 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol012-wells-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol012-wells-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "들어가며 · 과학 로맨스의 선구자, H. G. 웰스",
+     "original_title": "Foreword",
+     "page": 6
+    },
+    {
+     "no": 2,
+     "title_kr": "제1장 · 장님들의 나라 (1904)",
+     "original_title": "The Country of the Blind",
+     "page": 8
+    },
+    {
+     "no": 3,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 37
+    },
+    {
+     "no": 4,
+     "title_kr": "제2장 · 별 (1897)",
+     "original_title": "The Star",
+     "page": 39
+    },
+    {
+     "no": 5,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 51
+    },
+    {
+     "no": 6,
+     "title_kr": "제3장 · 담장 속의 문 (1906)",
+     "original_title": "The Door in the Wall",
+     "page": 52
+    },
+    {
+     "no": 7,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 71
+    },
+    {
+     "no": 8,
+     "title_kr": "제4장 · 붉은 방 (1896)",
+     "original_title": "The Red Room",
+     "page": 73
+    },
+    {
+     "no": 9,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 83
+    },
+    {
+     "no": 10,
+     "title_kr": "제5장 · 도난당한 세균 (1894)",
+     "original_title": "The Stolen Bacillus",
+     "page": 85
+    },
+    {
+     "no": 11,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 93
+    },
+    {
+     "no": 12,
+     "title_kr": "제6장 · 수정 알 (1897)",
+     "original_title": "The Crystal Egg",
+     "page": 95
+    },
+    {
+     "no": 13,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 112
+    },
+    {
+     "no": 14,
+     "title_kr": "부록 1 · 작가 생애 및 주요 연보 (1866–1946)",
+     "original_title": "Chronology",
+     "page": 114
+    },
+    {
+     "no": 15,
+     "title_kr": "부록 2 · 검증된 퍼블릭 도메인 원문 출처",
+     "original_title": "Public Domain Sources",
+     "page": 116
+    },
+    {
+     "no": 16,
+     "title_kr": "판권지 및 AI 번역 활용 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 118
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "부록 1 · 작가 생애 및 주요 연보 (1866–1946)",
+     "original_title": "Chronology",
+     "page": 114
+    },
+    {
+     "title_kr": "부록 2 · 검증된 퍼블릭 도메인 원문 출처",
+     "original_title": "Public Domain Sources",
+     "page": 116
+    },
+    {
+     "title_kr": "판권지 및 AI 번역 활용 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 118
+    }
+   ],
+   "listing": {
+    "headline_ko": "현대 SF의 선구자 H. G. 웰스 대표 단편 6편 — 신규 완역 선집",
+    "blurb_ko": "《H. G. 웰스 SF 베스트 단편선》은 『타임머신』, 『우주 전쟁』의 작가 허버트 조지 웰스(1866–1946)가 1894년부터 1906년 사이에 발표한 걸작 단편 여섯 편을 모았습니다. 「장님들의 나라」, 「별」, 「담장 속의 문」, 「붉은 방」, 「도난당한 세균」, 「수정 알」을 검증된 퍼블릭 도메인 영어 원문(Wikisource·Project Gutenberg)에서 기존 번역본을 참조하지 않고 현대 한국어로 새로 번역했습니다. 각 작품 끝에는 작품 해설과 어휘·배경 주석을 수록했습니다.",
+    "highlights_ko": [
+     "대표 단편 6편 전편 완역 — 장님들의 나라 · 별 · 담장 속의 문 · 붉은 방 · 도난당한 세균 · 수정 알",
+     "작품별 해설 & 어휘·배경 주석",
+     "A5 조판(118쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+     "부록 — 작가 생애 연보(1866–1946), 검증된 원문 출처 목록, 판권지(AI 고지)"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 118 pages, 6 complete stories in Korean. H. G. Wells's landmark short fiction — The Country of the Blind, The Star, The Door in the Wall, The Red Room, The Stolen Bacillus and The Crystal Egg — freshly translated from verified public-domain English sources (Wikisource, Project Gutenberg).",
+    "highlights_en": [
+     "6 complete stories: The Country of the Blind, The Star, The Door in the Wall, The Red Room, The Stolen Bacillus, The Crystal Egg",
+     "Commentary and vocabulary/background notes for each story",
+     "Clean A5 layout (118 pages) with verified table of contents",
+     "Appendices: author chronology, public-domain sources, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "들어가며 · 과학 로맨스의 선구자, H. G. 웰스",
+      "original_title": "Foreword",
+      "page": 6
+     },
+     {
+      "no": 2,
+      "title_kr": "제1장 · 장님들의 나라 (1904)",
+      "original_title": "The Country of the Blind",
+      "page": 8
+     },
+     {
+      "no": 3,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 37
+     },
+     {
+      "no": 4,
+      "title_kr": "제2장 · 별 (1897)",
+      "original_title": "The Star",
+      "page": 39
+     },
+     {
+      "no": 5,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 51
+     },
+     {
+      "no": 6,
+      "title_kr": "제3장 · 담장 속의 문 (1906)",
+      "original_title": "The Door in the Wall",
+      "page": 52
+     },
+     {
+      "no": 7,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 71
+     },
+     {
+      "no": 8,
+      "title_kr": "제4장 · 붉은 방 (1896)",
+      "original_title": "The Red Room",
+      "page": 73
+     },
+     {
+      "no": 9,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 83
+     },
+     {
+      "no": 10,
+      "title_kr": "제5장 · 도난당한 세균 (1894)",
+      "original_title": "The Stolen Bacillus",
+      "page": 85
+     },
+     {
+      "no": 11,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 93
+     },
+     {
+      "no": 12,
+      "title_kr": "제6장 · 수정 알 (1897)",
+      "original_title": "The Crystal Egg",
+      "page": 95
+     },
+     {
+      "no": 13,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 112
+     },
+     {
+      "no": 14,
+      "title_kr": "부록 1 · 작가 생애 및 주요 연보 (1866–1946)",
+      "original_title": "Chronology",
+      "page": 114
+     },
+     {
+      "no": 15,
+      "title_kr": "부록 2 · 검증된 퍼블릭 도메인 원문 출처",
+      "original_title": "Public Domain Sources",
+      "page": 116
+     },
+     {
+      "no": 16,
+      "title_kr": "판권지 및 AI 번역 활용 고지",
+      "original_title": "Colophon & AI Disclosure",
+      "page": 118
+     }
+    ],
+    "keywords_ko": [
+     "H. G. 웰스",
+     "장님들의 나라",
+     "별",
+     "담장 속의 문",
+     "붉은 방",
+     "도난당한 세균",
+     "수정 알",
+     "SF 단편",
+     "영미 고전",
+     "고전 명작 단편선",
+     "완역본",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "H. G. Wells",
+     "The Country of the Blind",
+     "The Star",
+     "The Door in the Wall",
+     "The Red Room",
+     "The Stolen Bacillus",
+     "The Crystal Egg",
+     "science fiction",
+     "classic short stories",
+     "Korean edition",
+     "public domain",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > SF / 과학소설 / 영미 고전 단편",
+    "category_en": "Fiction > Science Fiction / Classics / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol012, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol013-lovecraft",
+   "series": "고전 명작 단편선",
+   "series_no": 13,
+   "vol_no": "vol013",
+   "batch": "고전 명작 단편선 시리즈 vol013 (제미나이 제작)",
+   "genre_group": "공포/환상",
+   "title_kr": "러브크래프트 공포 단편선",
+   "title_en": "Selected Tales of Cosmic Horror by H. P. Lovecraft (Korean Edition)",
+   "original_title": "Selected Tales of Cosmic Horror by H. P. Lovecraft",
+   "author_kr": "하워드 필립스 러브크래프트",
+   "author_en": "H. P. Lovecraft",
+   "death_year": 1937,
+   "is_pd": true,
+   "pd_basis": "하워드 필립스 러브크래프트(H. P. Lovecraft, 1890–1937) 1937년 별세 — 대한민국 사후 70년 기준 PD(2008년 만료). 수록 5편 초판 1919~1928년(크툴루의 부름 1928·우주에서 온 색채 1927·데이곤 1919·외부인 1926·픽맨의 모델 1927) — 전 작품 1930년 이전 초판 → 미국 95년 룰에서도 2026년 현재 PD 안전.",
+   "pd_notes": "KR: 사후 70년 만료(2008년). US: 전 수록작 초판 1919~1928년(≤1930) → PD 안전(1931년 이후 작품 0편).",
+   "language": "ko",
+   "pages": 114,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 114쪽 · 2,604,179 B · sha256 b748a09f2ec0a0ce… · 추출 107,644자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(10항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 114,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "114쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic_vol013_lovecraft_kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol013-lovecraft/extracted/classic_vol013_lovecraft_kr.pdf",
+     "bytes": 2604179,
+     "sha256": "b748a09f2ec0a0ce7a6da17d1d951d83607a8f0e731f54ce4a67f4485b9b3148",
+     "available": true,
+     "public_path": null,
+     "pages": 114,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol013_lovecraft.png",
+     "workspace_path": "deliverables/classics-100/vol013-lovecraft/extracted/cover_vol013_lovecraft.png",
+     "bytes": 200132,
+     "sha256": "e100dbf869f72d083c06f66038fbd44cce75ec5cbe1cadecb14bb1908dc2506f",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol013-lovecraft/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 5731,
+     "sha256": "91aa2aa5e246ceac7f5997e80c6512aa3e046efd679deae251739769fcb70be4",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic_vol013_lovecraft_kr.pdf",
+   "cover": "cover_vol013_lovecraft.png",
+   "editions": [
+    {
+     "edition_id": "vol013-lovecraft-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic_vol013_lovecraft_kr.pdf",
+      "cover_vol013_lovecraft.png"
+     ],
+     "note": "국문 PDF 114쪽(2,604,179 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol013-lovecraft-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol013-lovecraft-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "일러두기 및 저작권·AI 번역 고지",
+     "original_title": "Edition Note",
+     "page": 3
+    },
+    {
+     "no": 2,
+     "title_kr": "수록작 개관: 우주적 공포의 탄생",
+     "original_title": "Overview",
+     "page": 4
+    },
+    {
+     "no": 3,
+     "title_kr": "1. 크툴루의 부름",
+     "original_title": "The Call of Cthulhu (1928)",
+     "page": 6
+    },
+    {
+     "no": 4,
+     "title_kr": "2. 우주에서 온 색채",
+     "original_title": "The Colour Out of Space (1927)",
+     "page": 43
+    },
+    {
+     "no": 5,
+     "title_kr": "3. 데이곤",
+     "original_title": "Dagon (1919)",
+     "page": 77
+    },
+    {
+     "no": 6,
+     "title_kr": "4. 외부인",
+     "original_title": "The Outsider (1926)",
+     "page": 85
+    },
+    {
+     "no": 7,
+     "title_kr": "5. 픽맨의 모델",
+     "original_title": "Pickman's Model (1927)",
+     "page": 94
+    },
+    {
+     "no": 8,
+     "title_kr": "작가 소개 및 연보",
+     "original_title": "H. P. Lovecraft (1890–1937)",
+     "page": 111
+    },
+    {
+     "no": 9,
+     "title_kr": "검증된 퍼블릭 도메인 원문 출처 목록",
+     "original_title": "Public Domain Sources",
+     "page": 112
+    },
+    {
+     "no": 10,
+     "title_kr": "판권지 및 AI 활용 번역 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 114
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "작가 소개 및 연보",
+     "original_title": "H. P. Lovecraft (1890–1937)",
+     "page": 111
+    },
+    {
+     "title_kr": "검증된 퍼블릭 도메인 원문 출처 목록",
+     "original_title": "Public Domain Sources",
+     "page": 112
+    },
+    {
+     "title_kr": "판권지 및 AI 활용 번역 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 114
+    }
+   ],
+   "listing": {
+    "headline_ko": "인간 이성 바깥의 심연을 응시한 코스믹 호러의 거장 — H. P. 러브크래프트 대표 중·단편 5선 완역본",
+    "blurb_ko": "《러브크래프트 공포 단편선》은 20세기 우주적 공포(Cosmic Horror) 문학을 개척한 하워드 필립스 러브크래프트(1890–1937)의 대표작 다섯 편을 미국·대한민국 양국에서 퍼블릭 도메인임이 확인된 위키소스(Wikisource) 원문에서 새롭게 번역한 A5 114쪽 완역본입니다. 「크툴루의 부름」, 「우주에서 온 색채」, 「데이곤」, 「외부인」, 「픽맨의 모델」을 수록하고 각 작품 말미에 작품 해설 및 어휘 주해를 덧붙였습니다.",
+    "highlights_ko": [
+     "대표작 5편 완역 — 크툴루의 부름 · 우주에서 온 색채 · 데이곤 · 외부인 · 픽맨의 모델",
+     "각 작품 초출 정보(잡지·연도) 및 작품 해설·어휘 주해 수록",
+     "A5 조판(114쪽) — Noto Serif CJK KR, 2차 실측 검증 차례(p. 5)",
+     "부록 — 작가 소개 및 연보, 원문 출처 목록, 판권지(AI 고지)"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 114 pages, 5 complete tales in Korean. H. P. Lovecraft's cosmic horror landmarks — The Call of Cthulhu (1928), The Colour Out of Space (1927), Dagon (1919), The Outsider (1926) and Pickman's Model (1927) — freshly translated from verified public-domain English sources (Wikisource). All first published 1919–1928 (≤1930).",
+    "highlights_en": [
+     "5 complete tales: The Call of Cthulhu, The Colour Out of Space, Dagon, The Outsider, Pickman's Model",
+     "Story-by-story commentary and vocabulary notes; first-publication details",
+     "Clean A5 layout (114 pages) with verified table of contents",
+     "Appendices: author chronology, public-domain sources, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "일러두기 및 저작권·AI 번역 고지",
+      "original_title": "Edition Note",
+      "page": 3
+     },
+     {
+      "no": 2,
+      "title_kr": "수록작 개관: 우주적 공포의 탄생",
+      "original_title": "Overview",
+      "page": 4
+     },
+     {
+      "no": 3,
+      "title_kr": "1. 크툴루의 부름",
+      "original_title": "The Call of Cthulhu (1928)",
+      "page": 6
+     },
+     {
+      "no": 4,
+      "title_kr": "2. 우주에서 온 색채",
+      "original_title": "The Colour Out of Space (1927)",
+      "page": 43
+     },
+     {
+      "no": 5,
+      "title_kr": "3. 데이곤",
+      "original_title": "Dagon (1919)",
+      "page": 77
+     },
+     {
+      "no": 6,
+      "title_kr": "4. 외부인",
+      "original_title": "The Outsider (1926)",
+      "page": 85
+     },
+     {
+      "no": 7,
+      "title_kr": "5. 픽맨의 모델",
+      "original_title": "Pickman's Model (1927)",
+      "page": 94
+     },
+     {
+      "no": 8,
+      "title_kr": "작가 소개 및 연보",
+      "original_title": "H. P. Lovecraft (1890–1937)",
+      "page": 111
+     },
+     {
+      "no": 9,
+      "title_kr": "검증된 퍼블릭 도메인 원문 출처 목록",
+      "original_title": "Public Domain Sources",
+      "page": 112
+     },
+     {
+      "no": 10,
+      "title_kr": "판권지 및 AI 활용 번역 고지",
+      "original_title": "Colophon & AI Disclosure",
+      "page": 114
+     }
+    ],
+    "keywords_ko": [
+     "러브크래프트",
+     "크툴루의 부름",
+     "우주에서 온 색채",
+     "데이곤",
+     "외부인",
+     "픽맨의 모델",
+     "코스믹 호러",
+     "공포소설",
+     "영미 고전",
+     "고전 명작 단편선",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "H. P. Lovecraft",
+     "The Call of Cthulhu",
+     "The Colour Out of Space",
+     "Dagon",
+     "The Outsider",
+     "Pickman's Model",
+     "cosmic horror",
+     "classic horror",
+     "Korean edition",
+     "public domain",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 공포/호러 / 영미 고전 / 단편소설",
+    "category_en": "Fiction > Horror / Classics / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol013, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol014-stevenson",
+   "series": "고전 명작 단편선",
+   "series_no": 14,
+   "vol_no": "vol014",
+   "batch": "고전 명작 단편선 시리즈 vol014 (제미나이 제작)",
+   "genre_group": "미스터리/모험",
+   "title_kr": "스티븐슨 미스터리·모험 단편선",
+   "title_en": "Robert Louis Stevenson: Mystery & Adventure Tales (Korean Edition)",
+   "original_title": "Robert Louis Stevenson: Mystery & Adventure Tales",
+   "author_kr": "로버트 루이스 스티븐슨",
+   "author_en": "Robert Louis Stevenson",
+   "death_year": 1894,
+   "is_pd": true,
+   "pd_basis": "로버트 루이스 스티븐슨(Robert Louis Stevenson, 1850–1894) 1894년 별세 — 대한민국 사후 70년 기준 PD(1964년 만료). 수록 4편 초판 1884~1891년(지킬 박사와 하이드 1886·병 속의 도깨비 1891·마크하임 1885·시체 도둑 1884) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원문(Project Gutenberg·English Wikisource)만 기초로 신규 완역.",
+   "pd_notes": "KR: 사후 70년 만료(1964년). US: 전 수록작 초판 1884~1891년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 126,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 126쪽 · 1,565,018 B · sha256 e48e39bd8f863a3a… · 추출 51,917자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(27항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 126,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "126쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic_vol014_stevenson_kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol014-stevenson/extracted/classic_vol014_stevenson_kr.pdf",
+     "bytes": 1565018,
+     "sha256": "e48e39bd8f863a3aac59656e7c423a596973d5c2abcf569aa4c2e0556fe9eb08",
+     "available": true,
+     "public_path": null,
+     "pages": 126,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol014_stevenson.png",
+     "workspace_path": "deliverables/classics-100/vol014-stevenson/extracted/cover_vol014_stevenson.png",
+     "bytes": 288597,
+     "sha256": "aea7c0ea34f1311bf6d8da196dcc7738c37068daa180dd42f8539bd0778fac6f",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol014-stevenson/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 5745,
+     "sha256": "3084097afa8c4c14becca106129887a6db51cfb0bab985467013d09283f21ea6",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic_vol014_stevenson_kr.pdf",
+   "cover": "cover_vol014_stevenson.png",
+   "editions": [
+    {
+     "edition_id": "vol014-stevenson-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic_vol014_stevenson_kr.pdf",
+      "cover_vol014_stevenson.png"
+     ],
+     "note": "국문 PDF 126쪽(1,565,018 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol014-stevenson-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol014-stevenson-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "들어가며 · 이 책을 읽는 법",
+     "original_title": "Introduction",
+     "page": 6
+    },
+    {
+     "no": 2,
+     "title_kr": "작가 소개 및 생애 연보",
+     "original_title": "Author Chronology",
+     "page": 8
+    },
+    {
+     "no": 3,
+     "title_kr": "제1부 · 지킬 박사와 하이드 씨의 기이한 사건",
+     "original_title": "Strange Case of Dr Jekyll and Mr Hyde (1886)",
+     "page": 15
+    },
+    {
+     "no": 4,
+     "title_kr": "제1장. 문에 얽힌 이야기",
+     "original_title": "Story of the Door",
+     "page": 16
+    },
+    {
+     "no": 5,
+     "title_kr": "제2장. 하이드 씨를 찾아서",
+     "original_title": "Search for Mr. Hyde",
+     "page": 28
+    },
+    {
+     "no": 6,
+     "title_kr": "제3장. 지킬 박사는 아주 평온했다",
+     "original_title": "Dr. Jekyll Was Quite at Ease",
+     "page": 37
+    },
+    {
+     "no": 7,
+     "title_kr": "제4장. 커루 살인 사건",
+     "original_title": "The Carew Murder Case",
+     "page": 41
+    },
+    {
+     "no": 8,
+     "title_kr": "제5장. 편지 사건",
+     "original_title": "Incident of the Letter",
+     "page": 47
+    },
+    {
+     "no": 9,
+     "title_kr": "제6장. 래니언 박사의 기이한 사건",
+     "original_title": "Incident of Dr. Lanyon",
+     "page": 51
+    },
+    {
+     "no": 10,
+     "title_kr": "제7장. 창가의 사건",
+     "original_title": "Incident at the Window",
+     "page": 55
+    },
+    {
+     "no": 11,
+     "title_kr": "제8장. 마지막 밤",
+     "original_title": "The Last Night",
+     "page": 58
+    },
+    {
+     "no": 12,
+     "title_kr": "제9장. 래니언 박사의 수기",
+     "original_title": "Dr. Lanyon's Narrative",
+     "page": 63
+    },
+    {
+     "no": 13,
+     "title_kr": "제10장. 헨리 지킬의 사건 전말 진술서",
+     "original_title": "Henry Jekyll's Full Statement of the Case",
+     "page": 67
+    },
+    {
+     "no": 14,
+     "title_kr": "작품 해설 및 어휘·배경 주석",
+     "original_title": "Commentary & Notes",
+     "page": 72
+    },
+    {
+     "no": 15,
+     "title_kr": "제2부 · 병 속의 도깨비",
+     "original_title": "The Bottle Imp (1891)",
+     "page": 75
+    },
+    {
+     "no": 16,
+     "title_kr": "1. 샌프란시스코의 신비한 유리병",
+     "original_title": "Chapter 1",
+     "page": 76
+    },
+    {
+     "no": 17,
+     "title_kr": "2. 코나 해안의 저택과 코쿠아",
+     "original_title": "Chapter 2",
+     "page": 81
+    },
+    {
+     "no": 18,
+     "title_kr": "3. 1센트의 역설",
+     "original_title": "Chapter 3",
+     "page": 85
+    },
+    {
+     "no": 19,
+     "title_kr": "4. 타히티의 항구와 사랑의 거래",
+     "original_title": "Chapter 4",
+     "page": 89
+    },
+    {
+     "no": 20,
+     "title_kr": "작품 해설 및 어휘·배경 주석",
+     "original_title": "Commentary & Notes",
+     "page": 92
+    },
+    {
+     "no": 21,
+     "title_kr": "제3부 · 마크하임",
+     "original_title": "Markheim (1885)",
+     "page": 95
+    },
+    {
+     "no": 22,
+     "title_kr": "작품 해설 및 어휘·배경 주석",
+     "original_title": "Commentary & Notes",
+     "page": 105
+    },
+    {
+     "no": 23,
+     "title_kr": "제4부 · 시체 도둑",
+     "original_title": "The Body Snatcher (1884)",
+     "page": 107
+    },
+    {
+     "no": 24,
+     "title_kr": "작품 해설 및 어휘·배경 주석",
+     "original_title": "Commentary & Notes",
+     "page": 118
+    },
+    {
+     "no": 25,
+     "title_kr": "종합 해제 · 그림자와 선택의 문학",
+     "original_title": "Afterword",
+     "page": 121
+    },
+    {
+     "no": 26,
+     "title_kr": "저본(퍼블릭 도메인 원문 출처) 목록",
+     "original_title": "Public Domain Sources",
+     "page": 124
+    },
+    {
+     "no": 27,
+     "title_kr": "판권지 및 AI 보조 번역 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 126
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "종합 해제 · 그림자와 선택의 문학",
+     "original_title": "Afterword",
+     "page": 121
+    },
+    {
+     "title_kr": "저본(퍼블릭 도메인 원문 출처) 목록",
+     "original_title": "Public Domain Sources",
+     "page": 124
+    },
+    {
+     "title_kr": "판권지 및 AI 보조 번역 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 126
+    }
+   ],
+   "listing": {
+    "headline_ko": "안개 낀 런던의 이중성부터 남태평양의 저주받은 유리병까지 — 스티븐슨 미스터리·모험 단편 4편 신규 완역",
+    "blurb_ko": "《스티븐슨 미스터리·모험 단편선》은 스코틀랜드 출신의 세계적 이야기꾼 로버트 루이스 스티븐슨(1850–1894)의 대표 중·단편 네 편 — 『지킬 박사와 하이드 씨의 기이한 사건』(전 10장), 「병 속의 도깨비」, 「마크하임」, 「시체 도둑」 — 을 검증된 퍼블릭 도메인 영어 원문에서 직접 대조·번역한 제14권입니다. 작품별 해설과 어휘·배경 주석, 종합 해제를 수록했습니다.",
+    "highlights_ko": [
+     "지킬 박사와 하이드(전 10장 완역) · 병 속의 도깨비 · 마크하임 · 시체 도둑 4편 수록",
+     "작품별 해설 및 어휘·배경 주석, 종합 해제 〈그림자와 선택의 문학〉",
+     "A5 조판(126쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+     "부록 — 작가 생애 연보, 저본(PD 원문 출처) 목록, 판권지(AI 고지)"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 126 pages, 4 complete works in Korean: Strange Case of Dr Jekyll and Mr Hyde (all 10 chapters), The Bottle Imp, Markheim and The Body Snatcher — freshly translated from verified public-domain English sources (Project Gutenberg, English Wikisource).",
+    "highlights_en": [
+     "4 complete works: Dr Jekyll and Mr Hyde, The Bottle Imp, Markheim, The Body Snatcher",
+     "Commentary and vocabulary/background notes; comprehensive afterword",
+     "Clean A5 layout (126 pages) with verified table of contents",
+     "Appendices: author chronology, public-domain sources, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "들어가며 · 이 책을 읽는 법",
+      "original_title": "Introduction",
+      "page": 6
+     },
+     {
+      "no": 2,
+      "title_kr": "작가 소개 및 생애 연보",
+      "original_title": "Author Chronology",
+      "page": 8
+     },
+     {
+      "no": 3,
+      "title_kr": "제1부 · 지킬 박사와 하이드 씨의 기이한 사건",
+      "original_title": "Strange Case of Dr Jekyll and Mr Hyde (1886)",
+      "page": 15
+     },
+     {
+      "no": 4,
+      "title_kr": "제1장. 문에 얽힌 이야기",
+      "original_title": "Story of the Door",
+      "page": 16
+     },
+     {
+      "no": 5,
+      "title_kr": "제2장. 하이드 씨를 찾아서",
+      "original_title": "Search for Mr. Hyde",
+      "page": 28
+     },
+     {
+      "no": 6,
+      "title_kr": "제3장. 지킬 박사는 아주 평온했다",
+      "original_title": "Dr. Jekyll Was Quite at Ease",
+      "page": 37
+     },
+     {
+      "no": 7,
+      "title_kr": "제4장. 커루 살인 사건",
+      "original_title": "The Carew Murder Case",
+      "page": 41
+     },
+     {
+      "no": 8,
+      "title_kr": "제5장. 편지 사건",
+      "original_title": "Incident of the Letter",
+      "page": 47
+     },
+     {
+      "no": 9,
+      "title_kr": "제6장. 래니언 박사의 기이한 사건",
+      "original_title": "Incident of Dr. Lanyon",
+      "page": 51
+     },
+     {
+      "no": 10,
+      "title_kr": "제7장. 창가의 사건",
+      "original_title": "Incident at the Window",
+      "page": 55
+     },
+     {
+      "no": 11,
+      "title_kr": "제8장. 마지막 밤",
+      "original_title": "The Last Night",
+      "page": 58
+     },
+     {
+      "no": 12,
+      "title_kr": "제9장. 래니언 박사의 수기",
+      "original_title": "Dr. Lanyon's Narrative",
+      "page": 63
+     },
+     {
+      "no": 13,
+      "title_kr": "제10장. 헨리 지킬의 사건 전말 진술서",
+      "original_title": "Henry Jekyll's Full Statement of the Case",
+      "page": 67
+     },
+     {
+      "no": 14,
+      "title_kr": "작품 해설 및 어휘·배경 주석",
+      "original_title": "Commentary & Notes",
+      "page": 72
+     },
+     {
+      "no": 15,
+      "title_kr": "제2부 · 병 속의 도깨비",
+      "original_title": "The Bottle Imp (1891)",
+      "page": 75
+     },
+     {
+      "no": 16,
+      "title_kr": "1. 샌프란시스코의 신비한 유리병",
+      "original_title": "Chapter 1",
+      "page": 76
+     },
+     {
+      "no": 17,
+      "title_kr": "2. 코나 해안의 저택과 코쿠아",
+      "original_title": "Chapter 2",
+      "page": 81
+     },
+     {
+      "no": 18,
+      "title_kr": "3. 1센트의 역설",
+      "original_title": "Chapter 3",
+      "page": 85
+     },
+     {
+      "no": 19,
+      "title_kr": "4. 타히티의 항구와 사랑의 거래",
+      "original_title": "Chapter 4",
+      "page": 89
+     },
+     {
+      "no": 20,
+      "title_kr": "작품 해설 및 어휘·배경 주석",
+      "original_title": "Commentary & Notes",
+      "page": 92
+     },
+     {
+      "no": 21,
+      "title_kr": "제3부 · 마크하임",
+      "original_title": "Markheim (1885)",
+      "page": 95
+     },
+     {
+      "no": 22,
+      "title_kr": "작품 해설 및 어휘·배경 주석",
+      "original_title": "Commentary & Notes",
+      "page": 105
+     },
+     {
+      "no": 23,
+      "title_kr": "제4부 · 시체 도둑",
+      "original_title": "The Body Snatcher (1884)",
+      "page": 107
+     },
+     {
+      "no": 24,
+      "title_kr": "작품 해설 및 어휘·배경 주석",
+      "original_title": "Commentary & Notes",
+      "page": 118
+     },
+     {
+      "no": 25,
+      "title_kr": "종합 해제 · 그림자와 선택의 문학",
+      "original_title": "Afterword",
+      "page": 121
+     },
+     {
+      "no": 26,
+      "title_kr": "저본(퍼블릭 도메인 원문 출처) 목록",
+      "original_title": "Public Domain Sources",
+      "page": 124
+     },
+     {
+      "no": 27,
+      "title_kr": "판권지 및 AI 보조 번역 고지",
+      "original_title": "Colophon & AI Disclosure",
+      "page": 126
+     }
+    ],
+    "keywords_ko": [
+     "스티븐슨",
+     "지킬 박사와 하이드",
+     "병 속의 도깨비",
+     "마크하임",
+     "시체 도둑",
+     "고딕 미스터리",
+     "영미 고전",
+     "고전 명작 단편선",
+     "완역본",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Robert Louis Stevenson",
+     "Dr Jekyll and Mr Hyde",
+     "The Bottle Imp",
+     "Markheim",
+     "The Body Snatcher",
+     "gothic mystery",
+     "classic short stories",
+     "Korean edition",
+     "public domain",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 미스터리/고딕 / 영미 고전 / 단편소설",
+    "category_en": "Fiction > Mystery & Detective / Classics / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol014, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol015-hawthorne",
+   "series": "고전 명작 단편선",
+   "series_no": 15,
+   "vol_no": "vol015",
+   "batch": "고전 명작 단편선 시리즈 vol015 (제미나이 제작)",
+   "genre_group": "세계 문학",
+   "title_kr": "나다니엘 호손 고전 단편선",
+   "title_en": "Selected Classic Short Stories by Nathaniel Hawthorne (Korean Edition)",
+   "original_title": "Selected Classic Short Stories by Nathaniel Hawthorne",
+   "author_kr": "나다니엘 호손",
+   "author_en": "Nathaniel Hawthorne",
+   "death_year": 1864,
+   "is_pd": true,
+   "pd_basis": "나다니엘 호손(Nathaniel Hawthorne, 1804–1864) 1864년 별세 — 대한민국 사후 70년 및 미국 PD. 수록 6편 초판 1835~1844년(목사의 검은 베일 1836·젊은 굿맨 브라운 1835·라파치니의 딸 1844·모반 1843·웨이크필드 1835·하이데거 박사의 실험 1837) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원전(위키소스·프로젝트 구텐베르크)에서 직접 번역.",
+   "pd_notes": "KR: 사후 70년 만료(1934년). US: 전 수록작 초판 1835~1844년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 135,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 135쪽 · 1,711,957 B · sha256 147fbdc0ade50c2a… · 추출 115,923자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(9항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 135,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "135쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic_vol015_hawthorne_kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol015-hawthorne/extracted/classic_vol015_hawthorne_kr.pdf",
+     "bytes": 1711957,
+     "sha256": "147fbdc0ade50c2a9f0b62698a2f98ae1a27afce786b3f144df9b15a24442df2",
+     "available": true,
+     "public_path": null,
+     "pages": 135,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol015_hawthorne.png",
+     "workspace_path": "deliverables/classics-100/vol015-hawthorne/extracted/cover_vol015_hawthorne.png",
+     "bytes": 368035,
+     "sha256": "707e15491aa3c8859afe3a40b35f734ef02695773d0ea0e6ccc4fd19f75f77b8",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol015-hawthorne/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 6302,
+     "sha256": "8dc0871dc0a1fad3b5751d2c428e2f7d3f10b0d72646fa4d30f399983e361370",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic_vol015_hawthorne_kr.pdf",
+   "cover": "cover_vol015_hawthorne.png",
+   "editions": [
+    {
+     "edition_id": "vol015-hawthorne-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic_vol015_hawthorne_kr.pdf",
+      "cover_vol015_hawthorne.png"
+     ],
+     "note": "국문 PDF 135쪽(1,711,957 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol015-hawthorne-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol015-hawthorne-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "작가 소개 및 연보: 나다니엘 호손 (1804–1864)",
+     "original_title": "Author Biography & Chronology",
+     "page": 6
+    },
+    {
+     "no": 2,
+     "title_kr": "제1편 · 목사의 검은 베일",
+     "original_title": "The Minister's Black Veil (1836)",
+     "page": 8
+    },
+    {
+     "no": 3,
+     "title_kr": "제2편 · 젊은 굿맨 브라운",
+     "original_title": "Young Goodman Brown (1835)",
+     "page": 27
+    },
+    {
+     "no": 4,
+     "title_kr": "제3편 · 라파치니의 딸",
+     "original_title": "Rappaccini's Daughter (1844)",
+     "page": 46
+    },
+    {
+     "no": 5,
+     "title_kr": "제4편 · 모반",
+     "original_title": "The Birth-Mark (1843)",
+     "page": 84
+    },
+    {
+     "no": 6,
+     "title_kr": "제5편 · 웨이크필드",
+     "original_title": "Wakefield (1835)",
+     "page": 107
+    },
+    {
+     "no": 7,
+     "title_kr": "제6편 · 하이데거 박사의 실험",
+     "original_title": "Dr. Heidegger's Experiment (1837)",
+     "page": 120
+    },
+    {
+     "no": 8,
+     "title_kr": "원문 출처 및 퍼블릭 도메인 검증 목록",
+     "original_title": "Public Domain Sources",
+     "page": 134
+    },
+    {
+     "no": 9,
+     "title_kr": "판권지 및 AI 번역 활용 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 135
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "원문 출처 및 퍼블릭 도메인 검증 목록",
+     "original_title": "Public Domain Sources",
+     "page": 134
+    },
+    {
+     "title_kr": "판권지 및 AI 번역 활용 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 135
+    }
+   ],
+   "listing": {
+    "headline_ko": "청교도적 죄의식과 인간 내면의 심연 — 나다니엘 호손 대표 단편 6편 신규 완역",
+    "blurb_ko": "《나다니엘 호손 고전 단편선》은 19세기 미국 문학의 거장 나다니엘 호손(1804–1864)의 대표 단편 6편 — 「목사의 검은 베일」, 「젊은 굿맨 브라운」, 「라파치니의 딸」, 「모반」, 「웨이크필드」, 「하이데거 박사의 실험」 — 을 검증된 퍼블릭 도메인 영문 원전에서 직접 새로 번역한 제15권입니다. 각 작품 말미에 작품 해설과 주요 어휘·배경 메모를 덧붙였습니다.",
+    "highlights_ko": [
+     "대표 단편 6편 완역 — 목사의 검은 베일 · 젊은 굿맨 브라운 · 라파치니의 딸 · 모반 · 웨이크필드 · 하이데거 박사의 실험",
+     "작품별 해설 & 어휘·배경 메모 수록",
+     "A5 조판(135쪽) — Noto Serif CJK KR, 2단계 검증 목차(p. 5)",
+     "부록 — 작가 소개 및 연보(1804–1864), 원문 출처 검증 목록, 판권지(AI 고지)"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 135 pages, 6 complete stories in Korean. Nathaniel Hawthorne's classic tales — The Minister's Black Veil, Young Goodman Brown, Rappaccini's Daughter, The Birth-Mark, Wakefield and Dr. Heidegger's Experiment — freshly translated from verified public-domain English sources (Wikisource, Project Gutenberg).",
+    "highlights_en": [
+     "6 complete stories: The Minister's Black Veil, Young Goodman Brown, Rappaccini's Daughter, The Birth-Mark, Wakefield, Dr. Heidegger's Experiment",
+     "Commentary and vocabulary/background notes for each story",
+     "Clean A5 layout (135 pages) with verified table of contents",
+     "Appendices: author chronology, public-domain source verification, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "작가 소개 및 연보: 나다니엘 호손 (1804–1864)",
+      "original_title": "Author Biography & Chronology",
+      "page": 6
+     },
+     {
+      "no": 2,
+      "title_kr": "제1편 · 목사의 검은 베일",
+      "original_title": "The Minister's Black Veil (1836)",
+      "page": 8
+     },
+     {
+      "no": 3,
+      "title_kr": "제2편 · 젊은 굿맨 브라운",
+      "original_title": "Young Goodman Brown (1835)",
+      "page": 27
+     },
+     {
+      "no": 4,
+      "title_kr": "제3편 · 라파치니의 딸",
+      "original_title": "Rappaccini's Daughter (1844)",
+      "page": 46
+     },
+     {
+      "no": 5,
+      "title_kr": "제4편 · 모반",
+      "original_title": "The Birth-Mark (1843)",
+      "page": 84
+     },
+     {
+      "no": 6,
+      "title_kr": "제5편 · 웨이크필드",
+      "original_title": "Wakefield (1835)",
+      "page": 107
+     },
+     {
+      "no": 7,
+      "title_kr": "제6편 · 하이데거 박사의 실험",
+      "original_title": "Dr. Heidegger's Experiment (1837)",
+      "page": 120
+     },
+     {
+      "no": 8,
+      "title_kr": "원문 출처 및 퍼블릭 도메인 검증 목록",
+      "original_title": "Public Domain Sources",
+      "page": 134
+     },
+     {
+      "no": 9,
+      "title_kr": "판권지 및 AI 번역 활용 고지",
+      "original_title": "Colophon & AI Disclosure",
+      "page": 135
+     }
+    ],
+    "keywords_ko": [
+     "나다니엘 호손",
+     "목사의 검은 베일",
+     "젊은 굿맨 브라운",
+     "라파치니의 딸",
+     "모반",
+     "웨이크필드",
+     "하이데거 박사의 실험",
+     "미국 고전",
+     "고전 명작 단편선",
+     "완역본",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Nathaniel Hawthorne",
+     "The Minister's Black Veil",
+     "Young Goodman Brown",
+     "Rappaccini's Daughter",
+     "The Birth-Mark",
+     "Wakefield",
+     "Dr. Heidegger's Experiment",
+     "American classics",
+     "Korean edition",
+     "public domain",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 세계문학 / 미국문학 / 고전 단편소설",
+    "category_en": "Fiction > World Literature / American Literature / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol015, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol016-verne",
+   "series": "고전 명작 단편선",
+   "series_no": 16,
+   "vol_no": "vol016",
+   "batch": "고전 명작 단편선 시리즈 vol016 (제미나이 제작)",
+   "genre_group": "SF/모험",
+   "title_kr": "쥘 베른 모험·SF 단편선",
+   "title_en": "Selected Adventure & SF Short Stories of Jules Verne (Korean Edition)",
+   "original_title": "Jules Verne: Selected Adventure & SF Short Stories",
+   "author_kr": "쥘 베른",
+   "author_en": "Jules Verne",
+   "death_year": 1905,
+   "is_pd": true,
+   "pd_basis": "쥘 베른(Jules Verne, 1828–1905) 1905년 별세 — 대한민국 사후 70년 기준 PD(1975년 만료). 제5편 「2889년의 하루」 공동 집필자 미셸 베른(Michel Verne, 1861–1925) 역시 사후 70년 이상 경과. 수록 5편 초판 1851~1889년(공중의 비극 1851·자카리우스 영감 1854·얼음 속의 겨울 1855·옥스 박사의 실험 1872·2889년의 하루 1889) → 미국 95년 룰에서도 PD.",
+   "pd_notes": "KR: 사후 70년 만료(1975년). US: 전 수록작 초판 1851~1889년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 112,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 112쪽 · 1,869,584 B · sha256 f29da35f2454b03a… · 추출 48,014자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(13항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 112,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "112쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic_vol016_verne_kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol016-verne/extracted/classic_vol016_verne_kr.pdf",
+     "bytes": 1869584,
+     "sha256": "f29da35f2454b03aab04cd6377619d5dea838f1dff78c942bf57c4cf6ed501ea",
+     "available": true,
+     "public_path": null,
+     "pages": 112,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol016_verne.png",
+     "workspace_path": "deliverables/classics-100/vol016-verne/extracted/cover_vol016_verne.png",
+     "bytes": 745872,
+     "sha256": "2923cd327287c7a4cf43eba3ca78c062a158bd9f8d2548ef234c3e5933427e19",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol016-verne/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 5374,
+     "sha256": "26ae5f044a9f6859845e15f388a0e0f6ac7f2c02a31ef7a13fb3ccca1ef50864",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic_vol016_verne_kr.pdf",
+   "cover": "cover_vol016_verne.png",
+   "editions": [
+    {
+     "edition_id": "vol016-verne-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic_vol016_verne_kr.pdf",
+      "cover_vol016_verne.png"
+     ],
+     "note": "국문 PDF 112쪽(1,869,584 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol016-verne-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol016-verne-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "작가의 생애와 문학 세계",
+     "original_title": "Author Biography",
+     "page": 6
+    },
+    {
+     "no": 2,
+     "title_kr": "제1편. 공중의 비극",
+     "original_title": "A Drama in the Air (1851)",
+     "page": 10
+    },
+    {
+     "no": 3,
+     "title_kr": "해설·어휘 주석 · 원문 발췌",
+     "original_title": "Commentary & Notes",
+     "page": 29
+    },
+    {
+     "no": 4,
+     "title_kr": "제2편. 자카리우스 영감",
+     "original_title": "Master Zacharius (1854)",
+     "page": 33
+    },
+    {
+     "no": 5,
+     "title_kr": "해설·어휘 주석 · 원문 발췌",
+     "original_title": "Commentary & Notes",
+     "page": 51
+    },
+    {
+     "no": 6,
+     "title_kr": "제3편. 얼음 속의 겨울",
+     "original_title": "A Winter Amid the Ice (1855)",
+     "page": 55
+    },
+    {
+     "no": 7,
+     "title_kr": "해설·어휘 주석 · 원문 발췌",
+     "original_title": "Commentary & Notes",
+     "page": 75
+    },
+    {
+     "no": 8,
+     "title_kr": "제4편. 옥스 박사의 실험",
+     "original_title": "Doctor Ox's Experiment (1872)",
+     "page": 79
+    },
+    {
+     "no": 9,
+     "title_kr": "해설·어휘 주석 · 원문 발췌",
+     "original_title": "Commentary & Notes",
+     "page": 92
+    },
+    {
+     "no": 10,
+     "title_kr": "제5편. 2889년의 하루",
+     "original_title": "In the Year 2889 (1889)",
+     "page": 96
+    },
+    {
+     "no": 11,
+     "title_kr": "해설·어휘 주석 · 원문 발췌",
+     "original_title": "Commentary & Notes",
+     "page": 106
+    },
+    {
+     "no": 12,
+     "title_kr": "부록: 검증된 퍼블릭 도메인 원문 출처",
+     "original_title": "Public Domain Sources",
+     "page": 110
+    },
+    {
+     "no": 13,
+     "title_kr": "판권지 및 AI 보조 번역 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 112
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "부록: 검증된 퍼블릭 도메인 원문 출처",
+     "original_title": "Public Domain Sources",
+     "page": 110
+    },
+    {
+     "title_kr": "판권지 및 AI 보조 번역 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 112
+    }
+   ],
+   "listing": {
+    "headline_ko": "하늘·시간·극지·과학 풍자·29세기 미래 도시 — 쥘 베른 모험·SF 단편 5편 신규 완역",
+    "blurb_ko": "《쥘 베른 모험·SF 단편선》은 현대 과학소설(SF)의 아버지 쥘 베른(1828–1905)의 핵심 단편 5편 — 「공중의 비극」, 「자카리우스 영감」, 「얼음 속의 겨울」, 「옥스 박사의 실험」, 「2889년의 하루」 — 을 검증된 퍼블릭 도메인 영문·불문 원전(Project Gutenberg, Wikisource)에서 새로 번역한 무료 기획판입니다. 전 작품에 원문 발췌, 작품 해설, 핵심 어휘·배경 주석, 독서 토론 질문을 수록했습니다.",
+    "highlights_ko": [
+     "대표 단편 5편 완역 — 공중의 비극 · 자카리우스 영감 · 얼음 속의 겨울 · 옥스 박사의 실험 · 2889년의 하루",
+     "전 작품 원문 발췌(원문과 함께 읽기) · 작품 해설 · 핵심 어휘·배경 주석 · 독서 토론 질문",
+     "A5 조판(112쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+     "부록 — 작가 생애·연보, 검증된 PD 원문 출처 URL 목록, 판권지(AI 고지)"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 112 pages, 5 complete stories in Korean. Jules Verne's adventure & SF short fiction — A Drama in the Air, Master Zacharius, A Winter Amid the Ice, Doctor Ox's Experiment and In the Year 2889 — freshly translated from verified public-domain sources (Project Gutenberg, Wikisource), with source excerpts and commentary.",
+    "highlights_en": [
+     "5 complete stories: A Drama in the Air, Master Zacharius, A Winter Amid the Ice, Doctor Ox's Experiment, In the Year 2889",
+     "Original-text excerpts, commentary, vocabulary/background notes and discussion questions",
+     "Clean A5 layout (112 pages) with verified table of contents",
+     "Appendices: author chronology, public-domain sources, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "작가의 생애와 문학 세계",
+      "original_title": "Author Biography",
+      "page": 6
+     },
+     {
+      "no": 2,
+      "title_kr": "제1편. 공중의 비극",
+      "original_title": "A Drama in the Air (1851)",
+      "page": 10
+     },
+     {
+      "no": 3,
+      "title_kr": "해설·어휘 주석 · 원문 발췌",
+      "original_title": "Commentary & Notes",
+      "page": 29
+     },
+     {
+      "no": 4,
+      "title_kr": "제2편. 자카리우스 영감",
+      "original_title": "Master Zacharius (1854)",
+      "page": 33
+     },
+     {
+      "no": 5,
+      "title_kr": "해설·어휘 주석 · 원문 발췌",
+      "original_title": "Commentary & Notes",
+      "page": 51
+     },
+     {
+      "no": 6,
+      "title_kr": "제3편. 얼음 속의 겨울",
+      "original_title": "A Winter Amid the Ice (1855)",
+      "page": 55
+     },
+     {
+      "no": 7,
+      "title_kr": "해설·어휘 주석 · 원문 발췌",
+      "original_title": "Commentary & Notes",
+      "page": 75
+     },
+     {
+      "no": 8,
+      "title_kr": "제4편. 옥스 박사의 실험",
+      "original_title": "Doctor Ox's Experiment (1872)",
+      "page": 79
+     },
+     {
+      "no": 9,
+      "title_kr": "해설·어휘 주석 · 원문 발췌",
+      "original_title": "Commentary & Notes",
+      "page": 92
+     },
+     {
+      "no": 10,
+      "title_kr": "제5편. 2889년의 하루",
+      "original_title": "In the Year 2889 (1889)",
+      "page": 96
+     },
+     {
+      "no": 11,
+      "title_kr": "해설·어휘 주석 · 원문 발췌",
+      "original_title": "Commentary & Notes",
+      "page": 106
+     },
+     {
+      "no": 12,
+      "title_kr": "부록: 검증된 퍼블릭 도메인 원문 출처",
+      "original_title": "Public Domain Sources",
+      "page": 110
+     },
+     {
+      "no": 13,
+      "title_kr": "판권지 및 AI 보조 번역 고지",
+      "original_title": "Colophon & AI Disclosure",
+      "page": 112
+     }
+    ],
+    "keywords_ko": [
+     "쥘 베른",
+     "공중의 비극",
+     "자카리우스 영감",
+     "얼음 속의 겨울",
+     "옥스 박사의 실험",
+     "2889년의 하루",
+     "SF 단편",
+     "모험 소설",
+     "고전 명작 단편선",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Jules Verne",
+     "A Drama in the Air",
+     "Master Zacharius",
+     "A Winter Amid the Ice",
+     "Doctor Ox's Experiment",
+     "In the Year 2889",
+     "science fiction",
+     "adventure",
+     "Korean edition",
+     "public domain",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > SF·과학소설 / 프랑스문학 / 모험 단편",
+    "category_en": "Fiction > Science Fiction / French Literature / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol016, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol017-akutagawa",
+   "series": "고전 명작 단편선",
+   "series_no": 17,
+   "vol_no": "vol017",
+   "batch": "고전 명작 단편선 시리즈 vol017 (제미나이 제작)",
+   "genre_group": "세계 문학",
+   "title_kr": "아쿠타가와 류노스케 걸작 단편선",
+   "title_en": "Selected Masterpieces of Ryūnosuke Akutagawa (Korean Edition)",
+   "original_title": "芥川龍之介 傑作短編集",
+   "author_kr": "아쿠타가와 류노스케",
+   "author_en": "Ryūnosuke Akutagawa",
+   "death_year": 1927,
+   "is_pd": true,
+   "pd_basis": "아쿠타가와 류노스케(芥川龍之介, 1892–1927) 1927년 별세 — 일본(사후 70년, 1998년 만료)·대한민국·미국 PD. 수록 6편 초판 1915~1922년(라쇼몽 1915·코 1916·거미줄 1918·지옥변 1918·두자춘 1920·덤불 속 1922) — 전 작품 1930년 이전 초판 → 미국 95년 룰에서도 PD. 청공문고(青空文庫) 공공도메인 일본어 원전 직접 완역.",
+   "pd_notes": "KR: 사후 70년 만료(1998년). US: 전 수록작 초판 1915~1922년(≤1930) → PD 안전(1931년 이후 작품 0편). JP: 1998년 만료.",
+   "language": "ko",
+   "pages": 117,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 117쪽 · 4,010,709 B · sha256 6273ce2a81c339f1… · 추출 84,368자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(17항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 117,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "117쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic_vol017_akutagawa_kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol017-akutagawa/extracted/classic_vol017_akutagawa_kr.pdf",
+     "bytes": 4010709,
+     "sha256": "6273ce2a81c339f1e1983cbb2519640ea92e4cab1d7acf080be6737caa969ace",
+     "available": true,
+     "public_path": null,
+     "pages": 117,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol017_akutagawa.png",
+     "workspace_path": "deliverables/classics-100/vol017-akutagawa/extracted/cover_vol017_akutagawa.png",
+     "bytes": 2953446,
+     "sha256": "588c61010523f07710abc6221160ef10c5efb4bb6f97e178ca7dad0a167402fd",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol017-akutagawa/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 7372,
+     "sha256": "677601d410cc72ff85a3a3cf2de4a6a6caf1641af34116d9c83a1afe0c0100d0",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic_vol017_akutagawa_kr.pdf",
+   "cover": "cover_vol017_akutagawa.png",
+   "editions": [
+    {
+     "edition_id": "vol017-akutagawa-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic_vol017_akutagawa_kr.pdf",
+      "cover_vol017_akutagawa.png"
+     ],
+     "note": "국문 PDF 117쪽(4,010,709 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol017-akutagawa-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol017-akutagawa-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "편집자 서문 · 일러두기",
+     "original_title": "Editorial Foreword",
+     "page": 4
+    },
+    {
+     "no": 2,
+     "title_kr": "01. 라쇼몽 (1915)",
+     "original_title": "Rashomon",
+     "page": 6
+    },
+    {
+     "no": 3,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 15
+    },
+    {
+     "no": 4,
+     "title_kr": "02. 코 (1916)",
+     "original_title": "The Nose",
+     "page": 17
+    },
+    {
+     "no": 5,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 26
+    },
+    {
+     "no": 6,
+     "title_kr": "03. 거미줄 (1918)",
+     "original_title": "The Spider's Thread",
+     "page": 29
+    },
+    {
+     "no": 7,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 34
+    },
+    {
+     "no": 8,
+     "title_kr": "04. 지옥변 (1918)",
+     "original_title": "Hell Screen",
+     "page": 36
+    },
+    {
+     "no": 9,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 74
+    },
+    {
+     "no": 10,
+     "title_kr": "05. 두자춘 (1920)",
+     "original_title": "Toshishun",
+     "page": 77
+    },
+    {
+     "no": 11,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 94
+    },
+    {
+     "no": 12,
+     "title_kr": "06. 덤불 속 (1922)",
+     "original_title": "In a Grove",
+     "page": 96
+    },
+    {
+     "no": 13,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 109
+    },
+    {
+     "no": 14,
+     "title_kr": "아쿠타가와 류노스케의 문학 세계",
+     "original_title": "Akutagawa's Literary World",
+     "page": 111
+    },
+    {
+     "no": 15,
+     "title_kr": "작가 생애와 문학 연보 (1892–1927)",
+     "original_title": "Chronology (1892–1927)",
+     "page": 113
+    },
+    {
+     "no": 16,
+     "title_kr": "검증된 공공도메인 원전 목록",
+     "original_title": "Public Domain Sources",
+     "page": 115
+    },
+    {
+     "no": 17,
+     "title_kr": "판권지 및 AI 번역 활용 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 117
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "아쿠타가와 류노스케의 문학 세계",
+     "original_title": "Akutagawa's Literary World",
+     "page": 111
+    },
+    {
+     "title_kr": "작가 생애와 문학 연보 (1892–1927)",
+     "original_title": "Chronology (1892–1927)",
+     "page": 113
+    },
+    {
+     "title_kr": "검증된 공공도메인 원전 목록",
+     "original_title": "Public Domain Sources",
+     "page": 115
+    },
+    {
+     "title_kr": "판권지 및 AI 번역 활용 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 117
+    }
+   ],
+   "listing": {
+    "headline_ko": "서른다섯 해의 차갑고 정교한 지성 — 아쿠타가와 류노스케 대표 단편 6편 신역판",
+    "blurb_ko": "《아쿠타가와 류노스케 걸작 단편선》은 일본 근대 단편문학의 정점을 이룬 아쿠타가와 류노스케(1892–1927)의 대표작 6편 — 「라쇼몽」, 「코」, 「거미줄」, 「지옥변」, 「두자춘」, 「덤불 속」 — 을 청공문고(青空文庫) 공공도메인 일본어 원전에서 직접 완역한 신역판입니다. 각 작품마다 작품 해설과 고전·불교 배경을 풀어 쓴 핵심 어휘 및 배경 주석을 수록했습니다.",
+    "highlights_ko": [
+     "대표 단편 6편 완역 신역 — 라쇼몽 · 코 · 거미줄 · 지옥변 · 두자춘 · 덤불 속",
+     "작품별 해설 및 핵심 어휘·배경 주석, 발표 연대순 구성",
+     "A5 조판(117쪽) — Noto Serif CJK KR, 2-pass 검증 목차(p. 5)",
+     "부록 — 아쿠타가와의 문학 세계, 작가 생애 연보(1892–1927), 원전 목록, 판권지(AI 고지)"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 117 pages, 6 complete stories in Korean: Rashomon, The Nose, The Spider's Thread, Hell Screen, Toshishun and In a Grove — freshly translated from the Aozora Bunko public-domain Japanese texts (all first published 1915–1922).",
+    "highlights_en": [
+     "6 complete stories: Rashomon, The Nose, The Spider's Thread, Hell Screen, Toshishun, In a Grove",
+     "Commentary and vocabulary/cultural notes for each story",
+     "Clean A5 layout (117 pages) with verified table of contents",
+     "Appendices: Akutagawa's literary world, chronology, public-domain sources, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "편집자 서문 · 일러두기",
+      "original_title": "Editorial Foreword",
+      "page": 4
+     },
+     {
+      "no": 2,
+      "title_kr": "01. 라쇼몽 (1915)",
+      "original_title": "Rashomon",
+      "page": 6
+     },
+     {
+      "no": 3,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 15
+     },
+     {
+      "no": 4,
+      "title_kr": "02. 코 (1916)",
+      "original_title": "The Nose",
+      "page": 17
+     },
+     {
+      "no": 5,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 26
+     },
+     {
+      "no": 6,
+      "title_kr": "03. 거미줄 (1918)",
+      "original_title": "The Spider's Thread",
+      "page": 29
+     },
+     {
+      "no": 7,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 34
+     },
+     {
+      "no": 8,
+      "title_kr": "04. 지옥변 (1918)",
+      "original_title": "Hell Screen",
+      "page": 36
+     },
+     {
+      "no": 9,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 74
+     },
+     {
+      "no": 10,
+      "title_kr": "05. 두자춘 (1920)",
+      "original_title": "Toshishun",
+      "page": 77
+     },
+     {
+      "no": 11,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 94
+     },
+     {
+      "no": 12,
+      "title_kr": "06. 덤불 속 (1922)",
+      "original_title": "In a Grove",
+      "page": 96
+     },
+     {
+      "no": 13,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 109
+     },
+     {
+      "no": 14,
+      "title_kr": "아쿠타가와 류노스케의 문학 세계",
+      "original_title": "Akutagawa's Literary World",
+      "page": 111
+     },
+     {
+      "no": 15,
+      "title_kr": "작가 생애와 문학 연보 (1892–1927)",
+      "original_title": "Chronology (1892–1927)",
+      "page": 113
+     },
+     {
+      "no": 16,
+      "title_kr": "검증된 공공도메인 원전 목록",
+      "original_title": "Public Domain Sources",
+      "page": 115
+     },
+     {
+      "no": 17,
+      "title_kr": "판권지 및 AI 번역 활용 고지",
+      "original_title": "Colophon & AI Disclosure",
+      "page": 117
+     }
+    ],
+    "keywords_ko": [
+     "아쿠타가와 류노스케",
+     "라쇼몽",
+     "코",
+     "거미줄",
+     "지옥변",
+     "두자춘",
+     "덤불 속",
+     "일본 문학",
+     "고전 명작 단편선",
+     "완역본",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Ryūnosuke Akutagawa",
+     "Rashomon",
+     "The Nose",
+     "The Spider's Thread",
+     "Hell Screen",
+     "Toshishun",
+     "In a Grove",
+     "Japanese literature",
+     "Korean edition",
+     "public domain",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 세계문학 / 일본문학 / 고전 단편소설",
+    "category_en": "Fiction > World Literature / Japanese Literature / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol017, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol018-gogol",
+   "series": "고전 명작 단편선",
+   "series_no": 18,
+   "vol_no": "vol018",
+   "batch": "고전 명작 단편선 시리즈 vol018 (제미나이 제작)",
+   "genre_group": "환상/풍자",
+   "title_kr": "고골 환상·풍자 단편선",
+   "title_en": "Fantastic & Satirical Stories of Nikolai Gogol (Korean Edition)",
+   "original_title": "Фантастические и сатирические повести Н. В. Гоголя",
+   "author_kr": "니콜라이 고골",
+   "author_en": "Nikolai Gogol",
+   "death_year": 1852,
+   "is_pd": true,
+   "pd_basis": "니콜라이 고골(Nikolai Gogol, 1809–1852) 1852년 별세 — 대한민국 사후 70년 및 미국 PD. 수록 4편 초판 1835~1842년(외투 1842·코 1836·광인일기 1835·마차 1836) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원전(Project Gutenberg·Wikisource)을 바탕으로 신규 완역.",
+   "pd_notes": "KR: 사후 70년 만료(1922년). US: 전 수록작 초판 1835~1842년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 124,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 124쪽 · 1,331,011 B · sha256 bd85df4ab9d158af… · 추출 92,830자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(12항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 124,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "124쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic_vol018_gogol_kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol018-gogol/extracted/classic_vol018_gogol_kr.pdf",
+     "bytes": 1331011,
+     "sha256": "bd85df4ab9d158af9cb44733200362594b8ff5cafba81d970153a0fef8761e49",
+     "available": true,
+     "public_path": null,
+     "pages": 124,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol018_gogol.png",
+     "workspace_path": "deliverables/classics-100/vol018-gogol/extracted/cover_vol018_gogol.png",
+     "bytes": 136431,
+     "sha256": "736b8bb24cdc000c8e28bd24da289121cb91719da07d001b73ccfcbe7abe60ce",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol018-gogol/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 4713,
+     "sha256": "52f07b401af9fe1ca931d06846d0ad477a3126ae7479c151a0a8a48fb730a700",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic_vol018_gogol_kr.pdf",
+   "cover": "cover_vol018_gogol.png",
+   "editions": [
+    {
+     "edition_id": "vol018-gogol-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic_vol018_gogol_kr.pdf",
+      "cover_vol018_gogol.png"
+     ],
+     "note": "국문 PDF 124쪽(1,331,011 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol018-gogol-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol018-gogol-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "엮은이의 말 — 잿빛 수도가 낳은 웃음과 연민",
+     "original_title": "Preface",
+     "page": 4
+    },
+    {
+     "no": 2,
+     "title_kr": "1. 외투 (1842)",
+     "original_title": "The Overcoat",
+     "page": 6
+    },
+    {
+     "no": 3,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 41
+    },
+    {
+     "no": 4,
+     "title_kr": "2. 코 (1836)",
+     "original_title": "The Nose",
+     "page": 43
+    },
+    {
+     "no": 5,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 73
+    },
+    {
+     "no": 6,
+     "title_kr": "3. 광인일기 (1835)",
+     "original_title": "Diary of a Madman",
+     "page": 75
+    },
+    {
+     "no": 7,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 102
+    },
+    {
+     "no": 8,
+     "title_kr": "4. 마차 (1836)",
+     "original_title": "The Carriage",
+     "page": 104
+    },
+    {
+     "no": 9,
+     "title_kr": "작품 해설 및 어휘 주석",
+     "original_title": "Commentary & Notes",
+     "page": 119
+    },
+    {
+     "no": 10,
+     "title_kr": "니콜라이 고골 생애 및 연보 (1809–1852)",
+     "original_title": "Chronology (1809–1852)",
+     "page": 120
+    },
+    {
+     "no": 11,
+     "title_kr": "검증된 퍼블릭 도메인 원전 출처",
+     "original_title": "Public Domain Sources",
+     "page": 122
+    },
+    {
+     "no": 12,
+     "title_kr": "판권지 및 AI 활용 번역 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 124
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "니콜라이 고골 생애 및 연보 (1809–1852)",
+     "original_title": "Chronology (1809–1852)",
+     "page": 120
+    },
+    {
+     "title_kr": "검증된 퍼블릭 도메인 원전 출처",
+     "original_title": "Public Domain Sources",
+     "page": 122
+    },
+    {
+     "title_kr": "판권지 및 AI 활용 번역 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 124
+    }
+   ],
+   "listing": {
+    "headline_ko": "잿빛 상트페테르부르크가 낳은 기묘한 웃음과 깊은 연민 — 고골 환상·풍자 단편 4편 신규 완역",
+    "blurb_ko": "“우리는 모두 고골의 외투에서 나왔다.” 《고골 환상·풍자 단편선》은 19세기 러시아 문학의 새로운 지평을 연 니콜라이 고골(1809–1852)의 대표 환상·풍자 단편 네 편 — 「외투」, 「코」, 「광인일기」, 「마차」 — 을 검증된 퍼블릭 도메인 영문 원전(Project Gutenberg / Wikisource)에서 새롭게 번역한 완역판입니다. 각 작품 뒤에 작품 해설과 어휘·배경 주석을 수록했습니다.",
+    "highlights_ko": [
+     "대표 단편 4편 완역 — 외투 · 코 · 광인일기 · 마차",
+     "작품별 해설 및 역사·어휘 주석 수록",
+     "A5 조판(124쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+     "부록 — 고골 생애 및 연보(1809–1852), PD 원전 출처 URL 목록, 판권지(AI 고지)"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 124 pages, 4 complete stories in Korean: The Overcoat, The Nose, Diary of a Madman and The Carriage — freshly translated from verified public-domain English sources (Project Gutenberg, Wikisource).",
+    "highlights_en": [
+     "4 complete stories: The Overcoat, The Nose, Diary of a Madman, The Carriage",
+     "Commentary and historical/vocabulary notes for each story",
+     "Clean A5 layout (124 pages) with verified table of contents",
+     "Appendices: author chronology, public-domain sources, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "엮은이의 말 — 잿빛 수도가 낳은 웃음과 연민",
+      "original_title": "Preface",
+      "page": 4
+     },
+     {
+      "no": 2,
+      "title_kr": "1. 외투 (1842)",
+      "original_title": "The Overcoat",
+      "page": 6
+     },
+     {
+      "no": 3,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 41
+     },
+     {
+      "no": 4,
+      "title_kr": "2. 코 (1836)",
+      "original_title": "The Nose",
+      "page": 43
+     },
+     {
+      "no": 5,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 73
+     },
+     {
+      "no": 6,
+      "title_kr": "3. 광인일기 (1835)",
+      "original_title": "Diary of a Madman",
+      "page": 75
+     },
+     {
+      "no": 7,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 102
+     },
+     {
+      "no": 8,
+      "title_kr": "4. 마차 (1836)",
+      "original_title": "The Carriage",
+      "page": 104
+     },
+     {
+      "no": 9,
+      "title_kr": "작품 해설 및 어휘 주석",
+      "original_title": "Commentary & Notes",
+      "page": 119
+     },
+     {
+      "no": 10,
+      "title_kr": "니콜라이 고골 생애 및 연보 (1809–1852)",
+      "original_title": "Chronology (1809–1852)",
+      "page": 120
+     },
+     {
+      "no": 11,
+      "title_kr": "검증된 퍼블릭 도메인 원전 출처",
+      "original_title": "Public Domain Sources",
+      "page": 122
+     },
+     {
+      "no": 12,
+      "title_kr": "판권지 및 AI 활용 번역 고지",
+      "original_title": "Colophon & AI Disclosure",
+      "page": 124
+     }
+    ],
+    "keywords_ko": [
+     "고골",
+     "외투",
+     "코",
+     "광인일기",
+     "마차",
+     "러시아 문학",
+     "환상소설",
+     "풍자소설",
+     "고전 명작 단편선",
+     "완역본",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Nikolai Gogol",
+     "The Overcoat",
+     "The Nose",
+     "Diary of a Madman",
+     "The Carriage",
+     "Russian literature",
+     "satire",
+     "classic short stories",
+     "Korean edition",
+     "public domain",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 세계문학 / 러시아문학 / 고전 단편소설",
+    "category_en": "Fiction > World Literature / Russian Literature / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol018, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol019-pushkin-turgenev",
+   "series": "고전 명작 단편선",
+   "series_no": 19,
+   "vol_no": "vol019",
+   "batch": "고전 명작 단편선 시리즈 vol019 (제미나이 제작)",
+   "genre_group": "세계 문학",
+   "title_kr": "푸시킨·투르게네프 러시아 고전 단편선",
+   "title_en": "Classic Russian Short Stories: Pushkin & Turgenev (Korean Edition)",
+   "original_title": "Classic Russian Short Stories (Pushkin & Turgenev)",
+   "author_kr": "알렉산드르 푸시킨 · 이반 투르게네프",
+   "author_en": "Alexander Pushkin & Ivan Turgenev",
+   "death_year": 1883,
+   "is_pd": true,
+   "pd_basis": "알렉산드르 푸시킨(1799–1837) 1837년, 이반 투르게네프(1818–1883) 1883년 별세 — 대한민국 사후 70년 및 미국 PD. 수록 6편 초판 1831~1854년(스페이드의 여왕 1834·한 방 1831·역참지기 1831·눈보라 1831·무무 1854·베진 초원 1851) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원전(Wikisource·Project Gutenberg) 기반 신규 번역.",
+   "pd_notes": "KR: 푸시킨 사후 70년 만료(1907년), 투르게네프 1953년 만료. US: 전 수록작 초판 1831~1854년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 112,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 112쪽 · 3,699,294 B · sha256 fcef4e12c2464e9a… · 추출 46,848자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(19항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 112,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "112쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic_vol019_pushkin_turgenev_kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol019-pushkin-turgenev/extracted/classic_vol019_pushkin_turgenev_kr.pdf",
+     "bytes": 3699294,
+     "sha256": "fcef4e12c2464e9afcb0d78c204ce77ec3a291d88ef7ee6af850a38ff0da37e5",
+     "available": true,
+     "public_path": null,
+     "pages": 112,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol019_pushkin_turgenev.png",
+     "workspace_path": "deliverables/classics-100/vol019-pushkin-turgenev/extracted/cover_vol019_pushkin_turgenev.png",
+     "bytes": 2182125,
+     "sha256": "2c802ec6dcfcb7fae2081b28388a2406209f02c3ded39a826637258960225794",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol019-pushkin-turgenev/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 5574,
+     "sha256": "1b89da9cec832931e7c776042ded6440abed583fb29c97cb4d72a2b747ae7b12",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic_vol019_pushkin_turgenev_kr.pdf",
+   "cover": "cover_vol019_pushkin_turgenev.png",
+   "editions": [
+    {
+     "edition_id": "vol019-pushkin-turgenev-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic_vol019_pushkin_turgenev_kr.pdf",
+      "cover_vol019_pushkin_turgenev.png"
+     ],
+     "note": "국문 PDF 112쪽(3,699,294 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol019-pushkin-turgenev-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol019-pushkin-turgenev-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "일러두기 및 저작권 안내",
+     "original_title": "Edition Note",
+     "page": 3
+    },
+    {
+     "no": 2,
+     "title_kr": "러시아 황금기 단편문학의 세계",
+     "original_title": "Introduction",
+     "page": 4
+    },
+    {
+     "no": 3,
+     "title_kr": "작가 소개 · 생애 연보 및 시대 배경",
+     "original_title": "Pushkin: Biography & Chronology",
+     "page": 7
+    },
+    {
+     "no": 4,
+     "title_kr": "01. 스페이드의 여왕 (1834)",
+     "original_title": "The Queen of Spades",
+     "page": 9
+    },
+    {
+     "no": 5,
+     "title_kr": "작품 해설 및 어휘 주해",
+     "original_title": "Commentary & Notes",
+     "page": 39
+    },
+    {
+     "no": 6,
+     "title_kr": "02. 한 방 (1831)",
+     "original_title": "The Shot",
+     "page": 41
+    },
+    {
+     "no": 7,
+     "title_kr": "작품 해설 및 어휘 주해",
+     "original_title": "Commentary & Notes",
+     "page": 51
+    },
+    {
+     "no": 8,
+     "title_kr": "03. 역참지기 (1831)",
+     "original_title": "The Stationmaster",
+     "page": 53
+    },
+    {
+     "no": 9,
+     "title_kr": "작품 해설 및 어휘 주해",
+     "original_title": "Commentary & Notes",
+     "page": 65
+    },
+    {
+     "no": 10,
+     "title_kr": "04. 눈보라 (1831)",
+     "original_title": "The Blizzard",
+     "page": 67
+    },
+    {
+     "no": 11,
+     "title_kr": "작품 해설 및 어휘 주해",
+     "original_title": "Commentary & Notes",
+     "page": 75
+    },
+    {
+     "no": 12,
+     "title_kr": "작가 소개 · 생애 연보 및 시대 배경",
+     "original_title": "Turgenev: Biography & Chronology",
+     "page": 78
+    },
+    {
+     "no": 13,
+     "title_kr": "05. 무무 (1854)",
+     "original_title": "Mumu",
+     "page": 80
+    },
+    {
+     "no": 14,
+     "title_kr": "작품 해설 및 어휘 주해",
+     "original_title": "Commentary & Notes",
+     "page": 95
+    },
+    {
+     "no": 15,
+     "title_kr": "06. 베진 초원 (1851)",
+     "original_title": "Bezhin Meadow",
+     "page": 97
+    },
+    {
+     "no": 16,
+     "title_kr": "작품 해설 및 어휘 주해",
+     "original_title": "Commentary & Notes",
+     "page": 106
+    },
+    {
+     "no": 17,
+     "title_kr": "푸시킨 · 투르게네프 비교 독해 가이드",
+     "original_title": "Comparative Reading Guide",
+     "page": 108
+    },
+    {
+     "no": 18,
+     "title_kr": "검증된 퍼블릭 도메인 원문 출처 목록",
+     "original_title": "Public Domain Sources",
+     "page": 110
+    },
+    {
+     "no": 19,
+     "title_kr": "판권 및 AI 활용 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 112
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "푸시킨 · 투르게네프 비교 독해 가이드",
+     "original_title": "Comparative Reading Guide",
+     "page": 108
+    },
+    {
+     "title_kr": "검증된 퍼블릭 도메인 원문 출처 목록",
+     "original_title": "Public Domain Sources",
+     "page": 110
+    },
+    {
+     "title_kr": "판권 및 AI 활용 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 112
+    }
+   ],
+   "listing": {
+    "headline_ko": "19세기 러시아 문학의 황금기를 연 두 거장 — 푸시킨·투르게네프 대표 단편 6편 신규 완역",
+    "blurb_ko": "《푸시킨·투르게네프 러시아 고전 단편선》은 19세기 러시아 문학의 황금기를 연 두 거장의 대표 단편 6편을 한 권에 엮었습니다. 제1부에는 푸시킨의 「스페이드의 여왕」, 「한 방」, 「역참지기」, 「눈보라」를, 제2부에는 투르게네프의 「무무」, 「베진 초원」을 수록했습니다. 검증된 퍼블릭 도메인 영문 원전(Wikisource·Project Gutenberg)을 바탕으로 새로 번역하고, 작품 해설·어휘 주해·비교 독해 가이드를 덧붙였습니다.",
+    "highlights_ko": [
+     "대표 단편 6편 완역 — 스페이드의 여왕 · 한 방 · 역참지기 · 눈보라 · 무무 · 베진 초원",
+     "작품별 해설 및 어휘 주해, 두 작가의 비교 독해 가이드",
+     "A5 조판(112쪽) — Noto Serif CJK KR, 2-pass 검증 차례(p. 5)",
+     "부록 — 작가 소개·생애 연보, 검증된 PD 원문 출처 목록, 판권(AI 고지)"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 112 pages, 6 complete stories in Korean: Pushkin's The Queen of Spades, The Shot, The Stationmaster and The Blizzard, plus Turgenev's Mumu and Bezhin Meadow — freshly translated from verified public-domain English sources.",
+    "highlights_en": [
+     "6 complete stories: The Queen of Spades, The Shot, The Stationmaster, The Blizzard, Mumu, Bezhin Meadow",
+     "Commentary and vocabulary notes; comparative reading guide",
+     "Clean A5 layout (112 pages) with verified table of contents",
+     "Appendices: author chronologies, public-domain sources, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "일러두기 및 저작권 안내",
+      "original_title": "Edition Note",
+      "page": 3
+     },
+     {
+      "no": 2,
+      "title_kr": "러시아 황금기 단편문학의 세계",
+      "original_title": "Introduction",
+      "page": 4
+     },
+     {
+      "no": 3,
+      "title_kr": "작가 소개 · 생애 연보 및 시대 배경",
+      "original_title": "Pushkin: Biography & Chronology",
+      "page": 7
+     },
+     {
+      "no": 4,
+      "title_kr": "01. 스페이드의 여왕 (1834)",
+      "original_title": "The Queen of Spades",
+      "page": 9
+     },
+     {
+      "no": 5,
+      "title_kr": "작품 해설 및 어휘 주해",
+      "original_title": "Commentary & Notes",
+      "page": 39
+     },
+     {
+      "no": 6,
+      "title_kr": "02. 한 방 (1831)",
+      "original_title": "The Shot",
+      "page": 41
+     },
+     {
+      "no": 7,
+      "title_kr": "작품 해설 및 어휘 주해",
+      "original_title": "Commentary & Notes",
+      "page": 51
+     },
+     {
+      "no": 8,
+      "title_kr": "03. 역참지기 (1831)",
+      "original_title": "The Stationmaster",
+      "page": 53
+     },
+     {
+      "no": 9,
+      "title_kr": "작품 해설 및 어휘 주해",
+      "original_title": "Commentary & Notes",
+      "page": 65
+     },
+     {
+      "no": 10,
+      "title_kr": "04. 눈보라 (1831)",
+      "original_title": "The Blizzard",
+      "page": 67
+     },
+     {
+      "no": 11,
+      "title_kr": "작품 해설 및 어휘 주해",
+      "original_title": "Commentary & Notes",
+      "page": 75
+     },
+     {
+      "no": 12,
+      "title_kr": "작가 소개 · 생애 연보 및 시대 배경",
+      "original_title": "Turgenev: Biography & Chronology",
+      "page": 78
+     },
+     {
+      "no": 13,
+      "title_kr": "05. 무무 (1854)",
+      "original_title": "Mumu",
+      "page": 80
+     },
+     {
+      "no": 14,
+      "title_kr": "작품 해설 및 어휘 주해",
+      "original_title": "Commentary & Notes",
+      "page": 95
+     },
+     {
+      "no": 15,
+      "title_kr": "06. 베진 초원 (1851)",
+      "original_title": "Bezhin Meadow",
+      "page": 97
+     },
+     {
+      "no": 16,
+      "title_kr": "작품 해설 및 어휘 주해",
+      "original_title": "Commentary & Notes",
+      "page": 106
+     },
+     {
+      "no": 17,
+      "title_kr": "푸시킨 · 투르게네프 비교 독해 가이드",
+      "original_title": "Comparative Reading Guide",
+      "page": 108
+     },
+     {
+      "no": 18,
+      "title_kr": "검증된 퍼블릭 도메인 원문 출처 목록",
+      "original_title": "Public Domain Sources",
+      "page": 110
+     },
+     {
+      "no": 19,
+      "title_kr": "판권 및 AI 활용 고지",
+      "original_title": "Colophon & AI Disclosure",
+      "page": 112
+     }
+    ],
+    "keywords_ko": [
+     "푸시킨",
+     "투르게네프",
+     "스페이드의 여왕",
+     "한 방",
+     "역참지기",
+     "눈보라",
+     "무무",
+     "베진 초원",
+     "러시아 문학",
+     "고전 명작 단편선",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Alexander Pushkin",
+     "Ivan Turgenev",
+     "The Queen of Spades",
+     "The Shot",
+     "The Stationmaster",
+     "The Blizzard",
+     "Mumu",
+     "Bezhin Meadow",
+     "Russian literature",
+     "Korean edition",
+     "public domain",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 세계문학 / 러시아문학 / 고전 단편소설",
+    "category_en": "Fiction > World Literature / Russian Literature / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol019, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol020-saki-mansfield",
+   "series": "고전 명작 단편선",
+   "series_no": 20,
+   "vol_no": "vol020",
+   "batch": "고전 명작 단편선 시리즈 vol020 (제미나이 제작)",
+   "genre_group": "세계 문학",
+   "title_kr": "사키·캐서린 맨스필드 반전·일상 단편선",
+   "title_en": "Selected Short Stories of Saki & Katherine Mansfield (Korean Edition)",
+   "original_title": "Saki (H. H. Munro) & Katherine Mansfield: Selected Short Stories",
+   "author_kr": "사키 · 캐서린 맨스필드",
+   "author_en": "Saki (H. H. Munro) & Katherine Mansfield",
+   "death_year": 1923,
+   "is_pd": true,
+   "pd_basis": "사키(H. H. Munro, 1870–1916) 1916년 별세 — 사후 70년 및 미국 PD. 캐서린 맨스필드(Katherine Mansfield, 1888–1923) 1923년 별세 — 대한민국 사후 70년(1994년 만료) 및 미국 PD. 수록 사키 5편 초판 1911~1919년, 맨스필드 5편 초판 1920~1922년(가든 파티 1922·미스 브릴 1920·인형의 집 1922·홍차 한 잔 1922·파리 1922) — 전 작품 1930년 이전 공표 → 미국 95년 룰에서도 PD.",
+   "pd_notes": "KR: 사키 1987년·맨스필드 1994년 만료. US: 전 10편 초판 1911~1922년(≤1930) → PD 안전(1931년 이후 작품 0편).",
+   "language": "ko",
+   "pages": 138,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 138쪽 · 4,261,748 B · sha256 1d8ed3b3c2992acc… · 추출 93,872자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(17항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 138,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "138쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic_vol020_saki_mansfield_kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol020-saki-mansfield/extracted/classic_vol020_saki_mansfield_kr.pdf",
+     "bytes": 4261748,
+     "sha256": "1d8ed3b3c2992accd05276b94db8ca7ea81bd5b1baaec3f8ec13b7a3d6dc99e7",
+     "available": true,
+     "public_path": null,
+     "pages": 138,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol020_saki_mansfield.png",
+     "workspace_path": "deliverables/classics-100/vol020-saki-mansfield/extracted/cover_vol020_saki_mansfield.png",
+     "bytes": 1659672,
+     "sha256": "ed180b5e506edd77d156b106715405f04e922eaa49b77c5d78b2bd79a2c9c69e",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol020-saki-mansfield/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 7974,
+     "sha256": "2ea8104a19fbaa08ae791986b57921f337c5dbd4114ef6971710dc1ab6f19fb8",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic_vol020_saki_mansfield_kr.pdf",
+   "cover": "cover_vol020_saki_mansfield.png",
+   "editions": [
+    {
+     "edition_id": "vol020-saki-mansfield-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic_vol020_saki_mansfield_kr.pdf",
+      "cover_vol020_saki_mansfield.png"
+     ],
+     "note": "국문 PDF 138쪽(4,261,748 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol020-saki-mansfield-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol020-saki-mansfield-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "제1부 · 사키 (Saki, 1870–1916)",
+     "original_title": "Part I — Saki",
+     "page": 6
+    },
+    {
+     "no": 2,
+     "title_kr": "작가 소개 및 연보 — 헥터 휴 먼로",
+     "original_title": "Saki: Biography & Chronology",
+     "page": 7
+    },
+    {
+     "no": 3,
+     "title_kr": "01. 열린 창문 (1914)",
+     "original_title": "The Open Window",
+     "page": 10
+    },
+    {
+     "no": 4,
+     "title_kr": "02. 스레드니 바슈타르 (1911)",
+     "original_title": "Sredni Vashtar",
+     "page": 17
+    },
+    {
+     "no": 5,
+     "title_kr": "03. 침입자들 (1919)",
+     "original_title": "The Interlopers",
+     "page": 25
+    },
+    {
+     "no": 6,
+     "title_kr": "04. 토버모리 (1911)",
+     "original_title": "Tobermory",
+     "page": 34
+    },
+    {
+     "no": 7,
+     "title_kr": "05. 이야기꾼 (1914)",
+     "original_title": "The Story-Teller",
+     "page": 47
+    },
+    {
+     "no": 8,
+     "title_kr": "제2부 · 캐서린 맨스필드 (1888–1923)",
+     "original_title": "Part II — Katherine Mansfield",
+     "page": 57
+    },
+    {
+     "no": 9,
+     "title_kr": "작가 소개 및 연보 — 캐서린 맨스필드",
+     "original_title": "Mansfield: Biography & Chronology",
+     "page": 58
+    },
+    {
+     "no": 10,
+     "title_kr": "06. 가든 파티 (1922)",
+     "original_title": "The Garden Party",
+     "page": 61
+    },
+    {
+     "no": 11,
+     "title_kr": "07. 미스 브릴 (1920)",
+     "original_title": "Miss Brill",
+     "page": 86
+    },
+    {
+     "no": 12,
+     "title_kr": "08. 인형의 집 (1922)",
+     "original_title": "The Doll's House",
+     "page": 95
+    },
+    {
+     "no": 13,
+     "title_kr": "09. 홍차 한 잔 (1922)",
+     "original_title": "A Cup of Tea",
+     "page": 108
+    },
+    {
+     "no": 14,
+     "title_kr": "10. 파리 (1922)",
+     "original_title": "The Fly",
+     "page": 122
+    },
+    {
+     "no": 15,
+     "title_kr": "부록 · 비교 독해 가이드",
+     "original_title": "Comparative Reading Guide",
+     "page": 132
+    },
+    {
+     "no": 16,
+     "title_kr": "검증된 공공도메인(PD) 원전 URL 목록",
+     "original_title": "Public Domain Sources",
+     "page": 134
+    },
+    {
+     "no": 17,
+     "title_kr": "판권지 및 AI 보조 번역 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 137
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "부록 · 비교 독해 가이드",
+     "original_title": "Comparative Reading Guide",
+     "page": 132
+    },
+    {
+     "title_kr": "검증된 공공도메인(PD) 원전 URL 목록",
+     "original_title": "Public Domain Sources",
+     "page": 134
+    },
+    {
+     "title_kr": "판권지 및 AI 보조 번역 고지",
+     "original_title": "Colophon & AI Disclosure",
+     "page": 137
+    }
+   ],
+   "listing": {
+    "headline_ko": "예리한 칼끝의 반전과 투명한 유리창의 일상 — 사키·캐서린 맨스필드 단편 10편 신규 완역",
+    "blurb_ko": "《사키·캐서린 맨스필드 반전·일상 단편선》은 에드워드 시대의 응접실 예법을 한 줄의 기지로 전복시킨 사키(H. H. Munro, 1870–1916)와 모더니즘 단편의 선구자 캐서린 맨스필드(1888–1923)의 대표작 10편을 영미 공공도메인 원문(Wikisource·Project Gutenberg·University of Virginia Archive·Katherine Mansfield Society Archive)에서 새로 완역한 무료 디지털 판본입니다. 각 단편 말미에 작품 해설 및 어휘 주석을 수록했습니다.",
+    "highlights_ko": [
+     "사키 5편 + 캐서린 맨스필드 5편, 총 10편 완역",
+     "작품별 해설 및 어휘 주석, 비교 독해 가이드",
+     "A5 조판(138쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+     "부록 — 두 작가의 생애 연보, 검증된 PD 원전 URL 목록, 판권지(AI 고지)"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 138 pages, 10 complete stories in Korean: five by Saki (The Open Window, Sredni Vashtar, The Interlopers, Tobermory, The Story-Teller) and five by Katherine Mansfield (The Garden Party, Miss Brill, The Doll's House, A Cup of Tea, The Fly) — freshly translated from verified public-domain English sources.",
+    "highlights_en": [
+     "10 complete stories: 5 by Saki and 5 by Katherine Mansfield",
+     "Commentary and vocabulary notes; comparative reading guide",
+     "Clean A5 layout (138 pages) with verified table of contents",
+     "Appendices: author chronologies, public-domain sources, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "제1부 · 사키 (Saki, 1870–1916)",
+      "original_title": "Part I — Saki",
+      "page": 6
+     },
+     {
+      "no": 2,
+      "title_kr": "작가 소개 및 연보 — 헥터 휴 먼로",
+      "original_title": "Saki: Biography & Chronology",
+      "page": 7
+     },
+     {
+      "no": 3,
+      "title_kr": "01. 열린 창문 (1914)",
+      "original_title": "The Open Window",
+      "page": 10
+     },
+     {
+      "no": 4,
+      "title_kr": "02. 스레드니 바슈타르 (1911)",
+      "original_title": "Sredni Vashtar",
+      "page": 17
+     },
+     {
+      "no": 5,
+      "title_kr": "03. 침입자들 (1919)",
+      "original_title": "The Interlopers",
+      "page": 25
+     },
+     {
+      "no": 6,
+      "title_kr": "04. 토버모리 (1911)",
+      "original_title": "Tobermory",
+      "page": 34
+     },
+     {
+      "no": 7,
+      "title_kr": "05. 이야기꾼 (1914)",
+      "original_title": "The Story-Teller",
+      "page": 47
+     },
+     {
+      "no": 8,
+      "title_kr": "제2부 · 캐서린 맨스필드 (1888–1923)",
+      "original_title": "Part II — Katherine Mansfield",
+      "page": 57
+     },
+     {
+      "no": 9,
+      "title_kr": "작가 소개 및 연보 — 캐서린 맨스필드",
+      "original_title": "Mansfield: Biography & Chronology",
+      "page": 58
+     },
+     {
+      "no": 10,
+      "title_kr": "06. 가든 파티 (1922)",
+      "original_title": "The Garden Party",
+      "page": 61
+     },
+     {
+      "no": 11,
+      "title_kr": "07. 미스 브릴 (1920)",
+      "original_title": "Miss Brill",
+      "page": 86
+     },
+     {
+      "no": 12,
+      "title_kr": "08. 인형의 집 (1922)",
+      "original_title": "The Doll's House",
+      "page": 95
+     },
+     {
+      "no": 13,
+      "title_kr": "09. 홍차 한 잔 (1922)",
+      "original_title": "A Cup of Tea",
+      "page": 108
+     },
+     {
+      "no": 14,
+      "title_kr": "10. 파리 (1922)",
+      "original_title": "The Fly",
+      "page": 122
+     },
+     {
+      "no": 15,
+      "title_kr": "부록 · 비교 독해 가이드",
+      "original_title": "Comparative Reading Guide",
+      "page": 132
+     },
+     {
+      "no": 16,
+      "title_kr": "검증된 공공도메인(PD) 원전 URL 목록",
+      "original_title": "Public Domain Sources",
+      "page": 134
+     },
+     {
+      "no": 17,
+      "title_kr": "판권지 및 AI 보조 번역 고지",
+      "original_title": "Colophon & AI Disclosure",
+      "page": 137
+     }
+    ],
+    "keywords_ko": [
+     "사키",
+     "캐서린 맨스필드",
+     "열린 창문",
+     "스레드니 바슈타르",
+     "토버모리",
+     "가든 파티",
+     "미스 브릴",
+     "인형의 집",
+     "홍차 한 잔",
+     "영미 단편",
+     "고전 명작 단편선",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Saki",
+     "Katherine Mansfield",
+     "The Open Window",
+     "Sredni Vashtar",
+     "Tobermory",
+     "The Garden Party",
+     "Miss Brill",
+     "The Doll's House",
+     "A Cup of Tea",
+     "The Fly",
+     "classic short stories",
+     "Korean edition",
+     "public domain",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 세계문학 / 영미문학 / 고전 단편소설",
+    "category_en": "Fiction > World Literature / British & American Literature / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol020, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
   }
  ]
 }

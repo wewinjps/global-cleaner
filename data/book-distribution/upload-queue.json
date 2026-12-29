@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T15:56:33+09:00",
+ "generated_at": "2026-12-29T16:21:28+09:00",
  "book": "세계 K2 — 도서 업로드 대기열 (실제 확보 책 기준 컴팩트 큐)",
  "division": {
   "제미나이": "책 제작 — 인테이크 JSON 전달",
@@ -20,21 +20,21 @@
   ]
  },
  "counts": {
-  "total": 110,
+  "total": 220,
   "uploaded": 1,
-  "not_uploaded": 109,
+  "not_uploaded": 219,
   "by_upload_mode": {
-   "api_ready": 10,
-   "browser_queue": 50,
-   "needs_1time_auth": 50,
+   "api_ready": 20,
+   "browser_queue": 100,
+   "needs_1time_auth": 100,
    "blocked": 0
   },
   "by_queue_state": {
    "ready_for_api": 0,
-   "ready_for_next_day": 8,
-   "queued_browser": 45,
-   "needs_1time_auth": 27,
-   "waiting_asset": 20,
+   "ready_for_next_day": 18,
+   "queued_browser": 95,
+   "needs_1time_auth": 57,
+   "waiting_asset": 40,
    "needs_review_fix": 9,
    "uploaded": 1,
    "failed": 0,
@@ -44,10 +44,10 @@
  "exclusion_summary": {
   "note": "84곳 중 아래 상태는 큐에 절대 들어오지 않는다 (하드게이트).",
   "by_reason_this_build": {
-   "language_mismatch": 10,
-   "format_mismatch": 20,
-   "planned_edition_not_target": 210,
-   "pd_policy_not_allowed": 10
+   "language_mismatch": 20,
+   "format_mismatch": 40,
+   "planned_edition_not_target": 420,
+   "pd_policy_not_allowed": 20
   },
   "examples": {
    "language_mismatch": "amazon-kdp",
@@ -7047,6 +7047,6976 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol010-kim-yujeong.json#channels.authors-republic",
+   "notes": "My Account → Step 2 Tipalti: 주소 → SMS 코드(본인) → PayPal → W-8BEN → Done. 완료 시 60+ 오디오북 채널 유통."
+  },
+  {
+   "id": "vol011-dostoevsky-ko__upaper",
+   "book_id": "vol011-dostoevsky",
+   "edition_id": "vol011-dostoevsky-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "upaper",
+   "store_name": "유페이퍼 (uPaper)",
+   "account_group": "upaper",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol011-dostoevsky.json#channels.upaper",
+   "notes": "유페이퍼 재신청 회신 대기 — 추가 조치 없음. 회신 오면 등록 진행."
+  },
+  {
+   "id": "vol011-dostoevsky-ko__bookk",
+   "book_id": "vol011-dostoevsky",
+   "edition_id": "vol011-dostoevsky-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "bookk",
+   "store_name": "부크크 (Bookk)",
+   "account_group": "bookk",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": "1_sequential_review",
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "12-24 실측: 추가 도서 1건 단위 순차 심사 → 하루 1건 이하"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "추가 도서 1건 단위 순차 심사(12-24 검증) — 일일 수치 상한은 미공개"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol011-dostoevsky.json#channels.bookk",
+   "notes": null
+  },
+  {
+   "id": "vol011-dostoevsky-ko__ctee",
+   "book_id": "vol011-dostoevsky",
+   "edition_id": "vol011-dostoevsky-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "ctee",
+   "store_name": "크티 (CTEE)",
+   "account_group": "ctee",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.84,
+      "net_krw": 4116,
+      "note": "84% 적용"
+     }
+    ],
+    "gate_net_krw": 4116,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol011-dostoevsky.json#channels.ctee",
+   "notes": null
+  },
+  {
+   "id": "vol011-dostoevsky-ko__apple-books",
+   "book_id": "vol011-dostoevsky",
+   "edition_id": "vol011-dostoevsky-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "apple-books",
+   "store_name": "Apple Books",
+   "account_group": "apple-books",
+   "market_variants": [
+    "apple-books-jp"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.79,
+      "net_krw": 3910,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.51,
+      "net_krw": 3519,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3519,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol011-dostoevsky.json#channels.apple-books",
+   "notes": "Apple Books 1회 개설: Apple ID 2FA → iTunes Connect → W-8BEN → 은행계좌. AI Generated by 표기 의무."
+  },
+  {
+   "id": "vol011-dostoevsky-ko__lulu",
+   "book_id": "vol011-dostoevsky",
+   "edition_id": "vol011-dostoevsky-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "lulu",
+   "store_name": "Lulu Bookstore (직판 전용)",
+   "account_group": "lulu",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.59,
+      "net_krw": 5027,
+      "note": "수수료·결제비 공제"
+     }
+    ],
+    "gate_net_krw": 5027,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상품 수 무제한(no restrictions on the number of projects) · 일일 업로드 상한은 미확인 → '검증 필요', 하드가드 보수 1건/일"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol011-dostoevsky.json#channels.lulu",
+   "notes": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+  },
+  {
+   "id": "vol011-dostoevsky-ko__gumroad",
+   "book_id": "vol011-dostoevsky",
+   "edition_id": "vol011-dostoevsky-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "gumroad",
+   "store_name": "Gumroad",
+   "account_group": "gumroad",
+   "market_variants": [],
+   "upload_mode": "api_ready",
+   "queue_state": "ready_for_next_day",
+   "blockers": [
+    "cooldown_active",
+    "daily_cap_reached"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.68,
+      "net_krw": 3745,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.41,
+      "net_krw": 3371,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3371,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol011-dostoevsky.json#channels.gumroad",
+   "notes": "오늘(2026-12-29) 일일 상한·쿨다운 도달 → 2026-12-30 14:43 KST 이후 가능 · 하루 1건 안전선 · 순번 9",
+   "next_available_at": "2026-12-30T14:43:33+09:00",
+   "next_day_order": 9,
+   "scheduled_for": "2027-01-07"
+  },
+  {
+   "id": "vol011-dostoevsky-ko__payhip",
+   "book_id": "vol011-dostoevsky",
+   "edition_id": "vol011-dostoevsky-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "payhip",
+   "store_name": "Payhip",
+   "account_group": "payhip",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol011-dostoevsky.json#channels.payhip",
+   "notes": null
+  },
+  {
+   "id": "vol011-dostoevsky-ko__kofi",
+   "book_id": "vol011-dostoevsky",
+   "edition_id": "vol011-dostoevsky-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "kofi",
+   "store_name": "Ko-fi",
+   "account_group": "kofi",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol011-dostoevsky.json#channels.kofi",
+   "notes": null
+  },
+  {
+   "id": "vol011-dostoevsky-ko__jakkawa",
+   "book_id": "vol011-dostoevsky",
+   "edition_id": "vol011-dostoevsky-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "jakkawa",
+   "store_name": "작가와 (jakkawa)",
+   "account_group": "jakkawa",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol011-dostoevsky.json#channels.jakkawa",
+   "notes": null
+  },
+  {
+   "id": "vol011-dostoevsky-en__amazon-kdp",
+   "book_id": "vol011-dostoevsky",
+   "edition_id": "vol011-dostoevsky-en",
+   "language": "en",
+   "format": "ebook",
+   "store_id": "amazon-kdp",
+   "store_name": "Amazon KDP",
+   "account_group": "amazon-kdp",
+   "market_variants": [
+    "amazon-kdp-br",
+    "amazon-kdp-in",
+    "amazon-kdp-jp",
+    "amazon-kdp-mx"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "english_edition_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "royalty_70",
+      "net_usd": 2.26,
+      "net_krw": 3158,
+      "note": "70% − 전송비 $0.29 − W-8BEN 10% 보수"
+     },
+     {
+      "name": "pd_cap_35",
+      "net_usd": 1.26,
+      "net_krw": 1760,
+      "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+     }
+    ],
+    "gate_net_krw": 1760,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": 3,
+    "daily_upload_cap_effective": 3,
+    "upload_cooldown_minutes": 480,
+    "cap_verification": "KDP 공식 정책(2023-09) — 계정당 1일 3 titles"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 3,
+    "cooldown_minutes": 480,
+    "bulk_risk": "medium",
+    "cap_note": "KDP 공식 정책(2023-09 시행) — 계정당 1일 3 titles"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol011-dostoevsky.json#channels.amazon-kdp",
+   "notes": "W-8BEN 세금 인터뷰 1회(본인) → 전자서명 → 제출. KDP 계정 1개로 US·JP·IN 3행 통합. PD는 번역·주석 차별화 없으면 35% 상한·Select 불가, AI 생성 의무 신고."
+  },
+  {
+   "id": "vol011-dostoevsky-audio__authors-republic",
+   "book_id": "vol011-dostoevsky",
+   "edition_id": "vol011-dostoevsky-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "store_id": "authors-republic",
+   "store_name": "Author's Republic",
+   "account_group": "authors-republic",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "audiobook_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.19,
+      "net_krw": 4469,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.87,
+      "net_krw": 4022,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4022,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol011-dostoevsky.json#channels.authors-republic",
+   "notes": "My Account → Step 2 Tipalti: 주소 → SMS 코드(본인) → PayPal → W-8BEN → Done. 완료 시 60+ 오디오북 채널 유통."
+  },
+  {
+   "id": "vol012-wells-ko__upaper",
+   "book_id": "vol012-wells",
+   "edition_id": "vol012-wells-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "upaper",
+   "store_name": "유페이퍼 (uPaper)",
+   "account_group": "upaper",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol012-wells.json#channels.upaper",
+   "notes": "유페이퍼 재신청 회신 대기 — 추가 조치 없음. 회신 오면 등록 진행."
+  },
+  {
+   "id": "vol012-wells-ko__bookk",
+   "book_id": "vol012-wells",
+   "edition_id": "vol012-wells-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "bookk",
+   "store_name": "부크크 (Bookk)",
+   "account_group": "bookk",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": "1_sequential_review",
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "12-24 실측: 추가 도서 1건 단위 순차 심사 → 하루 1건 이하"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "추가 도서 1건 단위 순차 심사(12-24 검증) — 일일 수치 상한은 미공개"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol012-wells.json#channels.bookk",
+   "notes": null
+  },
+  {
+   "id": "vol012-wells-ko__ctee",
+   "book_id": "vol012-wells",
+   "edition_id": "vol012-wells-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "ctee",
+   "store_name": "크티 (CTEE)",
+   "account_group": "ctee",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.84,
+      "net_krw": 4116,
+      "note": "84% 적용"
+     }
+    ],
+    "gate_net_krw": 4116,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol012-wells.json#channels.ctee",
+   "notes": null
+  },
+  {
+   "id": "vol012-wells-ko__apple-books",
+   "book_id": "vol012-wells",
+   "edition_id": "vol012-wells-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "apple-books",
+   "store_name": "Apple Books",
+   "account_group": "apple-books",
+   "market_variants": [
+    "apple-books-jp"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.79,
+      "net_krw": 3910,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.51,
+      "net_krw": 3519,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3519,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol012-wells.json#channels.apple-books",
+   "notes": "Apple Books 1회 개설: Apple ID 2FA → iTunes Connect → W-8BEN → 은행계좌. AI Generated by 표기 의무."
+  },
+  {
+   "id": "vol012-wells-ko__lulu",
+   "book_id": "vol012-wells",
+   "edition_id": "vol012-wells-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "lulu",
+   "store_name": "Lulu Bookstore (직판 전용)",
+   "account_group": "lulu",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.59,
+      "net_krw": 5027,
+      "note": "수수료·결제비 공제"
+     }
+    ],
+    "gate_net_krw": 5027,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상품 수 무제한(no restrictions on the number of projects) · 일일 업로드 상한은 미확인 → '검증 필요', 하드가드 보수 1건/일"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol012-wells.json#channels.lulu",
+   "notes": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+  },
+  {
+   "id": "vol012-wells-ko__gumroad",
+   "book_id": "vol012-wells",
+   "edition_id": "vol012-wells-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "gumroad",
+   "store_name": "Gumroad",
+   "account_group": "gumroad",
+   "market_variants": [],
+   "upload_mode": "api_ready",
+   "queue_state": "ready_for_next_day",
+   "blockers": [
+    "cooldown_active",
+    "daily_cap_reached"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.68,
+      "net_krw": 3745,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.41,
+      "net_krw": 3371,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3371,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol012-wells.json#channels.gumroad",
+   "notes": "오늘(2026-12-29) 일일 상한·쿨다운 도달 → 2026-12-30 14:43 KST 이후 가능 · 하루 1건 안전선 · 순번 10",
+   "next_available_at": "2026-12-30T14:43:33+09:00",
+   "next_day_order": 10,
+   "scheduled_for": "2027-01-08"
+  },
+  {
+   "id": "vol012-wells-ko__payhip",
+   "book_id": "vol012-wells",
+   "edition_id": "vol012-wells-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "payhip",
+   "store_name": "Payhip",
+   "account_group": "payhip",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol012-wells.json#channels.payhip",
+   "notes": null
+  },
+  {
+   "id": "vol012-wells-ko__kofi",
+   "book_id": "vol012-wells",
+   "edition_id": "vol012-wells-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "kofi",
+   "store_name": "Ko-fi",
+   "account_group": "kofi",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol012-wells.json#channels.kofi",
+   "notes": null
+  },
+  {
+   "id": "vol012-wells-ko__jakkawa",
+   "book_id": "vol012-wells",
+   "edition_id": "vol012-wells-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "jakkawa",
+   "store_name": "작가와 (jakkawa)",
+   "account_group": "jakkawa",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol012-wells.json#channels.jakkawa",
+   "notes": null
+  },
+  {
+   "id": "vol012-wells-en__amazon-kdp",
+   "book_id": "vol012-wells",
+   "edition_id": "vol012-wells-en",
+   "language": "en",
+   "format": "ebook",
+   "store_id": "amazon-kdp",
+   "store_name": "Amazon KDP",
+   "account_group": "amazon-kdp",
+   "market_variants": [
+    "amazon-kdp-br",
+    "amazon-kdp-in",
+    "amazon-kdp-jp",
+    "amazon-kdp-mx"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "english_edition_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "royalty_70",
+      "net_usd": 2.15,
+      "net_krw": 3003,
+      "note": "70% − 전송비 $0.41 − W-8BEN 10% 보수"
+     },
+     {
+      "name": "pd_cap_35",
+      "net_usd": 1.26,
+      "net_krw": 1760,
+      "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+     }
+    ],
+    "gate_net_krw": 1760,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": 3,
+    "daily_upload_cap_effective": 3,
+    "upload_cooldown_minutes": 480,
+    "cap_verification": "KDP 공식 정책(2023-09) — 계정당 1일 3 titles"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 3,
+    "cooldown_minutes": 480,
+    "bulk_risk": "medium",
+    "cap_note": "KDP 공식 정책(2023-09 시행) — 계정당 1일 3 titles"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol012-wells.json#channels.amazon-kdp",
+   "notes": "W-8BEN 세금 인터뷰 1회(본인) → 전자서명 → 제출. KDP 계정 1개로 US·JP·IN 3행 통합. PD는 번역·주석 차별화 없으면 35% 상한·Select 불가, AI 생성 의무 신고."
+  },
+  {
+   "id": "vol012-wells-audio__authors-republic",
+   "book_id": "vol012-wells",
+   "edition_id": "vol012-wells-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "store_id": "authors-republic",
+   "store_name": "Author's Republic",
+   "account_group": "authors-republic",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "audiobook_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.19,
+      "net_krw": 4469,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.87,
+      "net_krw": 4022,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4022,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol012-wells.json#channels.authors-republic",
+   "notes": "My Account → Step 2 Tipalti: 주소 → SMS 코드(본인) → PayPal → W-8BEN → Done. 완료 시 60+ 오디오북 채널 유통."
+  },
+  {
+   "id": "vol013-lovecraft-ko__upaper",
+   "book_id": "vol013-lovecraft",
+   "edition_id": "vol013-lovecraft-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "upaper",
+   "store_name": "유페이퍼 (uPaper)",
+   "account_group": "upaper",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol013-lovecraft.json#channels.upaper",
+   "notes": "유페이퍼 재신청 회신 대기 — 추가 조치 없음. 회신 오면 등록 진행."
+  },
+  {
+   "id": "vol013-lovecraft-ko__bookk",
+   "book_id": "vol013-lovecraft",
+   "edition_id": "vol013-lovecraft-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "bookk",
+   "store_name": "부크크 (Bookk)",
+   "account_group": "bookk",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": "1_sequential_review",
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "12-24 실측: 추가 도서 1건 단위 순차 심사 → 하루 1건 이하"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "추가 도서 1건 단위 순차 심사(12-24 검증) — 일일 수치 상한은 미공개"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol013-lovecraft.json#channels.bookk",
+   "notes": null
+  },
+  {
+   "id": "vol013-lovecraft-ko__ctee",
+   "book_id": "vol013-lovecraft",
+   "edition_id": "vol013-lovecraft-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "ctee",
+   "store_name": "크티 (CTEE)",
+   "account_group": "ctee",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.84,
+      "net_krw": 4116,
+      "note": "84% 적용"
+     }
+    ],
+    "gate_net_krw": 4116,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol013-lovecraft.json#channels.ctee",
+   "notes": null
+  },
+  {
+   "id": "vol013-lovecraft-ko__apple-books",
+   "book_id": "vol013-lovecraft",
+   "edition_id": "vol013-lovecraft-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "apple-books",
+   "store_name": "Apple Books",
+   "account_group": "apple-books",
+   "market_variants": [
+    "apple-books-jp"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.79,
+      "net_krw": 3910,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.51,
+      "net_krw": 3519,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3519,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol013-lovecraft.json#channels.apple-books",
+   "notes": "Apple Books 1회 개설: Apple ID 2FA → iTunes Connect → W-8BEN → 은행계좌. AI Generated by 표기 의무."
+  },
+  {
+   "id": "vol013-lovecraft-ko__lulu",
+   "book_id": "vol013-lovecraft",
+   "edition_id": "vol013-lovecraft-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "lulu",
+   "store_name": "Lulu Bookstore (직판 전용)",
+   "account_group": "lulu",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.59,
+      "net_krw": 5027,
+      "note": "수수료·결제비 공제"
+     }
+    ],
+    "gate_net_krw": 5027,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상품 수 무제한(no restrictions on the number of projects) · 일일 업로드 상한은 미확인 → '검증 필요', 하드가드 보수 1건/일"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol013-lovecraft.json#channels.lulu",
+   "notes": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+  },
+  {
+   "id": "vol013-lovecraft-ko__gumroad",
+   "book_id": "vol013-lovecraft",
+   "edition_id": "vol013-lovecraft-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "gumroad",
+   "store_name": "Gumroad",
+   "account_group": "gumroad",
+   "market_variants": [],
+   "upload_mode": "api_ready",
+   "queue_state": "ready_for_next_day",
+   "blockers": [
+    "cooldown_active",
+    "daily_cap_reached"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.68,
+      "net_krw": 3745,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.41,
+      "net_krw": 3371,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3371,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol013-lovecraft.json#channels.gumroad",
+   "notes": "오늘(2026-12-29) 일일 상한·쿨다운 도달 → 2026-12-30 14:43 KST 이후 가능 · 하루 1건 안전선 · 순번 11",
+   "next_available_at": "2026-12-30T14:43:33+09:00",
+   "next_day_order": 11,
+   "scheduled_for": "2027-01-09"
+  },
+  {
+   "id": "vol013-lovecraft-ko__payhip",
+   "book_id": "vol013-lovecraft",
+   "edition_id": "vol013-lovecraft-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "payhip",
+   "store_name": "Payhip",
+   "account_group": "payhip",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol013-lovecraft.json#channels.payhip",
+   "notes": null
+  },
+  {
+   "id": "vol013-lovecraft-ko__kofi",
+   "book_id": "vol013-lovecraft",
+   "edition_id": "vol013-lovecraft-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "kofi",
+   "store_name": "Ko-fi",
+   "account_group": "kofi",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol013-lovecraft.json#channels.kofi",
+   "notes": null
+  },
+  {
+   "id": "vol013-lovecraft-ko__jakkawa",
+   "book_id": "vol013-lovecraft",
+   "edition_id": "vol013-lovecraft-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "jakkawa",
+   "store_name": "작가와 (jakkawa)",
+   "account_group": "jakkawa",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol013-lovecraft.json#channels.jakkawa",
+   "notes": null
+  },
+  {
+   "id": "vol013-lovecraft-en__amazon-kdp",
+   "book_id": "vol013-lovecraft",
+   "edition_id": "vol013-lovecraft-en",
+   "language": "en",
+   "format": "ebook",
+   "store_id": "amazon-kdp",
+   "store_name": "Amazon KDP",
+   "account_group": "amazon-kdp",
+   "market_variants": [
+    "amazon-kdp-br",
+    "amazon-kdp-in",
+    "amazon-kdp-jp",
+    "amazon-kdp-mx"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "english_edition_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "royalty_70",
+      "net_usd": 2.18,
+      "net_krw": 3050,
+      "note": "70% − 전송비 $0.37 − W-8BEN 10% 보수"
+     },
+     {
+      "name": "pd_cap_35",
+      "net_usd": 1.26,
+      "net_krw": 1760,
+      "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+     }
+    ],
+    "gate_net_krw": 1760,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": 3,
+    "daily_upload_cap_effective": 3,
+    "upload_cooldown_minutes": 480,
+    "cap_verification": "KDP 공식 정책(2023-09) — 계정당 1일 3 titles"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 3,
+    "cooldown_minutes": 480,
+    "bulk_risk": "medium",
+    "cap_note": "KDP 공식 정책(2023-09 시행) — 계정당 1일 3 titles"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol013-lovecraft.json#channels.amazon-kdp",
+   "notes": "W-8BEN 세금 인터뷰 1회(본인) → 전자서명 → 제출. KDP 계정 1개로 US·JP·IN 3행 통합. PD는 번역·주석 차별화 없으면 35% 상한·Select 불가, AI 생성 의무 신고."
+  },
+  {
+   "id": "vol013-lovecraft-audio__authors-republic",
+   "book_id": "vol013-lovecraft",
+   "edition_id": "vol013-lovecraft-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "store_id": "authors-republic",
+   "store_name": "Author's Republic",
+   "account_group": "authors-republic",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "audiobook_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.19,
+      "net_krw": 4469,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.87,
+      "net_krw": 4022,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4022,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol013-lovecraft.json#channels.authors-republic",
+   "notes": "My Account → Step 2 Tipalti: 주소 → SMS 코드(본인) → PayPal → W-8BEN → Done. 완료 시 60+ 오디오북 채널 유통."
+  },
+  {
+   "id": "vol014-stevenson-ko__upaper",
+   "book_id": "vol014-stevenson",
+   "edition_id": "vol014-stevenson-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "upaper",
+   "store_name": "유페이퍼 (uPaper)",
+   "account_group": "upaper",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol014-stevenson.json#channels.upaper",
+   "notes": "유페이퍼 재신청 회신 대기 — 추가 조치 없음. 회신 오면 등록 진행."
+  },
+  {
+   "id": "vol014-stevenson-ko__bookk",
+   "book_id": "vol014-stevenson",
+   "edition_id": "vol014-stevenson-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "bookk",
+   "store_name": "부크크 (Bookk)",
+   "account_group": "bookk",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": "1_sequential_review",
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "12-24 실측: 추가 도서 1건 단위 순차 심사 → 하루 1건 이하"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "추가 도서 1건 단위 순차 심사(12-24 검증) — 일일 수치 상한은 미공개"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol014-stevenson.json#channels.bookk",
+   "notes": null
+  },
+  {
+   "id": "vol014-stevenson-ko__ctee",
+   "book_id": "vol014-stevenson",
+   "edition_id": "vol014-stevenson-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "ctee",
+   "store_name": "크티 (CTEE)",
+   "account_group": "ctee",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.84,
+      "net_krw": 4116,
+      "note": "84% 적용"
+     }
+    ],
+    "gate_net_krw": 4116,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol014-stevenson.json#channels.ctee",
+   "notes": null
+  },
+  {
+   "id": "vol014-stevenson-ko__apple-books",
+   "book_id": "vol014-stevenson",
+   "edition_id": "vol014-stevenson-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "apple-books",
+   "store_name": "Apple Books",
+   "account_group": "apple-books",
+   "market_variants": [
+    "apple-books-jp"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.79,
+      "net_krw": 3910,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.51,
+      "net_krw": 3519,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3519,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol014-stevenson.json#channels.apple-books",
+   "notes": "Apple Books 1회 개설: Apple ID 2FA → iTunes Connect → W-8BEN → 은행계좌. AI Generated by 표기 의무."
+  },
+  {
+   "id": "vol014-stevenson-ko__lulu",
+   "book_id": "vol014-stevenson",
+   "edition_id": "vol014-stevenson-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "lulu",
+   "store_name": "Lulu Bookstore (직판 전용)",
+   "account_group": "lulu",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.59,
+      "net_krw": 5027,
+      "note": "수수료·결제비 공제"
+     }
+    ],
+    "gate_net_krw": 5027,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상품 수 무제한(no restrictions on the number of projects) · 일일 업로드 상한은 미확인 → '검증 필요', 하드가드 보수 1건/일"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol014-stevenson.json#channels.lulu",
+   "notes": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+  },
+  {
+   "id": "vol014-stevenson-ko__gumroad",
+   "book_id": "vol014-stevenson",
+   "edition_id": "vol014-stevenson-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "gumroad",
+   "store_name": "Gumroad",
+   "account_group": "gumroad",
+   "market_variants": [],
+   "upload_mode": "api_ready",
+   "queue_state": "ready_for_next_day",
+   "blockers": [
+    "cooldown_active",
+    "daily_cap_reached"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.68,
+      "net_krw": 3745,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.41,
+      "net_krw": 3371,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3371,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol014-stevenson.json#channels.gumroad",
+   "notes": "오늘(2026-12-29) 일일 상한·쿨다운 도달 → 2026-12-30 14:43 KST 이후 가능 · 하루 1건 안전선 · 순번 12",
+   "next_available_at": "2026-12-30T14:43:33+09:00",
+   "next_day_order": 12,
+   "scheduled_for": "2027-01-10"
+  },
+  {
+   "id": "vol014-stevenson-ko__payhip",
+   "book_id": "vol014-stevenson",
+   "edition_id": "vol014-stevenson-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "payhip",
+   "store_name": "Payhip",
+   "account_group": "payhip",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol014-stevenson.json#channels.payhip",
+   "notes": null
+  },
+  {
+   "id": "vol014-stevenson-ko__kofi",
+   "book_id": "vol014-stevenson",
+   "edition_id": "vol014-stevenson-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "kofi",
+   "store_name": "Ko-fi",
+   "account_group": "kofi",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol014-stevenson.json#channels.kofi",
+   "notes": null
+  },
+  {
+   "id": "vol014-stevenson-ko__jakkawa",
+   "book_id": "vol014-stevenson",
+   "edition_id": "vol014-stevenson-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "jakkawa",
+   "store_name": "작가와 (jakkawa)",
+   "account_group": "jakkawa",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol014-stevenson.json#channels.jakkawa",
+   "notes": null
+  },
+  {
+   "id": "vol014-stevenson-en__amazon-kdp",
+   "book_id": "vol014-stevenson",
+   "edition_id": "vol014-stevenson-en",
+   "language": "en",
+   "format": "ebook",
+   "store_id": "amazon-kdp",
+   "store_name": "Amazon KDP",
+   "account_group": "amazon-kdp",
+   "market_variants": [
+    "amazon-kdp-br",
+    "amazon-kdp-in",
+    "amazon-kdp-jp",
+    "amazon-kdp-mx"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "english_edition_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "royalty_70",
+      "net_usd": 2.31,
+      "net_krw": 3238,
+      "note": "70% − 전송비 $0.22 − W-8BEN 10% 보수"
+     },
+     {
+      "name": "pd_cap_35",
+      "net_usd": 1.26,
+      "net_krw": 1760,
+      "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+     }
+    ],
+    "gate_net_krw": 1760,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": 3,
+    "daily_upload_cap_effective": 3,
+    "upload_cooldown_minutes": 480,
+    "cap_verification": "KDP 공식 정책(2023-09) — 계정당 1일 3 titles"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 3,
+    "cooldown_minutes": 480,
+    "bulk_risk": "medium",
+    "cap_note": "KDP 공식 정책(2023-09 시행) — 계정당 1일 3 titles"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol014-stevenson.json#channels.amazon-kdp",
+   "notes": "W-8BEN 세금 인터뷰 1회(본인) → 전자서명 → 제출. KDP 계정 1개로 US·JP·IN 3행 통합. PD는 번역·주석 차별화 없으면 35% 상한·Select 불가, AI 생성 의무 신고."
+  },
+  {
+   "id": "vol014-stevenson-audio__authors-republic",
+   "book_id": "vol014-stevenson",
+   "edition_id": "vol014-stevenson-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "store_id": "authors-republic",
+   "store_name": "Author's Republic",
+   "account_group": "authors-republic",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "audiobook_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.19,
+      "net_krw": 4469,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.87,
+      "net_krw": 4022,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4022,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol014-stevenson.json#channels.authors-republic",
+   "notes": "My Account → Step 2 Tipalti: 주소 → SMS 코드(본인) → PayPal → W-8BEN → Done. 완료 시 60+ 오디오북 채널 유통."
+  },
+  {
+   "id": "vol015-hawthorne-ko__upaper",
+   "book_id": "vol015-hawthorne",
+   "edition_id": "vol015-hawthorne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "upaper",
+   "store_name": "유페이퍼 (uPaper)",
+   "account_group": "upaper",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol015-hawthorne.json#channels.upaper",
+   "notes": "유페이퍼 재신청 회신 대기 — 추가 조치 없음. 회신 오면 등록 진행."
+  },
+  {
+   "id": "vol015-hawthorne-ko__bookk",
+   "book_id": "vol015-hawthorne",
+   "edition_id": "vol015-hawthorne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "bookk",
+   "store_name": "부크크 (Bookk)",
+   "account_group": "bookk",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": "1_sequential_review",
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "12-24 실측: 추가 도서 1건 단위 순차 심사 → 하루 1건 이하"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "추가 도서 1건 단위 순차 심사(12-24 검증) — 일일 수치 상한은 미공개"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol015-hawthorne.json#channels.bookk",
+   "notes": null
+  },
+  {
+   "id": "vol015-hawthorne-ko__ctee",
+   "book_id": "vol015-hawthorne",
+   "edition_id": "vol015-hawthorne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "ctee",
+   "store_name": "크티 (CTEE)",
+   "account_group": "ctee",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.84,
+      "net_krw": 4116,
+      "note": "84% 적용"
+     }
+    ],
+    "gate_net_krw": 4116,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol015-hawthorne.json#channels.ctee",
+   "notes": null
+  },
+  {
+   "id": "vol015-hawthorne-ko__apple-books",
+   "book_id": "vol015-hawthorne",
+   "edition_id": "vol015-hawthorne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "apple-books",
+   "store_name": "Apple Books",
+   "account_group": "apple-books",
+   "market_variants": [
+    "apple-books-jp"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.79,
+      "net_krw": 3910,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.51,
+      "net_krw": 3519,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3519,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol015-hawthorne.json#channels.apple-books",
+   "notes": "Apple Books 1회 개설: Apple ID 2FA → iTunes Connect → W-8BEN → 은행계좌. AI Generated by 표기 의무."
+  },
+  {
+   "id": "vol015-hawthorne-ko__lulu",
+   "book_id": "vol015-hawthorne",
+   "edition_id": "vol015-hawthorne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "lulu",
+   "store_name": "Lulu Bookstore (직판 전용)",
+   "account_group": "lulu",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.59,
+      "net_krw": 5027,
+      "note": "수수료·결제비 공제"
+     }
+    ],
+    "gate_net_krw": 5027,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상품 수 무제한(no restrictions on the number of projects) · 일일 업로드 상한은 미확인 → '검증 필요', 하드가드 보수 1건/일"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol015-hawthorne.json#channels.lulu",
+   "notes": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+  },
+  {
+   "id": "vol015-hawthorne-ko__gumroad",
+   "book_id": "vol015-hawthorne",
+   "edition_id": "vol015-hawthorne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "gumroad",
+   "store_name": "Gumroad",
+   "account_group": "gumroad",
+   "market_variants": [],
+   "upload_mode": "api_ready",
+   "queue_state": "ready_for_next_day",
+   "blockers": [
+    "cooldown_active",
+    "daily_cap_reached"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.68,
+      "net_krw": 3745,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.41,
+      "net_krw": 3371,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3371,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol015-hawthorne.json#channels.gumroad",
+   "notes": "오늘(2026-12-29) 일일 상한·쿨다운 도달 → 2026-12-30 14:43 KST 이후 가능 · 하루 1건 안전선 · 순번 13",
+   "next_available_at": "2026-12-30T14:43:33+09:00",
+   "next_day_order": 13,
+   "scheduled_for": "2027-01-11"
+  },
+  {
+   "id": "vol015-hawthorne-ko__payhip",
+   "book_id": "vol015-hawthorne",
+   "edition_id": "vol015-hawthorne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "payhip",
+   "store_name": "Payhip",
+   "account_group": "payhip",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol015-hawthorne.json#channels.payhip",
+   "notes": null
+  },
+  {
+   "id": "vol015-hawthorne-ko__kofi",
+   "book_id": "vol015-hawthorne",
+   "edition_id": "vol015-hawthorne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "kofi",
+   "store_name": "Ko-fi",
+   "account_group": "kofi",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol015-hawthorne.json#channels.kofi",
+   "notes": null
+  },
+  {
+   "id": "vol015-hawthorne-ko__jakkawa",
+   "book_id": "vol015-hawthorne",
+   "edition_id": "vol015-hawthorne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "jakkawa",
+   "store_name": "작가와 (jakkawa)",
+   "account_group": "jakkawa",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol015-hawthorne.json#channels.jakkawa",
+   "notes": null
+  },
+  {
+   "id": "vol015-hawthorne-en__amazon-kdp",
+   "book_id": "vol015-hawthorne",
+   "edition_id": "vol015-hawthorne-en",
+   "language": "en",
+   "format": "ebook",
+   "store_id": "amazon-kdp",
+   "store_name": "Amazon KDP",
+   "account_group": "amazon-kdp",
+   "market_variants": [
+    "amazon-kdp-br",
+    "amazon-kdp-in",
+    "amazon-kdp-jp",
+    "amazon-kdp-mx"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "english_edition_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "royalty_70",
+      "net_usd": 2.29,
+      "net_krw": 3211,
+      "note": "70% − 전송비 $0.24 − W-8BEN 10% 보수"
+     },
+     {
+      "name": "pd_cap_35",
+      "net_usd": 1.26,
+      "net_krw": 1760,
+      "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+     }
+    ],
+    "gate_net_krw": 1760,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": 3,
+    "daily_upload_cap_effective": 3,
+    "upload_cooldown_minutes": 480,
+    "cap_verification": "KDP 공식 정책(2023-09) — 계정당 1일 3 titles"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 3,
+    "cooldown_minutes": 480,
+    "bulk_risk": "medium",
+    "cap_note": "KDP 공식 정책(2023-09 시행) — 계정당 1일 3 titles"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol015-hawthorne.json#channels.amazon-kdp",
+   "notes": "W-8BEN 세금 인터뷰 1회(본인) → 전자서명 → 제출. KDP 계정 1개로 US·JP·IN 3행 통합. PD는 번역·주석 차별화 없으면 35% 상한·Select 불가, AI 생성 의무 신고."
+  },
+  {
+   "id": "vol015-hawthorne-audio__authors-republic",
+   "book_id": "vol015-hawthorne",
+   "edition_id": "vol015-hawthorne-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "store_id": "authors-republic",
+   "store_name": "Author's Republic",
+   "account_group": "authors-republic",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "audiobook_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.19,
+      "net_krw": 4469,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.87,
+      "net_krw": 4022,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4022,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol015-hawthorne.json#channels.authors-republic",
+   "notes": "My Account → Step 2 Tipalti: 주소 → SMS 코드(본인) → PayPal → W-8BEN → Done. 완료 시 60+ 오디오북 채널 유통."
+  },
+  {
+   "id": "vol016-verne-ko__upaper",
+   "book_id": "vol016-verne",
+   "edition_id": "vol016-verne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "upaper",
+   "store_name": "유페이퍼 (uPaper)",
+   "account_group": "upaper",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol016-verne.json#channels.upaper",
+   "notes": "유페이퍼 재신청 회신 대기 — 추가 조치 없음. 회신 오면 등록 진행."
+  },
+  {
+   "id": "vol016-verne-ko__bookk",
+   "book_id": "vol016-verne",
+   "edition_id": "vol016-verne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "bookk",
+   "store_name": "부크크 (Bookk)",
+   "account_group": "bookk",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": "1_sequential_review",
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "12-24 실측: 추가 도서 1건 단위 순차 심사 → 하루 1건 이하"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "추가 도서 1건 단위 순차 심사(12-24 검증) — 일일 수치 상한은 미공개"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol016-verne.json#channels.bookk",
+   "notes": null
+  },
+  {
+   "id": "vol016-verne-ko__ctee",
+   "book_id": "vol016-verne",
+   "edition_id": "vol016-verne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "ctee",
+   "store_name": "크티 (CTEE)",
+   "account_group": "ctee",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.84,
+      "net_krw": 4116,
+      "note": "84% 적용"
+     }
+    ],
+    "gate_net_krw": 4116,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol016-verne.json#channels.ctee",
+   "notes": null
+  },
+  {
+   "id": "vol016-verne-ko__apple-books",
+   "book_id": "vol016-verne",
+   "edition_id": "vol016-verne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "apple-books",
+   "store_name": "Apple Books",
+   "account_group": "apple-books",
+   "market_variants": [
+    "apple-books-jp"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.79,
+      "net_krw": 3910,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.51,
+      "net_krw": 3519,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3519,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol016-verne.json#channels.apple-books",
+   "notes": "Apple Books 1회 개설: Apple ID 2FA → iTunes Connect → W-8BEN → 은행계좌. AI Generated by 표기 의무."
+  },
+  {
+   "id": "vol016-verne-ko__lulu",
+   "book_id": "vol016-verne",
+   "edition_id": "vol016-verne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "lulu",
+   "store_name": "Lulu Bookstore (직판 전용)",
+   "account_group": "lulu",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.59,
+      "net_krw": 5027,
+      "note": "수수료·결제비 공제"
+     }
+    ],
+    "gate_net_krw": 5027,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상품 수 무제한(no restrictions on the number of projects) · 일일 업로드 상한은 미확인 → '검증 필요', 하드가드 보수 1건/일"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol016-verne.json#channels.lulu",
+   "notes": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+  },
+  {
+   "id": "vol016-verne-ko__gumroad",
+   "book_id": "vol016-verne",
+   "edition_id": "vol016-verne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "gumroad",
+   "store_name": "Gumroad",
+   "account_group": "gumroad",
+   "market_variants": [],
+   "upload_mode": "api_ready",
+   "queue_state": "ready_for_next_day",
+   "blockers": [
+    "cooldown_active",
+    "daily_cap_reached"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.68,
+      "net_krw": 3745,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.41,
+      "net_krw": 3371,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3371,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol016-verne.json#channels.gumroad",
+   "notes": "오늘(2026-12-29) 일일 상한·쿨다운 도달 → 2026-12-30 14:43 KST 이후 가능 · 하루 1건 안전선 · 순번 14",
+   "next_available_at": "2026-12-30T14:43:33+09:00",
+   "next_day_order": 14,
+   "scheduled_for": "2027-01-12"
+  },
+  {
+   "id": "vol016-verne-ko__payhip",
+   "book_id": "vol016-verne",
+   "edition_id": "vol016-verne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "payhip",
+   "store_name": "Payhip",
+   "account_group": "payhip",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol016-verne.json#channels.payhip",
+   "notes": null
+  },
+  {
+   "id": "vol016-verne-ko__kofi",
+   "book_id": "vol016-verne",
+   "edition_id": "vol016-verne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "kofi",
+   "store_name": "Ko-fi",
+   "account_group": "kofi",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol016-verne.json#channels.kofi",
+   "notes": null
+  },
+  {
+   "id": "vol016-verne-ko__jakkawa",
+   "book_id": "vol016-verne",
+   "edition_id": "vol016-verne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "jakkawa",
+   "store_name": "작가와 (jakkawa)",
+   "account_group": "jakkawa",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol016-verne.json#channels.jakkawa",
+   "notes": null
+  },
+  {
+   "id": "vol016-verne-en__amazon-kdp",
+   "book_id": "vol016-verne",
+   "edition_id": "vol016-verne-en",
+   "language": "en",
+   "format": "ebook",
+   "store_id": "amazon-kdp",
+   "store_name": "Amazon KDP",
+   "account_group": "amazon-kdp",
+   "market_variants": [
+    "amazon-kdp-br",
+    "amazon-kdp-in",
+    "amazon-kdp-jp",
+    "amazon-kdp-mx"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "english_edition_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "royalty_70",
+      "net_usd": 2.27,
+      "net_krw": 3183,
+      "note": "70% − 전송비 $0.27 − W-8BEN 10% 보수"
+     },
+     {
+      "name": "pd_cap_35",
+      "net_usd": 1.26,
+      "net_krw": 1760,
+      "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+     }
+    ],
+    "gate_net_krw": 1760,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": 3,
+    "daily_upload_cap_effective": 3,
+    "upload_cooldown_minutes": 480,
+    "cap_verification": "KDP 공식 정책(2023-09) — 계정당 1일 3 titles"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 3,
+    "cooldown_minutes": 480,
+    "bulk_risk": "medium",
+    "cap_note": "KDP 공식 정책(2023-09 시행) — 계정당 1일 3 titles"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol016-verne.json#channels.amazon-kdp",
+   "notes": "W-8BEN 세금 인터뷰 1회(본인) → 전자서명 → 제출. KDP 계정 1개로 US·JP·IN 3행 통합. PD는 번역·주석 차별화 없으면 35% 상한·Select 불가, AI 생성 의무 신고."
+  },
+  {
+   "id": "vol016-verne-audio__authors-republic",
+   "book_id": "vol016-verne",
+   "edition_id": "vol016-verne-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "store_id": "authors-republic",
+   "store_name": "Author's Republic",
+   "account_group": "authors-republic",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "audiobook_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.19,
+      "net_krw": 4469,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.87,
+      "net_krw": 4022,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4022,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol016-verne.json#channels.authors-republic",
+   "notes": "My Account → Step 2 Tipalti: 주소 → SMS 코드(본인) → PayPal → W-8BEN → Done. 완료 시 60+ 오디오북 채널 유통."
+  },
+  {
+   "id": "vol017-akutagawa-ko__upaper",
+   "book_id": "vol017-akutagawa",
+   "edition_id": "vol017-akutagawa-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "upaper",
+   "store_name": "유페이퍼 (uPaper)",
+   "account_group": "upaper",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol017-akutagawa.json#channels.upaper",
+   "notes": "유페이퍼 재신청 회신 대기 — 추가 조치 없음. 회신 오면 등록 진행."
+  },
+  {
+   "id": "vol017-akutagawa-ko__bookk",
+   "book_id": "vol017-akutagawa",
+   "edition_id": "vol017-akutagawa-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "bookk",
+   "store_name": "부크크 (Bookk)",
+   "account_group": "bookk",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": "1_sequential_review",
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "12-24 실측: 추가 도서 1건 단위 순차 심사 → 하루 1건 이하"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "추가 도서 1건 단위 순차 심사(12-24 검증) — 일일 수치 상한은 미공개"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol017-akutagawa.json#channels.bookk",
+   "notes": null
+  },
+  {
+   "id": "vol017-akutagawa-ko__ctee",
+   "book_id": "vol017-akutagawa",
+   "edition_id": "vol017-akutagawa-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "ctee",
+   "store_name": "크티 (CTEE)",
+   "account_group": "ctee",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.84,
+      "net_krw": 4116,
+      "note": "84% 적용"
+     }
+    ],
+    "gate_net_krw": 4116,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol017-akutagawa.json#channels.ctee",
+   "notes": null
+  },
+  {
+   "id": "vol017-akutagawa-ko__apple-books",
+   "book_id": "vol017-akutagawa",
+   "edition_id": "vol017-akutagawa-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "apple-books",
+   "store_name": "Apple Books",
+   "account_group": "apple-books",
+   "market_variants": [
+    "apple-books-jp"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.79,
+      "net_krw": 3910,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.51,
+      "net_krw": 3519,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3519,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol017-akutagawa.json#channels.apple-books",
+   "notes": "Apple Books 1회 개설: Apple ID 2FA → iTunes Connect → W-8BEN → 은행계좌. AI Generated by 표기 의무."
+  },
+  {
+   "id": "vol017-akutagawa-ko__lulu",
+   "book_id": "vol017-akutagawa",
+   "edition_id": "vol017-akutagawa-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "lulu",
+   "store_name": "Lulu Bookstore (직판 전용)",
+   "account_group": "lulu",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.59,
+      "net_krw": 5027,
+      "note": "수수료·결제비 공제"
+     }
+    ],
+    "gate_net_krw": 5027,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상품 수 무제한(no restrictions on the number of projects) · 일일 업로드 상한은 미확인 → '검증 필요', 하드가드 보수 1건/일"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol017-akutagawa.json#channels.lulu",
+   "notes": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+  },
+  {
+   "id": "vol017-akutagawa-ko__gumroad",
+   "book_id": "vol017-akutagawa",
+   "edition_id": "vol017-akutagawa-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "gumroad",
+   "store_name": "Gumroad",
+   "account_group": "gumroad",
+   "market_variants": [],
+   "upload_mode": "api_ready",
+   "queue_state": "ready_for_next_day",
+   "blockers": [
+    "cooldown_active",
+    "daily_cap_reached"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.68,
+      "net_krw": 3745,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.41,
+      "net_krw": 3371,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3371,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol017-akutagawa.json#channels.gumroad",
+   "notes": "오늘(2026-12-29) 일일 상한·쿨다운 도달 → 2026-12-30 14:43 KST 이후 가능 · 하루 1건 안전선 · 순번 15",
+   "next_available_at": "2026-12-30T14:43:33+09:00",
+   "next_day_order": 15,
+   "scheduled_for": "2027-01-13"
+  },
+  {
+   "id": "vol017-akutagawa-ko__payhip",
+   "book_id": "vol017-akutagawa",
+   "edition_id": "vol017-akutagawa-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "payhip",
+   "store_name": "Payhip",
+   "account_group": "payhip",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol017-akutagawa.json#channels.payhip",
+   "notes": null
+  },
+  {
+   "id": "vol017-akutagawa-ko__kofi",
+   "book_id": "vol017-akutagawa",
+   "edition_id": "vol017-akutagawa-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "kofi",
+   "store_name": "Ko-fi",
+   "account_group": "kofi",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol017-akutagawa.json#channels.kofi",
+   "notes": null
+  },
+  {
+   "id": "vol017-akutagawa-ko__jakkawa",
+   "book_id": "vol017-akutagawa",
+   "edition_id": "vol017-akutagawa-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "jakkawa",
+   "store_name": "작가와 (jakkawa)",
+   "account_group": "jakkawa",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol017-akutagawa.json#channels.jakkawa",
+   "notes": null
+  },
+  {
+   "id": "vol017-akutagawa-en__amazon-kdp",
+   "book_id": "vol017-akutagawa",
+   "edition_id": "vol017-akutagawa-en",
+   "language": "en",
+   "format": "ebook",
+   "store_id": "amazon-kdp",
+   "store_name": "Amazon KDP",
+   "account_group": "amazon-kdp",
+   "market_variants": [
+    "amazon-kdp-br",
+    "amazon-kdp-in",
+    "amazon-kdp-jp",
+    "amazon-kdp-mx"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "english_edition_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "royalty_70",
+      "net_usd": 2.0,
+      "net_krw": 2797,
+      "note": "70% − 전송비 $0.57 − W-8BEN 10% 보수"
+     },
+     {
+      "name": "pd_cap_35",
+      "net_usd": 1.26,
+      "net_krw": 1760,
+      "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+     }
+    ],
+    "gate_net_krw": 1760,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": 3,
+    "daily_upload_cap_effective": 3,
+    "upload_cooldown_minutes": 480,
+    "cap_verification": "KDP 공식 정책(2023-09) — 계정당 1일 3 titles"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 3,
+    "cooldown_minutes": 480,
+    "bulk_risk": "medium",
+    "cap_note": "KDP 공식 정책(2023-09 시행) — 계정당 1일 3 titles"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol017-akutagawa.json#channels.amazon-kdp",
+   "notes": "W-8BEN 세금 인터뷰 1회(본인) → 전자서명 → 제출. KDP 계정 1개로 US·JP·IN 3행 통합. PD는 번역·주석 차별화 없으면 35% 상한·Select 불가, AI 생성 의무 신고."
+  },
+  {
+   "id": "vol017-akutagawa-audio__authors-republic",
+   "book_id": "vol017-akutagawa",
+   "edition_id": "vol017-akutagawa-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "store_id": "authors-republic",
+   "store_name": "Author's Republic",
+   "account_group": "authors-republic",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "audiobook_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.19,
+      "net_krw": 4469,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.87,
+      "net_krw": 4022,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4022,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol017-akutagawa.json#channels.authors-republic",
+   "notes": "My Account → Step 2 Tipalti: 주소 → SMS 코드(본인) → PayPal → W-8BEN → Done. 완료 시 60+ 오디오북 채널 유통."
+  },
+  {
+   "id": "vol018-gogol-ko__upaper",
+   "book_id": "vol018-gogol",
+   "edition_id": "vol018-gogol-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "upaper",
+   "store_name": "유페이퍼 (uPaper)",
+   "account_group": "upaper",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol018-gogol.json#channels.upaper",
+   "notes": "유페이퍼 재신청 회신 대기 — 추가 조치 없음. 회신 오면 등록 진행."
+  },
+  {
+   "id": "vol018-gogol-ko__bookk",
+   "book_id": "vol018-gogol",
+   "edition_id": "vol018-gogol-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "bookk",
+   "store_name": "부크크 (Bookk)",
+   "account_group": "bookk",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": "1_sequential_review",
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "12-24 실측: 추가 도서 1건 단위 순차 심사 → 하루 1건 이하"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "추가 도서 1건 단위 순차 심사(12-24 검증) — 일일 수치 상한은 미공개"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol018-gogol.json#channels.bookk",
+   "notes": null
+  },
+  {
+   "id": "vol018-gogol-ko__ctee",
+   "book_id": "vol018-gogol",
+   "edition_id": "vol018-gogol-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "ctee",
+   "store_name": "크티 (CTEE)",
+   "account_group": "ctee",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.84,
+      "net_krw": 4116,
+      "note": "84% 적용"
+     }
+    ],
+    "gate_net_krw": 4116,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol018-gogol.json#channels.ctee",
+   "notes": null
+  },
+  {
+   "id": "vol018-gogol-ko__apple-books",
+   "book_id": "vol018-gogol",
+   "edition_id": "vol018-gogol-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "apple-books",
+   "store_name": "Apple Books",
+   "account_group": "apple-books",
+   "market_variants": [
+    "apple-books-jp"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.79,
+      "net_krw": 3910,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.51,
+      "net_krw": 3519,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3519,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol018-gogol.json#channels.apple-books",
+   "notes": "Apple Books 1회 개설: Apple ID 2FA → iTunes Connect → W-8BEN → 은행계좌. AI Generated by 표기 의무."
+  },
+  {
+   "id": "vol018-gogol-ko__lulu",
+   "book_id": "vol018-gogol",
+   "edition_id": "vol018-gogol-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "lulu",
+   "store_name": "Lulu Bookstore (직판 전용)",
+   "account_group": "lulu",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.59,
+      "net_krw": 5027,
+      "note": "수수료·결제비 공제"
+     }
+    ],
+    "gate_net_krw": 5027,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상품 수 무제한(no restrictions on the number of projects) · 일일 업로드 상한은 미확인 → '검증 필요', 하드가드 보수 1건/일"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol018-gogol.json#channels.lulu",
+   "notes": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+  },
+  {
+   "id": "vol018-gogol-ko__gumroad",
+   "book_id": "vol018-gogol",
+   "edition_id": "vol018-gogol-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "gumroad",
+   "store_name": "Gumroad",
+   "account_group": "gumroad",
+   "market_variants": [],
+   "upload_mode": "api_ready",
+   "queue_state": "ready_for_next_day",
+   "blockers": [
+    "cooldown_active",
+    "daily_cap_reached"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.68,
+      "net_krw": 3745,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.41,
+      "net_krw": 3371,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3371,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol018-gogol.json#channels.gumroad",
+   "notes": "오늘(2026-12-29) 일일 상한·쿨다운 도달 → 2026-12-30 14:43 KST 이후 가능 · 하루 1건 안전선 · 순번 16",
+   "next_available_at": "2026-12-30T14:43:33+09:00",
+   "next_day_order": 16,
+   "scheduled_for": "2027-01-14"
+  },
+  {
+   "id": "vol018-gogol-ko__payhip",
+   "book_id": "vol018-gogol",
+   "edition_id": "vol018-gogol-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "payhip",
+   "store_name": "Payhip",
+   "account_group": "payhip",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol018-gogol.json#channels.payhip",
+   "notes": null
+  },
+  {
+   "id": "vol018-gogol-ko__kofi",
+   "book_id": "vol018-gogol",
+   "edition_id": "vol018-gogol-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "kofi",
+   "store_name": "Ko-fi",
+   "account_group": "kofi",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol018-gogol.json#channels.kofi",
+   "notes": null
+  },
+  {
+   "id": "vol018-gogol-ko__jakkawa",
+   "book_id": "vol018-gogol",
+   "edition_id": "vol018-gogol-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "jakkawa",
+   "store_name": "작가와 (jakkawa)",
+   "account_group": "jakkawa",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol018-gogol.json#channels.jakkawa",
+   "notes": null
+  },
+  {
+   "id": "vol018-gogol-en__amazon-kdp",
+   "book_id": "vol018-gogol",
+   "edition_id": "vol018-gogol-en",
+   "language": "en",
+   "format": "ebook",
+   "store_id": "amazon-kdp",
+   "store_name": "Amazon KDP",
+   "account_group": "amazon-kdp",
+   "market_variants": [
+    "amazon-kdp-br",
+    "amazon-kdp-in",
+    "amazon-kdp-jp",
+    "amazon-kdp-mx"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "english_edition_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "royalty_70",
+      "net_usd": 2.34,
+      "net_krw": 3279,
+      "note": "70% − 전송비 $0.19 − W-8BEN 10% 보수"
+     },
+     {
+      "name": "pd_cap_35",
+      "net_usd": 1.26,
+      "net_krw": 1760,
+      "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+     }
+    ],
+    "gate_net_krw": 1760,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": 3,
+    "daily_upload_cap_effective": 3,
+    "upload_cooldown_minutes": 480,
+    "cap_verification": "KDP 공식 정책(2023-09) — 계정당 1일 3 titles"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 3,
+    "cooldown_minutes": 480,
+    "bulk_risk": "medium",
+    "cap_note": "KDP 공식 정책(2023-09 시행) — 계정당 1일 3 titles"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol018-gogol.json#channels.amazon-kdp",
+   "notes": "W-8BEN 세금 인터뷰 1회(본인) → 전자서명 → 제출. KDP 계정 1개로 US·JP·IN 3행 통합. PD는 번역·주석 차별화 없으면 35% 상한·Select 불가, AI 생성 의무 신고."
+  },
+  {
+   "id": "vol018-gogol-audio__authors-republic",
+   "book_id": "vol018-gogol",
+   "edition_id": "vol018-gogol-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "store_id": "authors-republic",
+   "store_name": "Author's Republic",
+   "account_group": "authors-republic",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "audiobook_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.19,
+      "net_krw": 4469,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.87,
+      "net_krw": 4022,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4022,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol018-gogol.json#channels.authors-republic",
+   "notes": "My Account → Step 2 Tipalti: 주소 → SMS 코드(본인) → PayPal → W-8BEN → Done. 완료 시 60+ 오디오북 채널 유통."
+  },
+  {
+   "id": "vol019-pushkin-turgenev-ko__upaper",
+   "book_id": "vol019-pushkin-turgenev",
+   "edition_id": "vol019-pushkin-turgenev-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "upaper",
+   "store_name": "유페이퍼 (uPaper)",
+   "account_group": "upaper",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol019-pushkin-turgenev.json#channels.upaper",
+   "notes": "유페이퍼 재신청 회신 대기 — 추가 조치 없음. 회신 오면 등록 진행."
+  },
+  {
+   "id": "vol019-pushkin-turgenev-ko__bookk",
+   "book_id": "vol019-pushkin-turgenev",
+   "edition_id": "vol019-pushkin-turgenev-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "bookk",
+   "store_name": "부크크 (Bookk)",
+   "account_group": "bookk",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": "1_sequential_review",
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "12-24 실측: 추가 도서 1건 단위 순차 심사 → 하루 1건 이하"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "추가 도서 1건 단위 순차 심사(12-24 검증) — 일일 수치 상한은 미공개"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol019-pushkin-turgenev.json#channels.bookk",
+   "notes": null
+  },
+  {
+   "id": "vol019-pushkin-turgenev-ko__ctee",
+   "book_id": "vol019-pushkin-turgenev",
+   "edition_id": "vol019-pushkin-turgenev-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "ctee",
+   "store_name": "크티 (CTEE)",
+   "account_group": "ctee",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.84,
+      "net_krw": 4116,
+      "note": "84% 적용"
+     }
+    ],
+    "gate_net_krw": 4116,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol019-pushkin-turgenev.json#channels.ctee",
+   "notes": null
+  },
+  {
+   "id": "vol019-pushkin-turgenev-ko__apple-books",
+   "book_id": "vol019-pushkin-turgenev",
+   "edition_id": "vol019-pushkin-turgenev-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "apple-books",
+   "store_name": "Apple Books",
+   "account_group": "apple-books",
+   "market_variants": [
+    "apple-books-jp"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.79,
+      "net_krw": 3910,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.51,
+      "net_krw": 3519,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3519,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol019-pushkin-turgenev.json#channels.apple-books",
+   "notes": "Apple Books 1회 개설: Apple ID 2FA → iTunes Connect → W-8BEN → 은행계좌. AI Generated by 표기 의무."
+  },
+  {
+   "id": "vol019-pushkin-turgenev-ko__lulu",
+   "book_id": "vol019-pushkin-turgenev",
+   "edition_id": "vol019-pushkin-turgenev-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "lulu",
+   "store_name": "Lulu Bookstore (직판 전용)",
+   "account_group": "lulu",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.59,
+      "net_krw": 5027,
+      "note": "수수료·결제비 공제"
+     }
+    ],
+    "gate_net_krw": 5027,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상품 수 무제한(no restrictions on the number of projects) · 일일 업로드 상한은 미확인 → '검증 필요', 하드가드 보수 1건/일"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol019-pushkin-turgenev.json#channels.lulu",
+   "notes": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+  },
+  {
+   "id": "vol019-pushkin-turgenev-ko__gumroad",
+   "book_id": "vol019-pushkin-turgenev",
+   "edition_id": "vol019-pushkin-turgenev-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "gumroad",
+   "store_name": "Gumroad",
+   "account_group": "gumroad",
+   "market_variants": [],
+   "upload_mode": "api_ready",
+   "queue_state": "ready_for_next_day",
+   "blockers": [
+    "cooldown_active",
+    "daily_cap_reached"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.68,
+      "net_krw": 3745,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.41,
+      "net_krw": 3371,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3371,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol019-pushkin-turgenev.json#channels.gumroad",
+   "notes": "오늘(2026-12-29) 일일 상한·쿨다운 도달 → 2026-12-30 14:43 KST 이후 가능 · 하루 1건 안전선 · 순번 17",
+   "next_available_at": "2026-12-30T14:43:33+09:00",
+   "next_day_order": 17,
+   "scheduled_for": "2027-01-15"
+  },
+  {
+   "id": "vol019-pushkin-turgenev-ko__payhip",
+   "book_id": "vol019-pushkin-turgenev",
+   "edition_id": "vol019-pushkin-turgenev-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "payhip",
+   "store_name": "Payhip",
+   "account_group": "payhip",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol019-pushkin-turgenev.json#channels.payhip",
+   "notes": null
+  },
+  {
+   "id": "vol019-pushkin-turgenev-ko__kofi",
+   "book_id": "vol019-pushkin-turgenev",
+   "edition_id": "vol019-pushkin-turgenev-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "kofi",
+   "store_name": "Ko-fi",
+   "account_group": "kofi",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol019-pushkin-turgenev.json#channels.kofi",
+   "notes": null
+  },
+  {
+   "id": "vol019-pushkin-turgenev-ko__jakkawa",
+   "book_id": "vol019-pushkin-turgenev",
+   "edition_id": "vol019-pushkin-turgenev-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "jakkawa",
+   "store_name": "작가와 (jakkawa)",
+   "account_group": "jakkawa",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol019-pushkin-turgenev.json#channels.jakkawa",
+   "notes": null
+  },
+  {
+   "id": "vol019-pushkin-turgenev-en__amazon-kdp",
+   "book_id": "vol019-pushkin-turgenev",
+   "edition_id": "vol019-pushkin-turgenev-en",
+   "language": "en",
+   "format": "ebook",
+   "store_id": "amazon-kdp",
+   "store_name": "Amazon KDP",
+   "account_group": "amazon-kdp",
+   "market_variants": [
+    "amazon-kdp-br",
+    "amazon-kdp-in",
+    "amazon-kdp-jp",
+    "amazon-kdp-mx"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "english_edition_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "royalty_70",
+      "net_usd": 2.04,
+      "net_krw": 2852,
+      "note": "70% − 전송비 $0.53 − W-8BEN 10% 보수"
+     },
+     {
+      "name": "pd_cap_35",
+      "net_usd": 1.26,
+      "net_krw": 1760,
+      "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+     }
+    ],
+    "gate_net_krw": 1760,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": 3,
+    "daily_upload_cap_effective": 3,
+    "upload_cooldown_minutes": 480,
+    "cap_verification": "KDP 공식 정책(2023-09) — 계정당 1일 3 titles"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 3,
+    "cooldown_minutes": 480,
+    "bulk_risk": "medium",
+    "cap_note": "KDP 공식 정책(2023-09 시행) — 계정당 1일 3 titles"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol019-pushkin-turgenev.json#channels.amazon-kdp",
+   "notes": "W-8BEN 세금 인터뷰 1회(본인) → 전자서명 → 제출. KDP 계정 1개로 US·JP·IN 3행 통합. PD는 번역·주석 차별화 없으면 35% 상한·Select 불가, AI 생성 의무 신고."
+  },
+  {
+   "id": "vol019-pushkin-turgenev-audio__authors-republic",
+   "book_id": "vol019-pushkin-turgenev",
+   "edition_id": "vol019-pushkin-turgenev-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "store_id": "authors-republic",
+   "store_name": "Author's Republic",
+   "account_group": "authors-republic",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "audiobook_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.19,
+      "net_krw": 4469,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.87,
+      "net_krw": 4022,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4022,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol019-pushkin-turgenev.json#channels.authors-republic",
+   "notes": "My Account → Step 2 Tipalti: 주소 → SMS 코드(본인) → PayPal → W-8BEN → Done. 완료 시 60+ 오디오북 채널 유통."
+  },
+  {
+   "id": "vol020-saki-mansfield-ko__upaper",
+   "book_id": "vol020-saki-mansfield",
+   "edition_id": "vol020-saki-mansfield-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "upaper",
+   "store_name": "유페이퍼 (uPaper)",
+   "account_group": "upaper",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol020-saki-mansfield.json#channels.upaper",
+   "notes": "유페이퍼 재신청 회신 대기 — 추가 조치 없음. 회신 오면 등록 진행."
+  },
+  {
+   "id": "vol020-saki-mansfield-ko__bookk",
+   "book_id": "vol020-saki-mansfield",
+   "edition_id": "vol020-saki-mansfield-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "bookk",
+   "store_name": "부크크 (Bookk)",
+   "account_group": "bookk",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.7,
+      "net_krw": 3430,
+      "note": "70% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": "1_sequential_review",
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "12-24 실측: 추가 도서 1건 단위 순차 심사 → 하루 1건 이하"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "추가 도서 1건 단위 순차 심사(12-24 검증) — 일일 수치 상한은 미공개"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol020-saki-mansfield.json#channels.bookk",
+   "notes": null
+  },
+  {
+   "id": "vol020-saki-mansfield-ko__ctee",
+   "book_id": "vol020-saki-mansfield",
+   "edition_id": "vol020-saki-mansfield-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "ctee",
+   "store_name": "크티 (CTEE)",
+   "account_group": "ctee",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.84,
+      "net_krw": 4116,
+      "note": "84% 적용"
+     }
+    ],
+    "gate_net_krw": 4116,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol020-saki-mansfield.json#channels.ctee",
+   "notes": null
+  },
+  {
+   "id": "vol020-saki-mansfield-ko__apple-books",
+   "book_id": "vol020-saki-mansfield",
+   "edition_id": "vol020-saki-mansfield-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "apple-books",
+   "store_name": "Apple Books",
+   "account_group": "apple-books",
+   "market_variants": [
+    "apple-books-jp"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.79,
+      "net_krw": 3910,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.51,
+      "net_krw": 3519,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3519,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol020-saki-mansfield.json#channels.apple-books",
+   "notes": "Apple Books 1회 개설: Apple ID 2FA → iTunes Connect → W-8BEN → 은행계좌. AI Generated by 표기 의무."
+  },
+  {
+   "id": "vol020-saki-mansfield-ko__lulu",
+   "book_id": "vol020-saki-mansfield",
+   "edition_id": "vol020-saki-mansfield-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "lulu",
+   "store_name": "Lulu Bookstore (직판 전용)",
+   "account_group": "lulu",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "blockers": [
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.59,
+      "net_krw": 5027,
+      "note": "수수료·결제비 공제"
+     }
+    ],
+    "gate_net_krw": 5027,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상품 수 무제한(no restrictions on the number of projects) · 일일 업로드 상한은 미확인 → '검증 필요', 하드가드 보수 1건/일"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol020-saki-mansfield.json#channels.lulu",
+   "notes": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+  },
+  {
+   "id": "vol020-saki-mansfield-ko__gumroad",
+   "book_id": "vol020-saki-mansfield",
+   "edition_id": "vol020-saki-mansfield-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "gumroad",
+   "store_name": "Gumroad",
+   "account_group": "gumroad",
+   "market_variants": [],
+   "upload_mode": "api_ready",
+   "queue_state": "ready_for_next_day",
+   "blockers": [
+    "cooldown_active",
+    "daily_cap_reached"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.68,
+      "net_krw": 3745,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.41,
+      "net_krw": 3371,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3371,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol020-saki-mansfield.json#channels.gumroad",
+   "notes": "오늘(2026-12-29) 일일 상한·쿨다운 도달 → 2026-12-30 14:43 KST 이후 가능 · 하루 1건 안전선 · 순번 18",
+   "next_available_at": "2026-12-30T14:43:33+09:00",
+   "next_day_order": 18,
+   "scheduled_for": "2027-01-16"
+  },
+  {
+   "id": "vol020-saki-mansfield-ko__payhip",
+   "book_id": "vol020-saki-mansfield",
+   "edition_id": "vol020-saki-mansfield-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "payhip",
+   "store_name": "Payhip",
+   "account_group": "payhip",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol020-saki-mansfield.json#channels.payhip",
+   "notes": null
+  },
+  {
+   "id": "vol020-saki-mansfield-ko__kofi",
+   "book_id": "vol020-saki-mansfield",
+   "edition_id": "vol020-saki-mansfield-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "kofi",
+   "store_name": "Ko-fi",
+   "account_group": "kofi",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol020-saki-mansfield.json#channels.kofi",
+   "notes": null
+  },
+  {
+   "id": "vol020-saki-mansfield-ko__jakkawa",
+   "book_id": "vol020-saki-mansfield",
+   "edition_id": "vol020-saki-mansfield-ko",
+   "language": "ko",
+   "format": "ebook",
+   "store_id": "jakkawa",
+   "store_name": "작가와 (jakkawa)",
+   "account_group": "jakkawa",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
+   "price": {
+    "currency": "KRW",
+    "amount": 4900
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     },
+     {
+      "name": "alt",
+      "pct": 0.6,
+      "net_krw": 2940,
+      "note": "60% 적용"
+     }
+    ],
+    "gate_net_krw": 2940,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "low",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol020-saki-mansfield.json#channels.jakkawa",
+   "notes": null
+  },
+  {
+   "id": "vol020-saki-mansfield-en__amazon-kdp",
+   "book_id": "vol020-saki-mansfield",
+   "edition_id": "vol020-saki-mansfield-en",
+   "language": "en",
+   "format": "ebook",
+   "store_id": "amazon-kdp",
+   "store_name": "Amazon KDP",
+   "account_group": "amazon-kdp",
+   "market_variants": [
+    "amazon-kdp-br",
+    "amazon-kdp-in",
+    "amazon-kdp-jp",
+    "amazon-kdp-mx"
+   ],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "english_edition_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "royalty_70",
+      "net_usd": 1.97,
+      "net_krw": 2752,
+      "note": "70% − 전송비 $0.61 − W-8BEN 10% 보수"
+     },
+     {
+      "name": "pd_cap_35",
+      "net_usd": 1.26,
+      "net_krw": 1760,
+      "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+     }
+    ],
+    "gate_net_krw": 1760,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": 3,
+    "daily_upload_cap_effective": 3,
+    "upload_cooldown_minutes": 480,
+    "cap_verification": "KDP 공식 정책(2023-09) — 계정당 1일 3 titles"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 3,
+    "cooldown_minutes": 480,
+    "bulk_risk": "medium",
+    "cap_note": "KDP 공식 정책(2023-09 시행) — 계정당 1일 3 titles"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol020-saki-mansfield.json#channels.amazon-kdp",
+   "notes": "W-8BEN 세금 인터뷰 1회(본인) → 전자서명 → 제출. KDP 계정 1개로 US·JP·IN 3행 통합. PD는 번역·주석 차별화 없으면 35% 상한·Select 불가, AI 생성 의무 신고."
+  },
+  {
+   "id": "vol020-saki-mansfield-audio__authors-republic",
+   "book_id": "vol020-saki-mansfield",
+   "edition_id": "vol020-saki-mansfield-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "store_id": "authors-republic",
+   "store_name": "Author's Republic",
+   "account_group": "authors-republic",
+   "market_variants": [],
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "blockers": [
+    "asset_missing",
+    "audiobook_missing",
+    "one_time_auth_needed"
+   ],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.19,
+      "net_krw": 4469,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.87,
+      "net_krw": 4022,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4022,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": false,
+    "bulk_risk": "medium",
+    "daily_upload_cap": null,
+    "daily_upload_cap_effective": 1,
+    "upload_cooldown_minutes": 1440,
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_note": "공식 상한 미확인 — 검증 필요"
+   },
+   "last_attempt_at": null,
+   "live_url": null,
+   "platform_product_id": null,
+   "listing_ref": "data/book-distribution/listings/vol020-saki-mansfield.json#channels.authors-republic",
    "notes": "My Account → Step 2 Tipalti: 주소 → SMS 코드(본인) → PayPal → W-8BEN → Done. 완료 시 60+ 오디오북 채널 유통."
   }
  ]

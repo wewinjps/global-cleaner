@@ -1,0 +1,393 @@
+{
+ "book_id": "vol020-saki-mansfield",
+ "series": "고전 명작 단편선",
+ "series_no": 20,
+ "vol_no": "vol020",
+ "batch": "고전 명작 단편선 시리즈 vol020 (제미나이 제작)",
+ "genre_group": "세계 문학",
+ "title_kr": "사키·캐서린 맨스필드 반전·일상 단편선",
+ "title_en": "Selected Short Stories of Saki & Katherine Mansfield (Korean Edition)",
+ "original_title": "Saki (H. H. Munro) & Katherine Mansfield: Selected Short Stories",
+ "author_kr": "사키 · 캐서린 맨스필드",
+ "author_en": "Saki (H. H. Munro) & Katherine Mansfield",
+ "death_year": 1923,
+ "is_pd": true,
+ "pd_basis": "사키(H. H. Munro, 1870–1916) 1916년 별세 — 사후 70년 및 미국 PD. 캐서린 맨스필드(Katherine Mansfield, 1888–1923) 1923년 별세 — 대한민국 사후 70년(1994년 만료) 및 미국 PD. 수록 사키 5편 초판 1911~1919년, 맨스필드 5편 초판 1920~1922년(가든 파티 1922·미스 브릴 1920·인형의 집 1922·홍차 한 잔 1922·파리 1922) — 전 작품 1930년 이전 공표 → 미국 95년 룰에서도 PD.",
+ "pd_notes": "KR: 사키 1987년·맨스필드 1994년 만료. US: 전 10편 초판 1911~1922년(≤1930) → PD 안전(1931년 이후 작품 0편).",
+ "language": "ko",
+ "pages": 138,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 138쪽 · 4,261,748 B · sha256 1d8ed3b3c2992acc… · 추출 93,872자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(17항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "page_count_verified": 138,
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "138쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic_vol020_saki_mansfield_kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol020-saki-mansfield/extracted/classic_vol020_saki_mansfield_kr.pdf",
+   "bytes": 4261748,
+   "sha256": "1d8ed3b3c2992accd05276b94db8ca7ea81bd5b1baaec3f8ec13b7a3d6dc99e7",
+   "available": true,
+   "public_path": null,
+   "pages": 138,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol020_saki_mansfield.png",
+   "workspace_path": "deliverables/classics-100/vol020-saki-mansfield/extracted/cover_vol020_saki_mansfield.png",
+   "bytes": 1659672,
+   "sha256": "ed180b5e506edd77d156b106715405f04e922eaa49b77c5d78b2bd79a2c9c69e",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol020-saki-mansfield/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 7974,
+   "sha256": "2ea8104a19fbaa08ae791986b57921f337c5dbd4114ef6971710dc1ab6f19fb8",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic_vol020_saki_mansfield_kr.pdf",
+ "cover": "cover_vol020_saki_mansfield.png",
+ "editions": [
+  {
+   "edition_id": "vol020-saki-mansfield-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic_vol020_saki_mansfield_kr.pdf",
+    "cover_vol020_saki_mansfield.png"
+   ],
+   "note": "국문 PDF 138쪽(4,261,748 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol020-saki-mansfield-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol020-saki-mansfield-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "제1부 · 사키 (Saki, 1870–1916)",
+   "original_title": "Part I — Saki",
+   "page": 6
+  },
+  {
+   "no": 2,
+   "title_kr": "작가 소개 및 연보 — 헥터 휴 먼로",
+   "original_title": "Saki: Biography & Chronology",
+   "page": 7
+  },
+  {
+   "no": 3,
+   "title_kr": "01. 열린 창문 (1914)",
+   "original_title": "The Open Window",
+   "page": 10
+  },
+  {
+   "no": 4,
+   "title_kr": "02. 스레드니 바슈타르 (1911)",
+   "original_title": "Sredni Vashtar",
+   "page": 17
+  },
+  {
+   "no": 5,
+   "title_kr": "03. 침입자들 (1919)",
+   "original_title": "The Interlopers",
+   "page": 25
+  },
+  {
+   "no": 6,
+   "title_kr": "04. 토버모리 (1911)",
+   "original_title": "Tobermory",
+   "page": 34
+  },
+  {
+   "no": 7,
+   "title_kr": "05. 이야기꾼 (1914)",
+   "original_title": "The Story-Teller",
+   "page": 47
+  },
+  {
+   "no": 8,
+   "title_kr": "제2부 · 캐서린 맨스필드 (1888–1923)",
+   "original_title": "Part II — Katherine Mansfield",
+   "page": 57
+  },
+  {
+   "no": 9,
+   "title_kr": "작가 소개 및 연보 — 캐서린 맨스필드",
+   "original_title": "Mansfield: Biography & Chronology",
+   "page": 58
+  },
+  {
+   "no": 10,
+   "title_kr": "06. 가든 파티 (1922)",
+   "original_title": "The Garden Party",
+   "page": 61
+  },
+  {
+   "no": 11,
+   "title_kr": "07. 미스 브릴 (1920)",
+   "original_title": "Miss Brill",
+   "page": 86
+  },
+  {
+   "no": 12,
+   "title_kr": "08. 인형의 집 (1922)",
+   "original_title": "The Doll's House",
+   "page": 95
+  },
+  {
+   "no": 13,
+   "title_kr": "09. 홍차 한 잔 (1922)",
+   "original_title": "A Cup of Tea",
+   "page": 108
+  },
+  {
+   "no": 14,
+   "title_kr": "10. 파리 (1922)",
+   "original_title": "The Fly",
+   "page": 122
+  },
+  {
+   "no": 15,
+   "title_kr": "부록 · 비교 독해 가이드",
+   "original_title": "Comparative Reading Guide",
+   "page": 132
+  },
+  {
+   "no": 16,
+   "title_kr": "검증된 공공도메인(PD) 원전 URL 목록",
+   "original_title": "Public Domain Sources",
+   "page": 134
+  },
+  {
+   "no": 17,
+   "title_kr": "판권지 및 AI 보조 번역 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 137
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "부록 · 비교 독해 가이드",
+   "original_title": "Comparative Reading Guide",
+   "page": 132
+  },
+  {
+   "title_kr": "검증된 공공도메인(PD) 원전 URL 목록",
+   "original_title": "Public Domain Sources",
+   "page": 134
+  },
+  {
+   "title_kr": "판권지 및 AI 보조 번역 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 137
+  }
+ ],
+ "listing": {
+  "headline_ko": "예리한 칼끝의 반전과 투명한 유리창의 일상 — 사키·캐서린 맨스필드 단편 10편 신규 완역",
+  "blurb_ko": "《사키·캐서린 맨스필드 반전·일상 단편선》은 에드워드 시대의 응접실 예법을 한 줄의 기지로 전복시킨 사키(H. H. Munro, 1870–1916)와 모더니즘 단편의 선구자 캐서린 맨스필드(1888–1923)의 대표작 10편을 영미 공공도메인 원문(Wikisource·Project Gutenberg·University of Virginia Archive·Katherine Mansfield Society Archive)에서 새로 완역한 무료 디지털 판본입니다. 각 단편 말미에 작품 해설 및 어휘 주석을 수록했습니다.",
+  "highlights_ko": [
+   "사키 5편 + 캐서린 맨스필드 5편, 총 10편 완역",
+   "작품별 해설 및 어휘 주석, 비교 독해 가이드",
+   "A5 조판(138쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+   "부록 — 두 작가의 생애 연보, 검증된 PD 원전 URL 목록, 판권지(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 138 pages, 10 complete stories in Korean: five by Saki (The Open Window, Sredni Vashtar, The Interlopers, Tobermory, The Story-Teller) and five by Katherine Mansfield (The Garden Party, Miss Brill, The Doll's House, A Cup of Tea, The Fly) — freshly translated from verified public-domain English sources.",
+  "highlights_en": [
+   "10 complete stories: 5 by Saki and 5 by Katherine Mansfield",
+   "Commentary and vocabulary notes; comparative reading guide",
+   "Clean A5 layout (138 pages) with verified table of contents",
+   "Appendices: author chronologies, public-domain sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "제1부 · 사키 (Saki, 1870–1916)",
+    "original_title": "Part I — Saki",
+    "page": 6
+   },
+   {
+    "no": 2,
+    "title_kr": "작가 소개 및 연보 — 헥터 휴 먼로",
+    "original_title": "Saki: Biography & Chronology",
+    "page": 7
+   },
+   {
+    "no": 3,
+    "title_kr": "01. 열린 창문 (1914)",
+    "original_title": "The Open Window",
+    "page": 10
+   },
+   {
+    "no": 4,
+    "title_kr": "02. 스레드니 바슈타르 (1911)",
+    "original_title": "Sredni Vashtar",
+    "page": 17
+   },
+   {
+    "no": 5,
+    "title_kr": "03. 침입자들 (1919)",
+    "original_title": "The Interlopers",
+    "page": 25
+   },
+   {
+    "no": 6,
+    "title_kr": "04. 토버모리 (1911)",
+    "original_title": "Tobermory",
+    "page": 34
+   },
+   {
+    "no": 7,
+    "title_kr": "05. 이야기꾼 (1914)",
+    "original_title": "The Story-Teller",
+    "page": 47
+   },
+   {
+    "no": 8,
+    "title_kr": "제2부 · 캐서린 맨스필드 (1888–1923)",
+    "original_title": "Part II — Katherine Mansfield",
+    "page": 57
+   },
+   {
+    "no": 9,
+    "title_kr": "작가 소개 및 연보 — 캐서린 맨스필드",
+    "original_title": "Mansfield: Biography & Chronology",
+    "page": 58
+   },
+   {
+    "no": 10,
+    "title_kr": "06. 가든 파티 (1922)",
+    "original_title": "The Garden Party",
+    "page": 61
+   },
+   {
+    "no": 11,
+    "title_kr": "07. 미스 브릴 (1920)",
+    "original_title": "Miss Brill",
+    "page": 86
+   },
+   {
+    "no": 12,
+    "title_kr": "08. 인형의 집 (1922)",
+    "original_title": "The Doll's House",
+    "page": 95
+   },
+   {
+    "no": 13,
+    "title_kr": "09. 홍차 한 잔 (1922)",
+    "original_title": "A Cup of Tea",
+    "page": 108
+   },
+   {
+    "no": 14,
+    "title_kr": "10. 파리 (1922)",
+    "original_title": "The Fly",
+    "page": 122
+   },
+   {
+    "no": 15,
+    "title_kr": "부록 · 비교 독해 가이드",
+    "original_title": "Comparative Reading Guide",
+    "page": 132
+   },
+   {
+    "no": 16,
+    "title_kr": "검증된 공공도메인(PD) 원전 URL 목록",
+    "original_title": "Public Domain Sources",
+    "page": 134
+   },
+   {
+    "no": 17,
+    "title_kr": "판권지 및 AI 보조 번역 고지",
+    "original_title": "Colophon & AI Disclosure",
+    "page": 137
+   }
+  ],
+  "keywords_ko": [
+   "사키",
+   "캐서린 맨스필드",
+   "열린 창문",
+   "스레드니 바슈타르",
+   "토버모리",
+   "가든 파티",
+   "미스 브릴",
+   "인형의 집",
+   "홍차 한 잔",
+   "영미 단편",
+   "고전 명작 단편선",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "Saki",
+   "Katherine Mansfield",
+   "The Open Window",
+   "Sredni Vashtar",
+   "Tobermory",
+   "The Garden Party",
+   "Miss Brill",
+   "The Doll's House",
+   "A Cup of Tea",
+   "The Fly",
+   "classic short stories",
+   "Korean edition",
+   "public domain",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > 세계문학 / 영미문학 / 고전 단편소설",
+  "category_en": "Fiction > World Literature / British & American Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol020, Drive 폴더 전달)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수 (2026-12-29)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-29"
+}

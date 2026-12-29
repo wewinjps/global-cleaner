@@ -1,0 +1,414 @@
+{
+ "book_id": "vol019-pushkin-turgenev",
+ "series": "고전 명작 단편선",
+ "series_no": 19,
+ "vol_no": "vol019",
+ "batch": "고전 명작 단편선 시리즈 vol019 (제미나이 제작)",
+ "genre_group": "세계 문학",
+ "title_kr": "푸시킨·투르게네프 러시아 고전 단편선",
+ "title_en": "Classic Russian Short Stories: Pushkin & Turgenev (Korean Edition)",
+ "original_title": "Classic Russian Short Stories (Pushkin & Turgenev)",
+ "author_kr": "알렉산드르 푸시킨 · 이반 투르게네프",
+ "author_en": "Alexander Pushkin & Ivan Turgenev",
+ "death_year": 1883,
+ "is_pd": true,
+ "pd_basis": "알렉산드르 푸시킨(1799–1837) 1837년, 이반 투르게네프(1818–1883) 1883년 별세 — 대한민국 사후 70년 및 미국 PD. 수록 6편 초판 1831~1854년(스페이드의 여왕 1834·한 방 1831·역참지기 1831·눈보라 1831·무무 1854·베진 초원 1851) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원전(Wikisource·Project Gutenberg) 기반 신규 번역.",
+ "pd_notes": "KR: 푸시킨 사후 70년 만료(1907년), 투르게네프 1953년 만료. US: 전 수록작 초판 1831~1854년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 112,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 112쪽 · 3,699,294 B · sha256 fcef4e12c2464e9a… · 추출 46,848자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(19항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "page_count_verified": 112,
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "112쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic_vol019_pushkin_turgenev_kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol019-pushkin-turgenev/extracted/classic_vol019_pushkin_turgenev_kr.pdf",
+   "bytes": 3699294,
+   "sha256": "fcef4e12c2464e9afcb0d78c204ce77ec3a291d88ef7ee6af850a38ff0da37e5",
+   "available": true,
+   "public_path": null,
+   "pages": 112,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol019_pushkin_turgenev.png",
+   "workspace_path": "deliverables/classics-100/vol019-pushkin-turgenev/extracted/cover_vol019_pushkin_turgenev.png",
+   "bytes": 2182125,
+   "sha256": "2c802ec6dcfcb7fae2081b28388a2406209f02c3ded39a826637258960225794",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol019-pushkin-turgenev/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 5574,
+   "sha256": "1b89da9cec832931e7c776042ded6440abed583fb29c97cb4d72a2b747ae7b12",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic_vol019_pushkin_turgenev_kr.pdf",
+ "cover": "cover_vol019_pushkin_turgenev.png",
+ "editions": [
+  {
+   "edition_id": "vol019-pushkin-turgenev-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic_vol019_pushkin_turgenev_kr.pdf",
+    "cover_vol019_pushkin_turgenev.png"
+   ],
+   "note": "국문 PDF 112쪽(3,699,294 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol019-pushkin-turgenev-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol019-pushkin-turgenev-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "일러두기 및 저작권 안내",
+   "original_title": "Edition Note",
+   "page": 3
+  },
+  {
+   "no": 2,
+   "title_kr": "러시아 황금기 단편문학의 세계",
+   "original_title": "Introduction",
+   "page": 4
+  },
+  {
+   "no": 3,
+   "title_kr": "작가 소개 · 생애 연보 및 시대 배경",
+   "original_title": "Pushkin: Biography & Chronology",
+   "page": 7
+  },
+  {
+   "no": 4,
+   "title_kr": "01. 스페이드의 여왕 (1834)",
+   "original_title": "The Queen of Spades",
+   "page": 9
+  },
+  {
+   "no": 5,
+   "title_kr": "작품 해설 및 어휘 주해",
+   "original_title": "Commentary & Notes",
+   "page": 39
+  },
+  {
+   "no": 6,
+   "title_kr": "02. 한 방 (1831)",
+   "original_title": "The Shot",
+   "page": 41
+  },
+  {
+   "no": 7,
+   "title_kr": "작품 해설 및 어휘 주해",
+   "original_title": "Commentary & Notes",
+   "page": 51
+  },
+  {
+   "no": 8,
+   "title_kr": "03. 역참지기 (1831)",
+   "original_title": "The Stationmaster",
+   "page": 53
+  },
+  {
+   "no": 9,
+   "title_kr": "작품 해설 및 어휘 주해",
+   "original_title": "Commentary & Notes",
+   "page": 65
+  },
+  {
+   "no": 10,
+   "title_kr": "04. 눈보라 (1831)",
+   "original_title": "The Blizzard",
+   "page": 67
+  },
+  {
+   "no": 11,
+   "title_kr": "작품 해설 및 어휘 주해",
+   "original_title": "Commentary & Notes",
+   "page": 75
+  },
+  {
+   "no": 12,
+   "title_kr": "작가 소개 · 생애 연보 및 시대 배경",
+   "original_title": "Turgenev: Biography & Chronology",
+   "page": 78
+  },
+  {
+   "no": 13,
+   "title_kr": "05. 무무 (1854)",
+   "original_title": "Mumu",
+   "page": 80
+  },
+  {
+   "no": 14,
+   "title_kr": "작품 해설 및 어휘 주해",
+   "original_title": "Commentary & Notes",
+   "page": 95
+  },
+  {
+   "no": 15,
+   "title_kr": "06. 베진 초원 (1851)",
+   "original_title": "Bezhin Meadow",
+   "page": 97
+  },
+  {
+   "no": 16,
+   "title_kr": "작품 해설 및 어휘 주해",
+   "original_title": "Commentary & Notes",
+   "page": 106
+  },
+  {
+   "no": 17,
+   "title_kr": "푸시킨 · 투르게네프 비교 독해 가이드",
+   "original_title": "Comparative Reading Guide",
+   "page": 108
+  },
+  {
+   "no": 18,
+   "title_kr": "검증된 퍼블릭 도메인 원문 출처 목록",
+   "original_title": "Public Domain Sources",
+   "page": 110
+  },
+  {
+   "no": 19,
+   "title_kr": "판권 및 AI 활용 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 112
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "푸시킨 · 투르게네프 비교 독해 가이드",
+   "original_title": "Comparative Reading Guide",
+   "page": 108
+  },
+  {
+   "title_kr": "검증된 퍼블릭 도메인 원문 출처 목록",
+   "original_title": "Public Domain Sources",
+   "page": 110
+  },
+  {
+   "title_kr": "판권 및 AI 활용 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 112
+  }
+ ],
+ "listing": {
+  "headline_ko": "19세기 러시아 문학의 황금기를 연 두 거장 — 푸시킨·투르게네프 대표 단편 6편 신규 완역",
+  "blurb_ko": "《푸시킨·투르게네프 러시아 고전 단편선》은 19세기 러시아 문학의 황금기를 연 두 거장의 대표 단편 6편을 한 권에 엮었습니다. 제1부에는 푸시킨의 「스페이드의 여왕」, 「한 방」, 「역참지기」, 「눈보라」를, 제2부에는 투르게네프의 「무무」, 「베진 초원」을 수록했습니다. 검증된 퍼블릭 도메인 영문 원전(Wikisource·Project Gutenberg)을 바탕으로 새로 번역하고, 작품 해설·어휘 주해·비교 독해 가이드를 덧붙였습니다.",
+  "highlights_ko": [
+   "대표 단편 6편 완역 — 스페이드의 여왕 · 한 방 · 역참지기 · 눈보라 · 무무 · 베진 초원",
+   "작품별 해설 및 어휘 주해, 두 작가의 비교 독해 가이드",
+   "A5 조판(112쪽) — Noto Serif CJK KR, 2-pass 검증 차례(p. 5)",
+   "부록 — 작가 소개·생애 연보, 검증된 PD 원문 출처 목록, 판권(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 112 pages, 6 complete stories in Korean: Pushkin's The Queen of Spades, The Shot, The Stationmaster and The Blizzard, plus Turgenev's Mumu and Bezhin Meadow — freshly translated from verified public-domain English sources.",
+  "highlights_en": [
+   "6 complete stories: The Queen of Spades, The Shot, The Stationmaster, The Blizzard, Mumu, Bezhin Meadow",
+   "Commentary and vocabulary notes; comparative reading guide",
+   "Clean A5 layout (112 pages) with verified table of contents",
+   "Appendices: author chronologies, public-domain sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "일러두기 및 저작권 안내",
+    "original_title": "Edition Note",
+    "page": 3
+   },
+   {
+    "no": 2,
+    "title_kr": "러시아 황금기 단편문학의 세계",
+    "original_title": "Introduction",
+    "page": 4
+   },
+   {
+    "no": 3,
+    "title_kr": "작가 소개 · 생애 연보 및 시대 배경",
+    "original_title": "Pushkin: Biography & Chronology",
+    "page": 7
+   },
+   {
+    "no": 4,
+    "title_kr": "01. 스페이드의 여왕 (1834)",
+    "original_title": "The Queen of Spades",
+    "page": 9
+   },
+   {
+    "no": 5,
+    "title_kr": "작품 해설 및 어휘 주해",
+    "original_title": "Commentary & Notes",
+    "page": 39
+   },
+   {
+    "no": 6,
+    "title_kr": "02. 한 방 (1831)",
+    "original_title": "The Shot",
+    "page": 41
+   },
+   {
+    "no": 7,
+    "title_kr": "작품 해설 및 어휘 주해",
+    "original_title": "Commentary & Notes",
+    "page": 51
+   },
+   {
+    "no": 8,
+    "title_kr": "03. 역참지기 (1831)",
+    "original_title": "The Stationmaster",
+    "page": 53
+   },
+   {
+    "no": 9,
+    "title_kr": "작품 해설 및 어휘 주해",
+    "original_title": "Commentary & Notes",
+    "page": 65
+   },
+   {
+    "no": 10,
+    "title_kr": "04. 눈보라 (1831)",
+    "original_title": "The Blizzard",
+    "page": 67
+   },
+   {
+    "no": 11,
+    "title_kr": "작품 해설 및 어휘 주해",
+    "original_title": "Commentary & Notes",
+    "page": 75
+   },
+   {
+    "no": 12,
+    "title_kr": "작가 소개 · 생애 연보 및 시대 배경",
+    "original_title": "Turgenev: Biography & Chronology",
+    "page": 78
+   },
+   {
+    "no": 13,
+    "title_kr": "05. 무무 (1854)",
+    "original_title": "Mumu",
+    "page": 80
+   },
+   {
+    "no": 14,
+    "title_kr": "작품 해설 및 어휘 주해",
+    "original_title": "Commentary & Notes",
+    "page": 95
+   },
+   {
+    "no": 15,
+    "title_kr": "06. 베진 초원 (1851)",
+    "original_title": "Bezhin Meadow",
+    "page": 97
+   },
+   {
+    "no": 16,
+    "title_kr": "작품 해설 및 어휘 주해",
+    "original_title": "Commentary & Notes",
+    "page": 106
+   },
+   {
+    "no": 17,
+    "title_kr": "푸시킨 · 투르게네프 비교 독해 가이드",
+    "original_title": "Comparative Reading Guide",
+    "page": 108
+   },
+   {
+    "no": 18,
+    "title_kr": "검증된 퍼블릭 도메인 원문 출처 목록",
+    "original_title": "Public Domain Sources",
+    "page": 110
+   },
+   {
+    "no": 19,
+    "title_kr": "판권 및 AI 활용 고지",
+    "original_title": "Colophon & AI Disclosure",
+    "page": 112
+   }
+  ],
+  "keywords_ko": [
+   "푸시킨",
+   "투르게네프",
+   "스페이드의 여왕",
+   "한 방",
+   "역참지기",
+   "눈보라",
+   "무무",
+   "베진 초원",
+   "러시아 문학",
+   "고전 명작 단편선",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "Alexander Pushkin",
+   "Ivan Turgenev",
+   "The Queen of Spades",
+   "The Shot",
+   "The Stationmaster",
+   "The Blizzard",
+   "Mumu",
+   "Bezhin Meadow",
+   "Russian literature",
+   "Korean edition",
+   "public domain",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > 세계문학 / 러시아문학 / 고전 단편소설",
+  "category_en": "Fiction > World Literature / Russian Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol019, Drive 폴더 전달)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수 (2026-12-29)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-29"
+}

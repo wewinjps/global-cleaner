@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T15:56:41+09:00",
- "updated_at_kst": "2026-12-29 15:56 KST",
+ "generated_at": "2026-12-29T16:21:28+09:00",
+ "updated_at_kst": "2026-12-29 16:21 KST",
  "app": "세계 (글로벌클리너) — K2 도서 판매처·입점 전담 파이프",
  "public_url": "https://wewinjps.github.io/global-cleaner/books.html",
  "division_of_labor": [
@@ -33,15 +33,15 @@
   ]
  },
  "kpi": {
-  "acquired_books": 10,
+  "acquired_books": 20,
   "catalog_master": 100,
   "storefronts_total": 175,
   "live_storefronts": 6,
   "needs_1time_action_accounts": 6,
   "needs_1time_action_storefronts": 11,
-  "upload_queue_total": 110,
+  "upload_queue_total": 220,
   "upload_queue_uploaded": 1,
-  "upload_queue_not_uploaded": 109,
+  "upload_queue_not_uploaded": 219,
   "forbidden_hard_blocked": 7,
   "blocked_or_paid": 33,
   "original_only": 1,
@@ -66,17 +66,17 @@
  },
  "queue": {
   "by_upload_mode": {
-   "api_ready": 10,
-   "browser_queue": 50,
-   "needs_1time_auth": 50,
+   "api_ready": 20,
+   "browser_queue": 100,
+   "needs_1time_auth": 100,
    "blocked": 0
   },
   "by_queue_state": {
    "ready_for_api": 0,
-   "ready_for_next_day": 8,
-   "queued_browser": 45,
-   "needs_1time_auth": 27,
-   "waiting_asset": 20,
+   "ready_for_next_day": 18,
+   "queued_browser": 95,
+   "needs_1time_auth": 57,
+   "waiting_asset": 40,
    "needs_review_fix": 9,
    "uploaded": 1,
    "failed": 0,
@@ -120,7 +120,7 @@
  ],
  "catalog": {
   "total": 100,
-  "acquired": 10,
+  "acquired": 20,
   "stats": {
    "total": 100,
    "batches": 10,
@@ -497,6 +497,306 @@
     }
    ],
    "tier": "light"
+  },
+  {
+   "book_id": "vol011-dostoevsky",
+   "title_kr": "도스토옙스키 베스트 단편선",
+   "title_en": "Best Short Stories of Fyodor Dostoevsky (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 102,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol011_dostoevsky_kr.pdf",
+     "kind": "pdf",
+     "bytes": 2001437
+    },
+    {
+     "name": "cover_vol011_dostoevsky.png",
+     "kind": "cover",
+     "bytes": 505052
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 5676
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol012-wells",
+   "title_kr": "H. G. 웰스 SF 베스트 단편선",
+   "title_en": "The Best Science Fiction Short Stories of H. G. Wells (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 118,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol012_hgwells_kr.pdf",
+     "kind": "pdf",
+     "bytes": 2860940
+    },
+    {
+     "name": "cover_vol012_hgwells.png",
+     "kind": "cover",
+     "bytes": 551886
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 7409
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol013-lovecraft",
+   "title_kr": "러브크래프트 공포 단편선",
+   "title_en": "Selected Tales of Cosmic Horror by H. P. Lovecraft (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 114,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol013_lovecraft_kr.pdf",
+     "kind": "pdf",
+     "bytes": 2604179
+    },
+    {
+     "name": "cover_vol013_lovecraft.png",
+     "kind": "cover",
+     "bytes": 200132
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 5731
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol014-stevenson",
+   "title_kr": "스티븐슨 미스터리·모험 단편선",
+   "title_en": "Robert Louis Stevenson: Mystery & Adventure Tales (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 126,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol014_stevenson_kr.pdf",
+     "kind": "pdf",
+     "bytes": 1565018
+    },
+    {
+     "name": "cover_vol014_stevenson.png",
+     "kind": "cover",
+     "bytes": 288597
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 5745
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol015-hawthorne",
+   "title_kr": "나다니엘 호손 고전 단편선",
+   "title_en": "Selected Classic Short Stories by Nathaniel Hawthorne (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 135,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol015_hawthorne_kr.pdf",
+     "kind": "pdf",
+     "bytes": 1711957
+    },
+    {
+     "name": "cover_vol015_hawthorne.png",
+     "kind": "cover",
+     "bytes": 368035
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 6302
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol016-verne",
+   "title_kr": "쥘 베른 모험·SF 단편선",
+   "title_en": "Selected Adventure & SF Short Stories of Jules Verne (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 112,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol016_verne_kr.pdf",
+     "kind": "pdf",
+     "bytes": 1869584
+    },
+    {
+     "name": "cover_vol016_verne.png",
+     "kind": "cover",
+     "bytes": 745872
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 5374
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol017-akutagawa",
+   "title_kr": "아쿠타가와 류노스케 걸작 단편선",
+   "title_en": "Selected Masterpieces of Ryūnosuke Akutagawa (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 117,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol017_akutagawa_kr.pdf",
+     "kind": "pdf",
+     "bytes": 4010709
+    },
+    {
+     "name": "cover_vol017_akutagawa.png",
+     "kind": "cover",
+     "bytes": 2953446
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 7372
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol018-gogol",
+   "title_kr": "고골 환상·풍자 단편선",
+   "title_en": "Fantastic & Satirical Stories of Nikolai Gogol (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 124,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol018_gogol_kr.pdf",
+     "kind": "pdf",
+     "bytes": 1331011
+    },
+    {
+     "name": "cover_vol018_gogol.png",
+     "kind": "cover",
+     "bytes": 136431
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 4713
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol019-pushkin-turgenev",
+   "title_kr": "푸시킨·투르게네프 러시아 고전 단편선",
+   "title_en": "Classic Russian Short Stories: Pushkin & Turgenev (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 112,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol019_pushkin_turgenev_kr.pdf",
+     "kind": "pdf",
+     "bytes": 3699294
+    },
+    {
+     "name": "cover_vol019_pushkin_turgenev.png",
+     "kind": "cover",
+     "bytes": 2182125
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 5574
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol020-saki-mansfield",
+   "title_kr": "사키·캐서린 맨스필드 반전·일상 단편선",
+   "title_en": "Selected Short Stories of Saki & Katherine Mansfield (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 138,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol020_saki_mansfield_kr.pdf",
+     "kind": "pdf",
+     "bytes": 4261748
+    },
+    {
+     "name": "cover_vol020_saki_mansfield.png",
+     "kind": "cover",
+     "bytes": 1659672
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 7974
+    }
+   ],
+   "tier": "standard"
   }
  ],
  "discovery": {

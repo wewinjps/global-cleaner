@@ -304,9 +304,9 @@ class QueueTest(unittest.TestCase):
         stores, cat, queue, _ = load_all()
         by = {s["id"]: s for s in stores["stores"]}
         items = queue["items"]
-        self.assertEqual(len(items), 110)
+        self.assertEqual(len(items), 220)
         self.assertEqual(queue["counts"]["by_upload_mode"],
-                         {"api_ready": 10, "browser_queue": 50, "needs_1time_auth": 50, "blocked": 0})
+                         {"api_ready": 20, "browser_queue": 100, "needs_1time_auth": 100, "blocked": 0})
         self.assertEqual(queue["counts"]["uploaded"], 1)
         for it in items:
             s = by[it["store_id"]]
@@ -338,25 +338,30 @@ class QueueTest(unittest.TestCase):
         self.assertIn("lulu", ids)                     # 직판 전용 실측 편입
         self.assertEqual(sorted(i for i in ids if by[i]["status"] == "live_ready"),
                          ["bookk", "ctee", "gumroad", "jakkawa", "kofi", "payhip"])
-        # vol001 LIVE 업로드 1 · vol002~009 통과분 Gumroad 는 ready_for_next_day 8 · vol010 미리보기는 needs_review_fix 9
+        # vol001 LIVE 업로드 1 · vol002~009·vol011~020 통과분 Gumroad 는 ready_for_next_day 18 · vol010 미리보기는 needs_review_fix 9
         self.assertEqual(queue["counts"]["by_queue_state"], {
-            "ready_for_api": 0, "ready_for_next_day": 8, "queued_browser": 45, "needs_1time_auth": 27,
-            "waiting_asset": 20, "needs_review_fix": 9, "uploaded": 1, "failed": 0, "blocked": 0})
+            "ready_for_api": 0, "ready_for_next_day": 18, "queued_browser": 95, "needs_1time_auth": 57,
+            "waiting_asset": 40, "needs_review_fix": 9, "uploaded": 1, "failed": 0, "blocked": 0})
 
     def test_ready_for_next_day_schedule(self):
-        """2026-12-29 Gumroad 상한(1건/일)+쿨다운 1440분 도달 → 통과 8권은 내일 대기열로 정렬."""
+        """2026-12-29 Gumroad 상한(1건/일)+쿨다운 1440분 도달 → 통과 18권은 내일 대기열로 정렬(2026-12-30~2027-01-16)."""
         _, _, queue, _ = load_all()
-        nd = [it for it in queue["items"] if it["queue_state"] == "ready_for_next_day"]
-        self.assertEqual(len(nd), 8)
+        nd = sorted([it for it in queue["items"] if it["queue_state"] == "ready_for_next_day"],
+                    key=lambda x: x["next_day_order"])
+        self.assertEqual(len(nd), 18)
         self.assertEqual([it["book_id"] for it in nd],
                          ["vol002-poe", "vol003-sherlock", "vol004-maupassant", "vol005-kafka",
-                          "vol006-chekhov", "vol007-wilde", "vol008-jack-london", "vol009-tolstoy"])
-        self.assertEqual([it["next_day_order"] for it in nd], [1, 2, 3, 4, 5, 6, 7, 8])
+                          "vol006-chekhov", "vol007-wilde", "vol008-jack-london", "vol009-tolstoy",
+                          "vol011-dostoevsky", "vol012-wells", "vol013-lovecraft", "vol014-stevenson",
+                          "vol015-hawthorne", "vol016-verne", "vol017-akutagawa", "vol018-gogol",
+                          "vol019-pushkin-turgenev", "vol020-saki-mansfield"])
+        self.assertEqual([it["next_day_order"] for it in nd], list(range(1, 19)))
         self.assertTrue(all(it["store_id"] == "gumroad" and it["upload_mode"] == "api_ready" for it in nd))
         self.assertTrue(all(it["next_available_at"] == "2026-12-30T14:43:33+09:00" for it in nd))
-        self.assertEqual([it["scheduled_for"] for it in nd],
-                         ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02",
-                          "2027-01-03", "2027-01-04", "2027-01-05", "2027-01-06"])
+        self.assertEqual([it["scheduled_for"] for it in nd], [
+            "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02", "2027-01-03", "2027-01-04",
+            "2027-01-05", "2027-01-06", "2027-01-07", "2027-01-08", "2027-01-09", "2027-01-10",
+            "2027-01-11", "2027-01-12", "2027-01-13", "2027-01-14", "2027-01-15", "2027-01-16"])
         for it in nd:
             self.assertIn("daily_cap_reached", it["blockers"])
             self.assertIn("cooldown_active", it["blockers"])
@@ -395,7 +400,7 @@ class ListingsTest(unittest.TestCase):
     def test_listings_shape_and_terms(self):
         stores, _, queue, _ = load_all()
         idx = bd.load_json(os.path.join(bd.LISTINGS_DIR, "index.json"))
-        self.assertEqual(len(idx["books"]), 10)
+        self.assertEqual(len(idx["books"]), 20)
         doc = bd.load_json(os.path.join(bd.LISTINGS_DIR, "vol001-o-henry.json"))
         self.assertIn("ko", doc["descriptions"])
         self.assertIn("en", doc["descriptions"])
@@ -487,8 +492,8 @@ class VerifyTest(unittest.TestCase):
         self.assertEqual(res["errors"], [])
         self.assertEqual(res["checked"]["stores"], 175)
         self.assertEqual(res["checked"]["catalog_books"], 100)
-        self.assertEqual(res["checked"]["acquired_books"], 10)
-        self.assertEqual(res["checked"]["queue_items"], 110)
+        self.assertEqual(res["checked"]["acquired_books"], 20)
+        self.assertEqual(res["checked"]["queue_items"], 220)
 
     def test_verify_detects_forbidden_store_in_queue(self):
         with temp_dist() as dst:

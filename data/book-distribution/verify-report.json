@@ -5,10 +5,10 @@
  "checked": {
   "stores": 175,
   "catalog_books": 100,
-  "acquired_books": 10,
-  "queue_items": 110,
-  "listings_channels": 110,
-  "public_files_scanned": 42
+  "acquired_books": 20,
+  "queue_items": 220,
+  "listings_channels": 220,
+  "public_files_scanned": 62
  },
- "at": "2026-12-29T15:59:05+09:00"
+ "at": "2026-12-29T16:22:45+09:00"
 }

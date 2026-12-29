@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T15:56:33+09:00",
+ "generated_at": "2026-12-29T16:21:28+09:00",
  "books": [
   {
    "book_id": "vol001-o-henry",
@@ -177,6 +177,196 @@
    "book_id": "vol010-kim-yujeong",
    "title_kr": "김유정 동백꽃·봄봄 외 단편선",
    "file": "data/book-distribution/listings/vol010-kim-yujeong.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol011-dostoevsky",
+   "title_kr": "도스토옙스키 베스트 단편선",
+   "file": "data/book-distribution/listings/vol011-dostoevsky.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol012-wells",
+   "title_kr": "H. G. 웰스 SF 베스트 단편선",
+   "file": "data/book-distribution/listings/vol012-wells.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol013-lovecraft",
+   "title_kr": "러브크래프트 공포 단편선",
+   "file": "data/book-distribution/listings/vol013-lovecraft.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol014-stevenson",
+   "title_kr": "스티븐슨 미스터리·모험 단편선",
+   "file": "data/book-distribution/listings/vol014-stevenson.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol015-hawthorne",
+   "title_kr": "나다니엘 호손 고전 단편선",
+   "file": "data/book-distribution/listings/vol015-hawthorne.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol016-verne",
+   "title_kr": "쥘 베른 모험·SF 단편선",
+   "file": "data/book-distribution/listings/vol016-verne.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol017-akutagawa",
+   "title_kr": "아쿠타가와 류노스케 걸작 단편선",
+   "file": "data/book-distribution/listings/vol017-akutagawa.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol018-gogol",
+   "title_kr": "고골 환상·풍자 단편선",
+   "file": "data/book-distribution/listings/vol018-gogol.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol019-pushkin-turgenev",
+   "title_kr": "푸시킨·투르게네프 러시아 고전 단편선",
+   "file": "data/book-distribution/listings/vol019-pushkin-turgenev.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol020-saki-mansfield",
+   "title_kr": "사키·캐서린 맨스필드 반전·일상 단편선",
+   "file": "data/book-distribution/listings/vol020-saki-mansfield.json",
    "stores": [
     "amazon-kdp",
     "apple-books",

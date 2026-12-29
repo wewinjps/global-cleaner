@@ -1,0 +1,335 @@
+{
+ "book_id": "vol016-verne",
+ "series": "고전 명작 단편선",
+ "series_no": 16,
+ "vol_no": "vol016",
+ "batch": "고전 명작 단편선 시리즈 vol016 (제미나이 제작)",
+ "genre_group": "SF/모험",
+ "title_kr": "쥘 베른 모험·SF 단편선",
+ "title_en": "Selected Adventure & SF Short Stories of Jules Verne (Korean Edition)",
+ "original_title": "Jules Verne: Selected Adventure & SF Short Stories",
+ "author_kr": "쥘 베른",
+ "author_en": "Jules Verne",
+ "death_year": 1905,
+ "is_pd": true,
+ "pd_basis": "쥘 베른(Jules Verne, 1828–1905) 1905년 별세 — 대한민국 사후 70년 기준 PD(1975년 만료). 제5편 「2889년의 하루」 공동 집필자 미셸 베른(Michel Verne, 1861–1925) 역시 사후 70년 이상 경과. 수록 5편 초판 1851~1889년(공중의 비극 1851·자카리우스 영감 1854·얼음 속의 겨울 1855·옥스 박사의 실험 1872·2889년의 하루 1889) → 미국 95년 룰에서도 PD.",
+ "pd_notes": "KR: 사후 70년 만료(1975년). US: 전 수록작 초판 1851~1889년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 112,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 112쪽 · 1,869,584 B · sha256 f29da35f2454b03a… · 추출 48,014자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(13항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "page_count_verified": 112,
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "112쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic_vol016_verne_kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol016-verne/extracted/classic_vol016_verne_kr.pdf",
+   "bytes": 1869584,
+   "sha256": "f29da35f2454b03aab04cd6377619d5dea838f1dff78c942bf57c4cf6ed501ea",
+   "available": true,
+   "public_path": null,
+   "pages": 112,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol016_verne.png",
+   "workspace_path": "deliverables/classics-100/vol016-verne/extracted/cover_vol016_verne.png",
+   "bytes": 745872,
+   "sha256": "2923cd327287c7a4cf43eba3ca78c062a158bd9f8d2548ef234c3e5933427e19",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol016-verne/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 5374,
+   "sha256": "26ae5f044a9f6859845e15f388a0e0f6ac7f2c02a31ef7a13fb3ccca1ef50864",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic_vol016_verne_kr.pdf",
+ "cover": "cover_vol016_verne.png",
+ "editions": [
+  {
+   "edition_id": "vol016-verne-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic_vol016_verne_kr.pdf",
+    "cover_vol016_verne.png"
+   ],
+   "note": "국문 PDF 112쪽(1,869,584 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol016-verne-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol016-verne-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "작가의 생애와 문학 세계",
+   "original_title": "Author Biography",
+   "page": 6
+  },
+  {
+   "no": 2,
+   "title_kr": "제1편. 공중의 비극",
+   "original_title": "A Drama in the Air (1851)",
+   "page": 10
+  },
+  {
+   "no": 3,
+   "title_kr": "해설·어휘 주석 · 원문 발췌",
+   "original_title": "Commentary & Notes",
+   "page": 29
+  },
+  {
+   "no": 4,
+   "title_kr": "제2편. 자카리우스 영감",
+   "original_title": "Master Zacharius (1854)",
+   "page": 33
+  },
+  {
+   "no": 5,
+   "title_kr": "해설·어휘 주석 · 원문 발췌",
+   "original_title": "Commentary & Notes",
+   "page": 51
+  },
+  {
+   "no": 6,
+   "title_kr": "제3편. 얼음 속의 겨울",
+   "original_title": "A Winter Amid the Ice (1855)",
+   "page": 55
+  },
+  {
+   "no": 7,
+   "title_kr": "해설·어휘 주석 · 원문 발췌",
+   "original_title": "Commentary & Notes",
+   "page": 75
+  },
+  {
+   "no": 8,
+   "title_kr": "제4편. 옥스 박사의 실험",
+   "original_title": "Doctor Ox's Experiment (1872)",
+   "page": 79
+  },
+  {
+   "no": 9,
+   "title_kr": "해설·어휘 주석 · 원문 발췌",
+   "original_title": "Commentary & Notes",
+   "page": 92
+  },
+  {
+   "no": 10,
+   "title_kr": "제5편. 2889년의 하루",
+   "original_title": "In the Year 2889 (1889)",
+   "page": 96
+  },
+  {
+   "no": 11,
+   "title_kr": "해설·어휘 주석 · 원문 발췌",
+   "original_title": "Commentary & Notes",
+   "page": 106
+  },
+  {
+   "no": 12,
+   "title_kr": "부록: 검증된 퍼블릭 도메인 원문 출처",
+   "original_title": "Public Domain Sources",
+   "page": 110
+  },
+  {
+   "no": 13,
+   "title_kr": "판권지 및 AI 보조 번역 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 112
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "부록: 검증된 퍼블릭 도메인 원문 출처",
+   "original_title": "Public Domain Sources",
+   "page": 110
+  },
+  {
+   "title_kr": "판권지 및 AI 보조 번역 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 112
+  }
+ ],
+ "listing": {
+  "headline_ko": "하늘·시간·극지·과학 풍자·29세기 미래 도시 — 쥘 베른 모험·SF 단편 5편 신규 완역",
+  "blurb_ko": "《쥘 베른 모험·SF 단편선》은 현대 과학소설(SF)의 아버지 쥘 베른(1828–1905)의 핵심 단편 5편 — 「공중의 비극」, 「자카리우스 영감」, 「얼음 속의 겨울」, 「옥스 박사의 실험」, 「2889년의 하루」 — 을 검증된 퍼블릭 도메인 영문·불문 원전(Project Gutenberg, Wikisource)에서 새로 번역한 무료 기획판입니다. 전 작품에 원문 발췌, 작품 해설, 핵심 어휘·배경 주석, 독서 토론 질문을 수록했습니다.",
+  "highlights_ko": [
+   "대표 단편 5편 완역 — 공중의 비극 · 자카리우스 영감 · 얼음 속의 겨울 · 옥스 박사의 실험 · 2889년의 하루",
+   "전 작품 원문 발췌(원문과 함께 읽기) · 작품 해설 · 핵심 어휘·배경 주석 · 독서 토론 질문",
+   "A5 조판(112쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+   "부록 — 작가 생애·연보, 검증된 PD 원문 출처 URL 목록, 판권지(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 112 pages, 5 complete stories in Korean. Jules Verne's adventure & SF short fiction — A Drama in the Air, Master Zacharius, A Winter Amid the Ice, Doctor Ox's Experiment and In the Year 2889 — freshly translated from verified public-domain sources (Project Gutenberg, Wikisource), with source excerpts and commentary.",
+  "highlights_en": [
+   "5 complete stories: A Drama in the Air, Master Zacharius, A Winter Amid the Ice, Doctor Ox's Experiment, In the Year 2889",
+   "Original-text excerpts, commentary, vocabulary/background notes and discussion questions",
+   "Clean A5 layout (112 pages) with verified table of contents",
+   "Appendices: author chronology, public-domain sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "작가의 생애와 문학 세계",
+    "original_title": "Author Biography",
+    "page": 6
+   },
+   {
+    "no": 2,
+    "title_kr": "제1편. 공중의 비극",
+    "original_title": "A Drama in the Air (1851)",
+    "page": 10
+   },
+   {
+    "no": 3,
+    "title_kr": "해설·어휘 주석 · 원문 발췌",
+    "original_title": "Commentary & Notes",
+    "page": 29
+   },
+   {
+    "no": 4,
+    "title_kr": "제2편. 자카리우스 영감",
+    "original_title": "Master Zacharius (1854)",
+    "page": 33
+   },
+   {
+    "no": 5,
+    "title_kr": "해설·어휘 주석 · 원문 발췌",
+    "original_title": "Commentary & Notes",
+    "page": 51
+   },
+   {
+    "no": 6,
+    "title_kr": "제3편. 얼음 속의 겨울",
+    "original_title": "A Winter Amid the Ice (1855)",
+    "page": 55
+   },
+   {
+    "no": 7,
+    "title_kr": "해설·어휘 주석 · 원문 발췌",
+    "original_title": "Commentary & Notes",
+    "page": 75
+   },
+   {
+    "no": 8,
+    "title_kr": "제4편. 옥스 박사의 실험",
+    "original_title": "Doctor Ox's Experiment (1872)",
+    "page": 79
+   },
+   {
+    "no": 9,
+    "title_kr": "해설·어휘 주석 · 원문 발췌",
+    "original_title": "Commentary & Notes",
+    "page": 92
+   },
+   {
+    "no": 10,
+    "title_kr": "제5편. 2889년의 하루",
+    "original_title": "In the Year 2889 (1889)",
+    "page": 96
+   },
+   {
+    "no": 11,
+    "title_kr": "해설·어휘 주석 · 원문 발췌",
+    "original_title": "Commentary & Notes",
+    "page": 106
+   },
+   {
+    "no": 12,
+    "title_kr": "부록: 검증된 퍼블릭 도메인 원문 출처",
+    "original_title": "Public Domain Sources",
+    "page": 110
+   },
+   {
+    "no": 13,
+    "title_kr": "판권지 및 AI 보조 번역 고지",
+    "original_title": "Colophon & AI Disclosure",
+    "page": 112
+   }
+  ],
+  "keywords_ko": [
+   "쥘 베른",
+   "공중의 비극",
+   "자카리우스 영감",
+   "얼음 속의 겨울",
+   "옥스 박사의 실험",
+   "2889년의 하루",
+   "SF 단편",
+   "모험 소설",
+   "고전 명작 단편선",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "Jules Verne",
+   "A Drama in the Air",
+   "Master Zacharius",
+   "A Winter Amid the Ice",
+   "Doctor Ox's Experiment",
+   "In the Year 2889",
+   "science fiction",
+   "adventure",
+   "Korean edition",
+   "public domain",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > SF·과학소설 / 프랑스문학 / 모험 단편",
+  "category_en": "Fiction > Science Fiction / French Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol016, Drive 폴더 전달)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수 (2026-12-29)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-29"
+}

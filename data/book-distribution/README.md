@@ -24,13 +24,13 @@
   - `BLOCKED_OR_PAID` **33곳**: Google Play Books(비승인) · Kobo Writing Life 계열(PD 금지) · Draft2Digital · PublishDrive(2026-12 무료 플랜 폐지, $16.99/월~) · Soundwise($47/월~) · Substack(한국 Stripe 정산 불가) · Shopify·WooCommerce·Etsy·Podia·Sellfy·Stan Store·Kajabi·Teachable(유료) · 네이버 오디오클립(2025-12-31 종료) 등
   - `VIA_AGGREGATOR` **75곳** · `NOT_STARTED` **16곳**
   - **API 구분(`api_kind`)**: `ebook_upload_api` 2곳(Gumroad·Fourthwall) · `pod_order_api` 6곳(Mixam·Gelato·Printify·BookVault·Peecho·Lulu Direct) · `no_public_product_api` 167곳
-- **카탈로그**: 고전 명작 100권 마스터(`#001~#100`, Batch_01~10) + **실제 확보 책 10권** `vol001-o-henry` ~ `vol010-kim-yujeong`
-  - `passed` 9권: vol001(오 헨리) · vol002(포) · vol003(셜록 홈즈) · vol004(모파상) · vol005(카프카) · vol006(체호프) · vol007(와일드) · vol008(잭 런던) · vol009(톨스토이)
+- **카탈로그**: 고전 명작 100권 마스터(`#001~#100`, Batch_01~10) + **실제 확보 책 20권** `vol001-o-henry` ~ `vol020-saki-mansfield`
+  - `passed` 19권: vol001(오 헨리) · vol002(포) · vol003(셜록 홈즈) · vol004(모파상) · vol005(카프카) · vol006(체호프) · vol007(와일드) · vol008(잭 런던) · vol009(톨스토이) · **vol011(도스토옙스키) · vol012(H. G. 웰스) · vol013(러브크래프트) · vol014(스티븐슨) · vol015(호손) · vol016(쥘 베른) · vol017(아쿠타가와) · vol018(고골) · vol019(푸시킨·투르게네프) · vol020(사키·맨스필드)** — 2026-12-29 전수 검수 PASS(차례 실측 대조·PII 0·KR/US PD 확인·육안 4컷). vol013(1919~1928)·vol017(1915~1922)·vol020(1911~1922) 모두 초판 ≤1930 → US PD 안전(`kr_only` 0권)
   - `fix_needed` 1권: **vol010(김유정)** — 제출 PDF가 14쪽 `layout_preview`(8편 본문 ‘원문 삽입 위치’ 플레이스홀더·차례 ‘—’)라 업로드 보류. 미국 95년 룰(초판 1933~1937 → 2029~2033 US PD) 주의 메모 `pd_notes` 포함
   - 플래그: US 95년 룰 확인 `#062 · #091 · #092` / 오 헨리 중복 정리 `#021~#025`
-- **업로드 대기열 110건** (10권 × 11판매처): `api_ready` 10 (Gumroad 10) · `browser_queue` 50 (책당 Payhip·Ko-fi·작가와·부크크·크티) · `needs_1time_auth` 50 (책당 유페이퍼·Apple Books·Lulu·Amazon KDP(en)·Author's Republic(audio)) · `blocked` 0
-  - 현재 `queue_state`: `uploaded` 1(vol001 Gumroad, 2026-12-29) · **`ready_for_next_day` 8**(vol002~009 Gumroad — 오늘 상한·쿨다운 도달로 2026-12-30 14:43 KST부터 하루 1건 순번 `next_day_order` 1~8 · `scheduled_for` 2026-12-30~2027-01-06) · `queued_browser` 45 · `needs_1time_auth` 27 · `waiting_asset` 20 · `needs_review_fix` 9(vol010 국문판)
-- **가격(장수×퀄리티 차등)**: 표준(100~159쪽) 4,900원/$3.99 = vol002·vol005·vol006·vol007·vol008·vol009·vol001 · 장편(160~239쪽) 6,900원/$4.99 = vol003·vol004 · 경량(30~99쪽) 2,900원/$2.99 = vol010(미리보기 임시, 완성본 재산정). 전 채널 실수령 1,000원 이상 검산 PASS(`price-check.json`).
+- **업로드 대기열 220건** (20권 × 11판매처): `api_ready` 20 (Gumroad 20) · `browser_queue` 100 (책당 Payhip·Ko-fi·작가와·부크크·크티) · `needs_1time_auth` 100 (책당 유페이퍼·Apple Books·Lulu·Amazon KDP(en)·Author's Republic(audio)) · `blocked` 0
+  - 현재 `queue_state`: `uploaded` 1(vol001 Gumroad, 2026-12-29) · **`ready_for_next_day` 18**(vol002~009·vol011~020 Gumroad — 오늘 상한·쿨다운 도달로 2026-12-30 14:43 KST부터 하루 1건 순번 `next_day_order` 1~18 · `scheduled_for` 2026-12-30~2027-01-16, 신규 10권은 순번 9~18 = 2027-01-07~2027-01-16) · `queued_browser` 95 · `needs_1time_auth` 57 · `waiting_asset` 40 · `needs_review_fix` 9(vol010 국문판)
+- **가격(장수×퀄리티 차등)**: 표준(100~159쪽) 4,900원/$3.99 = vol001·vol002·vol005·vol006·vol007·vol008·vol009·vol011~vol020 · 장편(160~239쪽) 6,900원/$4.99 = vol003·vol004 · 경량(30~99쪽) 2,900원/$2.99 = vol010(미리보기 임시, 완성본 재산정). 전 채널 실수령 1,000원 이상 검산 PASS(`price-check.json`).
 
 ## 파일 지도
 
@@ -40,8 +40,8 @@
 | `merge-192-audit.json` | 192곳 통합 DB 병합 감사 — 기존 매칭 84 · 내부 중복 18 · 신규 90 · 제미나이 오표기 정정 · 원문 검증 근거 |
 | `catalog.json` | 고전 100권 마스터 + 확보 책 레코드(현재 100권 ≈ 100KB) |
 | `catalog/index.json` + `catalog/batch_01..10.json` | **샤딩**: 배치별 10권 샤드(≈8~9KB). `books.html` 은 선택 배치 1개만 지연 로드 |
-| `acquired/vol001..vol010.json` | 실제 확보 책 10권 파일 레코드(SHA-256·검수 이슈·pd_notes·가격·에디션·리스팅 원문). 상품 파일 PDF 는 **저장소에 넣지 않음**(공개 다운로드 방지, `public_path: null`) |
-| `upload-queue.json` | 실제 확보 책 기준 **컴팩트 큐** (책×판매처, 110행) + 샤딩 규칙 + `ready_for_next_day` 순번(`next_available_at`·`scheduled_for`·`next_day_order`) |
+| `acquired/vol001..vol020.json` | 실제 확보 책 20권 파일 레코드(SHA-256·검수 이슈·pd_notes·가격·에디션·리스팅 원문). 상품 파일 PDF 는 **저장소에 넣지 않음**(공개 다운로드 방지, `public_path: null`) |
+| `upload-queue.json` | 실제 확보 책 기준 **컴팩트 큐** (책×판매처, 220행) + 샤딩 규칙 + `ready_for_next_day` 순번(`next_available_at`·`scheduled_for`·`next_day_order`) |
 | `listings/index.json` + `listings/{book_id}.json` | 책별 복붙 리스팅 초안 (언어별 도서 소개 1회 + 채널별 등록 카드) |
 | `price-check.json` | 장수×퀄리티 차등가 + 플랫폼별 실수령 검산 (1,000원 미달 시 자동 상향) |
 | `storefront-discovery-log.json` | 기존 DB 밖 발굴 후보·검증 편입(Lulu)·제외·7항목 체크리스트·`--add-store` 접수 로그 |

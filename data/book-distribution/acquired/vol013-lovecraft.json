@@ -1,0 +1,305 @@
+{
+ "book_id": "vol013-lovecraft",
+ "series": "고전 명작 단편선",
+ "series_no": 13,
+ "vol_no": "vol013",
+ "batch": "고전 명작 단편선 시리즈 vol013 (제미나이 제작)",
+ "genre_group": "공포/환상",
+ "title_kr": "러브크래프트 공포 단편선",
+ "title_en": "Selected Tales of Cosmic Horror by H. P. Lovecraft (Korean Edition)",
+ "original_title": "Selected Tales of Cosmic Horror by H. P. Lovecraft",
+ "author_kr": "하워드 필립스 러브크래프트",
+ "author_en": "H. P. Lovecraft",
+ "death_year": 1937,
+ "is_pd": true,
+ "pd_basis": "하워드 필립스 러브크래프트(H. P. Lovecraft, 1890–1937) 1937년 별세 — 대한민국 사후 70년 기준 PD(2008년 만료). 수록 5편 초판 1919~1928년(크툴루의 부름 1928·우주에서 온 색채 1927·데이곤 1919·외부인 1926·픽맨의 모델 1927) — 전 작품 1930년 이전 초판 → 미국 95년 룰에서도 2026년 현재 PD 안전.",
+ "pd_notes": "KR: 사후 70년 만료(2008년). US: 전 수록작 초판 1919~1928년(≤1930) → PD 안전(1931년 이후 작품 0편).",
+ "language": "ko",
+ "pages": 114,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 114쪽 · 2,604,179 B · sha256 b748a09f2ec0a0ce… · 추출 107,644자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(10항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "page_count_verified": 114,
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "114쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic_vol013_lovecraft_kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol013-lovecraft/extracted/classic_vol013_lovecraft_kr.pdf",
+   "bytes": 2604179,
+   "sha256": "b748a09f2ec0a0ce7a6da17d1d951d83607a8f0e731f54ce4a67f4485b9b3148",
+   "available": true,
+   "public_path": null,
+   "pages": 114,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol013_lovecraft.png",
+   "workspace_path": "deliverables/classics-100/vol013-lovecraft/extracted/cover_vol013_lovecraft.png",
+   "bytes": 200132,
+   "sha256": "e100dbf869f72d083c06f66038fbd44cce75ec5cbe1cadecb14bb1908dc2506f",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol013-lovecraft/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 5731,
+   "sha256": "91aa2aa5e246ceac7f5997e80c6512aa3e046efd679deae251739769fcb70be4",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic_vol013_lovecraft_kr.pdf",
+ "cover": "cover_vol013_lovecraft.png",
+ "editions": [
+  {
+   "edition_id": "vol013-lovecraft-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic_vol013_lovecraft_kr.pdf",
+    "cover_vol013_lovecraft.png"
+   ],
+   "note": "국문 PDF 114쪽(2,604,179 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol013-lovecraft-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol013-lovecraft-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "일러두기 및 저작권·AI 번역 고지",
+   "original_title": "Edition Note",
+   "page": 3
+  },
+  {
+   "no": 2,
+   "title_kr": "수록작 개관: 우주적 공포의 탄생",
+   "original_title": "Overview",
+   "page": 4
+  },
+  {
+   "no": 3,
+   "title_kr": "1. 크툴루의 부름",
+   "original_title": "The Call of Cthulhu (1928)",
+   "page": 6
+  },
+  {
+   "no": 4,
+   "title_kr": "2. 우주에서 온 색채",
+   "original_title": "The Colour Out of Space (1927)",
+   "page": 43
+  },
+  {
+   "no": 5,
+   "title_kr": "3. 데이곤",
+   "original_title": "Dagon (1919)",
+   "page": 77
+  },
+  {
+   "no": 6,
+   "title_kr": "4. 외부인",
+   "original_title": "The Outsider (1926)",
+   "page": 85
+  },
+  {
+   "no": 7,
+   "title_kr": "5. 픽맨의 모델",
+   "original_title": "Pickman's Model (1927)",
+   "page": 94
+  },
+  {
+   "no": 8,
+   "title_kr": "작가 소개 및 연보",
+   "original_title": "H. P. Lovecraft (1890–1937)",
+   "page": 111
+  },
+  {
+   "no": 9,
+   "title_kr": "검증된 퍼블릭 도메인 원문 출처 목록",
+   "original_title": "Public Domain Sources",
+   "page": 112
+  },
+  {
+   "no": 10,
+   "title_kr": "판권지 및 AI 활용 번역 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 114
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "작가 소개 및 연보",
+   "original_title": "H. P. Lovecraft (1890–1937)",
+   "page": 111
+  },
+  {
+   "title_kr": "검증된 퍼블릭 도메인 원문 출처 목록",
+   "original_title": "Public Domain Sources",
+   "page": 112
+  },
+  {
+   "title_kr": "판권지 및 AI 활용 번역 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 114
+  }
+ ],
+ "listing": {
+  "headline_ko": "인간 이성 바깥의 심연을 응시한 코스믹 호러의 거장 — H. P. 러브크래프트 대표 중·단편 5선 완역본",
+  "blurb_ko": "《러브크래프트 공포 단편선》은 20세기 우주적 공포(Cosmic Horror) 문학을 개척한 하워드 필립스 러브크래프트(1890–1937)의 대표작 다섯 편을 미국·대한민국 양국에서 퍼블릭 도메인임이 확인된 위키소스(Wikisource) 원문에서 새롭게 번역한 A5 114쪽 완역본입니다. 「크툴루의 부름」, 「우주에서 온 색채」, 「데이곤」, 「외부인」, 「픽맨의 모델」을 수록하고 각 작품 말미에 작품 해설 및 어휘 주해를 덧붙였습니다.",
+  "highlights_ko": [
+   "대표작 5편 완역 — 크툴루의 부름 · 우주에서 온 색채 · 데이곤 · 외부인 · 픽맨의 모델",
+   "각 작품 초출 정보(잡지·연도) 및 작품 해설·어휘 주해 수록",
+   "A5 조판(114쪽) — Noto Serif CJK KR, 2차 실측 검증 차례(p. 5)",
+   "부록 — 작가 소개 및 연보, 원문 출처 목록, 판권지(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 114 pages, 5 complete tales in Korean. H. P. Lovecraft's cosmic horror landmarks — The Call of Cthulhu (1928), The Colour Out of Space (1927), Dagon (1919), The Outsider (1926) and Pickman's Model (1927) — freshly translated from verified public-domain English sources (Wikisource). All first published 1919–1928 (≤1930).",
+  "highlights_en": [
+   "5 complete tales: The Call of Cthulhu, The Colour Out of Space, Dagon, The Outsider, Pickman's Model",
+   "Story-by-story commentary and vocabulary notes; first-publication details",
+   "Clean A5 layout (114 pages) with verified table of contents",
+   "Appendices: author chronology, public-domain sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "일러두기 및 저작권·AI 번역 고지",
+    "original_title": "Edition Note",
+    "page": 3
+   },
+   {
+    "no": 2,
+    "title_kr": "수록작 개관: 우주적 공포의 탄생",
+    "original_title": "Overview",
+    "page": 4
+   },
+   {
+    "no": 3,
+    "title_kr": "1. 크툴루의 부름",
+    "original_title": "The Call of Cthulhu (1928)",
+    "page": 6
+   },
+   {
+    "no": 4,
+    "title_kr": "2. 우주에서 온 색채",
+    "original_title": "The Colour Out of Space (1927)",
+    "page": 43
+   },
+   {
+    "no": 5,
+    "title_kr": "3. 데이곤",
+    "original_title": "Dagon (1919)",
+    "page": 77
+   },
+   {
+    "no": 6,
+    "title_kr": "4. 외부인",
+    "original_title": "The Outsider (1926)",
+    "page": 85
+   },
+   {
+    "no": 7,
+    "title_kr": "5. 픽맨의 모델",
+    "original_title": "Pickman's Model (1927)",
+    "page": 94
+   },
+   {
+    "no": 8,
+    "title_kr": "작가 소개 및 연보",
+    "original_title": "H. P. Lovecraft (1890–1937)",
+    "page": 111
+   },
+   {
+    "no": 9,
+    "title_kr": "검증된 퍼블릭 도메인 원문 출처 목록",
+    "original_title": "Public Domain Sources",
+    "page": 112
+   },
+   {
+    "no": 10,
+    "title_kr": "판권지 및 AI 활용 번역 고지",
+    "original_title": "Colophon & AI Disclosure",
+    "page": 114
+   }
+  ],
+  "keywords_ko": [
+   "러브크래프트",
+   "크툴루의 부름",
+   "우주에서 온 색채",
+   "데이곤",
+   "외부인",
+   "픽맨의 모델",
+   "코스믹 호러",
+   "공포소설",
+   "영미 고전",
+   "고전 명작 단편선",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "H. P. Lovecraft",
+   "The Call of Cthulhu",
+   "The Colour Out of Space",
+   "Dagon",
+   "The Outsider",
+   "Pickman's Model",
+   "cosmic horror",
+   "classic horror",
+   "Korean edition",
+   "public domain",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > 공포/호러 / 영미 고전 / 단편소설",
+  "category_en": "Fiction > Horror / Classics / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol013, Drive 폴더 전달)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수 (2026-12-29)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-29"
+}

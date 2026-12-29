@@ -1,0 +1,394 @@
+{
+ "book_id": "vol017-akutagawa",
+ "series": "고전 명작 단편선",
+ "series_no": 17,
+ "vol_no": "vol017",
+ "batch": "고전 명작 단편선 시리즈 vol017 (제미나이 제작)",
+ "genre_group": "세계 문학",
+ "title_kr": "아쿠타가와 류노스케 걸작 단편선",
+ "title_en": "Selected Masterpieces of Ryūnosuke Akutagawa (Korean Edition)",
+ "original_title": "芥川龍之介 傑作短編集",
+ "author_kr": "아쿠타가와 류노스케",
+ "author_en": "Ryūnosuke Akutagawa",
+ "death_year": 1927,
+ "is_pd": true,
+ "pd_basis": "아쿠타가와 류노스케(芥川龍之介, 1892–1927) 1927년 별세 — 일본(사후 70년, 1998년 만료)·대한민국·미국 PD. 수록 6편 초판 1915~1922년(라쇼몽 1915·코 1916·거미줄 1918·지옥변 1918·두자춘 1920·덤불 속 1922) — 전 작품 1930년 이전 초판 → 미국 95년 룰에서도 PD. 청공문고(青空文庫) 공공도메인 일본어 원전 직접 완역.",
+ "pd_notes": "KR: 사후 70년 만료(1998년). US: 전 수록작 초판 1915~1922년(≤1930) → PD 안전(1931년 이후 작품 0편). JP: 1998년 만료.",
+ "language": "ko",
+ "pages": 117,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 117쪽 · 4,010,709 B · sha256 6273ce2a81c339f1… · 추출 84,368자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(17항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "page_count_verified": 117,
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "117쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic_vol017_akutagawa_kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol017-akutagawa/extracted/classic_vol017_akutagawa_kr.pdf",
+   "bytes": 4010709,
+   "sha256": "6273ce2a81c339f1e1983cbb2519640ea92e4cab1d7acf080be6737caa969ace",
+   "available": true,
+   "public_path": null,
+   "pages": 117,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol017_akutagawa.png",
+   "workspace_path": "deliverables/classics-100/vol017-akutagawa/extracted/cover_vol017_akutagawa.png",
+   "bytes": 2953446,
+   "sha256": "588c61010523f07710abc6221160ef10c5efb4bb6f97e178ca7dad0a167402fd",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol017-akutagawa/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 7372,
+   "sha256": "677601d410cc72ff85a3a3cf2de4a6a6caf1641af34116d9c83a1afe0c0100d0",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic_vol017_akutagawa_kr.pdf",
+ "cover": "cover_vol017_akutagawa.png",
+ "editions": [
+  {
+   "edition_id": "vol017-akutagawa-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic_vol017_akutagawa_kr.pdf",
+    "cover_vol017_akutagawa.png"
+   ],
+   "note": "국문 PDF 117쪽(4,010,709 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol017-akutagawa-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol017-akutagawa-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "편집자 서문 · 일러두기",
+   "original_title": "Editorial Foreword",
+   "page": 4
+  },
+  {
+   "no": 2,
+   "title_kr": "01. 라쇼몽 (1915)",
+   "original_title": "Rashomon",
+   "page": 6
+  },
+  {
+   "no": 3,
+   "title_kr": "작품 해설 및 어휘 주석",
+   "original_title": "Commentary & Notes",
+   "page": 15
+  },
+  {
+   "no": 4,
+   "title_kr": "02. 코 (1916)",
+   "original_title": "The Nose",
+   "page": 17
+  },
+  {
+   "no": 5,
+   "title_kr": "작품 해설 및 어휘 주석",
+   "original_title": "Commentary & Notes",
+   "page": 26
+  },
+  {
+   "no": 6,
+   "title_kr": "03. 거미줄 (1918)",
+   "original_title": "The Spider's Thread",
+   "page": 29
+  },
+  {
+   "no": 7,
+   "title_kr": "작품 해설 및 어휘 주석",
+   "original_title": "Commentary & Notes",
+   "page": 34
+  },
+  {
+   "no": 8,
+   "title_kr": "04. 지옥변 (1918)",
+   "original_title": "Hell Screen",
+   "page": 36
+  },
+  {
+   "no": 9,
+   "title_kr": "작품 해설 및 어휘 주석",
+   "original_title": "Commentary & Notes",
+   "page": 74
+  },
+  {
+   "no": 10,
+   "title_kr": "05. 두자춘 (1920)",
+   "original_title": "Toshishun",
+   "page": 77
+  },
+  {
+   "no": 11,
+   "title_kr": "작품 해설 및 어휘 주석",
+   "original_title": "Commentary & Notes",
+   "page": 94
+  },
+  {
+   "no": 12,
+   "title_kr": "06. 덤불 속 (1922)",
+   "original_title": "In a Grove",
+   "page": 96
+  },
+  {
+   "no": 13,
+   "title_kr": "작품 해설 및 어휘 주석",
+   "original_title": "Commentary & Notes",
+   "page": 109
+  },
+  {
+   "no": 14,
+   "title_kr": "아쿠타가와 류노스케의 문학 세계",
+   "original_title": "Akutagawa's Literary World",
+   "page": 111
+  },
+  {
+   "no": 15,
+   "title_kr": "작가 생애와 문학 연보 (1892–1927)",
+   "original_title": "Chronology (1892–1927)",
+   "page": 113
+  },
+  {
+   "no": 16,
+   "title_kr": "검증된 공공도메인 원전 목록",
+   "original_title": "Public Domain Sources",
+   "page": 115
+  },
+  {
+   "no": 17,
+   "title_kr": "판권지 및 AI 번역 활용 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 117
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "아쿠타가와 류노스케의 문학 세계",
+   "original_title": "Akutagawa's Literary World",
+   "page": 111
+  },
+  {
+   "title_kr": "작가 생애와 문학 연보 (1892–1927)",
+   "original_title": "Chronology (1892–1927)",
+   "page": 113
+  },
+  {
+   "title_kr": "검증된 공공도메인 원전 목록",
+   "original_title": "Public Domain Sources",
+   "page": 115
+  },
+  {
+   "title_kr": "판권지 및 AI 번역 활용 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 117
+  }
+ ],
+ "listing": {
+  "headline_ko": "서른다섯 해의 차갑고 정교한 지성 — 아쿠타가와 류노스케 대표 단편 6편 신역판",
+  "blurb_ko": "《아쿠타가와 류노스케 걸작 단편선》은 일본 근대 단편문학의 정점을 이룬 아쿠타가와 류노스케(1892–1927)의 대표작 6편 — 「라쇼몽」, 「코」, 「거미줄」, 「지옥변」, 「두자춘」, 「덤불 속」 — 을 청공문고(青空文庫) 공공도메인 일본어 원전에서 직접 완역한 신역판입니다. 각 작품마다 작품 해설과 고전·불교 배경을 풀어 쓴 핵심 어휘 및 배경 주석을 수록했습니다.",
+  "highlights_ko": [
+   "대표 단편 6편 완역 신역 — 라쇼몽 · 코 · 거미줄 · 지옥변 · 두자춘 · 덤불 속",
+   "작품별 해설 및 핵심 어휘·배경 주석, 발표 연대순 구성",
+   "A5 조판(117쪽) — Noto Serif CJK KR, 2-pass 검증 목차(p. 5)",
+   "부록 — 아쿠타가와의 문학 세계, 작가 생애 연보(1892–1927), 원전 목록, 판권지(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 117 pages, 6 complete stories in Korean: Rashomon, The Nose, The Spider's Thread, Hell Screen, Toshishun and In a Grove — freshly translated from the Aozora Bunko public-domain Japanese texts (all first published 1915–1922).",
+  "highlights_en": [
+   "6 complete stories: Rashomon, The Nose, The Spider's Thread, Hell Screen, Toshishun, In a Grove",
+   "Commentary and vocabulary/cultural notes for each story",
+   "Clean A5 layout (117 pages) with verified table of contents",
+   "Appendices: Akutagawa's literary world, chronology, public-domain sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "편집자 서문 · 일러두기",
+    "original_title": "Editorial Foreword",
+    "page": 4
+   },
+   {
+    "no": 2,
+    "title_kr": "01. 라쇼몽 (1915)",
+    "original_title": "Rashomon",
+    "page": 6
+   },
+   {
+    "no": 3,
+    "title_kr": "작품 해설 및 어휘 주석",
+    "original_title": "Commentary & Notes",
+    "page": 15
+   },
+   {
+    "no": 4,
+    "title_kr": "02. 코 (1916)",
+    "original_title": "The Nose",
+    "page": 17
+   },
+   {
+    "no": 5,
+    "title_kr": "작품 해설 및 어휘 주석",
+    "original_title": "Commentary & Notes",
+    "page": 26
+   },
+   {
+    "no": 6,
+    "title_kr": "03. 거미줄 (1918)",
+    "original_title": "The Spider's Thread",
+    "page": 29
+   },
+   {
+    "no": 7,
+    "title_kr": "작품 해설 및 어휘 주석",
+    "original_title": "Commentary & Notes",
+    "page": 34
+   },
+   {
+    "no": 8,
+    "title_kr": "04. 지옥변 (1918)",
+    "original_title": "Hell Screen",
+    "page": 36
+   },
+   {
+    "no": 9,
+    "title_kr": "작품 해설 및 어휘 주석",
+    "original_title": "Commentary & Notes",
+    "page": 74
+   },
+   {
+    "no": 10,
+    "title_kr": "05. 두자춘 (1920)",
+    "original_title": "Toshishun",
+    "page": 77
+   },
+   {
+    "no": 11,
+    "title_kr": "작품 해설 및 어휘 주석",
+    "original_title": "Commentary & Notes",
+    "page": 94
+   },
+   {
+    "no": 12,
+    "title_kr": "06. 덤불 속 (1922)",
+    "original_title": "In a Grove",
+    "page": 96
+   },
+   {
+    "no": 13,
+    "title_kr": "작품 해설 및 어휘 주석",
+    "original_title": "Commentary & Notes",
+    "page": 109
+   },
+   {
+    "no": 14,
+    "title_kr": "아쿠타가와 류노스케의 문학 세계",
+    "original_title": "Akutagawa's Literary World",
+    "page": 111
+   },
+   {
+    "no": 15,
+    "title_kr": "작가 생애와 문학 연보 (1892–1927)",
+    "original_title": "Chronology (1892–1927)",
+    "page": 113
+   },
+   {
+    "no": 16,
+    "title_kr": "검증된 공공도메인 원전 목록",
+    "original_title": "Public Domain Sources",
+    "page": 115
+   },
+   {
+    "no": 17,
+    "title_kr": "판권지 및 AI 번역 활용 고지",
+    "original_title": "Colophon & AI Disclosure",
+    "page": 117
+   }
+  ],
+  "keywords_ko": [
+   "아쿠타가와 류노스케",
+   "라쇼몽",
+   "코",
+   "거미줄",
+   "지옥변",
+   "두자춘",
+   "덤불 속",
+   "일본 문학",
+   "고전 명작 단편선",
+   "완역본",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "Ryūnosuke Akutagawa",
+   "Rashomon",
+   "The Nose",
+   "The Spider's Thread",
+   "Hell Screen",
+   "Toshishun",
+   "In a Grove",
+   "Japanese literature",
+   "Korean edition",
+   "public domain",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > 세계문학 / 일본문학 / 고전 단편소설",
+  "category_en": "Fiction > World Literature / Japanese Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol017, Drive 폴더 전달)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수 (2026-12-29)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-29"
+}

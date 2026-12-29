@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T15:56:41+09:00",
+ "generated_at": "2026-12-29T16:21:45+09:00",
  "total": 100,
  "shard_size": 10,
  "shards": [
@@ -185,6 +185,116 @@
     "usd": 2.99
    },
    "file": "data/book-distribution/acquired/vol010-kim-yujeong.json"
+  },
+  {
+   "book_id": "vol011-dostoevsky",
+   "title_kr": "도스토옙스키 베스트 단편선",
+   "review_status": "passed",
+   "pages": 102,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol011-dostoevsky.json"
+  },
+  {
+   "book_id": "vol012-wells",
+   "title_kr": "H. G. 웰스 SF 베스트 단편선",
+   "review_status": "passed",
+   "pages": 118,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol012-wells.json"
+  },
+  {
+   "book_id": "vol013-lovecraft",
+   "title_kr": "러브크래프트 공포 단편선",
+   "review_status": "passed",
+   "pages": 114,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol013-lovecraft.json"
+  },
+  {
+   "book_id": "vol014-stevenson",
+   "title_kr": "스티븐슨 미스터리·모험 단편선",
+   "review_status": "passed",
+   "pages": 126,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol014-stevenson.json"
+  },
+  {
+   "book_id": "vol015-hawthorne",
+   "title_kr": "나다니엘 호손 고전 단편선",
+   "review_status": "passed",
+   "pages": 135,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol015-hawthorne.json"
+  },
+  {
+   "book_id": "vol016-verne",
+   "title_kr": "쥘 베른 모험·SF 단편선",
+   "review_status": "passed",
+   "pages": 112,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol016-verne.json"
+  },
+  {
+   "book_id": "vol017-akutagawa",
+   "title_kr": "아쿠타가와 류노스케 걸작 단편선",
+   "review_status": "passed",
+   "pages": 117,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol017-akutagawa.json"
+  },
+  {
+   "book_id": "vol018-gogol",
+   "title_kr": "고골 환상·풍자 단편선",
+   "review_status": "passed",
+   "pages": 124,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol018-gogol.json"
+  },
+  {
+   "book_id": "vol019-pushkin-turgenev",
+   "title_kr": "푸시킨·투르게네프 러시아 고전 단편선",
+   "review_status": "passed",
+   "pages": 112,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol019-pushkin-turgenev.json"
+  },
+  {
+   "book_id": "vol020-saki-mansfield",
+   "title_kr": "사키·캐서린 맨스필드 반전·일상 단편선",
+   "review_status": "passed",
+   "pages": 138,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol020-saki-mansfield.json"
   }
  ],
  "scale_rule": {

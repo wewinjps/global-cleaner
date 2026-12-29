@@ -1,0 +1,329 @@
+{
+ "book_id": "vol018-gogol",
+ "series": "고전 명작 단편선",
+ "series_no": 18,
+ "vol_no": "vol018",
+ "batch": "고전 명작 단편선 시리즈 vol018 (제미나이 제작)",
+ "genre_group": "환상/풍자",
+ "title_kr": "고골 환상·풍자 단편선",
+ "title_en": "Fantastic & Satirical Stories of Nikolai Gogol (Korean Edition)",
+ "original_title": "Фантастические и сатирические повести Н. В. Гоголя",
+ "author_kr": "니콜라이 고골",
+ "author_en": "Nikolai Gogol",
+ "death_year": 1852,
+ "is_pd": true,
+ "pd_basis": "니콜라이 고골(Nikolai Gogol, 1809–1852) 1852년 별세 — 대한민국 사후 70년 및 미국 PD. 수록 4편 초판 1835~1842년(외투 1842·코 1836·광인일기 1835·마차 1836) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원전(Project Gutenberg·Wikisource)을 바탕으로 신규 완역.",
+ "pd_notes": "KR: 사후 70년 만료(1922년). US: 전 수록작 초판 1835~1842년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 124,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 124쪽 · 1,331,011 B · sha256 bd85df4ab9d158af… · 추출 92,830자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(12항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "page_count_verified": 124,
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "124쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic_vol018_gogol_kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol018-gogol/extracted/classic_vol018_gogol_kr.pdf",
+   "bytes": 1331011,
+   "sha256": "bd85df4ab9d158af9cb44733200362594b8ff5cafba81d970153a0fef8761e49",
+   "available": true,
+   "public_path": null,
+   "pages": 124,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol018_gogol.png",
+   "workspace_path": "deliverables/classics-100/vol018-gogol/extracted/cover_vol018_gogol.png",
+   "bytes": 136431,
+   "sha256": "736b8bb24cdc000c8e28bd24da289121cb91719da07d001b73ccfcbe7abe60ce",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol018-gogol/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 4713,
+   "sha256": "52f07b401af9fe1ca931d06846d0ad477a3126ae7479c151a0a8a48fb730a700",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic_vol018_gogol_kr.pdf",
+ "cover": "cover_vol018_gogol.png",
+ "editions": [
+  {
+   "edition_id": "vol018-gogol-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic_vol018_gogol_kr.pdf",
+    "cover_vol018_gogol.png"
+   ],
+   "note": "국문 PDF 124쪽(1,331,011 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol018-gogol-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol018-gogol-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "엮은이의 말 — 잿빛 수도가 낳은 웃음과 연민",
+   "original_title": "Preface",
+   "page": 4
+  },
+  {
+   "no": 2,
+   "title_kr": "1. 외투 (1842)",
+   "original_title": "The Overcoat",
+   "page": 6
+  },
+  {
+   "no": 3,
+   "title_kr": "작품 해설 및 어휘 주석",
+   "original_title": "Commentary & Notes",
+   "page": 41
+  },
+  {
+   "no": 4,
+   "title_kr": "2. 코 (1836)",
+   "original_title": "The Nose",
+   "page": 43
+  },
+  {
+   "no": 5,
+   "title_kr": "작품 해설 및 어휘 주석",
+   "original_title": "Commentary & Notes",
+   "page": 73
+  },
+  {
+   "no": 6,
+   "title_kr": "3. 광인일기 (1835)",
+   "original_title": "Diary of a Madman",
+   "page": 75
+  },
+  {
+   "no": 7,
+   "title_kr": "작품 해설 및 어휘 주석",
+   "original_title": "Commentary & Notes",
+   "page": 102
+  },
+  {
+   "no": 8,
+   "title_kr": "4. 마차 (1836)",
+   "original_title": "The Carriage",
+   "page": 104
+  },
+  {
+   "no": 9,
+   "title_kr": "작품 해설 및 어휘 주석",
+   "original_title": "Commentary & Notes",
+   "page": 119
+  },
+  {
+   "no": 10,
+   "title_kr": "니콜라이 고골 생애 및 연보 (1809–1852)",
+   "original_title": "Chronology (1809–1852)",
+   "page": 120
+  },
+  {
+   "no": 11,
+   "title_kr": "검증된 퍼블릭 도메인 원전 출처",
+   "original_title": "Public Domain Sources",
+   "page": 122
+  },
+  {
+   "no": 12,
+   "title_kr": "판권지 및 AI 활용 번역 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 124
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "니콜라이 고골 생애 및 연보 (1809–1852)",
+   "original_title": "Chronology (1809–1852)",
+   "page": 120
+  },
+  {
+   "title_kr": "검증된 퍼블릭 도메인 원전 출처",
+   "original_title": "Public Domain Sources",
+   "page": 122
+  },
+  {
+   "title_kr": "판권지 및 AI 활용 번역 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 124
+  }
+ ],
+ "listing": {
+  "headline_ko": "잿빛 상트페테르부르크가 낳은 기묘한 웃음과 깊은 연민 — 고골 환상·풍자 단편 4편 신규 완역",
+  "blurb_ko": "“우리는 모두 고골의 외투에서 나왔다.” 《고골 환상·풍자 단편선》은 19세기 러시아 문학의 새로운 지평을 연 니콜라이 고골(1809–1852)의 대표 환상·풍자 단편 네 편 — 「외투」, 「코」, 「광인일기」, 「마차」 — 을 검증된 퍼블릭 도메인 영문 원전(Project Gutenberg / Wikisource)에서 새롭게 번역한 완역판입니다. 각 작품 뒤에 작품 해설과 어휘·배경 주석을 수록했습니다.",
+  "highlights_ko": [
+   "대표 단편 4편 완역 — 외투 · 코 · 광인일기 · 마차",
+   "작품별 해설 및 역사·어휘 주석 수록",
+   "A5 조판(124쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+   "부록 — 고골 생애 및 연보(1809–1852), PD 원전 출처 URL 목록, 판권지(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 124 pages, 4 complete stories in Korean: The Overcoat, The Nose, Diary of a Madman and The Carriage — freshly translated from verified public-domain English sources (Project Gutenberg, Wikisource).",
+  "highlights_en": [
+   "4 complete stories: The Overcoat, The Nose, Diary of a Madman, The Carriage",
+   "Commentary and historical/vocabulary notes for each story",
+   "Clean A5 layout (124 pages) with verified table of contents",
+   "Appendices: author chronology, public-domain sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "엮은이의 말 — 잿빛 수도가 낳은 웃음과 연민",
+    "original_title": "Preface",
+    "page": 4
+   },
+   {
+    "no": 2,
+    "title_kr": "1. 외투 (1842)",
+    "original_title": "The Overcoat",
+    "page": 6
+   },
+   {
+    "no": 3,
+    "title_kr": "작품 해설 및 어휘 주석",
+    "original_title": "Commentary & Notes",
+    "page": 41
+   },
+   {
+    "no": 4,
+    "title_kr": "2. 코 (1836)",
+    "original_title": "The Nose",
+    "page": 43
+   },
+   {
+    "no": 5,
+    "title_kr": "작품 해설 및 어휘 주석",
+    "original_title": "Commentary & Notes",
+    "page": 73
+   },
+   {
+    "no": 6,
+    "title_kr": "3. 광인일기 (1835)",
+    "original_title": "Diary of a Madman",
+    "page": 75
+   },
+   {
+    "no": 7,
+    "title_kr": "작품 해설 및 어휘 주석",
+    "original_title": "Commentary & Notes",
+    "page": 102
+   },
+   {
+    "no": 8,
+    "title_kr": "4. 마차 (1836)",
+    "original_title": "The Carriage",
+    "page": 104
+   },
+   {
+    "no": 9,
+    "title_kr": "작품 해설 및 어휘 주석",
+    "original_title": "Commentary & Notes",
+    "page": 119
+   },
+   {
+    "no": 10,
+    "title_kr": "니콜라이 고골 생애 및 연보 (1809–1852)",
+    "original_title": "Chronology (1809–1852)",
+    "page": 120
+   },
+   {
+    "no": 11,
+    "title_kr": "검증된 퍼블릭 도메인 원전 출처",
+    "original_title": "Public Domain Sources",
+    "page": 122
+   },
+   {
+    "no": 12,
+    "title_kr": "판권지 및 AI 활용 번역 고지",
+    "original_title": "Colophon & AI Disclosure",
+    "page": 124
+   }
+  ],
+  "keywords_ko": [
+   "고골",
+   "외투",
+   "코",
+   "광인일기",
+   "마차",
+   "러시아 문학",
+   "환상소설",
+   "풍자소설",
+   "고전 명작 단편선",
+   "완역본",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "Nikolai Gogol",
+   "The Overcoat",
+   "The Nose",
+   "Diary of a Madman",
+   "The Carriage",
+   "Russian literature",
+   "satire",
+   "classic short stories",
+   "Korean edition",
+   "public domain",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > 세계문학 / 러시아문학 / 고전 단편소설",
+  "category_en": "Fiction > World Literature / Russian Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol018, Drive 폴더 전달)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수 (2026-12-29)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-29"
+}
