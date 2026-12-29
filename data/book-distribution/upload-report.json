@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T05:12:14+09:00",
+ "at": "2026-12-30T05:33:57+09:00",
  "mode": "dry_run",
  "network_calls": 0,
  "queue_total": 485,
@@ -219,7 +219,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -238,7 +238,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol001-o-henry-ko__gumroad",
@@ -796,7 +796,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -815,7 +815,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol002-poe-ko__gumroad",
@@ -1379,7 +1379,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -1398,7 +1398,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol003-sherlock-ko__gumroad",
@@ -1959,7 +1959,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -1978,7 +1978,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol004-maupassant-ko__gumroad",
@@ -2539,7 +2539,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -2558,7 +2558,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol005-kafka-ko__gumroad",
@@ -3119,7 +3119,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -3138,7 +3138,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol006-chekhov-ko__gumroad",
@@ -3700,7 +3700,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -3719,7 +3719,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol007-wilde-ko__gumroad",
@@ -4280,7 +4280,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -4299,7 +4299,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol008-jack-london-ko__gumroad",
@@ -4860,7 +4860,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -4879,7 +4879,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol009-tolstoy-ko__gumroad",
@@ -5450,7 +5450,7 @@
     "review_not_passed"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장).",
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG.",
     "검수 이슈: p4 차례 페이지 번호가 전부 ‘—’로 미확정 — 본문 미삽입 상태; p5 p.5~12 8편 본문이 모두 ‘원문 삽입 위치 (story-0X)’ 플레이스홀더로 비어 있음; p14 제출 PDF가 14쪽 layout_preview뿐 — README 목표 ‘100쪽 이상 완성본’ 아님 (HTML도 21KB 껍데기); p1 미국 95년 룰: 수록작 초판 1933~1937년 → 미국 PD는 2029~2033년 (KR만 PD) — 글로벌 스토어 판매 금지"
    ],
    "guards": {
@@ -5470,7 +5470,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol010-kim-yujeong-ko__gumroad",
@@ -6040,7 +6040,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -6059,7 +6059,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol011-dostoevsky-ko__gumroad",
@@ -6619,7 +6619,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -6638,7 +6638,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol012-wells-ko__gumroad",
@@ -7199,7 +7199,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -7218,7 +7218,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol013-lovecraft-ko__gumroad",
@@ -7778,7 +7778,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -7797,7 +7797,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol014-stevenson-ko__gumroad",
@@ -8356,7 +8356,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -8375,7 +8375,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol015-hawthorne-ko__gumroad",
@@ -8935,7 +8935,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -8954,7 +8954,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol016-verne-ko__gumroad",
@@ -9514,7 +9514,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -9533,7 +9533,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol017-akutagawa-ko__gumroad",
@@ -10093,7 +10093,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -10112,7 +10112,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol018-gogol-ko__gumroad",
@@ -10672,7 +10672,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -10691,7 +10691,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol019-pushkin-turgenev-ko__gumroad",
@@ -11252,7 +11252,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -11271,7 +11271,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol020-saki-mansfield-ko__gumroad",
@@ -11671,7 +11671,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -11690,7 +11690,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "en004-maupassant-en__gumroad",
@@ -11984,7 +11984,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -12003,7 +12003,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "en005-kafka-en__gumroad",
@@ -12461,7 +12461,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -12480,7 +12480,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol021-chesterton-ko__gumroad",
@@ -13039,7 +13039,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -13058,7 +13058,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol022-leblanc-ko__gumroad",
@@ -13615,7 +13615,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -13634,7 +13634,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol023-alcott-burnett-ko__gumroad",
@@ -14191,7 +14191,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -14210,7 +14210,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol024-twain-ko__gumroad",
@@ -14768,7 +14768,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -14787,7 +14787,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol026-seton-kipling-ko__gumroad",
@@ -15345,7 +15345,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -15364,7 +15364,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol027-collins-lefanu-ko__gumroad",
@@ -15922,7 +15922,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -15941,7 +15941,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol028-henry-james-ko__gumroad",
@@ -16498,7 +16498,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -16517,7 +16517,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol029-kleist-hoffmann-ko__gumroad",
@@ -17075,7 +17075,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -17094,7 +17094,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol030-james-blackwood-ko__gumroad",
@@ -17652,7 +17652,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -17671,7 +17671,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol032-grimm-ko__gumroad",
@@ -18229,7 +18229,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -18248,7 +18248,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol033-bierce-jacobs-ko__gumroad",
@@ -18806,7 +18806,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -18825,7 +18825,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol037-daudet-merimee-ko__gumroad",
@@ -19383,7 +19383,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -19402,7 +19402,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol038-irving-hale-ko__gumroad",
@@ -19960,7 +19960,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -19979,7 +19979,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol039-wharton-chopin-ko__gumroad",
@@ -20537,7 +20537,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -20556,7 +20556,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol040-soseki-ko__gumroad",
@@ -21113,7 +21113,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -21132,7 +21132,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol041-gilman-jewett-ko__gumroad",
@@ -21689,7 +21689,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -21708,7 +21708,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol042-andreyev-gorky-ko__gumroad",
@@ -22266,7 +22266,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -22285,7 +22285,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol043-tagore-ko__gumroad",
@@ -22842,7 +22842,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -22861,7 +22861,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol044-aesop-ko__gumroad",
@@ -23418,7 +23418,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -23437,7 +23437,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol046-balzac-zola-ko__gumroad",
@@ -23994,7 +23994,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -24013,7 +24013,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol047-bunin-kuprin-ko__gumroad",
@@ -24570,7 +24570,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -24589,7 +24589,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol048-woolf-ko__gumroad",
@@ -25146,7 +25146,7 @@
     "not_api_ready:needs_1time_auth"
    ],
    "notes": [
-    "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+    "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
    ],
    "guards": {
     "date_kst": "2026-12-30",
@@ -25165,7 +25165,7 @@
    "live_url": null,
    "platform_product_id": null,
    "action": "needs_1time_auth",
-   "one_time_action": "무료 Lulu 계정 생성 + PayPal 수령 설정(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. Retail Distribution($4.99·PD 금지) 절대 사용 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)."
+   "one_time_action": "첫 프로젝트 발행 시 Pricing & Payees → Create a New Payee → PayPal 수령인 등록(최소 $5 USD/EUR/GBP/CAD/AUD) 1회. 계정·이메일 인증은 2026-12-30 완료(Lulu Direct 대시보드 확인). Retail Distribution 절대 금지 — Lulu Bookstore 직판만. 파일: PDF/EPUB, 표지 PNG/JPG."
   },
   {
    "queue_id": "vol049-lawrence-hardy-ko__gumroad",

@@ -64,17 +64,18 @@ class StoresTest(unittest.TestCase):
         c = stores["counts"]
         self.assertEqual(c["total"], 175)
         self.assertEqual(c["merged_from_192"], 90)
-        self.assertEqual(c["by_status"]["live_ready"], 6)
+        # 2026-12-30 wave2 개통: BOOTH LIVE(+1) · Fourthwall·Buy Me a Coffee 1회인증(+2) · note 차단(+1)
+        self.assertEqual(c["by_status"]["live_ready"], 7)
         self.assertEqual(c["by_status"]["forbidden"], 7)
         self.assertEqual(c["by_status"]["original_only"], 1)
-        self.assertEqual(c["by_status"]["needs_1time_action"], 11)
-        self.assertEqual(c["by_status"]["blocked_or_paid"], 33)
+        self.assertEqual(c["by_status"]["needs_1time_action"], 13)
+        self.assertEqual(c["by_status"]["blocked_or_paid"], 34)
         self.assertEqual(c["by_status"]["via_aggregator"], 75)
-        self.assertEqual(c["by_status"]["not_started"], 16)
-        self.assertEqual(c["by_status"]["needs_verification"], 26)
+        self.assertEqual(c["by_status"]["not_started"], 14)
+        self.assertEqual(c["by_status"]["needs_verification"], 24)
         self.assertEqual(sum(c["by_status"].values()), 175)
-        self.assertEqual(c["needs_1time_action_accounts"], 6)
-        self.assertEqual(c["needs_1time_action_rows"], 11)
+        self.assertEqual(c["needs_1time_action_accounts"], 8)
+        self.assertEqual(c["needs_1time_action_rows"], 13)
         self.assertEqual(c["forbidden_rows"], 7)
         self.assertIn("needs_verification", stores["statuses"])
 
@@ -82,7 +83,7 @@ class StoresTest(unittest.TestCase):
         stores, _, _, _ = load_all()
         by = {s["id"]: s for s in stores["stores"]}
         live = {i for i, s in by.items() if s["status"] == "live_ready"}
-        self.assertEqual(live, {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee"})
+        self.assertEqual(live, {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee", "booth"})
         forb = {i for i, s in by.items() if s["status"] == "forbidden"}
         self.assertEqual(forb, {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it",
                                "lemon-squeezy", "okadabooks"})
@@ -97,11 +98,17 @@ class StoresTest(unittest.TestCase):
         self.assertIn("2026-11-16", by["lemon-squeezy"]["status_reason"])
         self.assertIn("2027-03-31", by["lemon-squeezy"]["status_reason"])
         self.assertIn("2023-11-30", by["okadabooks"]["status_reason"])
-        # 신규 후보 26곳은 needs_verification 이고 업로드 대상이 아님
+        # 신규 후보 24곳은 needs_verification 이고 업로드 대상이 아님
+        # (Fourthwall·Buy Me a Coffee는 2026-12-30 실측 개통으로 needs_1time_action 승격)
         nv = {i for i, s in by.items() if s["status"] == "needs_verification"}
-        self.assertEqual(len(nv), 26)
-        self.assertTrue({"fourthwall", "patreon", "buymeacoffee", "beacons", "itch-io", "pudufu",
+        self.assertEqual(len(nv), 24)
+        self.assertTrue({"patreon", "beacons", "itch-io", "pudufu",
                          "mixam-pod", "peecho", "class101"} <= nv)
+        for sid in ("fourthwall", "buymeacoffee"):
+            self.assertEqual(by[sid]["status"], "needs_1time_action", sid)
+            self.assertTrue(by[sid]["pd_allowed"], sid)
+        self.assertEqual(by["booth"]["status"], "live_ready")
+        self.assertEqual(by["note"]["status"], "blocked_or_paid")
         for sid in nv:
             self.assertEqual(ud.upload_mode_for(by[sid]), "blocked", sid)
             self.assertFalse(by[sid]["pd_allowed"], sid)
@@ -222,12 +229,15 @@ class StoresTest(unittest.TestCase):
         for d in audit["deduped_internal"]:
             self.assertIn(d["duplicate_of"], by, d)
             self.assertTrue(d["reason"])
+        upgrades = {(u["store_id"], u["from"], u["to"]) for u in audit.get("status_updates_after_merge", [])}
         for k in ("added_forbidden", "added_blocked_or_paid", "added_via_aggregator",
                   "added_new_free_candidates", "added_market_variants"):
             for x in audit[k]:
                 s = by[x["store_id"]]
                 self.assertEqual(s["source"], "mega_192_merge_20261229")
-                self.assertEqual(s["status"], x["status"])
+                # 병합 스냅샷 상태와 같거나, status_updates_after_merge 에 기록된 승격만 허용
+                self.assertTrue(s["status"] == x["status"]
+                                or (x["store_id"], x["status"], s["status"]) in upgrades, (k, x["store_id"]))
                 self.assertEqual(s["gemini_platform_id"], x["platform_id"])
         self.assertTrue(all(audit["integrity_checks"].values()))
         # 제미나이 오표기 3대 정정이 감사 리포트에 명시됨

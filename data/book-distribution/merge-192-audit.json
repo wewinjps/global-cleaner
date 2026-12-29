@@ -26,14 +26,14 @@
   "added_new_free_candidates_needs_verification": 26,
   "added_market_variants_needs_1time_action": 2,
   "status_after_merge": {
-   "needs_1time_action": 11,
-   "live_ready": 6,
-   "not_started": 16,
+   "needs_1time_action": 13,
+   "live_ready": 7,
+   "not_started": 14,
    "via_aggregator": 75,
-   "blocked_or_paid": 33,
+   "blocked_or_paid": 34,
    "forbidden": 7,
    "original_only": 1,
-   "needs_verification": 26
+   "needs_verification": 24
   },
   "forbidden_before": 5,
   "forbidden_after": 7,
@@ -42,7 +42,8 @@
    "pod_order_api": 6,
    "ebook_upload_api": 2
   },
-  "corrections_vs_gemini_count": 42
+  "corrections_vs_gemini_count": 42,
+  "status_snapshot_note": "status_after_merge 는 2026-12-30 wave2 개통(Lulu·Fourthwall·BMC·BOOTH·note) 반영 현재 상태 스냅샷"
  },
  "matched_existing": [
   {
@@ -2169,5 +2170,35 @@
   "existing_verified_fields_untouched": true,
   "new_rows_have_source_tag": true,
   "all_stores_have_api_kind": true
- }
+ },
+ "status_updates_after_merge": [
+  {
+   "store_id": "fourthwall",
+   "from": "needs_verification",
+   "to": "needs_1time_action",
+   "at": "2026-12-30",
+   "why": "샵 haebom-shop.fourthwall.com 개설·Open API 200 실측, Stripe Connect 온보딩만 남음"
+  },
+  {
+   "store_id": "buymeacoffee",
+   "from": "needs_verification",
+   "to": "needs_1time_action",
+   "at": "2026-12-30",
+   "why": "buymeacoffee.com/haebombooks 개명·Stripe Express Connected 실측, Shop KYC만 남음"
+  },
+  {
+   "store_id": "booth",
+   "from": "not_started",
+   "to": "live_ready",
+   "at": "2026-12-30",
+   "why": "haebom-books.booth.pm 숍 개설·공개·PayPal 정산 등록 완료"
+  },
+  {
+   "store_id": "note",
+   "from": "not_started",
+   "to": "blocked_or_paid",
+   "at": "2026-12-30",
+   "why": "수익 지급은 일본 국내 은행 계좌만 — 한국 거주자 정산 불가(help-note 2026-12-24)"
+  }
+ ]
 }
