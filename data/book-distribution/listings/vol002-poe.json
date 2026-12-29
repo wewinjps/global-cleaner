@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T15:56:32+09:00",
+ "generated_at": "2026-12-30T05:11:43+09:00",
  "book_id": "vol002-poe",
  "title_kr": "에드거 앨런 포 미스터리·공포 단편선",
- "publisher_brand": "Studio Haebom",
+ "publisher_brand": "해봄",
  "review_status": "passed",
  "channel_count": 11,
  "descriptions": {
@@ -60,7 +60,7 @@
     "고딕 공포",
     "추리소설 고전",
     "고전 명작 단편선",
-    "Studio Haebom"
+    "해봄"
    ],
    "files": [
     {
@@ -103,7 +103,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# 유페이퍼 (uPaper) 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\n에드거 앨런 포 미스터리·공포 단편선 (Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)) — 8편 완역·해설·136쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 추리/미스터리/공포 / 세계문학 고전\n\n## 태그\n에드거 앨런 포, 검은 고양이, 고자질하는 심장, 어셔 가의 몰락, 붉은 죽음의 가면, 아몬틸라도의 술통, 구덩이와 진자, 도둑맞은 편지, 타원형 초상화, 고딕 공포, 추리소설 고전, 고전 명작 단편선, Studio Haebom\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\n재신청 회신 대기 — 회신 오면 등록. ISBN/ECN 건당 1,000원(0원 원칙 유의). 1회 인증 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# 유페이퍼 (uPaper) 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\n에드거 앨런 포 미스터리·공포 단편선 (Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)) — 8편 완역·해설·136쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 추리/미스터리/공포 / 세계문학 고전\n\n## 태그\n에드거 앨런 포, 검은 고양이, 고자질하는 심장, 어셔 가의 몰락, 붉은 죽음의 가면, 아몬틸라도의 술통, 구덩이와 진자, 도둑맞은 편지, 타원형 초상화, 고딕 공포, 추리소설 고전, 고전 명작 단편선, 해봄\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\n재신청 회신 대기 — 회신 오면 등록. ISBN/ECN 건당 1,000원(0원 원칙 유의). 1회 인증 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "bookk": {
    "store_id": "bookk",
@@ -153,7 +153,7 @@
     "고딕 공포",
     "추리소설 고전",
     "고전 명작 단편선",
-    "Studio Haebom"
+    "해봄"
    ],
    "files": [
     {
@@ -196,7 +196,7 @@
     "cap_verification": "12-24 실측: 추가 도서 1건 단위 순차 심사 → 하루 1건 이하",
     "product_limit": null
    },
-   "listing_card_md": "# 부크크 (Bookk) 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\n에드거 앨런 포 미스터리·공포 단편선 (Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)) — 8편 완역·해설·136쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 추리/미스터리/공포 / 세계문학 고전\n\n## 태그\n에드거 앨런 포, 검은 고양이, 고자질하는 심장, 어셔 가의 몰락, 붉은 죽음의 가면, 아몬틸라도의 술통, 구덩이와 진자, 도둑맞은 편지, 타원형 초상화, 고딕 공포, 추리소설 고전, 고전 명작 단편선, Studio Haebom\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\n전자책(PDF) 우선 등록. 추가 도서 1건 단위 순차 심사 → 하루 1건 이하(하드가드). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# 부크크 (Bookk) 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\n에드거 앨런 포 미스터리·공포 단편선 (Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)) — 8편 완역·해설·136쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 추리/미스터리/공포 / 세계문학 고전\n\n## 태그\n에드거 앨런 포, 검은 고양이, 고자질하는 심장, 어셔 가의 몰락, 붉은 죽음의 가면, 아몬틸라도의 술통, 구덩이와 진자, 도둑맞은 편지, 타원형 초상화, 고딕 공포, 추리소설 고전, 고전 명작 단편선, 해봄\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\n전자책(PDF) 우선 등록. 추가 도서 1건 단위 순차 심사 → 하루 1건 이하(하드가드). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "ctee": {
    "store_id": "ctee",
@@ -240,7 +240,7 @@
     "고딕 공포",
     "추리소설 고전",
     "고전 명작 단편선",
-    "Studio Haebom"
+    "해봄"
    ],
    "files": [
     {
@@ -283,7 +283,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# 크티 (CTEE) 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\n에드거 앨런 포 미스터리·공포 단편선 (Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)) — 8편 완역·해설·136쪽\n\n## 가격\n4900 KRW (예상 실수령 4116원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 추리/미스터리/공포 / 세계문학 고전\n\n## 태그\n에드거 앨런 포, 검은 고양이, 고자질하는 심장, 어셔 가의 몰락, 붉은 죽음의 가면, 아몬틸라도의 술통, 구덩이와 진자, 도둑맞은 편지, 타원형 초상화, 고딕 공포, 추리소설 고전, 고전 명작 단편선, Studio Haebom\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\n심사 없이 PDF·표지 즉시 판매. 월 2회 정산. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# 크티 (CTEE) 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\n에드거 앨런 포 미스터리·공포 단편선 (Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)) — 8편 완역·해설·136쪽\n\n## 가격\n4900 KRW (예상 실수령 4116원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 추리/미스터리/공포 / 세계문학 고전\n\n## 태그\n에드거 앨런 포, 검은 고양이, 고자질하는 심장, 어셔 가의 몰락, 붉은 죽음의 가면, 아몬틸라도의 술통, 구덩이와 진자, 도둑맞은 편지, 타원형 초상화, 고딕 공포, 추리소설 고전, 고전 명작 단편선, 해봄\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\n심사 없이 PDF·표지 즉시 판매. 월 2회 정산. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "apple-books": {
    "store_id": "apple-books",
@@ -333,7 +333,7 @@
     "고딕 공포",
     "추리소설 고전",
     "고전 명작 단편선",
-    "Studio Haebom"
+    "해봄"
    ],
    "files": [
     {
@@ -378,7 +378,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Apple Books 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\n에드거 앨런 포 미스터리·공포 단편선 (Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)) — 8편 완역·해설·136쪽\n\n## 가격\n3.99 USD (예상 실수령 3519원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 추리/미스터리/공포 / 세계문학 고전\n\n## 태그\n에드거 앨런 포, 검은 고양이, 고자질하는 심장, 어셔 가의 몰락, 붉은 죽음의 가면, 아몬틸라도의 술통, 구덩이와 진자, 도둑맞은 편지, 타원형 초상화, 고딕 공포, 추리소설 고전, 고전 명작 단편선, Studio Haebom\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\nApple Books for Authors — 70% 정산, 최소 $0.99. 'AI Generated by' 표기 의무. W-8BEN·계좌 1회 조치 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Apple Books 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\n에드거 앨런 포 미스터리·공포 단편선 (Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)) — 8편 완역·해설·136쪽\n\n## 가격\n3.99 USD (예상 실수령 3519원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 추리/미스터리/공포 / 세계문학 고전\n\n## 태그\n에드거 앨런 포, 검은 고양이, 고자질하는 심장, 어셔 가의 몰락, 붉은 죽음의 가면, 아몬틸라도의 술통, 구덩이와 진자, 도둑맞은 편지, 타원형 초상화, 고딕 공포, 추리소설 고전, 고전 명작 단편선, 해봄\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\nApple Books for Authors — 70% 정산, 최소 $0.99. 'AI Generated by' 표기 의무. W-8BEN·계좌 1회 조치 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "lulu": {
    "store_id": "lulu",
@@ -424,7 +424,7 @@
     "Korean edition",
     "public domain",
     "translated classics",
-    "Studio Haebom"
+    "Haebom"
    ],
    "files": [
     {
@@ -467,7 +467,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": "unlimited"
    },
-   "listing_card_md": "# Lulu Bookstore (직판 전용) 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\nTales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition) — 8 stories, 136 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 5027원 / 하한 1,000원)\n\n## 카테고리\nFiction > Mystery & Detective / Horror / Classics\n\n## 태그\nEdgar Allan Poe, The Black Cat, The Tell-Tale Heart, The Fall of the House of Usher, The Masque of the Red Death, The Cask of Amontillado, The Pit and the Pendulum, The Purloined Letter, The Oval Portrait, gothic horror, classic mystery, Korean edition, public domain, translated classics, Studio Haebom\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\nLulu Bookstore 직판 전용 — 전자책 로열티 90%·상품 수 무제한·PD 직판 허용. ⚠ 외부 Retail Distribution($4.99 유료·PD 금지) 절대 금지. 무료 계정+PayPal 수령 설정 1회 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Lulu Bookstore (직판 전용) 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\nTales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition) — 8 stories, 136 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 5027원 / 하한 1,000원)\n\n## 카테고리\nFiction > Mystery & Detective / Horror / Classics\n\n## 태그\nEdgar Allan Poe, The Black Cat, The Tell-Tale Heart, The Fall of the House of Usher, The Masque of the Red Death, The Cask of Amontillado, The Pit and the Pendulum, The Purloined Letter, The Oval Portrait, gothic horror, classic mystery, Korean edition, public domain, translated classics, Haebom\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\nLulu Bookstore 직판 전용 — 전자책 로열티 90%·상품 수 무제한·PD 직판 허용. ⚠ 외부 Retail Distribution($4.99 유료·PD 금지) 절대 금지. 무료 계정+PayPal 수령 설정 1회 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "gumroad": {
    "store_id": "gumroad",
@@ -519,7 +519,7 @@
     "Korean edition",
     "public domain",
     "translated classics",
-    "Studio Haebom"
+    "Haebom"
    ],
    "files": [
     {
@@ -562,7 +562,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Gumroad 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\nTales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition) — 8 stories, 136 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3371원 / 하한 1,000원)\n\n## 카테고리\nFiction > Mystery & Detective / Horror / Classics\n\n## 태그\nEdgar Allan Poe, The Black Cat, The Tell-Tale Heart, The Fall of the House of Usher, The Masque of the Red Death, The Cask of Amontillado, The Pit and the Pendulum, The Purloined Letter, The Oval Portrait, gothic horror, classic mystery, Korean edition, public domain, translated classics, Studio Haebom\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\nGumroad API v2 자동 업로드 대상 — GUMROAD_ACCESS_TOKEN 환경변수 + --execute 일 때만 실제 호출. 기본은 dry-run(페이로드만 출력).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Gumroad 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\nTales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition) — 8 stories, 136 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3371원 / 하한 1,000원)\n\n## 카테고리\nFiction > Mystery & Detective / Horror / Classics\n\n## 태그\nEdgar Allan Poe, The Black Cat, The Tell-Tale Heart, The Fall of the House of Usher, The Masque of the Red Death, The Cask of Amontillado, The Pit and the Pendulum, The Purloined Letter, The Oval Portrait, gothic horror, classic mystery, Korean edition, public domain, translated classics, Haebom\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\nGumroad API v2 자동 업로드 대상 — GUMROAD_ACCESS_TOKEN 환경변수 + --execute 일 때만 실제 호출. 기본은 dry-run(페이로드만 출력).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "payhip": {
    "store_id": "payhip",
@@ -614,7 +614,7 @@
     "Korean edition",
     "public domain",
     "translated classics",
-    "Studio Haebom"
+    "Haebom"
    ],
    "files": [
     {
@@ -657,7 +657,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": "unlimited"
    },
-   "listing_card_md": "# Payhip 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\nTales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition) — 8 stories, 136 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > Mystery & Detective / Horror / Classics\n\n## 태그\nEdgar Allan Poe, The Black Cat, The Tell-Tale Heart, The Fall of the House of Usher, The Masque of the Red Death, The Cask of Amontillado, The Pit and the Pendulum, The Purloined Letter, The Oval Portrait, gothic horror, classic mystery, Korean edition, public domain, translated classics, Studio Haebom\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\n무료 플랜 5% + PayPal 수수료. VAT·판매세 자동 처리. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Payhip 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\nTales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition) — 8 stories, 136 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > Mystery & Detective / Horror / Classics\n\n## 태그\nEdgar Allan Poe, The Black Cat, The Tell-Tale Heart, The Fall of the House of Usher, The Masque of the Red Death, The Cask of Amontillado, The Pit and the Pendulum, The Purloined Letter, The Oval Portrait, gothic horror, classic mystery, Korean edition, public domain, translated classics, Haebom\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\n무료 플랜 5% + PayPal 수수료. VAT·판매세 자동 처리. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "kofi": {
    "store_id": "kofi",
@@ -709,7 +709,7 @@
     "Korean edition",
     "public domain",
     "translated classics",
-    "Studio Haebom"
+    "Haebom"
    ],
    "files": [
     {
@@ -752,7 +752,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": 600
    },
-   "listing_card_md": "# Ko-fi 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\nTales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition) — 8 stories, 136 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > Mystery & Detective / Horror / Classics\n\n## 태그\nEdgar Allan Poe, The Black Cat, The Tell-Tale Heart, The Fall of the House of Usher, The Masque of the Red Death, The Cask of Amontillado, The Pit and the Pendulum, The Purloined Letter, The Oval Portrait, gothic horror, classic mystery, Korean edition, public domain, translated classics, Studio Haebom\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\nKo-fi Shop 상품 등록 — PayPal 연결 완료(12-24). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Ko-fi 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\nTales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition) — 8 stories, 136 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > Mystery & Detective / Horror / Classics\n\n## 태그\nEdgar Allan Poe, The Black Cat, The Tell-Tale Heart, The Fall of the House of Usher, The Masque of the Red Death, The Cask of Amontillado, The Pit and the Pendulum, The Purloined Letter, The Oval Portrait, gothic horror, classic mystery, Korean edition, public domain, translated classics, Haebom\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\nKo-fi Shop 상품 등록 — PayPal 연결 완료(12-24). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "jakkawa": {
    "store_id": "jakkawa",
@@ -802,7 +802,7 @@
     "고딕 공포",
     "추리소설 고전",
     "고전 명작 단편선",
-    "Studio Haebom"
+    "해봄"
    ],
    "files": [
     {
@@ -845,7 +845,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# 작가와 (jakkawa) 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\n에드거 앨런 포 미스터리·공포 단편선 (Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)) — 8편 완역·해설·136쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 추리/미스터리/공포 / 세계문학 고전\n\n## 태그\n에드거 앨런 포, 검은 고양이, 고자질하는 심장, 어셔 가의 몰락, 붉은 죽음의 가면, 아몬틸라도의 술통, 구덩이와 진자, 도둑맞은 편지, 타원형 초상화, 고딕 공포, 추리소설 고전, 고전 명작 단편선, Studio Haebom\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\n무료·ISBN 무료 · 1회 등록으로 교보·예스24·알라딘·리디·북큐브 유통. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# 작가와 (jakkawa) 등록 카드 — 에드거 앨런 포 미스터리·공포 단편선\n\n## 제목\n에드거 앨런 포 미스터리·공포 단편선 (Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)) — 8편 완역·해설·136쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 추리/미스터리/공포 / 세계문학 고전\n\n## 태그\n에드거 앨런 포, 검은 고양이, 고자질하는 심장, 어셔 가의 몰락, 붉은 죽음의 가면, 아몬틸라도의 술통, 구덩이와 진자, 도둑맞은 편지, 타원형 초상화, 고딕 공포, 추리소설 고전, 고전 명작 단편선, 해봄\n\n## 본문 파일\nclassic_vol002_poe_kr.pdf (1,876,493 B), cover_vol002_poe.png (404,293 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,191 B)\n\n## 표지\ncover_vol002_poe.png\n\n## 판매처 규칙\n무료·ISBN 무료 · 1회 등록으로 교보·예스24·알라딘·리디·북큐브 유통. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "amazon-kdp": {
    "store_id": "amazon-kdp",
@@ -897,7 +897,7 @@
     "Korean edition",
     "public domain",
     "translated classics",
-    "Studio Haebom"
+    "Haebom"
    ],
    "files": [],
    "cover": null,
@@ -978,7 +978,7 @@
     "Korean edition",
     "public domain",
     "translated classics",
-    "Studio Haebom"
+    "Haebom"
    ],
    "files": [],
    "cover": null,

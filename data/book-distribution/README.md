@@ -30,7 +30,7 @@
   - `muse_overlap` / `hold_dedup` 6권(큐 미적재 — 뮤즈 102권과 수록작 대부분 겹침): **vol025 콘래드**(어둠의 심장 1/3·면적 ≈51% ↔ 뮤즈 #58) · **vol031 안데르센**(5/6편 ↔ #19·#20·#25·#29·#50, 76%) · **vol034 디킨스**(크리스마스 캐럴 91/127쪽 72% ↔ #60) · **vol036 멜빌**(필경사 바틀비 1/2·44% ↔ #34) · **vol045 이상한 나라의 앨리스**(100% ↔ #66) · **vol050 더블린 사람들**(7편 ↔ #86 더블린 사람들 대표작 선집)
   - `fix_needed` 2026-12-30 추가 4권(큐 미적재): **vol035 현진건** — 원문 본문 없이 해설·강독 가이드만(원문은 위키문헌 URL·로컬 빌더로 대체, ‘완역’ 미충족) · **en001 오 헨리** 21쪽 증명용 PDF(8편 본문 슬롯) · **en002 포** 52쪽(7편 중 4편만 본문·3편 슬롯) · **en003 셜록** 19쪽 에디토리얼만(본문 0편)
   - 뮤즈 102권 대조 플래그: 기존 등록분 vol001~020 중 11권에 `muse_dedup` 필드만 부착(`partial_overlap` vol002·003·006·014 + `partial_overlap_minor` vol001·004·005·007·011·017·020) · 삭제 없음 · 신규 25권은 모두 `muse_dedup.status` 기록
-  - **출판사 임프린트(2026-12-30 확정)**: 신규 등록분부터 **`해봄`**(국문) / **`Haebom`**(영문). 기존 vol001~020 레코드·리스팅은 `Studio Haebom` 표기 유지(변경 필요 20권 — 대표 판단 대기)
+  - **출판사·작가 임프린트(2026-12-30 확정·전권 일괄)**: 출판사·번역·편집 = **`해봄`**(국문) / **`Haebom`**(영문) — 전 45권 `publisher_brand`·`translator_kr`·`translator_en` 반영 완료. 구 브랜드명·구 스튜디오명 표기 전면 금지(허용 브랜드 = `해봄`, `Haebom` 뿐). 잔존 구 계정 URL(불변)만 남음.
   - 플래그: US 95년 룰 확인 `#062 · #091 · #092` / 오 헨리 중복 정리 `#021~#025`
 - **업로드 대기열 485건** (기존 20권×11=220 + 신규 국문 23권×11=253 + 영문 2권×6=12): `api_ready` 45 (Gumroad 45) · `browser_queue` 219 · `needs_1time_auth` 221 · `blocked` 0
   - 현재 `queue_state`: `uploaded` 1(vol001 Gumroad, 2026-12-29) · **`ready_for_next_day` 43**(Gumroad, `next_day_order` 1~43 · `scheduled_for` 2026-12-30~2027-02-10: 1 en004 2026-12-30 · 2 en005 2026-12-31 · 3~20 기존 vol002~020 2027-01-01~18 · 21~43 신규 국문 23권 2027-01-19~02-10) · `queued_browser` 214 · `needs_1time_auth` 130 · `waiting_asset` 88 · `needs_review_fix` 9(vol010 국문판) · `uploaded` 1
@@ -137,10 +137,10 @@ python3 -m unittest discover -s tests -p "test_book_distribution.py" -v
 
 ## 제미나이 인테이크 JSON (`--ingest`)
 
-`ingest-example.json` 참고. 필수 키: `book_id` · `title_kr` · `title_en` · `author_kr` · `author_en` · `death_year`(≤1954) · `language`(ko/en) · `is_pd: true` · `pd_basis` · `pages` · `files[]` · `review_status`(passed/fix_needed/pending) · `ai_disclosure_ko` · `pd_statement_ko` · `publisher_brand`(허용: MoneyArchiveLab / Studio Haebom / Haebom Studio / 꿀팁노트) · `listing{}`.
+`ingest-example.json` 참고. 필수 키: `book_id` · `title_kr` · `title_en` · `author_kr` · `author_en` · `death_year`(≤1954) · `language`(ko/en) · `is_pd: true` · `pd_basis` · `pages` · `files[]` · `review_status`(passed/fix_needed/pending) · `ai_disclosure_ko` · `pd_statement_ko` · `publisher_brand`(허용: 해봄 / Haebom) · `translator_kr`(해봄) · `translator_en`(Haebom) · `listing{}`.
 가격 필드는 생략하면 **장수×퀄리티 차등 가격표**로 자동 산정됩니다. PII·금지 브랜드가 검출되면 등록이 거부됩니다.
 
 ## 공개 브랜드·PII 규칙
 
-- 공개 브랜드: `MoneyArchiveLab` · `Studio Haebom` · `Haebom Studio` · `꿀팁노트` 만 사용.
+- 공개 브랜드: **`해봄` · `Haebom` 만 사용**(2026-12-30 지시 — 구 브랜드명 전면 금지). 고전은 원작자 병기 + 번역·편집 `해봄 (Haebom)`.
 - 실명·전화·주소·계좌·주민등록번호·이메일 0건 (verify 가 공개 산출물 전수 스캔).

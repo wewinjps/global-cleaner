@@ -17,7 +17,7 @@
  "language": "ko",
  "pages": 176,
  "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
- "publisher_brand": "Studio Haebom",
+ "publisher_brand": "해봄",
  "ai_assisted": true,
  "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 원문 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
  "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
@@ -67,7 +67,7 @@
    "sha256": "4157aef68945ebff7e30711e9f3f79b9ce2d919fddc18b4f19d635577e36a9e8",
    "available": true,
    "public_path": null,
-   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 해봄(Haebom) 규칙으로 재작성"
   }
  ],
  "primary_pdf": "classic_vol003_sherlock_kr.pdf",
@@ -210,7 +210,7 @@
    "추리소설",
    "고전 명작 단편선",
    "완역본",
-   "Studio Haebom"
+   "해봄"
   ],
   "keywords_en": [
    "Sherlock Holmes",
@@ -224,7 +224,7 @@
    "Korean edition",
    "public domain",
    "translated classics",
-   "Studio Haebom"
+   "Haebom"
   ],
   "category_ko": "소설 > 추리/미스터리 > 영미소설 / 고전명작",
   "category_en": "Fiction > Mystery & Detective / Classics",
@@ -253,5 +253,7 @@
   "note": "5편 중 3편이 뮤즈 102권과 겹침 — 기존 등록분, 대표 판단용 플래그",
   "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
   "flagged_at": "2026-12-30"
- }
+ },
+ "translator_kr": "해봄",
+ "translator_en": "Haebom"
 }

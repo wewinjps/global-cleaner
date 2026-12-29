@@ -17,7 +17,7 @@
  "language": "ko",
  "pages": 124,
  "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
- "publisher_brand": "Studio Haebom",
+ "publisher_brand": "해봄",
  "ai_assisted": true,
  "ai_disclosure_ko": "본 도서의 초벌 번역·교정 및 조판 공정에는 생성형 AI 도구가 보조적으로 활용되었으며, 원문 대조 및 문체·고유명사 통일, 한국어 가독성 검수를 거쳐 발행되었습니다.",
  "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
@@ -67,7 +67,7 @@
    "sha256": "b5e76d3c6bb4527a56c9583a3beb741188118966c289fc72d12fc5942f605b3b",
    "available": true,
    "public_path": null,
-   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 해봄(Haebom) 규칙으로 재작성"
   }
  ],
  "primary_pdf": "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
@@ -234,7 +234,7 @@
    "영미소설",
    "고전 명작 단편선",
    "완역본",
-   "Studio Haebom"
+   "해봄"
   ],
   "keywords_en": [
    "Oscar Wilde",
@@ -248,7 +248,7 @@
    "Korean edition",
    "public domain",
    "translated classics",
-   "Studio Haebom"
+   "Haebom"
   ],
   "category_ko": "소설 > 세계고전 / 영미문학 / 단편선",
   "category_en": "Fiction > Classics / British Literature / Short Stories",
@@ -275,5 +275,7 @@
   "note": "7편 중 1편(행복한 왕자)만 뮤즈 102권과 겹침",
   "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
   "flagged_at": "2026-12-30"
- }
+ },
+ "translator_kr": "해봄",
+ "translator_en": "Haebom"
 }

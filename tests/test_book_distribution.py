@@ -278,7 +278,7 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(ko["status"], "ready")
         self.assertTrue(v1["ai_disclosure_ko"])
         self.assertTrue(v1["pd_statement_ko"])
-        self.assertEqual(v1["publisher_brand"], "Studio Haebom")
+        self.assertEqual(v1["publisher_brand"], "해봄")
         for f in v1["files"]:
             self.assertRegex(f["sha256"], r"^[0-9a-f]{64}$")
             self.assertIsNone(f["public_path"])

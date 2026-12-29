@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T16:21:27+09:00",
+ "generated_at": "2026-12-30T05:11:43+09:00",
  "book_id": "vol018-gogol",
  "title_kr": "고골 환상·풍자 단편선",
- "publisher_brand": "Studio Haebom",
+ "publisher_brand": "해봄",
  "review_status": "passed",
  "channel_count": 11,
  "descriptions": {
@@ -58,7 +58,7 @@
     "풍자소설",
     "고전 명작 단편선",
     "완역본",
-    "Studio Haebom"
+    "해봄"
    ],
    "files": [
     {
@@ -101,7 +101,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# 유페이퍼 (uPaper) 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\n고골 환상·풍자 단편선 (Fantastic & Satirical Stories of Nikolai Gogol (Korean Edition)) — 12편 완역·해설·124쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 세계문학 / 러시아문학 / 고전 단편소설\n\n## 태그\n고골, 외투, 코, 광인일기, 마차, 러시아 문학, 환상소설, 풍자소설, 고전 명작 단편선, 완역본, Studio Haebom\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\n재신청 회신 대기 — 회신 오면 등록. ISBN/ECN 건당 1,000원(0원 원칙 유의). 1회 인증 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# 유페이퍼 (uPaper) 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\n고골 환상·풍자 단편선 (Fantastic & Satirical Stories of Nikolai Gogol (Korean Edition)) — 12편 완역·해설·124쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 세계문학 / 러시아문학 / 고전 단편소설\n\n## 태그\n고골, 외투, 코, 광인일기, 마차, 러시아 문학, 환상소설, 풍자소설, 고전 명작 단편선, 완역본, 해봄\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\n재신청 회신 대기 — 회신 오면 등록. ISBN/ECN 건당 1,000원(0원 원칙 유의). 1회 인증 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "bookk": {
    "store_id": "bookk",
@@ -149,7 +149,7 @@
     "풍자소설",
     "고전 명작 단편선",
     "완역본",
-    "Studio Haebom"
+    "해봄"
    ],
    "files": [
     {
@@ -192,7 +192,7 @@
     "cap_verification": "12-24 실측: 추가 도서 1건 단위 순차 심사 → 하루 1건 이하",
     "product_limit": null
    },
-   "listing_card_md": "# 부크크 (Bookk) 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\n고골 환상·풍자 단편선 (Fantastic & Satirical Stories of Nikolai Gogol (Korean Edition)) — 12편 완역·해설·124쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 세계문학 / 러시아문학 / 고전 단편소설\n\n## 태그\n고골, 외투, 코, 광인일기, 마차, 러시아 문학, 환상소설, 풍자소설, 고전 명작 단편선, 완역본, Studio Haebom\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\n전자책(PDF) 우선 등록. 추가 도서 1건 단위 순차 심사 → 하루 1건 이하(하드가드). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# 부크크 (Bookk) 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\n고골 환상·풍자 단편선 (Fantastic & Satirical Stories of Nikolai Gogol (Korean Edition)) — 12편 완역·해설·124쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 세계문학 / 러시아문학 / 고전 단편소설\n\n## 태그\n고골, 외투, 코, 광인일기, 마차, 러시아 문학, 환상소설, 풍자소설, 고전 명작 단편선, 완역본, 해봄\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\n전자책(PDF) 우선 등록. 추가 도서 1건 단위 순차 심사 → 하루 1건 이하(하드가드). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "ctee": {
    "store_id": "ctee",
@@ -234,7 +234,7 @@
     "풍자소설",
     "고전 명작 단편선",
     "완역본",
-    "Studio Haebom"
+    "해봄"
    ],
    "files": [
     {
@@ -277,7 +277,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# 크티 (CTEE) 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\n고골 환상·풍자 단편선 (Fantastic & Satirical Stories of Nikolai Gogol (Korean Edition)) — 12편 완역·해설·124쪽\n\n## 가격\n4900 KRW (예상 실수령 4116원 / 하한 1,000원)\n\n## 카테고리\n소설 > 세계문학 / 러시아문학 / 고전 단편소설\n\n## 태그\n고골, 외투, 코, 광인일기, 마차, 러시아 문학, 환상소설, 풍자소설, 고전 명작 단편선, 완역본, Studio Haebom\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\n심사 없이 PDF·표지 즉시 판매. 월 2회 정산. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# 크티 (CTEE) 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\n고골 환상·풍자 단편선 (Fantastic & Satirical Stories of Nikolai Gogol (Korean Edition)) — 12편 완역·해설·124쪽\n\n## 가격\n4900 KRW (예상 실수령 4116원 / 하한 1,000원)\n\n## 카테고리\n소설 > 세계문학 / 러시아문학 / 고전 단편소설\n\n## 태그\n고골, 외투, 코, 광인일기, 마차, 러시아 문학, 환상소설, 풍자소설, 고전 명작 단편선, 완역본, 해봄\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\n심사 없이 PDF·표지 즉시 판매. 월 2회 정산. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "apple-books": {
    "store_id": "apple-books",
@@ -325,7 +325,7 @@
     "풍자소설",
     "고전 명작 단편선",
     "완역본",
-    "Studio Haebom"
+    "해봄"
    ],
    "files": [
     {
@@ -370,7 +370,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Apple Books 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\n고골 환상·풍자 단편선 (Fantastic & Satirical Stories of Nikolai Gogol (Korean Edition)) — 12편 완역·해설·124쪽\n\n## 가격\n3.99 USD (예상 실수령 3519원 / 하한 1,000원)\n\n## 카테고리\n소설 > 세계문학 / 러시아문학 / 고전 단편소설\n\n## 태그\n고골, 외투, 코, 광인일기, 마차, 러시아 문학, 환상소설, 풍자소설, 고전 명작 단편선, 완역본, Studio Haebom\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\nApple Books for Authors — 70% 정산, 최소 $0.99. 'AI Generated by' 표기 의무. W-8BEN·계좌 1회 조치 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Apple Books 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\n고골 환상·풍자 단편선 (Fantastic & Satirical Stories of Nikolai Gogol (Korean Edition)) — 12편 완역·해설·124쪽\n\n## 가격\n3.99 USD (예상 실수령 3519원 / 하한 1,000원)\n\n## 카테고리\n소설 > 세계문학 / 러시아문학 / 고전 단편소설\n\n## 태그\n고골, 외투, 코, 광인일기, 마차, 러시아 문학, 환상소설, 풍자소설, 고전 명작 단편선, 완역본, 해봄\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\nApple Books for Authors — 70% 정산, 최소 $0.99. 'AI Generated by' 표기 의무. W-8BEN·계좌 1회 조치 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "lulu": {
    "store_id": "lulu",
@@ -412,7 +412,7 @@
     "classic short stories",
     "Korean edition",
     "public domain",
-    "Studio Haebom"
+    "Haebom"
    ],
    "files": [
     {
@@ -455,7 +455,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": "unlimited"
    },
-   "listing_card_md": "# Lulu Bookstore (직판 전용) 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\nFantastic & Satirical Stories of Nikolai Gogol (Korean Edition) — 12 stories, 124 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 5027원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / Russian Literature / Short Stories\n\n## 태그\nNikolai Gogol, The Overcoat, The Nose, Diary of a Madman, The Carriage, Russian literature, satire, classic short stories, Korean edition, public domain, Studio Haebom\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\nLulu Bookstore 직판 전용 — 전자책 로열티 90%·상품 수 무제한·PD 직판 허용. ⚠ 외부 Retail Distribution($4.99 유료·PD 금지) 절대 금지. 무료 계정+PayPal 수령 설정 1회 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Lulu Bookstore (직판 전용) 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\nFantastic & Satirical Stories of Nikolai Gogol (Korean Edition) — 12 stories, 124 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 5027원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / Russian Literature / Short Stories\n\n## 태그\nNikolai Gogol, The Overcoat, The Nose, Diary of a Madman, The Carriage, Russian literature, satire, classic short stories, Korean edition, public domain, Haebom\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\nLulu Bookstore 직판 전용 — 전자책 로열티 90%·상품 수 무제한·PD 직판 허용. ⚠ 외부 Retail Distribution($4.99 유료·PD 금지) 절대 금지. 무료 계정+PayPal 수령 설정 1회 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "gumroad": {
    "store_id": "gumroad",
@@ -503,7 +503,7 @@
     "classic short stories",
     "Korean edition",
     "public domain",
-    "Studio Haebom"
+    "Haebom"
    ],
    "files": [
     {
@@ -546,7 +546,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Gumroad 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\nFantastic & Satirical Stories of Nikolai Gogol (Korean Edition) — 12 stories, 124 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3371원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / Russian Literature / Short Stories\n\n## 태그\nNikolai Gogol, The Overcoat, The Nose, Diary of a Madman, The Carriage, Russian literature, satire, classic short stories, Korean edition, public domain, Studio Haebom\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\nGumroad API v2 자동 업로드 대상 — GUMROAD_ACCESS_TOKEN 환경변수 + --execute 일 때만 실제 호출. 기본은 dry-run(페이로드만 출력).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Gumroad 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\nFantastic & Satirical Stories of Nikolai Gogol (Korean Edition) — 12 stories, 124 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3371원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / Russian Literature / Short Stories\n\n## 태그\nNikolai Gogol, The Overcoat, The Nose, Diary of a Madman, The Carriage, Russian literature, satire, classic short stories, Korean edition, public domain, Haebom\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\nGumroad API v2 자동 업로드 대상 — GUMROAD_ACCESS_TOKEN 환경변수 + --execute 일 때만 실제 호출. 기본은 dry-run(페이로드만 출력).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "payhip": {
    "store_id": "payhip",
@@ -594,7 +594,7 @@
     "classic short stories",
     "Korean edition",
     "public domain",
-    "Studio Haebom"
+    "Haebom"
    ],
    "files": [
     {
@@ -637,7 +637,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": "unlimited"
    },
-   "listing_card_md": "# Payhip 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\nFantastic & Satirical Stories of Nikolai Gogol (Korean Edition) — 12 stories, 124 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / Russian Literature / Short Stories\n\n## 태그\nNikolai Gogol, The Overcoat, The Nose, Diary of a Madman, The Carriage, Russian literature, satire, classic short stories, Korean edition, public domain, Studio Haebom\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\n무료 플랜 5% + PayPal 수수료. VAT·판매세 자동 처리. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Payhip 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\nFantastic & Satirical Stories of Nikolai Gogol (Korean Edition) — 12 stories, 124 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / Russian Literature / Short Stories\n\n## 태그\nNikolai Gogol, The Overcoat, The Nose, Diary of a Madman, The Carriage, Russian literature, satire, classic short stories, Korean edition, public domain, Haebom\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\n무료 플랜 5% + PayPal 수수료. VAT·판매세 자동 처리. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "kofi": {
    "store_id": "kofi",
@@ -685,7 +685,7 @@
     "classic short stories",
     "Korean edition",
     "public domain",
-    "Studio Haebom"
+    "Haebom"
    ],
    "files": [
     {
@@ -728,7 +728,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": 600
    },
-   "listing_card_md": "# Ko-fi 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\nFantastic & Satirical Stories of Nikolai Gogol (Korean Edition) — 12 stories, 124 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / Russian Literature / Short Stories\n\n## 태그\nNikolai Gogol, The Overcoat, The Nose, Diary of a Madman, The Carriage, Russian literature, satire, classic short stories, Korean edition, public domain, Studio Haebom\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\nKo-fi Shop 상품 등록 — PayPal 연결 완료(12-24). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Ko-fi 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\nFantastic & Satirical Stories of Nikolai Gogol (Korean Edition) — 12 stories, 124 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / Russian Literature / Short Stories\n\n## 태그\nNikolai Gogol, The Overcoat, The Nose, Diary of a Madman, The Carriage, Russian literature, satire, classic short stories, Korean edition, public domain, Haebom\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\nKo-fi Shop 상품 등록 — PayPal 연결 완료(12-24). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "jakkawa": {
    "store_id": "jakkawa",
@@ -776,7 +776,7 @@
     "풍자소설",
     "고전 명작 단편선",
     "완역본",
-    "Studio Haebom"
+    "해봄"
    ],
    "files": [
     {
@@ -819,7 +819,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# 작가와 (jakkawa) 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\n고골 환상·풍자 단편선 (Fantastic & Satirical Stories of Nikolai Gogol (Korean Edition)) — 12편 완역·해설·124쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 세계문학 / 러시아문학 / 고전 단편소설\n\n## 태그\n고골, 외투, 코, 광인일기, 마차, 러시아 문학, 환상소설, 풍자소설, 고전 명작 단편선, 완역본, Studio Haebom\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\n무료·ISBN 무료 · 1회 등록으로 교보·예스24·알라딘·리디·북큐브 유통. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# 작가와 (jakkawa) 등록 카드 — 고골 환상·풍자 단편선\n\n## 제목\n고골 환상·풍자 단편선 (Fantastic & Satirical Stories of Nikolai Gogol (Korean Edition)) — 12편 완역·해설·124쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 세계문학 / 러시아문학 / 고전 단편소설\n\n## 태그\n고골, 외투, 코, 광인일기, 마차, 러시아 문학, 환상소설, 풍자소설, 고전 명작 단편선, 완역본, 해봄\n\n## 본문 파일\nclassic_vol018_gogol_kr.pdf (1,331,011 B), cover_vol018_gogol.png (136,431 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,713 B)\n\n## 표지\ncover_vol018_gogol.png\n\n## 판매처 규칙\n무료·ISBN 무료 · 1회 등록으로 교보·예스24·알라딘·리디·북큐브 유통. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "amazon-kdp": {
    "store_id": "amazon-kdp",
@@ -867,7 +867,7 @@
     "classic short stories",
     "Korean edition",
     "public domain",
-    "Studio Haebom"
+    "Haebom"
    ],
    "files": [],
    "cover": null,
@@ -944,7 +944,7 @@
     "classic short stories",
     "Korean edition",
     "public domain",
-    "Studio Haebom"
+    "Haebom"
    ],
    "files": [],
    "cover": null,

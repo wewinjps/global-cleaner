@@ -16,7 +16,7 @@
  "language": "ko",
  "pages": 132,
  "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
- "publisher_brand": "Studio Haebom",
+ "publisher_brand": "해봄",
  "ai_assisted": true,
  "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 원문 1:1 대조와 표현 윤문, 해설 작성 등 인간의 충분한 통제와 검증을 거쳐 완성했습니다.",
  "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human review, including 1:1 source-text checking, editing and commentary.",
@@ -69,7 +69,7 @@
    "sha256": "879925d0b62a4f4becf78d2cb5beb2c563968501fdc5aa58176ba67917bdbf15",
    "available": true,
    "public_path": null,
-   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 브랜드로 재작성"
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 해봄(Haebom) 브랜드로 재작성"
   }
  ],
  "primary_pdf": "classic_vol001_o_henry_kr.pdf",
@@ -273,7 +273,7 @@
    "반전소설",
    "완역본",
    "고전명작100",
-   "Studio Haebom"
+   "해봄"
   ],
   "keywords_en": [
    "O. Henry",
@@ -284,7 +284,7 @@
    "The Last Leaf",
    "public domain",
    "translated classics",
-   "Studio Haebom"
+   "Haebom"
   ],
   "category_ko": "소설 > 영미소설 > 단편소설 / 고전문학",
   "category_en": "Fiction > Short Stories & Anthologies / Classics",
@@ -317,5 +317,7 @@
   "note": "10편 중 3편이 뮤즈 102권과 겹침 — 7편 신규",
   "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
   "flagged_at": "2026-12-30"
- }
+ },
+ "translator_kr": "해봄",
+ "translator_en": "Haebom"
 }

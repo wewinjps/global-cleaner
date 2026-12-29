@@ -17,7 +17,7 @@
  "language": "ko",
  "pages": 112,
  "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
- "publisher_brand": "Studio Haebom",
+ "publisher_brand": "해봄",
  "ai_assisted": true,
  "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
  "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
@@ -67,7 +67,7 @@
    "sha256": "26ae5f044a9f6859845e15f388a0e0f6ac7f2c02a31ef7a13fb3ccca1ef50864",
    "available": true,
    "public_path": null,
-   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 해봄(Haebom) 규칙으로 재작성"
   }
  ],
  "primary_pdf": "classic_vol016_verne_kr.pdf",
@@ -300,7 +300,7 @@
    "SF 단편",
    "모험 소설",
    "고전 명작 단편선",
-   "Studio Haebom"
+   "해봄"
   ],
   "keywords_en": [
    "Jules Verne",
@@ -313,7 +313,7 @@
    "adventure",
    "Korean edition",
    "public domain",
-   "Studio Haebom"
+   "Haebom"
   ],
   "category_ko": "소설 > SF·과학소설 / 프랑스문학 / 모험 단편",
   "category_en": "Fiction > Science Fiction / French Literature / Short Stories",
@@ -338,5 +338,7 @@
   "note": "뮤즈 102권과 겹치는 수록작 0편",
   "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
   "flagged_at": "2026-12-30"
- }
+ },
+ "translator_kr": "해봄",
+ "translator_en": "Haebom"
 }

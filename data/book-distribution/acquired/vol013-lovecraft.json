@@ -17,7 +17,7 @@
  "language": "ko",
  "pages": 114,
  "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
- "publisher_brand": "Studio Haebom",
+ "publisher_brand": "해봄",
  "ai_assisted": true,
  "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
  "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
@@ -67,7 +67,7 @@
    "sha256": "91aa2aa5e246ceac7f5997e80c6512aa3e046efd679deae251739769fcb70be4",
    "available": true,
    "public_path": null,
-   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 해봄(Haebom) 규칙으로 재작성"
   }
  ],
  "primary_pdf": "classic_vol013_lovecraft_kr.pdf",
@@ -270,7 +270,7 @@
    "공포소설",
    "영미 고전",
    "고전 명작 단편선",
-   "Studio Haebom"
+   "해봄"
   ],
   "keywords_en": [
    "H. P. Lovecraft",
@@ -283,7 +283,7 @@
    "classic horror",
    "Korean edition",
    "public domain",
-   "Studio Haebom"
+   "Haebom"
   ],
   "category_ko": "소설 > 공포/호러 / 영미 고전 / 단편소설",
   "category_en": "Fiction > Horror / Classics / Short Stories",
@@ -308,5 +308,7 @@
   "note": "뮤즈 102권과 겹치는 수록작 0편",
   "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
   "flagged_at": "2026-12-30"
- }
+ },
+ "translator_kr": "해봄",
+ "translator_en": "Haebom"
 }

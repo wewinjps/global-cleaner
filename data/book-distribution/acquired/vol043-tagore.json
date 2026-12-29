@@ -255,5 +255,7 @@
   "bundle_krw": 6900,
   "bundle_usd": 5.99,
   "basis": "119쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
- }
+ },
+ "translator_kr": "해봄",
+ "translator_en": "Haebom"
 }

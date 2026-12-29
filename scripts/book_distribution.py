@@ -89,7 +89,7 @@ NEW_ACQUIRED_20261229 = {
 BULK_RISKS = ("low", "medium", "high", "forbidden")
 CHECKLIST_KEYS = ("cost_zero", "pd_allowed", "ai_allowed", "lang_kr_or_en", "payout_kr",
                   "tax_w8ben", "account_ban_risk")
-ALLOWED_BRANDS = ("해봄", "Haebom", "MoneyArchiveLab", "Studio Haebom", "Haebom Studio", "꿀팁노트")
+ALLOWED_BRANDS = ("해봄", "Haebom")
 
 EXPECTED_LIVE = {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee"}
 EXPECTED_FORBIDDEN = {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it",
@@ -946,7 +946,7 @@ def build_listings_docs(stores, catalog, queue):
             "generated_at": now_iso(),
             "book_id": book["book_id"],
             "title_kr": book["title_kr"],
-            "publisher_brand": book.get("publisher_brand", "Studio Haebom"),
+            "publisher_brand": book.get("publisher_brand", "해봄"),
             "review_status": book.get("review_status"),
             "channel_count": len(channels),
             "descriptions": descriptions,
@@ -1772,7 +1772,7 @@ def normalize_ingested_book(book):
     }
     b.setdefault("ai_disclosure_en", b["ai_disclosure_ko"])
     b.setdefault("pd_statement_en", b["pd_statement_ko"])
-    b.setdefault("publisher_brand", "Studio Haebom")
+    b.setdefault("publisher_brand", "해봄")
     b.setdefault("acquired_at", today_kst())
     b.setdefault("upload_status", "not_uploaded")
     b.setdefault("live_urls", {})

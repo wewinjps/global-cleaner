@@ -17,7 +17,7 @@
  "language": "ko",
  "pages": 133,
  "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
- "publisher_brand": "Studio Haebom",
+ "publisher_brand": "해봄",
  "ai_assisted": true,
  "ai_disclosure_ko": "이 책은 검증된 퍼블릭 도메인 영문 원전을 바탕으로 AI 번역 보조 도구를 활용해 새롭게 번역하고 웹툴마켓 편집부가 문체 교열·각주·해설·조판을 진행하여 완성한 신번역·편집본입니다. 기존 한국어 번역본의 문장을 복사하거나 차용하지 않았습니다.",
  "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
@@ -67,7 +67,7 @@
    "sha256": "c521170c1c5b4fa092a2b674b557b3f93b19ddcff459af6a51633b5ea3fd0815",
    "available": true,
    "public_path": null,
-   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 해봄(Haebom) 규칙으로 재작성"
   }
  ],
  "primary_pdf": "classic-vol009-tolstoy-kr.pdf",
@@ -242,7 +242,7 @@
    "세계고전",
    "고전 명작 단편선",
    "완역본",
-   "Studio Haebom"
+   "해봄"
   ],
   "keywords_en": [
    "Leo Tolstoy",
@@ -255,7 +255,7 @@
    "Korean edition",
    "public domain",
    "translated classics",
-   "Studio Haebom"
+   "Haebom"
   ],
   "category_ko": "소설 > 세계고전 / 러시아문학 / 단편선",
   "category_en": "Fiction > Classics / Russian Literature / Short Stories",
@@ -280,5 +280,7 @@
   "note": "뮤즈 102권과 겹치는 수록작 0편(뮤즈 #51 이반 일리치의 죽음은 미수록)",
   "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
   "flagged_at": "2026-12-30"
- }
+ },
+ "translator_kr": "해봄",
+ "translator_en": "Haebom"
 }

@@ -17,7 +17,7 @@
  "language": "ko",
  "pages": 136,
  "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
- "publisher_brand": "Studio Haebom",
+ "publisher_brand": "해봄",
  "ai_assisted": true,
  "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 영문 퍼블릭 도메인 원문과의 철저한 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 웹툴마켓에서 제작했습니다.",
  "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
@@ -67,7 +67,7 @@
    "sha256": "b65a60ec6e2bff11f2e5c0aba5b311db909bfaf2e6220531d0225950bec38919",
    "available": true,
    "public_path": null,
-   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 해봄(Haebom) 규칙으로 재작성"
   }
  ],
  "primary_pdf": "classic_vol002_poe_kr.pdf",
@@ -248,7 +248,7 @@
    "고딕 공포",
    "추리소설 고전",
    "고전 명작 단편선",
-   "Studio Haebom"
+   "해봄"
   ],
   "keywords_en": [
    "Edgar Allan Poe",
@@ -265,7 +265,7 @@
    "Korean edition",
    "public domain",
    "translated classics",
-   "Studio Haebom"
+   "Haebom"
   ],
   "category_ko": "소설 > 영미소설 > 추리/미스터리/공포 / 세계문학 고전",
   "category_en": "Fiction > Mystery & Detective / Horror / Classics",
@@ -295,5 +295,7 @@
   "note": "8편 중 4편이 뮤즈 102권과 겹침(50%) — 기존 등록분, 대표 판단용 플래그",
   "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
   "flagged_at": "2026-12-30"
- }
+ },
+ "translator_kr": "해봄",
+ "translator_en": "Haebom"
 }
