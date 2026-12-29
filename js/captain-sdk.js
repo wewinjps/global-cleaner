@@ -1,12 +1,20 @@
-/* 👑 captain-sdk.js — 캡틴 Agent OS 공용 SDK (v2.2 / 2026-12-17 · CAPTAIN Ω ULTIMATE)
+/* 👑 captain-sdk.js — 캡틴 Agent OS 공용 SDK (v2.2 / 2026-12-30 Phase 2 · lazy opt-in + health 1회)
  *
  * 66 커맨드센터 · 61/63 대빵·믿음 · 62/64 나이트·새벽 · 65 세계 · 돈줄 · 마트팝 · 국시집이
  * 같은 코어(/api/captain/core)를 안전하게 부른다. 키는 없다 — 서버에만 있다.
  *
  * 쓰는 법
  *   <script src="js/captain-sdk.js" data-app="captain-command" defer></script>
+ *   <script src="js/captain-sdk.js" data-app="captain-ai" data-lazy="1" defer></script>   ← lazy opt-in
+ *   CaptainSDK.init({ lazy: true });           ← 또는 스크립트 속성 대신 코드로 켜기
  *   CaptainSDK.health().then(function (h) { console.log(h.ram); });
  *   CaptainSDK.ask({ goal: "서울 날씨" }).then(function (r) { ... });
+ *
+ * 2026-12-30 Phase 2
+ *   · boot() → mount() 가 health() 를 2번 부르던 중복을 1번으로 줄였다(진행 중/성공한 health 재사용).
+ *   · lazy opt-in(`<script data-lazy="1">` 또는 `CaptainSDK.init({lazy:true})`): 켜면 페이지 로드·
+ *     탭 복귀 때 API/AI/Browser 호출 0회. 실제 CaptainSDK.* 액션을 부를 때 그제서야 한 번 연결한다.
+ *     기본값은 비-lazy(기존 4개 앱 칩 표시 100% 호환).
  *
  * v2.0 추가 (Phase 2)
  *   · web({url, goal, steps, login})   싼 경로(HTTP→파서)부터 시도하고 필요할 때만 진짜 브라우저
@@ -37,13 +45,19 @@
   var SCRIPT = d.currentScript || null;
   var S = {
     version: "2.2",
-    build: "2026-12-17-captain-omega-ultimate",
+    build: "2026-12-30-phase2-sdk-lazy",
     base: "https://donjul-api.onrender.com",
     app: "captain-command",
+    lazy: false,          /* true = 페이지 로드 0콜 · 첫 액션 때 활성화 */
+    activated: false,
+    manual: false,        /* init({autoboot:false}) */
+    readyPromise: null,
     booted: false,
     health: null,
     lastError: ""
   };
+
+  var _healthP = null;    /* 진행 중이거나 성공한 health 1개 — boot()→mount() 중복 호출 제거 */
 
   function pick(o, k, def) { return (o && o[k] !== undefined && o[k] !== null && o[k] !== "") ? o[k] : def; }
 
@@ -51,13 +65,16 @@
     opts = opts || {};
     S.base = String(pick(opts, "base", S.base)).replace(/\/+$/, "");
     S.app = String(pick(opts, "app", S.app));
-    if (opts.autoboot === false) S.booted = true;
+    if (opts.lazy !== undefined && opts.lazy !== null) S.lazy = !!opts.lazy;
+    if (opts.autoboot === false) { S.booted = true; S.manual = true; }
     return S;
   }
 
   if (SCRIPT) {
     S.app = SCRIPT.getAttribute("data-app") || S.app;
     S.base = SCRIPT.getAttribute("data-base") || S.base;
+    var _lz = String(SCRIPT.getAttribute("data-lazy") || "").toLowerCase();
+    if (_lz === "1" || _lz === "true" || _lz === "yes") S.lazy = true;
   }
 
   /* ── 요청: fetch + AbortController + 1회 재시도 ─────────────────────── */
@@ -73,6 +90,11 @@
       headers: { "Accept": "application/json" },
       signal: ctrl ? ctrl.signal : undefined
     };
+    /* 로그인한 이용자의 요청은 그 계정으로 기록된다(계정별 작업 공간 분리 · 2026-12-17) */
+    try {
+      var _tok = (w.CPT_AUTH && w.CPT_AUTH.token) ? w.CPT_AUTH.token() : "";
+      if (_tok) opt.headers["Authorization"] = "Bearer " + _tok;
+    } catch (e) {}
     if (body !== undefined) {
       opt.headers["Content-Type"] = "application/json";
       opt.body = JSON.stringify(body || {});
@@ -109,14 +131,19 @@
     return b;
   }
 
-  function health() {
-    return withRetry("/health").then(function (j) {
+  function health(force) {
+    if (S.lazy && !S.activated) _activate();          /* lazy 앱이 health() 를 직접 부르면 그때 활성화 */
+    if (!force && _healthP) return _healthP;           /* 이미 진행 중/성공한 health 재사용(중복 GET 0) */
+    _healthP = withRetry("/health").then(function (j) {
       if (j && j.ok) {
         S.health = j; S.online = true;
         try { ensureChips(); } catch (e) {}      // 연결이 늦게 살아나도 칩을 실제 값으로 다시 칠한다
+      } else {
+        _healthP = null;                          // 실패는 캐시하지 않는다 — 다음 호출이 다시 시도
       }
       return j;
     });
+    return _healthP;
   }
 
   function status() { return withRetry("/status", undefined, 15000); }
@@ -251,36 +278,71 @@
     });
   }
 
-  function boot() {
-    if (S.booted) { try { ensureChips(); } catch (e) {} return Promise.resolve(S.health); }
-    S.booted = true;
-    return health().then(function (h) {
+  /* ── lazy opt-in: 페이지 로드 때는 0콜, 첫 실제 액션 때 한 번 활성화 ──
+   * health() 성공 1회로 이벤트·칩까지 끝낸다. 이미 활성화됐으면 아무것도 하지 않는다. */
+  function _ready() {
+    if (S.readyPromise) return S.readyPromise;
+    S.readyPromise = health().then(function (h) {
       try {
         var ev = d.createEvent("CustomEvent");
         ev.initCustomEvent("captain-core-ready", true, true, { sdk: S, health: h });
         w.dispatchEvent(ev);
       } catch (e) {}
-      try { mount(); } catch (e) {}
+      try { ensureChips(); } catch (e) {}
       return h;
     });
+    return S.readyPromise;
   }
 
-  /* 앱이 먼저 health() 를 불러도 칩이 비지 않게 — 부팅과 무관하게 한 번은 칩을 채운다 */
-  setTimeout(function () { try { ensureChips(); } catch (e) {} }, 2500);
+  function _activate() {
+    if (!S.lazy || S.activated) return S.readyPromise;
+    S.activated = true;
+    S.booted = true;
+    return _ready();
+  }
 
-  w.CaptainSDK = {
-    version: S.version, build: S.build,
-    init: init, state: S, boot: boot, mount: mount,
-    health: health, status: status, tools: tools, tool: tool,
+  function _touch() {
+    if (S.lazy && !S.activated) { try { _activate(); } catch (e) {} }
+  }
+
+  function boot() {
+    if (S.manual) return Promise.resolve(S.health);
+    if (S.lazy && !S.activated) {
+      /* lazy: 자동 부팅 없음 — 페이지 로드·탭 복귀 시 API/AI/Browser 호출 0회 */
+      S.booted = true;
+      return Promise.resolve(S.health);
+    }
+    if (S.booted && S.readyPromise) { try { ensureChips(); } catch (e) {} return S.readyPromise; }
+    S.booted = true;
+    return _ready();
+  }
+
+  /* 앱이 먼저 health() 를 불러도 칩이 비지 않게 — 부팅과 무관하게 한 번은 칩을 채운다(비-lazy 만) */
+  setTimeout(function () { try { if (!S.lazy || S.activated) ensureChips(); } catch (e) {} }, 2500);
+
+  /* lazy 앱: 내보내는 액션 중 무엇을 불러도 그 순간에만 활성화한다(페이지 로드 0콜 보장) */
+  function _lazyAction(fn) {
+    return function () { _touch(); return fn.apply(null, arguments); };
+  }
+  var ACTIONS = {
+    status: status, tools: tools, tool: tool,
     task: task, taskGet: taskGet, approve: approve, cancel: cancel, watch: watch,
     ask: ask, verify: verify, cross: cross, scan: scan, guardUrl: guardUrl, bus: bus,
     web: web, browser: browser, creative: creative, pipeline: pipeline,
     league: league, bench: bench, webHealth: webHealth,
     registry: registry, addProvider: addProvider, strategy: strategy,
     hunter: hunter, hunterTest: hunterTest, selftest: selftest,
-    toolsCatalog: toolsCatalog, routeTool: routeTool, media: media, video: video, learn: learn,
+    toolsCatalog: toolsCatalog, routeTool: routeTool, media: media, video: video, learn: learn
+  };
+  for (var _ak in ACTIONS) { if (Object.prototype.hasOwnProperty.call(ACTIONS, _ak)) ACTIONS[_ak] = _lazyAction(ACTIONS[_ak]); }
+
+  w.CaptainSDK = {
+    version: S.version, build: S.build,
+    init: init, state: S, boot: boot, mount: mount,
+    health: health,
     base: function () { return S.base; }, app: function () { return S.app; }
   };
+  for (var _ak2 in ACTIONS) { if (Object.prototype.hasOwnProperty.call(ACTIONS, _ak2)) w.CaptainSDK[_ak2] = ACTIONS[_ak2]; }
 
   if (d.readyState === "loading") {
     d.addEventListener("DOMContentLoaded", function () { setTimeout(boot, 400); });
@@ -288,6 +350,9 @@
     setTimeout(boot, 400);
   }
   d.addEventListener("visibilitychange", function () {
-    if (d.visibilityState === "visible") setTimeout(ensureChips, 600);
+    if (d.visibilityState === "visible") {
+      if (S.lazy && !S.activated) return;                 /* lazy: 탭 복귀에도 호출 0 */
+      setTimeout(ensureChips, 600);
+    }
   });
 })(window, document);
