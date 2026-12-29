@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-30T05:52:27+09:00",
+ "updated_at": "2026-12-30T07:43:48+09:00",
  "source": "https://wewinjps.github.io/nighthawk-command/",
  "division": {
   "schema": 1,
-  "updated_at": "2026-12-30T05:01:16+09:00",
+  "updated_at": "2026-12-30T06:53:25+09:00",
   "day": "2026-12-30",
   "title": "4종 분야별 전담 — 대빵 · 믿음 · 나이트호크 · 새벽엔진 (캡틴 상용화 제외)",
   "principles": [
@@ -245,7 +245,7 @@
       "daily": 0,
       "gap_min": 120,
       "exec": "자동(API)",
-      "used": 1,
+      "used": 3,
       "remain": 0,
       "blocked": "2026-12-27 대표 지시 #72281: 빈 템플릿 헛발행 중지 — 완제품 승인 전 0건 유지",
       "why": "0건/일 중단 — 빈 껍데기 템플릿 덤프(요약·본문 중복 복붙·수익 링크 0개) 차단(2026-12-27 대표 지시 #72281)"
@@ -286,8 +286,8 @@
     ],
     "capacity": {
      "daily": 12,
-     "used": 1,
-     "remain": 11
+     "used": 3,
+     "remain": 9
     },
     "prompt": "믿음 AI — 하루 10건. 블로그 · 웹툴 · SEO/제휴 가이드. 입점처: 영문 Blogger, 티스토리, 네이버 블로그, 웹툴 허브. 기준: 본문 1,500자·링크 3개 이상 공개 글 10건. 100점 미만·실명 노출·본문 1,500자 미만은 발행하지 않는다."
    },
@@ -299,7 +299,7 @@
     "role": "영상 · 음원 · 숏폼/릴스/유튜브 · 쿠팡/아마존 제휴",
     "lane": "유튜브(Haebom) · 유튜브(해피트리Music) · 유튜브(Elysian) · 유튜브(마음백과) · 인스타그램(릴스) · 틱톡 · 페이스북 · 스레드 · X(트위터) · SNS 묶음 · 핀터레스트",
     "daily_target": 6,
-    "produced_today": 5,
+    "produced_today": 6,
     "sectors": [
      {
       "key": "nh-video",
@@ -461,7 +461,7 @@
     "role": "글로벌 달러 상품 · 스톡 · 이모티콘 · 공모전/외주 패키지",
     "lane": "공모전 접수 · 사이트 작업(가입·링크·점검) · 제안·회신 메일",
     "daily_target": 6,
-    "produced_today": 5,
+    "produced_today": 6,
     "sectors": [
      {
       "key": "dw-contest",
@@ -775,24 +775,24 @@
   "field_budget": {
    "schema": 1,
    "day": "2026-12-30",
-   "updated_at": "2026-12-30T05:01:16+09:00",
+   "updated_at": "2026-12-30T06:53:25+09:00",
    "daily_per_field": 6,
    "daily_total": 24,
-   "used_total": 22,
+   "used_total": 24,
    "rule": "분야당 하루 6건 · 총 24건 상한(2026-12-18 #49916·#49930 — 실제 발행 가능량에 맞춘 제작=발매 균형). 예산이 없거나 대기열이 차면 생산하지 않고(0건), 발행도 막는다. 만든 뒤 버리는 낭비 생성 금지.",
    "backpressure": {
-    "pending": 3,
+    "pending": 1,
     "limit": 15,
     "by_status": {
-     "대기": 3
+     "대기": 1
     },
     "limited": false
    },
    "contests": {
     "available": true,
     "priority": 14,
-    "ready_for_creation": 9,
-    "awaiting_approval": 3,
+    "ready_for_creation": 8,
+    "awaiting_approval": 4,
     "by_app": {
      "daebbang": 1,
      "faith": 0,
@@ -881,15 +881,16 @@
      ],
      "kpi": "업로드 완료 영상·숏폼·제휴 게시물 6건",
      "limit": 6,
-     "used": 5,
-     "remain": 1,
-     "percent": 83,
+     "used": 6,
+     "remain": 0,
+     "percent": 100,
      "by_category": {
       "coupang": 3,
       "youtube": 1,
-      "affiliate": 1
+      "affiliate": 1,
+      "contest": 1
      },
-     "last_at": "2026-12-30T05:00:46+09:00"
+     "last_at": "2026-12-30T05:55:19+09:00"
     },
     {
      "key": "dawn",
@@ -907,14 +908,15 @@
      ],
      "kpi": "달러 상품·출품 패키지 제출 6건",
      "limit": 6,
-     "used": 5,
-     "remain": 1,
-     "percent": 83,
+     "used": 6,
+     "remain": 0,
+     "percent": 100,
      "by_category": {
       "contest": 2,
-      "growth": 3
+      "growth": 3,
+      "storefront": 1
      },
-     "last_at": "2026-12-30T05:00:46+09:00"
+     "last_at": "2026-12-30T05:55:19+09:00"
     }
    ]
   },
@@ -922,40 +924,19 @@
    "actors": 4,
    "platforms": 25,
    "daily_target": 24,
-   "produced_today": 22,
+   "produced_today": 24,
    "daily_capacity": 67,
-   "used_today": 5,
+   "used_today": 7,
    "subsectors": 6
   },
   "note": "이 파일은 data/division.json + scripts/platform_rate_guard.py 에서만 만든다(손으로 고치지 않는다). 채널 소유권이 겹치면 check(actor=...) 가 발행을 막고, preflight 가 이 검사를 매 회차 돌린다."
  },
  "guard": {
   "schema": 1,
-  "updated_at": "2026-12-30T05:01:03+09:00",
+  "updated_at": "2026-12-30T06:53:24+09:00",
   "day": "2026-12-30",
   "note": "사이트 정책이 확인된 값만 표에 넣었고, 확인 안 된 채널은 보수적으로 낮췄습니다. 자동화는 문안·한도 계산까지 — 로그인·게시 버튼은 사람이 누릅니다.",
   "platforms": [
-   {
-    "key": "email",
-    "label": "제안·회신 메일",
-    "daily": 3,
-    "gap_min": 30,
-    "used": 0,
-    "remain": 3,
-    "queued": 1,
-    "queue_cap": 6,
-    "next_at": "지금",
-    "blocked": "",
-    "paused": false,
-    "paused_reason": "",
-    "lane_caps": {},
-    "reserved_lanes": {},
-    "why": "1건씩 · 같은 곳에 하루 2통 이상 보내지 않는다(스팸 판정)",
-    "owner": "dawn",
-    "owner_name": "새벽엔진",
-    "owner_emoji": "🌅",
-    "exec": "피클(승인 뒤)"
-   },
    {
     "key": "naver_blog",
     "label": "네이버 블로그",
@@ -1123,6 +1104,27 @@
     "owner_name": "대빵",
     "owner_emoji": "📦",
     "exec": "피클(로그인)"
+   },
+   {
+    "key": "email",
+    "label": "제안·회신 메일",
+    "daily": 3,
+    "gap_min": 30,
+    "used": 0,
+    "remain": 3,
+    "queued": 0,
+    "queue_cap": 6,
+    "next_at": "지금",
+    "blocked": "",
+    "paused": false,
+    "paused_reason": "",
+    "lane_caps": {},
+    "reserved_lanes": {},
+    "why": "1건씩 · 같은 곳에 하루 2통 이상 보내지 않는다(스팸 판정)",
+    "owner": "dawn",
+    "owner_name": "새벽엔진",
+    "owner_emoji": "🌅",
+    "exec": "피클(승인 뒤)"
    },
    {
     "key": "instagram",
@@ -1385,7 +1387,7 @@
     "label": "DEV.to",
     "daily": 0,
     "gap_min": 120,
-    "used": 1,
+    "used": 3,
     "remain": 0,
     "queued": 0,
     "queue_cap": 0,
@@ -1458,7 +1460,7 @@
    {
     "key": "commerce",
     "name": "🛒 쿠팡·해외제휴·광고",
-    "queued": 2
+    "queued": 1
    },
    {
     "key": "digital",
@@ -1472,7 +1474,7 @@
     "name": "믿음",
     "emoji": "🤖",
     "channels": 9,
-    "used": 1,
+    "used": 3,
     "daily": 12
    },
    {
@@ -1502,12 +1504,12 @@
   ],
   "queue": {
    "count": 60,
-   "pending": 3,
+   "pending": 1,
    "done": 1,
    "archived": 2776,
    "archived_this_run": 0
   },
-  "today_used": 5,
+  "today_used": 7,
   "today_cap": 59,
   "channels": 23,
   "paused_channels": [
@@ -1518,6 +1520,18 @@
   "paused_note": "telegraph 일회성 덤프 중단(0건/일) — 2026-12-24 대표 승인 · cloudflare_pages·devto 0건/일 중단(2026-12-27 #72281 빈 템플릿 헛발행 중지, 완제품 승인 전 0건)",
   "admin_used": 0,
   "log": [
+   {
+    "at": "2026-12-30T05:55:23+09:00",
+    "key": "devto",
+    "id": "seven-minutes-with-jetbrains-junie-two-rejected-edits-eight-",
+    "url": "https://dev.to/moneyarchivelab/seven-minutes-with-jetbrains-junie-two-rejected-edits-eight-review-notes-and-one-test-that-4eo8"
+   },
+   {
+    "at": "2026-12-30T05:55:23+09:00",
+    "key": "devto",
+    "id": "profit-is-an-opinion-cash-is-a-date-the-13-week-forecast-i-r",
+    "url": "https://dev.to/moneyarchivelab/profit-is-an-opinion-cash-is-a-date-the-13-week-forecast-i-run-every-monday-4p6e"
+   },
    {
     "at": "2026-12-30T04:22:31+09:00",
     "key": "instagram",
@@ -1577,39 +1591,38 @@
     "key": "facebook",
     "id": "maeum:mb-courage-1213-22",
     "url": "https://www.facebook.com/1507113559152434_122110243629581643"
-   },
-   {
-    "at": "2026-12-29T02:13:48+09:00",
-    "key": "instagram",
-    "id": "coupang-reel:06",
-    "url": "https://www.instagram.com/reel/DhgAyiSRLnp/"
-   },
-   {
-    "at": "2026-12-29T00:35:20+09:00",
-    "key": "facebook",
-    "id": "haebom_studio:hb-04",
-    "url": "https://www.facebook.com/1507113559152434_122110198197581643"
    }
   ]
  },
  "ledger": {
   "schema": 2,
-  "updated_at": "2026-12-30T05:02:55+09:00",
+  "updated_at": "2026-12-30T06:54:28+09:00",
   "rule": "대표가 가입한 실제 사이트(Gumroad·크티·그로블·유튜브·블로그·인스타 등)에 상품·글·영상·출품작으로 올라간 것만 실적으로 센다. 우리 사이트 갱신·리포트·점검은 제외.",
   "today": "2026-12-30",
-  "today_count": 5,
+  "today_count": 7,
   "recent_days": 7,
-  "recent_count": 77,
+  "recent_count": 79,
   "by_platform": {
    "페이스북": 30,
    "인스타그램": 21,
-   "DEV.to": 7,
+   "DEV.to": 9,
    "유튜브": 7,
    "Telegraph": 7,
    "Cloudflare Pages": 4,
    "Blogger": 1
   },
   "by_app": {
+   "faith": {
+    "key": "faith",
+    "today": 3,
+    "recent": 21,
+    "platforms": {
+     "DEV.to": 9,
+     "Blogger": 1,
+     "Cloudflare Pages": 4,
+     "Telegraph": 7
+    }
+   },
    "nighthawk": {
     "key": "nighthawk",
     "today": 4,
@@ -1619,22 +1632,33 @@
      "유튜브": 7,
      "페이스북": 30
     }
-   },
-   "faith": {
-    "key": "faith",
-    "today": 1,
-    "recent": 19,
-    "platforms": {
-     "DEV.to": 7,
-     "Blogger": 1,
-     "Cloudflare Pages": 4,
-     "Telegraph": 7
-    }
    }
   },
   "by_app_rule": "분야별 실적은 자기 사이트에 올린 것만 센다(합산하지 않는다).",
   "items_today": [
    {
+    "at": "2026-12-30T05:55:23+09:00",
+    "date": "2026-12-30",
+    "platform": "DEV.to",
+    "kind": "글",
+    "title": "Profit Is an Opinion, Cash Is a Date: The 13-Week Forecast I Run Every Monday",
+    "url": "https://dev.to/moneyarchivelab/profit-is-an-opinion-cash-is-a-date-the-13-week-forecast-i-run-every-monday-4p6e",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 1
+   },
+   {
+    "at": "2026-12-30T05:55:23+09:00",
+    "date": "2026-12-30",
+    "platform": "DEV.to",
+    "kind": "글",
+    "title": "Seven minutes with JetBrains Junie: two rejected edits, eight review notes, and",
+    "url": "https://dev.to/moneyarchivelab/seven-minutes-with-jetbrains-junie-two-rejected-edits-eight-review-notes-and-one-test-that-4eo8",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 2
+   },
+   {
     "at": "2026-12-30T04:22:31+09:00",
     "date": "2026-12-30",
     "platform": "인스타그램",
@@ -1643,7 +1667,7 @@
     "url": "https://www.instagram.com/reel/Dhi0TQQgFw5/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 1
+    "n": 3
    },
    {
     "at": "2026-12-30T02:10:47+09:00",
@@ -1654,7 +1678,7 @@
     "url": "https://www.instagram.com/reel/DhilPFkhZaO/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 2
+    "n": 4
    },
    {
     "at": "2026-12-30T02:00:52+09:00",
@@ -1665,7 +1689,7 @@
     "url": "https://dev.to/moneyarchivelab/your-returns-problem-is-not-the-refunds-its-that-you-never-count-the-reasons-4314",
     "status": "게시 완료",
     "source": "기록",
-    "n": 3
+    "n": 5
    },
    {
     "at": "2026-12-30T00:09:28+09:00",
@@ -1676,7 +1700,7 @@
     "url": "https://youtu.be/s7T17jAkuQ4",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 4
+    "n": 6
    },
    {
     "at": "2026-12-30T00:04:01+09:00",
@@ -1687,11 +1711,33 @@
     "url": "https://www.instagram.com/p/DhiWxY3FZR_/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 5
+    "n": 7
    }
   ],
   "items_recent": [
    {
+    "at": "2026-12-30T05:55:23+09:00",
+    "date": "2026-12-30",
+    "platform": "DEV.to",
+    "kind": "글",
+    "title": "Profit Is an Opinion, Cash Is a Date: The 13-Week Forecast I Run Every Monday",
+    "url": "https://dev.to/moneyarchivelab/profit-is-an-opinion-cash-is-a-date-the-13-week-forecast-i-run-every-monday-4p6e",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 1
+   },
+   {
+    "at": "2026-12-30T05:55:23+09:00",
+    "date": "2026-12-30",
+    "platform": "DEV.to",
+    "kind": "글",
+    "title": "Seven minutes with JetBrains Junie: two rejected edits, eight review notes, and",
+    "url": "https://dev.to/moneyarchivelab/seven-minutes-with-jetbrains-junie-two-rejected-edits-eight-review-notes-and-one-test-that-4eo8",
+    "status": "게시 완료",
+    "source": "기록",
+    "n": 2
+   },
+   {
     "at": "2026-12-30T04:22:31+09:00",
     "date": "2026-12-30",
     "platform": "인스타그램",
@@ -1700,7 +1746,7 @@
     "url": "https://www.instagram.com/reel/Dhi0TQQgFw5/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 1
+    "n": 3
    },
    {
     "at": "2026-12-30T02:10:47+09:00",
@@ -1711,7 +1757,7 @@
     "url": "https://www.instagram.com/reel/DhilPFkhZaO/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 2
+    "n": 4
    },
    {
     "at": "2026-12-30T02:00:52+09:00",
@@ -1722,7 +1768,7 @@
     "url": "https://dev.to/moneyarchivelab/your-returns-problem-is-not-the-refunds-its-that-you-never-count-the-reasons-4314",
     "status": "게시 완료",
     "source": "기록",
-    "n": 3
+    "n": 5
    },
    {
     "at": "2026-12-30T00:09:28+09:00",
@@ -1733,7 +1779,7 @@
     "url": "https://youtu.be/s7T17jAkuQ4",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 4
+    "n": 6
    },
    {
     "at": "2026-12-30T00:04:01+09:00",
@@ -1744,7 +1790,7 @@
     "url": "https://www.instagram.com/p/DhiWxY3FZR_/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 5
+    "n": 7
    },
    {
     "at": "2026-12-29T06:22:57+09:00",
@@ -1755,7 +1801,7 @@
     "url": "https://www.facebook.com/1507113559152434_122110275729581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 6
+    "n": 8
    },
    {
     "at": "2026-12-29T04:32:55+09:00",
@@ -1766,7 +1812,7 @@
     "url": "https://moneyarchivelab.blogspot.com/2026/12/how-many-words-fit-in-15-30-45-or-60.html",
     "status": "게시 완료",
     "source": "기록",
-    "n": 7
+    "n": 9
    },
    {
     "at": "2026-12-29T04:32:55+09:00",
@@ -1777,7 +1823,7 @@
     "url": "https://dev.to/moneyarchivelab/how-to-remove-duplicate-rows-and-emails-from-a-csv-without-uploading-your-data-1jfp",
     "status": "게시 완료",
     "source": "기록",
-    "n": 8
+    "n": 10
    },
    {
     "at": "2026-12-29T04:17:26+09:00",
@@ -1788,7 +1834,7 @@
     "url": "https://www.instagram.com/reel/DhgO7wIpyaJ/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 9
+    "n": 11
    },
    {
     "at": "2026-12-29T03:31:25+09:00",
@@ -1799,7 +1845,7 @@
     "url": "https://www.facebook.com/1507113559152434_122110243629581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 10
+    "n": 12
    },
    {
     "at": "2026-12-29T02:13:48+09:00",
@@ -1810,7 +1856,7 @@
     "url": "https://www.instagram.com/reel/DhgAyiSRLnp/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 11
+    "n": 13
    },
    {
     "at": "2026-12-29T00:35:20+09:00",
@@ -1821,7 +1867,7 @@
     "url": "https://www.facebook.com/1507113559152434_122110198197581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 12
+    "n": 14
    },
    {
     "at": "2026-12-29T00:12:05+09:00",
@@ -1832,7 +1878,7 @@
     "url": "https://youtu.be/MMEMToaYdKQ",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 13
+    "n": 15
    },
    {
     "at": "2026-12-29T00:12:03+09:00",
@@ -1843,7 +1889,7 @@
     "url": "https://www.instagram.com/reel/Dhfy0NQBQQf/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 14
+    "n": 16
    },
    {
     "at": "2026-12-28T10:20:56+09:00",
@@ -1854,7 +1900,7 @@
     "url": "https://www.facebook.com/1507113559152434_122110006023581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 15
+    "n": 17
    },
    {
     "at": "2026-12-28T08:13:28+09:00",
@@ -1865,7 +1911,7 @@
     "url": "https://www.facebook.com/1507113559152434_122109987711581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 16
+    "n": 18
    },
    {
     "at": "2026-12-28T06:11:46+09:00",
@@ -1876,7 +1922,7 @@
     "url": "https://www.facebook.com/1507113559152434_122109971673581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 17
+    "n": 19
    },
    {
     "at": "2026-12-28T04:08:51+09:00",
@@ -1887,7 +1933,7 @@
     "url": "https://www.instagram.com/reel/DhdpJh2S_ZM/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 18
+    "n": 20
    },
    {
     "at": "2026-12-28T04:08:10+09:00",
@@ -1898,7 +1944,7 @@
     "url": "https://www.facebook.com/1507113559152434_122109950259581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 19
+    "n": 21
    },
    {
     "at": "2026-12-28T02:06:29+09:00",
@@ -1909,7 +1955,7 @@
     "url": "https://www.instagram.com/p/DhdbMubjn2r/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 20
+    "n": 22
    },
    {
     "at": "2026-12-28T02:06:13+09:00",
@@ -1920,7 +1966,7 @@
     "url": "https://www.facebook.com/1507113559152434_122109921693581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 21
+    "n": 23
    },
    {
     "at": "2026-12-28T01:57:05+09:00",
@@ -1931,7 +1977,7 @@
     "url": "https://youtu.be/lcLs7v_fw4s",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 22
+    "n": 24
    },
    {
     "at": "2026-12-28T00:02:47+09:00",
@@ -1942,7 +1988,7 @@
     "url": "https://www.instagram.com/p/DhdNCrWHXP6/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 23
+    "n": 25
    },
    {
     "at": "2026-12-28T00:02:29+09:00",
@@ -1953,7 +1999,7 @@
     "url": "https://www.facebook.com/1507113559152434_122109891333581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 24
+    "n": 26
    },
    {
     "at": "2026-12-27T10:28:30+09:00",
@@ -1964,7 +2010,7 @@
     "url": "https://www.facebook.com/1507113559152434_122109696789581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 25
+    "n": 27
    },
    {
     "at": "2026-12-27T06:41:59+09:00",
@@ -1975,7 +2021,7 @@
     "url": "https://www.facebook.com/1507113559152434_122109655743581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 26
+    "n": 28
    },
    {
     "at": "2026-12-27T05:57:16+09:00",
@@ -1986,7 +2032,7 @@
     "url": "https://www.instagram.com/reel/DhbQxXru1Ny/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 27
+    "n": 29
    },
    {
     "at": "2026-12-27T04:37:32+09:00",
@@ -1997,7 +2043,7 @@
     "url": "https://www.facebook.com/1507113559152434_122109632715581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 28
+    "n": 30
    },
    {
     "at": "2026-12-27T02:27:21+09:00",
@@ -2008,7 +2054,7 @@
     "url": "https://www.facebook.com/1507113559152434_122109600987581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 29
+    "n": 31
    },
    {
     "at": "2026-12-27T02:20:02+09:00",
@@ -2019,7 +2065,7 @@
     "url": "https://www.instagram.com/p/Dha39QknX5Q/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 30
+    "n": 32
    },
    {
     "at": "2026-12-27T01:57:08+09:00",
@@ -2030,7 +2076,7 @@
     "url": "https://youtu.be/pm3_HG2TH5Q",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 31
+    "n": 33
    },
    {
     "at": "2026-12-27T00:11:20+09:00",
@@ -2041,7 +2087,7 @@
     "url": "https://moneyarchivelab.pages.dev/p/20261227-83c07496",
     "status": "게시 완료",
     "source": "기록",
-    "n": 32
+    "n": 34
    },
    {
     "at": "2026-12-27T00:11:16+09:00",
@@ -2052,7 +2098,7 @@
     "url": "https://dev.to/moneyarchivelab/junggogeorae-sagi-yebang-doneul-bonaegi-jeone-hwaginhaneun-5gaji-51pl",
     "status": "게시 완료",
     "source": "기록",
-    "n": 33
+    "n": 35
    },
    {
     "at": "2026-12-27T00:07:57+09:00",
@@ -2063,7 +2109,7 @@
     "url": "https://www.instagram.com/p/Dhao1gZDmdB/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 34
+    "n": 36
    },
    {
     "at": "2026-12-27T00:07:39+09:00",
@@ -2074,7 +2120,7 @@
     "url": "https://www.facebook.com/1507113559152434_122109562713581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 35
+    "n": 37
    },
    {
     "at": "2026-12-26T06:41:02+09:00",
@@ -2085,7 +2131,7 @@
     "url": "https://www.facebook.com/1507113559152434_122109341313581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 36
+    "n": 38
    },
    {
     "at": "2026-12-26T05:59:11+09:00",
@@ -2096,7 +2142,7 @@
     "url": "https://www.instagram.com/reel/DhYsMXesJZR/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 37
+    "n": 39
    },
    {
     "at": "2026-12-26T04:23:39+09:00",
@@ -2107,7 +2153,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108903067581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 38
+    "n": 40
    },
    {
     "at": "2026-12-26T02:21:15+09:00",
@@ -2118,7 +2164,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108821107581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 39
+    "n": 41
    },
    {
     "at": "2026-12-26T02:13:12+09:00",
@@ -2129,7 +2175,7 @@
     "url": "https://www.instagram.com/p/DhYSYC5pe7M/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 40
+    "n": 42
    },
    {
     "at": "2026-12-26T00:11:46+09:00",
@@ -2140,7 +2186,7 @@
     "url": "https://moneyarchivelab.pages.dev/p/20261226-36510527",
     "status": "게시 완료",
     "source": "기록",
-    "n": 41
+    "n": 43
    },
    {
     "at": "2026-12-26T00:11:42+09:00",
@@ -2151,7 +2197,7 @@
     "url": "https://dev.to/moneyarchivelab/yeonmaljeongsan-12weol-junbi-1weole-du-beon-ilhaji-anhneun-sunseo-380j",
     "status": "게시 완료",
     "source": "기록",
-    "n": 42
+    "n": 44
    },
    {
     "at": "2026-12-26T00:07:38+09:00",
@@ -2162,7 +2208,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108774961581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 43
+    "n": 45
    },
    {
     "at": "2026-12-26T00:03:43+09:00",
@@ -2173,7 +2219,7 @@
     "url": "https://youtu.be/uvnB0-6qj6I",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 44
+    "n": 46
    },
    {
     "at": "2026-12-26T00:03:23+09:00",
@@ -2184,7 +2230,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108774091581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 45
+    "n": 47
    },
    {
     "at": "2026-12-26T00:03:16+09:00",
@@ -2195,7 +2241,7 @@
     "url": "https://www.instagram.com/reel/DhYDdV2AXZc/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 46
+    "n": 48
    },
    {
     "at": "2026-12-25T08:34:18+09:00",
@@ -2206,7 +2252,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108519613581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 47
+    "n": 49
    },
    {
     "at": "2026-12-25T06:27:31+09:00",
@@ -2217,7 +2263,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108497293581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 48
+    "n": 50
    },
    {
     "at": "2026-12-25T04:23:42+09:00",
@@ -2228,7 +2274,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108466891581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 49
+    "n": 51
    },
    {
     "at": "2026-12-25T04:14:19+09:00",
@@ -2239,7 +2285,7 @@
     "url": "https://www.instagram.com/reel/DhV7YvVI8vk/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 50
+    "n": 52
    },
    {
     "at": "2026-12-25T02:15:31+09:00",
@@ -2250,7 +2296,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108432793581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 51
+    "n": 53
    },
    {
     "at": "2026-12-25T02:09:13+09:00",
@@ -2261,7 +2307,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108431185581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 52
+    "n": 54
    },
    {
     "at": "2026-12-25T02:09:02+09:00",
@@ -2272,7 +2318,7 @@
     "url": "https://www.instagram.com/reel/DhVtCE6Bd4n/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 53
+    "n": 55
    },
    {
     "at": "2026-12-25T00:23:04+09:00",
@@ -2283,7 +2329,7 @@
     "url": "https://moneyarchivelab.pages.dev/p/20261225-8f46c036",
     "status": "게시 완료",
     "source": "기록",
-    "n": 54
+    "n": 56
    },
    {
     "at": "2026-12-25T00:23:00+09:00",
@@ -2294,7 +2340,7 @@
     "url": "https://dev.to/moneyarchivelab/gongmojeon-culpum-paekiji-baejeompyoreul-ilgeumyeon-junbi-sunseoga-boinda-1e9c",
     "status": "게시 완료",
     "source": "기록",
-    "n": 55
+    "n": 57
    },
    {
     "at": "2026-12-25T00:11:17+09:00",
@@ -2305,7 +2351,7 @@
     "url": "https://youtu.be/lYnmXEI2-e0",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 56
+    "n": 58
    },
    {
     "at": "2026-12-25T00:06:02+09:00",
@@ -2316,7 +2362,7 @@
     "url": "https://www.instagram.com/p/DhVfCAvlp9U/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 57
+    "n": 59
    },
    {
     "at": "2026-12-25T00:05:45+09:00",
@@ -2327,7 +2373,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108386065581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 58
+    "n": 60
    },
    {
     "at": "2026-12-24T11:18:34+09:00",
@@ -2338,7 +2384,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108165973581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 59
+    "n": 61
    },
    {
     "at": "2026-12-24T08:56:56+09:00",
@@ -2349,7 +2395,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108140893581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 60
+    "n": 62
    },
    {
     "at": "2026-12-24T06:54:01+09:00",
@@ -2360,7 +2406,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108118993581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 61
+    "n": 63
    },
    {
     "at": "2026-12-24T06:33:56+09:00",
@@ -2371,7 +2417,7 @@
     "url": "https://www.instagram.com/p/DhTmniqjZSA/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 62
+    "n": 64
    },
    {
     "at": "2026-12-24T04:47:16+09:00",
@@ -2382,7 +2428,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108089293581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 63
+    "n": 65
    },
    {
     "at": "2026-12-24T04:33:19+09:00",
@@ -2393,7 +2439,7 @@
     "url": "https://www.instagram.com/p/DhTY0M3H5I0/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 64
+    "n": 66
    },
    {
     "at": "2026-12-24T04:19:07+09:00",
@@ -2404,7 +2450,7 @@
     "url": "https://youtu.be/m6S28aehQFs",
     "status": "게시 확인",
     "source": "발행 장부(youtube)",
-    "n": 65
+    "n": 67
    },
    {
     "at": "2026-12-24T02:44:43+09:00",
@@ -2415,7 +2461,7 @@
     "url": "https://www.facebook.com/1507113559152434_122108061267581643",
     "status": "게시 확인",
     "source": "발행 장부(facebook)",
-    "n": 66
+    "n": 68
    },
    {
     "at": "2026-12-24T02:31:11+09:00",
@@ -2426,7 +2472,7 @@
     "url": "https://telegra.ph/수분-세럼-30ml--what-to-check-before-buying-3-point-comparison-12-23",
     "status": "게시 완료",
     "source": "기록",
-    "n": 67
+    "n": 69
    },
    {
     "at": "2026-12-24T02:23:00+09:00",
@@ -2437,7 +2483,7 @@
     "url": "https://www.instagram.com/p/DhTJ6SgHMei/",
     "status": "게시 확인",
     "source": "발행 장부(instagram)",
-    "n": 68
+    "n": 70
    },
    {
     "at": "2026-12-24T00:46:51+09:00",
@@ -2448,7 +2494,7 @@
     "url": "https://moneyarchivelab.pages.dev/p/20261224-a1f67c22",
     "status": "게시 완료",
     "source": "기록",
-    "n": 69
+    "n": 71
    },
    {
     "at": "2026-12-24T00:46:47+09:00",
@@ -2459,7 +2505,7 @@
     "url": "https://telegra.ph/영문-블로그로-해외-유입-만들기--첫-10편-계획-12-23",
     "status": "게시 완료",
     "source": "기록",
-    "n": 70
+    "n": 72
    },
    {
     "at": "2026-12-24T00:21:22+09:00",
@@ -2470,7 +2516,7 @@
     "url": "https://telegra.ph/배달앱-수수료-정산-시트--매출-100만원의-실입금-12-23",
     "status": "게시 완료",
     "source": "기록",
-    "n": 71
+    "n": 73
    },
    {
     "at": "2026-12-24T00:21:21+09:00",
@@ -2481,7 +2527,7 @@
     "url": "https://dev.to/moneyarchivelab/eobmue-sseuneun-peurompeuteu-3dan-gujo-yeoghaljaryohyeongsig-cekeuriseuteu-poham-552g",
     "status": "게시 완료",
     "source": "기록",
-    "n": 72
+    "n": 74
    },
    {
     "at": "2026-12-23T02:01:46+09:00",
@@ -2492,7 +2538,7 @@
     "url": "https://telegra.ph/수분-세럼-30ml--what-to-check-before-buying-3-point-comparison-12-22",
     "status": "게시 완료",
     "source": "기록",
-    "n": 73
+    "n": 75
    },
    {
     "at": "2026-12-23T01:30:29+09:00",
@@ -2503,7 +2549,7 @@
     "url": "https://telegra.ph/구독고정비-정리-시트--연-40만원-찾는-30분-12-22",
     "status": "게시 완료",
     "source": "기록",
-    "n": 74
+    "n": 76
    },
    {
     "at": "2026-12-23T01:04:49+09:00",
@@ -2514,7 +2560,7 @@
     "url": "https://telegra.ph/블로그-글-검색에-걸리게-쓰는-법--제목첫-문단링크-12-22",
     "status": "게시 완료",
     "source": "기록",
-    "n": 75
+    "n": 77
    },
    {
     "at": "2026-12-23T00:42:16+09:00",
@@ -2525,7 +2571,7 @@
     "url": "https://telegra.ph/쿠팡파트너스-처음-시작--고지-문구부터-첫-링크까지-12-22",
     "status": "게시 완료",
     "source": "기록",
-    "n": 76
+    "n": 78
    },
    {
     "at": "2026-12-23T00:13:05+09:00",
@@ -2536,7 +2582,7 @@
     "url": "https://dev.to/moneyarchivelab/maejang-weonga-gyesan-palsurog-namneunji-3bun-mane-hwagin-48cc",
     "status": "게시 완료",
     "source": "기록",
-    "n": 77
+    "n": 79
    }
   ],
   "products": [
