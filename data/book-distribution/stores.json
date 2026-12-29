@@ -2184,7 +2184,7 @@
    "official_url": "https://www.lulu.com/",
    "storefront_url": "https://www.lulu.com/",
    "direct_or_aggregator": "직접/대행(Aggregator)",
-   "upfront_cost": "$0 (글로벌 유통 심사비 $4.99 1회성)",
+   "upfront_cost": "$0 (무료 계정 · Lulu Bookstore 직판 전용) / 외부 Retail Distribution $4.99 유료·PD 금지",
    "free_entry": true,
    "royalty_summary": "전자책 로열티 90% 창작자 / 10% Lulu (help.lulu.com 2026-11-24 확인) · PayPal 매월 정산(최소 $5 USD/EUR/GBP/CAD/AUD)",
    "fee_model": {
@@ -2200,7 +2200,7 @@
    "public_domain_policy": "조건부 허용 (고서 소장본/리커버 하드커버 직판에 강점)",
    "ai_voice_translation_rule": "허용(책임 귀속) — 단 'No Spam or Flooding' 금지 → bulk_risk medium, 천천히 업로드",
    "ai_disclosure_required": null,
-   "payout_rail": "PayPal/수표/은행 송금 (USD)",
+   "payout_rail": "PayPal 매월 정산 (최소 $5 USD/EUR/GBP/CAD/AUD) — 은행 직송금 불가",
    "language_support": [
     "all"
    ],
@@ -2231,6 +2231,16 @@
    },
    "product_limit": "unlimited",
    "product_limit_note": "공식: no restrictions on the number of projects · 파일 PDF/EPUB, 표지 PNG/JPG(1GB 이하 권장)",
+   "tax_note": "Lulu ISBN 미사용 시 Other Revenue로 IRS 원천징수 없음 (Lulu ISBN 사용 시 미국 판매분 W-8BEN 제출 필요)",
+   "files_accepted": [
+    "PDF",
+    "EPUB"
+   ],
+   "cover_formats": [
+    "PNG",
+    "JPG"
+   ],
+   "file_size_note": "1 GB 이하 권장",
    "direct_sale_only": true,
    "blocked_features": [
     "Retail Distribution — $4.99 유료·PD 금지 — 절대 사용 금지 (직판 전용만)"
