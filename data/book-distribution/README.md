@@ -33,8 +33,11 @@
   - 뮤즈 102권 대조 플래그: 기존 등록분 vol001~020 중 11권에 `muse_dedup` 필드만 부착(`partial_overlap` vol002·003·006·014 + `partial_overlap_minor` vol001·004·005·007·011·017·020) · 삭제 없음 · 신규 25권은 모두 `muse_dedup.status` 기록
   - **출판사·작가 임프린트(2026-12-30 확정·전권 일괄)**: 출판사·번역·편집 = **`해봄`**(국문) / **`Haebom`**(영문) — 전 45권 `publisher_brand`·`translator_kr`·`translator_en` 반영 완료. 구 브랜드명·구 스튜디오명 표기 전면 금지(허용 브랜드 = `해봄`, `Haebom` 뿐). 잔존 구 계정 URL(불변)만 남음.
   - 플래그: US 95년 룰 확인 `#062 · #091 · #092` / 오 헨리 중복 정리 `#021~#025`
-- **업로드 대기열 485건** (기존 20권×11=220 + 신규 국문 23권×11=253 + 영문 2권×6=12): `api_ready` 45 (Gumroad 45) · `browser_queue` 219 · `needs_1time_auth` 221 · `blocked` 0
-  - 현재 `queue_state`: `uploaded` 1(vol001 Gumroad, 2026-12-29) · **`ready_for_next_day` 43**(Gumroad, `next_day_order` 1~43 · `scheduled_for` 2026-12-30~2027-02-10: 1 en004 2026-12-30 · 2 en005 2026-12-31 · 3~20 기존 vol002~020 2027-01-01~18 · 21~43 신규 국문 23권 2027-01-19~02-10) · `queued_browser` 214 · `needs_1time_auth` 130 · `waiting_asset` 88 · `needs_review_fix` 9(vol010 국문판) · `uploaded` 1
+- **업로드 대기열 620건** (해외 6곳×45 + 국내 5곳×43 = 485 + **2026-12-30 BOOTH·Fourthwall·Buy Me a Coffee 각 45 = 135**): `api_ready` 45 (Gumroad 45) · `browser_queue` 264 · `needs_1time_auth` 311 · `blocked` 0
+  - 채널별 14곳: Gumroad·Payhip·Ko-fi·Amazon KDP·Author's Republic·Lulu·**BOOTH**·**Fourthwall**·**Buy Me a Coffee** 각 45 · 유페이퍼·부크크·크티·Apple Books·작까와 각 43
+  - 현재 `queue_state`: `uploaded` 1(vol001 Gumroad, 2026-12-29) · **`ready_for_next_day` 43**(Gumroad, `next_day_order` 1~43 · `scheduled_for` 2026-12-30~2027-02-10: 1 en004 2026-12-30 · 2 en005 2026-12-31 · 3~20 기존 vol002~020 2027-01-01~18 · 21~43 신규 국문 23권 2027-01-19~02-10) · `queued_browser` 258 · `needs_1time_auth` 218 · `waiting_asset` 88 · `needs_review_fix` 12(vol010 국문판 12채널) · `uploaded` 1
+  - **BOOTH 수수료 근사 한계(정직 메모)**: BOOTH는 실제 표시·정산가가 **JPY**(서비스이용료 5.6% + 45엔)지만, 기존 스키마를 바꾸지 않고 USD 환산 근사치(`0.944P − $0.30`, 45엔≈$0.30 가정)로 실수령을 계산합니다. 실제 등록·정산은 JPY 기준으로 확인해야 합니다. 각 리스팅 `store_rules`·`fee_model.label`에 동일 명시.
+  - **기발행 중복 주의 유지**: `vol003-sherlock` Gumroad는 기발행 동일 선집(셜록 홈즈 선집)·뮤즈 102권 5편 중 3편 겹침으로 **Gumroad 자동발행 건너뛰기 대상**, `vol014-stevenson` Gumroad는 지킬 박사와 하이드(60쪽) 부분 중복 주의 — 두 항목 모두 큐 `notes`와 `deliverables/classics-100/live_store_dedup_2026-12-30.md`에 표시합니다(명단·스케줄 규칙 불변).
 - **가격(장수×퀄리티 차등)**: 표준(100~159쪽) 4,900원/$3.99 = vol001·vol002·vol005·vol006·vol007·vol008·vol009·vol011~vol020 · 장편(160~239쪽) 6,900원/$4.99 = vol003·vol004 · 경량(30~99쪽) 2,900원/$2.99 = vol010(미리보기 임시, 완성본 재산정). 전 채널 실수령 1,000원 이상 검산 PASS(`price-check.json`). 2026-12-30 신규 25권은 전권 100~159쪽 표준(4,900원/$3.99).
 
 ## 파일 지도
@@ -46,7 +49,7 @@
 | `catalog.json` | 고전 100권 마스터 + 확보 책 레코드(현재 100권 ≈ 100KB) |
 | `catalog/index.json` + `catalog/batch_01..10.json` | **샤딩**: 배치별 10권 샤드(≈8~9KB). `books.html` 은 선택 배치 1개만 지연 로드 |
 | `acquired/vol001..vol020.json` | 실제 확보 책 20권 파일 레코드(SHA-256·검수 이슈·pd_notes·가격·에디션·리스팅 원문). 상품 파일 PDF 는 **저장소에 넣지 않음**(공개 다운로드 방지, `public_path: null`) |
-| `upload-queue.json` | 실제 확보 책 기준 **컴팩트 큐** (책×판매처, 220행) + 샤딩 규칙 + `ready_for_next_day` 순번(`next_available_at`·`scheduled_for`·`next_day_order`) |
+| `upload-queue.json` | 실제 확보 책 기준 **컴팩트 큐** (책×판매처, 620행) + 샤딩 규칙 + `ready_for_next_day` 순번(`next_available_at`·`scheduled_for`·`next_day_order`) |
 | `listings/index.json` + `listings/{book_id}.json` | 책별 복붙 리스팅 초안 (언어별 도서 소개 1회 + 채널별 등록 카드) |
 | `price-check.json` | 장수×퀄리티 차등가 + 플랫폼별 실수령 검산 (1,000원 미달 시 자동 상향) |
 | `storefront-discovery-log.json` | 기존 DB 밖 발굴 후보·검증 편입(Lulu)·제외·7항목 체크리스트·`--add-store` 접수 로그 |
@@ -115,7 +118,7 @@ python3 -m unittest discover -s tests -p "test_book_distribution.py" -v
 | `stores.json` | 175곳 ≈ 380KB | ≤300곳 ≈ 0.6MB | 단일 파일 유지 |
 | `catalog.json` | 100권 ≈ 100KB | 인덱스 전환(≈25KB) | 500권 초과 시 `catalog.json` 은 `shards[]` 인덱스만 남기고 `load_catalog_books()` 가 샤드를 합쳐 읽음 |
 | `catalog/batch_XX.json` | 10샤드 × 10권 ≈ 8.8KB | **100샤드 × 100권 ≈ 80~100KB** | `books.html` 은 선택 배치 1개만 지연 로드 |
-| `upload-queue.json` | 11행 ≈ 22KB | 활성 큐 최대 **2,000행 ≈ 1.8MB** · 10,000권 × 큐 대상 11판매처 = **110,000행 → 샤드 55개** (`queue/shard_NNN.json`) | 175곳 전체(1,750,000행)를 한 파일에 쌓지 않음. 완료분은 `queue/archive/YYYY-MM.jsonl` 로 이동 |
+| `upload-queue.json` | 620행 ≈ 1.2MB | 활성 큐 최대 **2,000행 ≈ 1.8MB** · 10,000권 × 큐 대상 14판매처 = **140,000행 → 샤드 70개** (`queue/shard_NNN.json`) | 175곳 전체(1,750,000행)를 한 파일에 쌓지 않음. 완료분은 `queue/archive/YYYY-MM.jsonl` 로 이동 |
 | `listings/{book_id}.json` | 1권 ≈ 53KB (11채널) | ≈ 44KB/권 → 활성 큐 책만 생성, 100권 단위 샤드로 묶거나 생성 시점에만 커밋 | 도서 소개는 언어별 1회 저장(채널 중복 0), 필요 시 지연 로드 |
 | `books.html` 첫 로드 | summary 6KB + stores 380KB + queue 22KB + catalog/index 2KB ≈ **410KB** | 동일 (≈450KB) | 카탈로그·리스팅은 탭/버튼 클릭 때만 요청 |
 | GitHub Pages 무료 한도 | 문제 없음 | 카탈로그 샤드 ~9MB + 큐 ~100MB + 리스팅 활성분만 — 1GB 한도 내 | 상품 원본 PDF/MP3 는 저장소에 넣지 않음(정산·다운로드 서버가 따로 처리) |

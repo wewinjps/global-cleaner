@@ -314,9 +314,9 @@ class QueueTest(unittest.TestCase):
         stores, cat, queue, _ = load_all()
         by = {s["id"]: s for s in stores["stores"]}
         items = queue["items"]
-        self.assertEqual(len(items), 485)
+        self.assertEqual(len(items), 620)
         self.assertEqual(queue["counts"]["by_upload_mode"],
-                         {"api_ready": 45, "browser_queue": 219, "needs_1time_auth": 221, "blocked": 0})
+                         {"api_ready": 45, "browser_queue": 264, "needs_1time_auth": 311, "blocked": 0})
         self.assertEqual(queue["counts"]["uploaded"], 1)
         for it in items:
             s = by[it["store_id"]]
@@ -347,11 +347,17 @@ class QueueTest(unittest.TestCase):
         self.assertNotIn("voices-by-inaudio", ids)     # ORIGINAL_ONLY
         self.assertIn("lulu", ids)                     # 직판 전용 실측 편입
         self.assertEqual(sorted(i for i in ids if by[i]["status"] == "live_ready"),
-                         ["bookk", "ctee", "gumroad", "jakkawa", "kofi", "payhip"])
-        # vol001 LIVE 업로드 1 · Gumroad ready_for_next_day 43(기존 18 + 신규 KR 23 + EN 2) · vol010 미리보기는 needs_review_fix 9
+                         ["bookk", "booth", "ctee", "gumroad", "jakkawa", "kofi", "payhip"])
+        # 2026-12-30 BOOTH·Fourthwall·Buy Me a Coffee 각 45권 추가(485 → 620)
+        for sid in ("booth", "fourthwall", "buymeacoffee"):
+            self.assertEqual(sum(1 for it in items if it["store_id"] == sid), 45, sid)
+        # 기발행 중복 주의는 큐 notes 에 남는다
+        by_key = {it["id"]: it for it in items}
+        self.assertIn("건너뛰기", by_key["vol003-sherlock-ko__gumroad"]["notes"])
+        # vol001 LIVE 업로드 1 · Gumroad ready_for_next_day 43(기존 18 + 신규 KR 23 + EN 2) · vol010 미리보기는 needs_review_fix 12(기존 9 + 신규 3)
         self.assertEqual(queue["counts"]["by_queue_state"], {
-            "ready_for_api": 0, "ready_for_next_day": 43, "queued_browser": 214, "needs_1time_auth": 130,
-            "waiting_asset": 88, "needs_review_fix": 9, "uploaded": 1, "failed": 0, "blocked": 0})
+            "ready_for_api": 0, "ready_for_next_day": 43, "queued_browser": 258, "needs_1time_auth": 218,
+            "waiting_asset": 88, "needs_review_fix": 12, "uploaded": 1, "failed": 0, "blocked": 0})
 
     def test_ready_for_next_day_schedule(self):
         """2026-12-29 Gumroad 상한(1건/일)+쿨다운 1440분 도달 → 통과 18권은 내일 대기열로 정렬(2026-12-30~2027-01-16)."""
@@ -389,9 +395,9 @@ class QueueTest(unittest.TestCase):
             self.assertIsNone(it["platform_product_id"])
         # 미리보기(fix_needed) vol010 은 어떤 판매처에도 업로드 가능 상태로 없어야 한다
         v10 = [it for it in queue["items"] if it["book_id"] == "vol010-kim-yujeong"]
-        self.assertEqual(len(v10), 11)
+        self.assertEqual(len(v10), 14)
         self.assertTrue(all(it["queue_state"] in ("needs_review_fix", "waiting_asset") for it in v10))
-        self.assertEqual(sum(1 for it in v10 if it["queue_state"] == "needs_review_fix"), 9)
+        self.assertEqual(sum(1 for it in v10 if it["queue_state"] == "needs_review_fix"), 12)
 
     def test_edition_levels(self):
         _, _, queue, _ = load_all()
@@ -513,7 +519,7 @@ class VerifyTest(unittest.TestCase):
         self.assertEqual(res["checked"]["stores"], 175)
         self.assertEqual(res["checked"]["catalog_books"], 100)
         self.assertEqual(res["checked"]["acquired_books"], 45)
-        self.assertEqual(res["checked"]["queue_items"], 485)
+        self.assertEqual(res["checked"]["queue_items"], 620)
 
     def test_verify_detects_forbidden_store_in_queue(self):
         with temp_dist() as dst:

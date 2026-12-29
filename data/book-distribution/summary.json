@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T05:38:19+09:00",
- "updated_at_kst": "2026-12-30 05:38 KST",
+ "generated_at": "2026-12-30T05:50:41+09:00",
+ "updated_at_kst": "2026-12-30 05:50 KST",
  "app": "세계 (글로벌클리너) — K2 도서 판매처·입점 전담 파이프",
  "public_url": "https://wewinjps.github.io/global-cleaner/books.html",
  "division_of_labor": [
@@ -39,9 +39,9 @@
   "live_storefronts": 7,
   "needs_1time_action_accounts": 8,
   "needs_1time_action_storefronts": 13,
-  "upload_queue_total": 485,
+  "upload_queue_total": 620,
   "upload_queue_uploaded": 1,
-  "upload_queue_not_uploaded": 484,
+  "upload_queue_not_uploaded": 619,
   "forbidden_hard_blocked": 7,
   "blocked_or_paid": 34,
   "original_only": 1,
@@ -67,17 +67,17 @@
  "queue": {
   "by_upload_mode": {
    "api_ready": 45,
-   "browser_queue": 219,
-   "needs_1time_auth": 221,
+   "browser_queue": 264,
+   "needs_1time_auth": 311,
    "blocked": 0
   },
   "by_queue_state": {
    "ready_for_api": 0,
    "ready_for_next_day": 43,
-   "queued_browser": 214,
-   "needs_1time_auth": 130,
+   "queued_browser": 258,
+   "needs_1time_auth": 218,
    "waiting_asset": 88,
-   "needs_review_fix": 9,
+   "needs_review_fix": 12,
    "uploaded": 1,
    "failed": 0,
    "blocked": 0
@@ -1556,12 +1556,12 @@
  },
  "scale_plan": {
   "target_books": 10000,
-  "queueable_stores_per_book": 11,
+  "queueable_stores_per_book": 14,
   "math": {
    "all_store_combos_10000x85": 1750000,
-   "queueable_combos_10000x11": 150000,
+   "queueable_combos_10000x11": 140000,
    "catalog_shards_at_10000": "100 files × 100 books (≈80~100KB each) + index.json",
-   "queue_shards_at_10000": "55 files × 2,000 items (≈1.8MB each)",
+   "queue_shards_at_10000": "70 files × 2,000 items (≈1.8MB each)",
    "listings_at_10000": "10,000 files × ≈45~55KB ≈ 450MB — 활성 큐 책만 생성·지연 로드, 100권 단위 샤드로 묶으면 ≈100파일",
    "stores_json": "175 → ≤300 rows (≈0.6MB max)",
    "page_initial_load": "summary.json + stores.json + upload-queue.json(현재 1샤드) — 카탈로그·리스팅은 지연 로드"

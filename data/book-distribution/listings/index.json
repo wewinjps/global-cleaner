@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T04:49:15+09:00",
+ "generated_at": "2026-12-30T05:48:49+09:00",
  "books": [
   {
    "book_id": "vol001-o-henry",
@@ -11,7 +11,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -19,7 +22,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol002-poe",
@@ -30,7 +33,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -38,7 +44,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol003-sherlock",
@@ -49,7 +55,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -57,7 +66,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol004-maupassant",
@@ -68,7 +77,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -76,7 +88,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol005-kafka",
@@ -87,7 +99,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -95,7 +110,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol006-chekhov",
@@ -106,7 +121,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -114,7 +132,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol007-wilde",
@@ -125,7 +143,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -133,7 +154,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol008-jack-london",
@@ -144,7 +165,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -152,7 +176,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol009-tolstoy",
@@ -163,7 +187,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -171,7 +198,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol010-kim-yujeong",
@@ -182,7 +209,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -190,7 +220,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol011-dostoevsky",
@@ -201,7 +231,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -209,7 +242,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol012-wells",
@@ -220,7 +253,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -228,7 +264,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol013-lovecraft",
@@ -239,7 +275,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -247,7 +286,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol014-stevenson",
@@ -258,7 +297,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -266,7 +308,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol015-hawthorne",
@@ -277,7 +319,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -285,7 +330,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol016-verne",
@@ -296,7 +341,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -304,7 +352,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol017-akutagawa",
@@ -315,7 +363,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -323,7 +374,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol018-gogol",
@@ -334,7 +385,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -342,7 +396,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol019-pushkin-turgenev",
@@ -353,7 +407,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -361,7 +418,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol020-saki-mansfield",
@@ -372,7 +429,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -380,7 +440,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "en004-maupassant",
@@ -389,12 +449,15 @@
    "stores": [
     "amazon-kdp",
     "authors-republic",
+    "booth",
+    "buymeacoffee",
+    "fourthwall",
     "gumroad",
     "kofi",
     "lulu",
     "payhip"
    ],
-   "count": 6
+   "count": 9
   },
   {
    "book_id": "en005-kafka",
@@ -403,12 +466,15 @@
    "stores": [
     "amazon-kdp",
     "authors-republic",
+    "booth",
+    "buymeacoffee",
+    "fourthwall",
     "gumroad",
     "kofi",
     "lulu",
     "payhip"
    ],
-   "count": 6
+   "count": 9
   },
   {
    "book_id": "vol021-chesterton",
@@ -419,7 +485,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -427,7 +496,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol022-leblanc",
@@ -438,7 +507,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -446,7 +518,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol023-alcott-burnett",
@@ -457,7 +529,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -465,7 +540,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol024-twain",
@@ -476,7 +551,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -484,7 +562,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol026-seton-kipling",
@@ -495,7 +573,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -503,7 +584,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol027-collins-lefanu",
@@ -514,7 +595,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -522,7 +606,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol028-henry-james",
@@ -533,7 +617,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -541,7 +628,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol029-kleist-hoffmann",
@@ -552,7 +639,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -560,7 +650,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol030-james-blackwood",
@@ -571,7 +661,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -579,7 +672,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol032-grimm",
@@ -590,7 +683,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -598,7 +694,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol033-bierce-jacobs",
@@ -609,7 +705,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -617,7 +716,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol037-daudet-merimee",
@@ -628,7 +727,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -636,7 +738,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol038-irving-hale",
@@ -647,7 +749,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -655,7 +760,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol039-wharton-chopin",
@@ -666,7 +771,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -674,7 +782,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol040-soseki",
@@ -685,7 +793,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -693,7 +804,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol041-gilman-jewett",
@@ -704,7 +815,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -712,7 +826,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol042-andreyev-gorky",
@@ -723,7 +837,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -731,7 +848,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol043-tagore",
@@ -742,7 +859,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -750,7 +870,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol044-aesop",
@@ -761,7 +881,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -769,7 +892,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol046-balzac-zola",
@@ -780,7 +903,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -788,7 +914,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol047-bunin-kuprin",
@@ -799,7 +925,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -807,7 +936,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol048-woolf",
@@ -818,7 +947,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -826,7 +958,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "book_id": "vol049-lawrence-hardy",
@@ -837,7 +969,10 @@
     "apple-books",
     "authors-republic",
     "bookk",
+    "booth",
+    "buymeacoffee",
     "ctee",
+    "fourthwall",
     "gumroad",
     "jakkawa",
     "kofi",
@@ -845,7 +980,7 @@
     "payhip",
     "upaper"
    ],
-   "count": 11
+   "count": 14
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T04:49:15+09:00",
+ "generated_at": "2026-12-30T05:48:49+09:00",
  "usd_krw": 1400,
  "min_net_krw": 1000,
  "rule": "플랫폼 수수료 + 결제수수료 + W-8BEN 10%(보수) + KDP 전송비($0.15/MB) 공제 후 실수령 1,000원 이상. 미달 시 자동 상향.",
@@ -135,6 +135,27 @@
        "pct": 0.84,
        "net_krw": 4116,
        "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -291,6 +312,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -440,6 +503,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -591,6 +675,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -740,6 +866,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 4.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 6175,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 4.41,
+       "net_krw": 6175,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -891,6 +1038,48 @@
        "pct": 0.6,
        "net_krw": 4140,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 4.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 5944,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 4.25,
+       "net_krw": 5944,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 4.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 5881,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 4.2,
+       "net_krw": 5881,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -1040,6 +1229,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 4.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 6175,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 4.41,
+       "net_krw": 6175,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -1196,6 +1406,48 @@
      "auto_raise": null
     },
     {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 4.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 5944,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 4.25,
+       "net_krw": 5944,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 4.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 5881,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 4.2,
+       "net_krw": 5881,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "amazon-kdp",
      "store_name": "Amazon KDP",
      "upload_mode": "needs_1time_auth",
@@ -1335,6 +1587,27 @@
        "pct": 0.84,
        "net_krw": 4116,
        "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -1491,6 +1764,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -1640,6 +1955,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -1791,6 +2127,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -1940,6 +2318,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -2091,6 +2490,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -2240,6 +2681,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -2391,6 +2853,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -2540,6 +3044,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -2696,6 +3221,48 @@
      "auto_raise": null
     },
     {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "amazon-kdp",
      "store_name": "Amazon KDP",
      "upload_mode": "needs_1time_auth",
@@ -2835,6 +3402,27 @@
        "pct": 0.84,
        "net_krw": 2436,
        "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 2.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 3532,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.52,
+       "net_krw": 3532,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -2996,6 +3584,48 @@
      "auto_raise": null
     },
     {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 2.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 3393,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.42,
+       "net_krw": 3393,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 2.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 3356,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.4,
+       "net_krw": 3356,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "amazon-kdp",
      "store_name": "Amazon KDP",
      "upload_mode": "needs_1time_auth",
@@ -3135,6 +3765,27 @@
        "pct": 0.84,
        "net_krw": 4116,
        "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -3291,6 +3942,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -3440,6 +4133,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -3591,6 +4305,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -3740,6 +4496,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -3891,6 +4668,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -4040,6 +4859,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -4191,6 +5031,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -4340,6 +5222,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -4491,6 +5394,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -4640,6 +5585,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -4791,6 +5757,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -4940,6 +5948,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -5091,6 +6120,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -5240,6 +6311,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -5391,6 +6483,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -5540,6 +6674,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -5691,6 +6846,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -5840,6 +7037,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -5996,6 +7214,48 @@
      "auto_raise": null
     },
     {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "amazon-kdp",
      "store_name": "Amazon KDP",
      "upload_mode": "needs_1time_auth",
@@ -6064,6 +7324,27 @@
    },
    "file_mb": 1.22,
    "channels": [
+    {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
     {
      "store_id": "amazon-kdp",
      "store_name": "Amazon KDP",
@@ -6194,6 +7475,48 @@
      "auto_raise": null
     },
     {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
      "upload_mode": "needs_1time_auth",
@@ -6235,6 +7558,27 @@
    },
    "file_mb": 1.34,
    "channels": [
+    {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
     {
      "store_id": "amazon-kdp",
      "store_name": "Amazon KDP",
@@ -6365,6 +7709,48 @@
      "auto_raise": null
     },
     {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
      "upload_mode": "needs_1time_auth",
@@ -6477,6 +7863,27 @@
        "pct": 0.84,
        "net_krw": 4116,
        "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -6633,6 +8040,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -6782,6 +8231,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -6933,6 +8403,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -7082,6 +8594,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -7233,6 +8766,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -7382,6 +8957,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -7533,6 +9129,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -7682,6 +9320,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -7833,6 +9492,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -7982,6 +9683,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -8133,6 +9855,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -8282,6 +10046,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -8433,6 +10218,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -8582,6 +10409,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -8733,6 +10581,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -8882,6 +10772,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -9033,6 +10944,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -9182,6 +11135,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -9333,6 +11307,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -9482,6 +11498,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -9633,6 +11670,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -9782,6 +11861,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -9933,6 +12033,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -10082,6 +12224,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -10233,6 +12396,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -10382,6 +12587,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -10533,6 +12759,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -10682,6 +12950,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -10833,6 +13122,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -10982,6 +13313,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -11133,6 +13485,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -11282,6 +13676,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -11433,6 +13848,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -11582,6 +14039,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -11733,6 +14211,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -11882,6 +14402,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -12033,6 +14574,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -12182,6 +14765,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -12333,6 +14937,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -12482,6 +15128,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -12633,6 +15300,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -12782,6 +15491,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -12933,6 +15663,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null
@@ -13082,6 +15854,27 @@
      "auto_raise": null
     },
     {
+     "store_id": "booth",
+     "store_name": "BOOTH",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "서비스이용료 5.6% + 45엔(≈$0.30, 2025-10-28 개정) · PayPal 출금 0엔 · 실제 판매가는 JPY 표기(미국 달러 환산 근사)",
+     "fee_verified": true,
+     "gate_net_krw": 4853,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.47,
+       "net_krw": 4853,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "apple-books",
      "store_name": "Apple Books",
      "upload_mode": "needs_1time_auth",
@@ -13233,6 +16026,48 @@
        "pct": 0.6,
        "net_krw": 2940,
        "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "fourthwall",
+     "store_name": "Fourthwall",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "Free: 디지털 5% + 국제카드 3.9% + $0.30 (0.911P − $0.30) · Pro $19/월 0%",
+     "fee_verified": true,
+     "gate_net_krw": 4669,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.33,
+       "net_krw": 4669,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "buymeacoffee",
+     "store_name": "Buy Me a Coffee",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + Stripe 국제 3.9% + $0.30 + payout 0.5% (≈0.902P − $0.30)",
+     "fee_verified": true,
+     "gate_net_krw": 4619,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.3,
+       "net_krw": 4619,
+       "note": "수수료·결제비 공제"
       }
      ],
      "auto_raise": null

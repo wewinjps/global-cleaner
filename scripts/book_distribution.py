@@ -91,6 +91,13 @@ CHECKLIST_KEYS = ("cost_zero", "pd_allowed", "ai_allowed", "lang_kr_or_en", "pay
                   "tax_w8ben", "account_ban_risk")
 ALLOWED_BRANDS = ("해봄", "Haebom")
 
+# 사이트별 기발행 중복 방지 — 큐 notes 에 남기는 주의 문구
+# 대조 명단: deliverables/classics-100/live_store_dedup_2026-12-30.md · muse_ai_102_dedup_list.md
+DEDUP_CAUTIONS = {
+    ("vol003-sherlock", "gumroad"): "⚠ Gumroad 기발행 동일 선집(셜록 홈즈 선집)·뮤즈 102권 5편 중 3편 겹침 → Gumroad 자동발행 건너뛰기 대상(live_store_dedup_2026-12-30.md)",
+    ("vol014-stevenson", "gumroad"): "⚠ Gumroad 기발행 부분 중복 주의 — 지킬 박사와 하이드(60쪽) 기발행(live_store_dedup_2026-12-30.md)",
+}
+
 EXPECTED_LIVE = {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee"}
 EXPECTED_FORBIDDEN = {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it",
                       "lemon-squeezy", "okadabooks"}
@@ -410,8 +417,10 @@ def apply_next_day_schedule(items, store_list, ledger=None, now=None):
             it["next_day_order"] = i + 1
             it["scheduled_for"] = (next_dt.date() + dt.timedelta(days=i if eff == 1 else 0)).isoformat()
             it["blockers"] = sorted(set(it.get("blockers", [])) | set(reasons))
-            it["notes"] = (f"오늘({now.strftime('%Y-%m-%d')}) 일일 상한·쿨다운 도달 → "
-                           f"{nxt[:16].replace('T', ' ')} KST 이후 가능 · 하루 {eff}건 안전선 · 순번 {i + 1}")
+            sched_note = (f"오늘({now.strftime('%Y-%m-%d')}) 일일 상한·쿨다운 도달 → "
+                          f"{nxt[:16].replace('T', ' ')} KST 이후 가능 · 하루 {eff}건 안전선 · 순번 {i + 1}")
+            prev_note = it.get("notes")
+            it["notes"] = f"{prev_note} | {sched_note}" if prev_note else sched_note
     return items
 
 
@@ -540,6 +549,17 @@ def market_variants_for(store, stores):
                   and s.get("is_market_variant"))
 
 
+def _queue_notes(book, store):
+    """큐 항목 notes — 1회 인증 안내 + 사이트별 기발행 중복 주의(DEDUP_CAUTIONS)."""
+    parts = []
+    if store["status"] == "needs_1time_action" and store.get("one_time_action"):
+        parts.append(store["one_time_action"])
+    caution = DEDUP_CAUTIONS.get((book.get("book_id"), store["id"]))
+    if caution:
+        parts.append(caution)
+    return " | ".join(parts) if parts else None
+
+
 def build_queue_doc(stores, catalog):
     store_list = stores["stores"]
     items = []
@@ -617,7 +637,7 @@ def build_queue_doc(stores, catalog):
                     "live_url": None,
                     "platform_product_id": None,
                     "listing_ref": f"data/book-distribution/listings/{book['book_id']}.json#channels.{s['id']}",
-                    "notes": s.get("one_time_action") if s["status"] == "needs_1time_action" else None,
+                    "notes": _queue_notes(book, s),
                     "muse_dedup": book.get("muse_dedup"),
                 }
                 # 기존 실제 업로드 기록 보존 (허위 실적 0건: live_url·product_id 둘 다 있을 때만 uploaded)
@@ -651,6 +671,9 @@ def build_queue_doc(stores, catalog):
     by_mode = Counter(it["upload_mode"] for it in items)
     by_state = Counter(it["queue_state"] for it in items)
     uploaded = sum(1 for it in items if it["queue_state"] == "uploaded")
+    queueable_stores = len({it["store_id"] for it in items})
+    scale_rows = 10000 * queueable_stores
+    scale_shards = -(-scale_rows // 2000)
     doc = {
         "schema": 1,
         "generated_at": now_iso(),
@@ -679,7 +702,7 @@ def build_queue_doc(stores, catalog):
             "by_queue_state": {s: by_state.get(s, 0) for s in QUEUE_STATES},
         },
         "exclusion_summary": {
-            "note": "84곳 중 아래 상태는 큐에 절대 들어오지 않는다 (하드게이트).",
+            "note": "175곳 중 아래 상태는 큐에 절대 들어오지 않는다 (하드게이트).",
             "by_reason_this_build": dict(exclusions),
             "examples": exclusion_examples,
             "by_store_status": dict(Counter(s["status"] for s in store_list)),
@@ -691,7 +714,7 @@ def build_queue_doc(stores, catalog):
             "shard_size": 2000,
             "archive_dir": "data/book-distribution/queue/archive/",
             "rule": "활성 큐는 최대 2,000행(≈1.8MB) 유지. 초과분은 queue/shard_NNN.json 으로 분할, uploaded 완료분은 queue/archive/YYYY-MM.jsonl 로 이동.",
-            "scale_math": "10,000권 × 큐 대상 11판매처 ≈ 110,000행 → 2,000행 샤드 55개(각 ≈1.8MB). 84곳 전체(840,000행)를 한 파일에 쌓지 않는다.",
+            "scale_math": f"10,000권 × 큐 대상 {queueable_stores}판매처 ≈ {scale_rows:,}행 → 2,000행 샤드 {scale_shards}개(각 ≈1.8MB). 175곳 전체(1,750,000행)를 한 파일에 쌓지 않는다.",
         },
         "items": items,
     }
@@ -815,6 +838,9 @@ def store_specific_rules(store):
         "amazon-kdp": "영문 판본만(한국어 미지원). AI 생성 콘텐츠 의무 신고. PD 차별화 없으면 35% 상한·Select 불가. W-8BEN 1회 후. 1일 3권 공식 상한.",
         "authors-republic": "오디오북 전용 — MP3 파일 확보 후. 신원 인증 ✓ 완료(12-29), Tipalti 1회 대기. PD 체크항목 존재.",
         "lulu": "Lulu Bookstore 직판 전용 — 전자책 로열티 90%·상품 수 무제한·PD 직판 허용. ⚠ 외부 Retail Distribution($4.99 유료·PD 금지) 절대 금지. 무료 계정+PayPal 수령 설정 1회 후.",
+        "booth": "BOOTH 다운로드 상품 — 서비스이용료 5.6% + 45엔(JPY 표기, PayPal 출금 0엔). 큐의 USD 가격·실수령은 0.944P−$0.30 근사치(수수료 45엔을 ≈$0.30으로 환산한 참고값 — 실제 정산·표시가는 JPY 기준) · 대량·연속 출품 시 검색 제외 위험 → 하루 1건 하드가드. 저자=원작 고전 작가, 편집·번역=Haebom, 출판사=해봄 출판사 (Haebom Publishing).",
+        "fourthwall": "Fourthwall Shop(Free $0 플랜·상품 50개) — 디지털 5% + 국제카드 3.9% + $0.30. Open API 자격증명은 vault 보관(rate limit 5 req/min/shop). 남은 1회: Settings → Billing and payouts → Set up Stripe payouts(본인 입력). 샵은 Coming soon 유지 — 첫 상품 등록·디자인 세팅 후 Site design → Live 전환. 디지털 상품은 Fourthwall 파일 전달만(외부 링크 배달 금지).",
+        "buymeacoffee": "Buy Me a Coffee Shop — 거래 5% + Stripe 국제 3.9% + $0.30 + payout 0.5%. Stripe Express 연결 완료. 남은 1회: Studio → Shop → Complete verification(본인 KYC) 완료 전까지 Shop 비공개(unlisted). 자체 번역·편집 에디션만 판매(타인 제작 전자책 재판매 금지).",
     }
     return extra.get(sid, store.get("status_reason", ""))
 
@@ -1572,12 +1598,12 @@ def build_summary(stores, catalog, queue, discovery):
         },
         "scale_plan": {
             "target_books": 10000,
-            "queueable_stores_per_book": 11,
+            "queueable_stores_per_book": len({it["store_id"] for it in queue["items"]}),
             "math": {
                 "all_store_combos_10000x85": 10000 * len(slist),
-                "queueable_combos_10000x11": 10000 * max(1, len({s["id"] for s in slist if s["status"] in ("live_ready", "needs_1time_action") and not s.get("is_market_variant")})),
+                "queueable_combos_10000x11": 10000 * max(1, len({it["store_id"] for it in queue["items"]})),
                 "catalog_shards_at_10000": "100 files × 100 books (≈80~100KB each) + index.json",
-                "queue_shards_at_10000": "55 files × 2,000 items (≈1.8MB each)",
+                "queue_shards_at_10000": f"{-(-10000 * max(1, len({it['store_id'] for it in queue['items']})) // 2000)} files × 2,000 items (≈1.8MB each)",
                 "listings_at_10000": "10,000 files × ≈45~55KB ≈ 450MB — 활성 큐 책만 생성·지연 로드, 100권 단위 샤드로 묶으면 ≈100파일",
                 "stores_json": f"{len(slist)} → ≤300 rows (≈0.6MB max)",
                 "page_initial_load": "summary.json + stores.json + upload-queue.json(현재 1샤드) — 카탈로그·리스팅은 지연 로드",
