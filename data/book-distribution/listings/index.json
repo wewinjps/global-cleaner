@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-29T13:55:33+09:00",
+ "books": [
+  {
+   "book_id": "vol001-o-henry",
+   "title_kr": "오 헨리 베스트 단편선",
+   "file": "data/book-distribution/listings/vol001-o-henry.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  }
+ ]
+}

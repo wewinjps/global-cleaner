@@ -4,10 +4,11 @@
    · donjul-api(게이트웨이)·github.com API 호출은 가로채지 않는다(항상 네트워크).
    · 데이터 JSON 은 network-first(최신 우선), 실패하면 캐시로 계속한다(자기복구 3차).
    · 2026-12-16 v1.1.0: 2창(일반 AI · AI 에이전트) 앱 껍데기로 교체 — 캐시 이름을 올려 새 화면이 바로 뜬다.
+   · 2026-12-29 v1.3.0: 도서 판매처·입점 전담 화면(books.html) 추가 — K2 도서 배포 파이프.
    · 2026-12-18 v1.2.0: 3창(일반 AI · AI 에이전트 · AI 커맨드센터)으로 통일 — win-cmd-wld.js 포함. */
-const CACHE = "global-cleaner-1.2.0-u1218i";
+const CACHE = "global-cleaner-1.3.0-u1229a";
 const SHELL = [
-  "./", "./index.html", "./js/admin-hdr.js", "./js/agent-exec.js", "./js/vault.js", "./js/admin-entry.js", "./dashboard.html", "./home.html", "./manifest.json", "./version.json",
+  "./", "./index.html", "./js/admin-hdr.js", "./js/agent-exec.js", "./js/vault.js", "./js/admin-entry.js", "./dashboard.html", "./home.html", "./books.html", "./manifest.json", "./version.json",
   "./pwa-update.js", "./share.html",
   "./css/app.css", "./css/captain3.css", "./assets/shield-bg.svg",
   "./js/config.js", "./js/i18n.js", "./js/i18n-app.js", "./js/i18n-screens.js", "./js/i18n-artifact.js",

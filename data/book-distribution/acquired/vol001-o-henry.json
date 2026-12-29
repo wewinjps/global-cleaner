@@ -1,0 +1,316 @@
+{
+ "book_id": "vol001-o-henry",
+ "series": "고전 명작 단편선",
+ "series_no": 1,
+ "vol_no": "vol001",
+ "batch": "Batch_01 연계 (오 헨리)",
+ "genre_group": "반전/휴먼 단편",
+ "title_kr": "오 헨리 베스트 단편선",
+ "title_en": "Selected Short Stories of O. Henry (Korean Edition)",
+ "original_title": "Selected Short Stories of O. Henry",
+ "author_kr": "오 헨리",
+ "author_en": "O. Henry",
+ "death_year": 1910,
+ "is_pd": true,
+ "pd_basis": "오 헨리(William Sydney Porter, 1862–1910) 1910년 별세 — 사후 70년 이상 경과로 대한민국·주요국 기준 PD. 검증된 영문 PD 원문(Wikisource·East of the Web·Lit2Go)만 기초로 신규 번역.",
+ "language": "ko",
+ "pages": 132,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 원문 1:1 대조와 표현 윤문, 해설 작성 등 인간의 충분한 통제와 검증을 거쳐 완성했습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human review, including 1:1 source-text checking, editing and commentary.",
+ "pd_statement_ko": "원작자 오 헨리(본명 윌리엄 시드니 포터, 1862–1910)는 1910년 별세하여 대한민국 저작권법 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 검증된 영문 PD 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: O. Henry (William Sydney Porter, 1862–1910) died in 1910 and his works are in the public domain. This Korean translation is fresh, based only on verified public-domain English sources; no existing Korean translation was consulted.",
+ "review_status": "fix_needed",
+ "review_issues": [
+  {
+   "page": 5,
+   "issue": "차례 점선 CSS 어긋남",
+   "severity": "must_fix"
+  },
+  {
+   "page": 132,
+   "issue": "판권지 줄바꿈",
+   "severity": "must_fix"
+  }
+ ],
+ "review_note": "제미나이 제작본 실측 검수(2026-12-29): p.5 차례 점선 CSS 어긋남 · p.132 판권지 줄바꿈. 수정본 받은 뒤 review_status=passed 로 전환해야 업로드 가능(하드게이트).",
+ "page_count_verified": 132,
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "launch_krw": 4900,
+  "regular_krw": 5900,
+  "basis": "132쪽 = 표준(100~159쪽) → 국내 4,900원 / 해외 $3.99 (장수×퀄리티 차등 가격표)"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic_vol001_o_henry_kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol001-o-henry/extracted/classic_vol001_o_henry_kr.pdf",
+   "bytes": 1655169,
+   "sha256": "00157f6b9a0ed5435f4ab9e689a9008c404d39f1de8e09d98d84113fa22f80fb",
+   "available": true,
+   "public_path": null,
+   "pages": 132,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol001_o_henry.png",
+   "workspace_path": "deliverables/classics-100/vol001-o-henry/extracted/cover_vol001_o_henry.png",
+   "bytes": 287363,
+   "sha256": "7e256f968ac83859893563bed4ba7bd7fa6bdff6ee37ea8edadfb8a6c74e8ab5",
+   "available": true,
+   "public_path": null,
+   "dimensions": "1481x2102",
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol001-o-henry/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 6339,
+   "sha256": "879925d0b62a4f4becf78d2cb5beb2c563968501fdc5aa58176ba67917bdbf15",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 브랜드로 재작성"
+  }
+ ],
+ "primary_pdf": "classic_vol001_o_henry_kr.pdf",
+ "cover": "cover_vol001_o_henry.png",
+ "editions": [
+  {
+   "edition_id": "vol001-o-henry-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "fix_needed",
+   "files": [
+    "classic_vol001_o_henry_kr.pdf",
+    "cover_vol001_o_henry.png"
+   ],
+   "note": "현재 확보: 국문 PDF 132쪽 + 표지 PNG. 검수 이슈 2건 수정 대기."
+  },
+  {
+   "edition_id": "vol001-o-henry-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol001-o-henry-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [
+  "#021",
+  "#022",
+  "#023",
+  "#024",
+  "#025"
+ ],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "동방박사의 선물",
+   "original_title": "The Gift of the Magi",
+   "page": 6
+  },
+  {
+   "no": 2,
+   "title_kr": "마지막 잎새",
+   "original_title": "The Last Leaf",
+   "page": 17
+  },
+  {
+   "no": 3,
+   "title_kr": "20년 후",
+   "original_title": "After Twenty Years",
+   "page": 29
+  },
+  {
+   "no": 4,
+   "title_kr": "경찰과 찬송가",
+   "original_title": "The Cop and the Anthem",
+   "page": 37
+  },
+  {
+   "no": 5,
+   "title_kr": "붉은 추장의 몸값",
+   "original_title": "The Ransom of Red Chief",
+   "page": 50
+  },
+  {
+   "no": 6,
+   "title_kr": "되찾은 개심",
+   "original_title": "A Retrieved Reformation",
+   "page": 69
+  },
+  {
+   "no": 7,
+   "title_kr": "주문 제작 봄날",
+   "original_title": "Springtime à la Carte",
+   "page": 83
+  },
+  {
+   "no": 8,
+   "title_kr": "가구 딸린 방",
+   "original_title": "The Furnished Room",
+   "page": 94
+  },
+  {
+   "no": 9,
+   "title_kr": "천창이 있는 방",
+   "original_title": "The Skylight Room",
+   "page": 106
+  },
+  {
+   "no": 10,
+   "title_kr": "자동차가 기다리는 동안",
+   "original_title": "While the Auto Waits",
+   "page": 118
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "작가 소개 및 연보",
+   "original_title": "William Sydney Porter",
+   "page": 128
+  },
+  {
+   "title_kr": "원문 출처 및 퍼블릭 도메인 목록",
+   "original_title": "Sources & Public Domain",
+   "page": 130
+  }
+ ],
+ "listing": {
+  "headline_ko": "뉴욕의 밤과 평범한 사람들을 비추는 가장 따뜻한 반전 — 오 헨리 대표 단편 10선 신규 완역본",
+  "blurb_ko": "20세기 초 뉴욕의 상류 사교계는 스스로를 '사백(Four Hundred)'이라 불렀습니다. 오 헨리는 그 숫자 앞에서 유쾌하게 고개를 저으며, 진짜 이야기는 지하철과 싸구려 하숙방과 밤샘 식당 사이를 오가는 '사백만(Four Million)' 평범한 사람들 속에 있다고 말했습니다.\n\n《오 헨리 베스트 단편선》은 세계 단편 문학의 거장 오 헨리의 작품 가운데 가장 사랑받는 대표작 10편을 엄선해 전편 완역한 소장판입니다. 기존 한국어 번역본을 일체 참조하지 않고 검증된 영문 퍼블릭 도메인 원문만을 바탕으로 새롭게 번역해, 오래된 번역투 없이 따뜻하고 읽기 편한 현대 한국어 문체로 담아냈습니다.",
+  "highlights_ko": [
+   "대표 단편 10편 전편 완역 — 요약·발췌 없는 온전한 이야기 10편",
+   "가독성 중심의 A5/신국판 편집(132쪽) — 편안한 바탕체, 넉넉한 줄 간격과 여백",
+   "작품별 맞춤 도비라·해설·어휘 메모 수록 — 1900년대 뉴욕과 미국 남부의 시대적 배경 안내",
+   "부록 — 오 헨리 생애 및 연보, 검증된 영문 원문 출처 목록",
+   "시리즈 전용 빈티지 표지 — 에메랄드·네이비·골드 표지"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 132 pages, 10 complete short stories in Korean. O. Henry's most beloved stories, freshly translated from verified public-domain English sources (Wikisource, East of the Web, Lit2Go). No existing Korean translation was consulted.\n\nFrom the garrets and late-night diners of New York to the small towns of the American South, these ten stories deliver O. Henry's signature warmth and twist endings. Each story is accompanied by an editorial note and a short vocabulary memo, plus an author chronology and a full list of public-domain sources.",
+  "highlights_en": [
+   "10 complete, unabridged stories — The Gift of the Magi, The Last Leaf, After Twenty Years, The Cop and the Anthem, The Ransom of Red Chief, A Retrieved Reformation, Springtime à la Carte, The Furnished Room, The Skylight Room, While the Auto Waits",
+   "Readable A5 layout (132 pages) with generous leading and clean Korean typography",
+   "Story-by-story editorial notes and vocabulary memos explaining the 1900s New York & American South setting",
+   "Appendices: author chronology and verified public-domain source list",
+   "Series vintage cover (emerald · navy · gold)"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "동방박사의 선물",
+    "original_title": "The Gift of the Magi",
+    "page": 6
+   },
+   {
+    "no": 2,
+    "title_kr": "마지막 잎새",
+    "original_title": "The Last Leaf",
+    "page": 17
+   },
+   {
+    "no": 3,
+    "title_kr": "20년 후",
+    "original_title": "After Twenty Years",
+    "page": 29
+   },
+   {
+    "no": 4,
+    "title_kr": "경찰과 찬송가",
+    "original_title": "The Cop and the Anthem",
+    "page": 37
+   },
+   {
+    "no": 5,
+    "title_kr": "붉은 추장의 몸값",
+    "original_title": "The Ransom of Red Chief",
+    "page": 50
+   },
+   {
+    "no": 6,
+    "title_kr": "되찾은 개심",
+    "original_title": "A Retrieved Reformation",
+    "page": 69
+   },
+   {
+    "no": 7,
+    "title_kr": "주문 제작 봄날",
+    "original_title": "Springtime à la Carte",
+    "page": 83
+   },
+   {
+    "no": 8,
+    "title_kr": "가구 딸린 방",
+    "original_title": "The Furnished Room",
+    "page": 94
+   },
+   {
+    "no": 9,
+    "title_kr": "천창이 있는 방",
+    "original_title": "The Skylight Room",
+    "page": 106
+   },
+   {
+    "no": 10,
+    "title_kr": "자동차가 기다리는 동안",
+    "original_title": "While the Auto Waits",
+    "page": 118
+   }
+  ],
+  "keywords_ko": [
+   "오헨리",
+   "단편선",
+   "세계고전",
+   "동방박사의선물",
+   "마지막잎새",
+   "반전소설",
+   "완역본",
+   "고전명작100",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "O. Henry",
+   "short stories",
+   "classics",
+   "Korean edition",
+   "The Gift of the Magi",
+   "The Last Leaf",
+   "public domain",
+   "translated classics",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > 영미소설 > 단편소설 / 고전문학",
+  "category_en": "Fiction > Short Stories & Anthologies / Classics",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol001)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null
+}

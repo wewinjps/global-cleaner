@@ -1,0 +1,53 @@
+{
+ "book_id": "example-002-short-stories",
+ "_note": "제미나이 → 세계 K2 인테이크 JSON 예시(실제 등록용 아님). 복사해서 book_id·파일 경로를 바꿔 --ingest 로 넣는다.",
+ "series": "고전 명작 단편선",
+ "series_no": 2,
+ "title_kr": "예시 단편선",
+ "title_en": "Example Short Stories (Korean Edition)",
+ "original_title": "Example Short Stories",
+ "author_kr": "예시 작가",
+ "author_en": "Example Author",
+ "death_year": 1910,
+ "language": "ko",
+ "is_pd": true,
+ "pd_basis": "저자 1910년 별세 — 사후 70년 이상 경과(대한민국·주요국 PD). 검증된 원문만 기초로 신규 번역.",
+ "pages": 120,
+ "trim_size": "A5 (148×210mm)",
+ "genre_group": "반전/휴먼 단편",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 원문 1:1 대조와 표현 윤문, 해설 작성 등 인간의 충분한 통제와 검증을 거쳐 완성했습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human review.",
+ "pd_statement_ko": "원작자는 사후 70년 이상 경과한 공공저작물(Public Domain)입니다. 검증된 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the author died more than 70 years ago. This Korean translation is fresh and based only on public-domain sources.",
+ "review_status": "pending",
+ "review_issues": [],
+ "files": [
+  {"kind": "pdf", "name": "example_vol002_kr.pdf", "workspace_path": "deliverables/example/example_vol002_kr.pdf", "bytes": 1234567, "available": true, "public_path": null},
+  {"kind": "cover", "name": "cover_example_vol002.png", "workspace_path": "deliverables/example/cover_example_vol002.png", "bytes": 234567, "available": true, "public_path": null}
+ ],
+ "cover": "cover_example_vol002.png",
+ "primary_pdf": "example_vol002_kr.pdf",
+ "toc": [
+  {"no": 1, "title_kr": "첫 번째 단편", "original_title": "First Story", "page": 6},
+  {"no": 2, "title_kr": "두 번째 단편", "original_title": "Second Story", "page": 40}
+ ],
+ "listing": {
+  "headline_ko": "예시 단편선 — 신규 완역",
+  "blurb_ko": "예시 도서 소개입니다. 실제 인테이크에서는 도서 소개 원문을 넣습니다.",
+  "highlights_ko": ["수록작 2편 완역", "해설·어휘 메모 포함"],
+  "blurb_en": "Korean Edition — example blurb.",
+  "highlights_en": ["2 complete stories", "Editorial notes included"],
+  "toc": [
+   {"no": 1, "title_kr": "첫 번째 단편", "original_title": "First Story", "page": 6},
+   {"no": 2, "title_kr": "두 번째 단편", "original_title": "Second Story", "page": 40}
+  ],
+  "keywords_ko": ["세계고전", "단편선", "완역본", "Studio Haebom"],
+  "keywords_en": ["classics", "short stories", "Korean edition", "Studio Haebom"],
+  "category_ko": "소설 > 영미소설 > 단편소설 / 고전문학",
+  "category_en": "Fiction > Short Stories & Anthologies / Classics",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후 환불 제한, 파일 오류 시 재전송 또는 환불.",
+  "refund_note_en": "Digital download — refunds are limited once delivered; damaged files are re-sent or refunded."
+ }
+}

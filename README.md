@@ -59,3 +59,16 @@
 - `data/`·`scripts/`·`.github/workflows/cleaner.yml` 무인 공장은 손대지 않았다 — 2시간마다 그대로 돈다.
 - 관리자 `?adm=1` PIN(해시 보관) · 추천코드 VIP · `sw.js`/`version.json`/`pwa-update.js` 캐시 갱신 유지.
 - AI 호출은 `donjul-api` 게이트웨이를 6종 앱과 공유한다(앱에는 키 없음).
+
+## 📚 K2 도서 판매처·입점 전담 파이프 (2026-12-29 · v1.3.0)
+
+제미나이가 만들어 보내는 책(PDF·표지·오디오북)을 받아 전 세계 판매처를 꾸준히 늘리고 입점·업로드·실적을 끝까지 추적하는 전담 파이프입니다.
+
+- **화면**: https://wewinjps.github.io/global-cleaner/books.html (`books.html`)
+- **3분업**: ① **제미나이** 책 제작 → ② **피클** 전 세계 판매처 계속 연결·개통·신규 발굴 → ③ **세계 K2 앱** 각 사이트 업로드 실행·큐 관리·결과 추적
+- **데이터**: `data/book-distribution/` — `stores.json`(85곳) · `catalog.json` + `catalog/batch_XX.json`(고전 100권 샤딩) · `acquired/`(실제 확보 책) · `upload-queue.json`(컴팩트 큐) · `listings/`(복붙 리스팅) · `storefront-discovery-log.json`(신규 거래처 발굴·검증) · `summary.json` · `price-check.json`
+- **스크립트**: `scripts/book_distribution.py` (`--verify` `--price-check` `--ingest` `--build-listings` `--build-shards` `--build-queue` `--add-store` `--stats`) · `scripts/upload_dispatcher.py` (dry-run 기본 · Gumroad API v2 만 `--execute` + 환경변수 토큰)
+- **테스트**: `tests/test_book_distribution.py`
+- **무인 워크플로**: `.github/workflows/book-distribution.yml` (push + workflow_dispatch + 매일 KST 07:17) → `--verify` → 단위 테스트 → 리스팅·요약 갱신 → 변경 있을 때만 `[skip ci]` 커밋
+- **하드게이트 ON**: 금지 브랜드·유료 채널·PD 불가 채널 하드차단 · 실수령 1,000원+ 하한 · AI 고지·PD 안내 필수 · PII/비밀값 0건 · `daily_upload_cap`/쿨다운/`bulk_risk` 하드가드(계정 정지 0건 최우선) · 허위 실적 0건(`live_url`+`platform_product_id` 둘 다 있을 때만 uploaded)
+- 자세한 규칙·10,000권 샤딩·용량 계산: `data/book-distribution/README.md`

@@ -1,0 +1,7 @@
+{
+ "schema": 1,
+ "updated_at": "2026-12-29T14:40:00+09:00",
+ "note": "실제 업로드 시도(--execute)만 기록. dry-run 0건. daily_upload_cap·쿨다운 하드가드 계산용.",
+ "days": {},
+ "store_last_attempt_at": {}
+}

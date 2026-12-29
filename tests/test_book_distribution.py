@@ -1,0 +1,589 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""세계 K2 도서 판매처·입점 전담 파이프 — 단위 테스트 (표준 라이브러리 unittest)."""
+import contextlib
+import copy
+import datetime as dt
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(HERE, "scripts"))
+import book_distribution as bd  # noqa: E402
+import upload_dispatcher as ud  # noqa: E402
+
+KST = bd.KST
+DIST_KEYS = ["DIST", "STORES_FILE", "CATALOG_FILE", "QUEUE_FILE", "DISCOVERY_FILE", "SUMMARY_FILE",
+             "PRICE_CHECK_FILE", "VERIFY_FILE", "LISTINGS_DIR", "CATALOG_DIR", "ACQUIRED_DIR", "README_DIST"]
+
+
+@contextlib.contextmanager
+def temp_dist():
+    tmp = tempfile.mkdtemp(prefix="k2book-test-")
+    dst = os.path.join(tmp, "book-distribution")
+    shutil.copytree(bd.DIST, dst)
+    old = {k: getattr(bd, k) for k in DIST_KEYS}
+    bd.DIST = dst
+    bd.STORES_FILE = os.path.join(dst, "stores.json")
+    bd.CATALOG_FILE = os.path.join(dst, "catalog.json")
+    bd.QUEUE_FILE = os.path.join(dst, "upload-queue.json")
+    bd.DISCOVERY_FILE = os.path.join(dst, "storefront-discovery-log.json")
+    bd.SUMMARY_FILE = os.path.join(dst, "summary.json")
+    bd.PRICE_CHECK_FILE = os.path.join(dst, "price-check.json")
+    bd.VERIFY_FILE = os.path.join(dst, "verify-report.json")
+    bd.LISTINGS_DIR = os.path.join(dst, "listings")
+    bd.CATALOG_DIR = os.path.join(dst, "catalog")
+    bd.ACQUIRED_DIR = os.path.join(dst, "acquired")
+    bd.README_DIST = os.path.join(dst, "README.md")
+    try:
+        yield dst
+    finally:
+        for k, v in old.items():
+            setattr(bd, k, v)
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def load_all():
+    return (bd.load_json(bd.STORES_FILE), bd.load_json(bd.CATALOG_FILE),
+            bd.load_json(bd.QUEUE_FILE), bd.load_json(bd.DISCOVERY_FILE))
+
+
+class StoresTest(unittest.TestCase):
+    def test_stores_shape_and_status_counts(self):
+        stores, _, _, _ = load_all()
+        slist = stores["stores"]
+        self.assertEqual(len(slist), 85)
+        self.assertEqual(stores["source"]["pack_rows"], 84)
+        self.assertEqual(len({s["id"] for s in slist}), 85)
+        c = stores["counts"]
+        self.assertEqual(c["by_status"]["live_ready"], 6)
+        self.assertEqual(c["by_status"]["forbidden"], 5)
+        self.assertEqual(c["by_status"]["original_only"], 1)
+        self.assertEqual(c["needs_1time_action_accounts"], 6)
+        self.assertEqual(c["needs_1time_action_rows"], 9)
+
+    def test_expected_sets(self):
+        stores, _, _, _ = load_all()
+        by = {s["id"]: s for s in stores["stores"]}
+        live = {i for i, s in by.items() if s["status"] == "live_ready"}
+        self.assertEqual(live, {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee"})
+        forb = {i for i, s in by.items() if s["status"] == "forbidden"}
+        self.assertEqual(forb, {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it"})
+        self.assertEqual(by["voices-by-inaudio"]["status"], "original_only")
+        self.assertFalse(by["voices-by-inaudio"]["pd_allowed"])
+        for sid in forb:
+            self.assertEqual(by[sid]["bulk_risk"], "forbidden")
+            self.assertEqual(by[sid]["daily_upload_cap"], 0)
+
+    def test_upload_guard_fields(self):
+        stores, _, _, _ = load_all()
+        by = {s["id"]: s for s in stores["stores"]}
+        # KDP 공식 3/일 · 부크크 순차 심사 1건 · Spotify 주 20권 → 2/일
+        for sid in ("amazon-kdp", "amazon-kdp-jp", "amazon-kdp-in"):
+            self.assertEqual(by[sid]["daily_upload_cap"], 3)
+            self.assertEqual(by[sid]["daily_upload_cap_effective"], 3)
+            self.assertEqual(by[sid]["upload_cooldown_minutes"], 480)
+        self.assertEqual(by["bookk"]["daily_upload_cap"], "1_sequential_review")
+        self.assertEqual(by["bookk"]["daily_upload_cap_effective"], 1)
+        self.assertEqual(by["bookk"]["upload_cooldown_minutes"], 1440)
+        self.assertEqual(by["spotify-for-authors"]["daily_upload_cap"], "20_per_week")
+        self.assertEqual(by["spotify-for-authors"]["daily_upload_cap_effective"], 2)
+        self.assertEqual(by["spotify-for-authors"]["upload_cooldown_minutes"], 720)
+        # 미확인 상한은 null + '검증 필요' + 보수 1건/일
+        for sid in ("gumroad", "payhip", "kofi", "jakkawa", "ctee", "upaper", "apple-books", "authors-republic", "lulu"):
+            s = by[sid]
+            self.assertIsNone(s["daily_upload_cap"], sid)
+            self.assertIn("검증 필요", s["cap_verification"], sid)
+            self.assertEqual(s["daily_upload_cap_effective"], 1, sid)
+            self.assertEqual(s["upload_cooldown_minutes"], 1440, sid)
+            self.assertIn("1~2", s["recommended_daily_cap"], sid)
+
+    def test_checklist_7_every_store(self):
+        stores, _, _, _ = load_all()
+        for s in stores["stores"]:
+            chk = s["verification_checklist"]
+            self.assertEqual(tuple(chk.keys()), bd.CHECKLIST_KEYS, s["id"])
+            self.assertIn(chk["account_ban_risk"], bd.BULK_RISKS, s["id"])
+            self.assertIn("product_limit", s, s["id"])
+        by = {s["id"]: s for s in stores["stores"]}
+        self.assertEqual(by["payhip"]["product_limit"], "unlimited")
+        self.assertEqual(by["kofi"]["product_limit"], 600)
+        self.assertIsNone(by["gumroad"]["product_limit"])
+        self.assertEqual(by["lulu"]["product_limit"], "unlimited")
+
+    def test_lulu_direct_only(self):
+        stores, _, _, _ = load_all()
+        lulu = next(s for s in stores["stores"] if s["id"] == "lulu")
+        self.assertEqual(lulu["status"], "needs_1time_action")
+        self.assertEqual(lulu["pd_policy"], "allowed_direct_only")
+        self.assertTrue(lulu["pd_allowed"])
+        self.assertTrue(lulu["direct_sale_only"])
+        self.assertTrue(any("Retail Distribution" in x for x in lulu["blocked_features"]))
+        self.assertEqual(lulu["fee_model"]["pct"], 0.90)
+        self.assertIn("90%", lulu["royalty_summary"])
+        self.assertEqual(lulu["language_support"], ["all"])
+        self.assertEqual(ud.upload_mode_for(lulu), "needs_1time_auth")
+
+
+class CatalogTest(unittest.TestCase):
+    def test_catalog_100_and_flags(self):
+        _, cat, _, _ = load_all()
+        self.assertEqual(len(cat["books"]), 100)
+        self.assertEqual([b["vol_no"] for b in cat["books"]], [f"#{i:03d}" for i in range(1, 101)])
+        self.assertEqual(sorted(cat["flags"]["us_95_year_rule_check"]), ["#062", "#091", "#092"])
+        self.assertEqual(sorted(cat["flags"]["o_henry_overlap_review"]), sorted(["#021", "#022", "#023", "#024", "#025"]))
+        self.assertTrue(all(b["death_year"] <= 1954 for b in cat["books"]))
+        self.assertEqual(cat["stats"]["avg_pages"], 151.3)
+        self.assertEqual(cat["stats"]["by_tier"], {"standard": 79, "featured": 19, "premium": 2})
+
+    def test_acquired_vol001(self):
+        _, cat, _, _ = load_all()
+        v1 = next(b for b in cat["acquired_books"] if b["book_id"] == "vol001-o-henry")
+        self.assertEqual(v1["pages"], 132)
+        self.assertEqual(v1["price"]["krw"], 4900)
+        self.assertEqual(v1["price"]["usd"], 3.99)
+        self.assertEqual(v1["review_status"], "fix_needed")
+        self.assertEqual(sorted(i["page"] for i in v1["review_issues"]), [5, 132])
+        self.assertTrue(v1["ai_disclosure_ko"])
+        self.assertTrue(v1["pd_statement_ko"])
+        self.assertEqual(v1["publisher_brand"], "Studio Haebom")
+        for f in v1["files"]:
+            self.assertRegex(f["sha256"], r"^[0-9a-f]{64}$")
+            self.assertIsNone(f["public_path"])
+        # acquired 파일이 catalog 레코드와 일치
+        self.assertEqual(bd.load_json(os.path.join(bd.ACQUIRED_DIR, "vol001-o-henry.json")), v1)
+
+    def test_shards_match_catalog(self):
+        _, cat, _, _ = load_all()
+        idx = bd.load_json(os.path.join(bd.CATALOG_DIR, "index.json"))
+        self.assertEqual(idx["total"], 100)
+        self.assertEqual(len(idx["shards"]), 10)
+        merged = []
+        for sh in idx["shards"]:
+            rel = sh["file"].replace("data/book-distribution/", "")
+            sd = bd.load_json(os.path.join(bd.DIST, rel))
+            self.assertEqual(sd["count"], 10)
+            merged.extend(sd["books"])
+        self.assertEqual(merged, cat["books"])
+
+
+class QueueTest(unittest.TestCase):
+    def test_queue_hard_gate(self):
+        stores, cat, queue, _ = load_all()
+        by = {s["id"]: s for s in stores["stores"]}
+        items = queue["items"]
+        self.assertEqual(len(items), 11)
+        self.assertEqual(queue["counts"]["by_upload_mode"],
+                         {"api_ready": 1, "browser_queue": 5, "needs_1time_auth": 5, "blocked": 0})
+        self.assertEqual(queue["counts"]["uploaded"], 0)
+        for it in items:
+            s = by[it["store_id"]]
+            self.assertIn(s["status"], ("live_ready", "needs_1time_action"), it["id"])
+            self.assertTrue(s["pd_allowed"], it["id"])
+            self.assertNotEqual(s["bulk_risk"], "forbidden", it["id"])
+            self.assertNotIn(it["store_id"], bd.EXPECTED_FORBIDDEN)
+            self.assertEqual(it["upload_mode"], ud.upload_mode_for(s))
+            self.assertIn(it["upload_mode"], bd.UPLOAD_MODES)
+            self.assertIn(it["queue_state"], bd.QUEUE_STATES)
+            for k in ("last_attempt_at", "live_url", "platform_product_id"):
+                self.assertIn(k, it)
+                self.assertIsNone(it[k], f"{it['id']} {k} 는 실제 업로드 전까지 null")
+            self.assertIsNotNone(it["net"]["gate_net_krw"])
+            self.assertGreaterEqual(it["net"]["gate_net_krw"], 1000, it["id"])
+            self.assertTrue(it["listing_ref"])
+            self.assertNotIn("uploaded", it["queue_state"])
+        ids = {it["store_id"] for it in items}
+        self.assertNotIn("spotify-for-authors", ids)   # PD 정책 미확인 → PD 도서 큐 제외
+        self.assertNotIn("voices-by-inaudio", ids)     # ORIGINAL_ONLY
+        self.assertIn("lulu", ids)                     # 직판 전용 실측 편입
+        self.assertEqual(sorted(i for i in ids if by[i]["status"] == "live_ready"),
+                         ["bookk", "ctee", "gumroad", "jakkawa", "kofi", "payhip"])
+        # 상태: 검수 수정 대기 9 + 파일 확보 대기 2
+        self.assertEqual(queue["counts"]["by_queue_state"]["needs_review_fix"], 9)
+        self.assertEqual(queue["counts"]["by_queue_state"]["waiting_asset"], 2)
+
+    def test_edition_levels(self):
+        _, _, queue, _ = load_all()
+        by_id = {it["id"]: it for it in queue["items"]}
+        self.assertEqual(by_id["vol001-o-henry-ko__gumroad"]["upload_mode"], "api_ready")
+        self.assertEqual(by_id["vol001-o-henry-ko__gumroad"]["queue_state"], "needs_review_fix")
+        self.assertEqual(by_id["vol001-o-henry-ko__lulu"]["upload_mode"], "needs_1time_auth")
+        self.assertEqual(by_id["vol001-o-henry-ko__upaper"]["upload_mode"], "needs_1time_auth")
+        kdp = by_id["vol001-o-henry-en__amazon-kdp"]
+        self.assertEqual(kdp["queue_state"], "waiting_asset")
+        self.assertIn("english_edition_missing", kdp["blockers"])
+        self.assertEqual(kdp["market_variants"], ["amazon-kdp-in", "amazon-kdp-jp"])
+        self.assertEqual(by_id["vol001-o-henry-audio__authors-republic"]["queue_state"], "waiting_asset")
+        self.assertIn("audiobook_missing", by_id["vol001-o-henry-audio__authors-republic"]["blockers"])
+
+    def test_excluded_channels_zero_in_queue(self):
+        stores, _, queue, _ = load_all()
+        by = {s["id"]: s for s in stores["stores"]}
+        allowed_status = ("live_ready", "needs_1time_action")
+        for it in queue["items"]:
+            self.assertIn(by[it["store_id"]]["status"], allowed_status)
+
+
+class ListingsTest(unittest.TestCase):
+    def test_listings_shape_and_terms(self):
+        stores, _, queue, _ = load_all()
+        idx = bd.load_json(os.path.join(bd.LISTINGS_DIR, "index.json"))
+        self.assertEqual(len(idx["books"]), 1)
+        doc = bd.load_json(os.path.join(bd.LISTINGS_DIR, "vol001-o-henry.json"))
+        self.assertIn("ko", doc["descriptions"])
+        self.assertIn("en", doc["descriptions"])
+        self.assertEqual(set(doc["channels"].keys()), {it["store_id"] for it in queue["items"]})
+        for sid, ch in doc["channels"].items():
+            self.assertTrue(ch["listing_card_md"], sid)
+            self.assertTrue(ch["checklist"], sid)
+            self.assertTrue(ch["ai_disclosure"], sid)
+            self.assertTrue(ch["pd_statement"], sid)
+            self.assertIn("effective_daily_cap", ch["guard"])
+            if ch["copy_ready"]:
+                self.assertTrue(doc["descriptions"][ch["description_ref"]], sid)
+            else:
+                self.assertIsNone(ch["description_ref"], sid)
+        blob = json.dumps(doc, ensure_ascii=False)
+        for term in ("Barnes & Noble", "audiobook.jp", "StreetLib", "ACX", "Kobo Writing Life", "Draft2Digital"):
+            self.assertNotIn(term, blob)
+        # 금지 브랜드·PII 스캔
+        self.assertEqual(bd.scan_pii(json.dumps(doc, ensure_ascii=False), "listing"), [])
+        self.assertEqual(bd.scan_forbidden_terms(blob, "listing"), [])
+        # Lulu 리스팅은 직판 전용 경고 포함
+        self.assertIn("Retail Distribution", doc["channels"]["lulu"]["listing_card_md"])
+
+
+class PriceTest(unittest.TestCase):
+    def test_tier_and_floor(self):
+        self.assertEqual(bd.tier_for_pages(132)["tier"], "standard")
+        self.assertEqual(bd.default_price(132)["krw"], 4900)
+        self.assertEqual(bd.default_price(132)["usd"], 3.99)
+        self.assertEqual(bd.tier_for_pages(232)["tier"], "featured")
+        self.assertEqual(bd.tier_for_pages(268)["tier"], "premium")
+        pc = bd.load_json(bd.PRICE_CHECK_FILE)
+        self.assertTrue(pc["all_pass"])
+        for b in pc["books"]:
+            for ch in b["channels"]:
+                self.assertTrue(ch["passes"], ch["store_id"])
+                self.assertGreaterEqual(ch["gate_net_krw"], 1000, ch["store_id"])
+
+    def test_ensure_min_net_auto_raise(self):
+        stores, _, _, _ = load_all()
+        by = {s["id"]: s for s in stores["stores"]}
+        kdp = by["amazon-kdp"]["fee_model"]
+        res = bd.ensure_min_net(kdp, 0.99, 1400, 1.58)
+        self.assertTrue(res["adjusted"])
+        self.assertGreaterEqual(res["gate_net_krw"], 1000)
+        # KRW 채널: 0.60 × 1,000원 = 600원 → 자동 상향
+        jk = by["jakkawa"]["fee_model"]
+        res2 = bd.ensure_min_net(jk, 0.99, 1000, 1.58)
+        self.assertTrue(res2["adjusted"])
+        self.assertGreaterEqual(res2["gate_net_krw"], 1000)
+        self.assertEqual(res2["krw"] % 100, 0)
+        # 이미 충분한 가격은 그대로
+        res3 = bd.ensure_min_net(jk, 3.99, 4900, 1.58)
+        self.assertFalse(res3["adjusted"])
+        self.assertEqual(res3["krw"], 4900)
+
+    def test_net_scenarios_kdp_delivery_and_w8ben(self):
+        stores, _, _, _ = load_all()
+        kdp = next(s for s in stores["stores"] if s["id"] == "amazon-kdp")["fee_model"]
+        r = bd.net_scenarios(kdp, 3.99, 4900, 1.58)
+        names = [x["name"] for x in r["scenarios"]]
+        self.assertEqual(names, ["royalty_70", "pd_cap_35"])
+        # 70%: (3.99*0.7 - 1.58*0.15) * 0.9 * 1400 ≈ 3,205원
+        self.assertGreaterEqual(r["gate_net_krw"], 1000)
+        self.assertEqual(r["gate_net_krw"], min(x["net_krw"] for x in r["scenarios"]))
+
+
+class VerifyTest(unittest.TestCase):
+    def test_verify_real_data_passes(self):
+        res = bd.verify_all()
+        self.assertTrue(res["ok"], res["errors"][:10])
+        self.assertEqual(res["errors"], [])
+        self.assertEqual(res["checked"]["stores"], 85)
+        self.assertEqual(res["checked"]["catalog_books"], 100)
+        self.assertEqual(res["checked"]["queue_items"], 11)
+
+    def test_verify_detects_forbidden_store_in_queue(self):
+        with temp_dist() as dst:
+            q = bd.load_json(bd.QUEUE_FILE)
+            bad = copy.deepcopy(q["items"][0])
+            bad["id"] = "tamper__bn-press"
+            bad["store_id"] = "bn-press"
+            bad["upload_mode"] = "blocked"
+            q["items"].append(bad)
+            bd.write_json(bd.QUEUE_FILE, q)
+            res = bd.verify_all()
+            self.assertFalse(res["ok"])
+            self.assertTrue(any("bn-press" in e or "금지" in e or "forbidden" in e for e in res["errors"]))
+
+    def test_verify_detects_pii(self):
+        with temp_dist() as dst:
+            s = bd.load_json(bd.STORES_FILE)
+            s["stores"][0]["notes_kr"] = "테스트 장평세 010-9101-3262 wewinjps@nate.com"
+            bd.write_json(bd.STORES_FILE, s)
+            res = bd.verify_all()
+            self.assertFalse(res["ok"])
+            self.assertTrue(any("PII" in e for e in res["errors"]))
+
+    def test_verify_detects_net_below_floor(self):
+        with temp_dist() as dst:
+            q = bd.load_json(bd.QUEUE_FILE)
+            it = next(x for x in q["items"] if x["store_id"] == "gumroad")
+            it["net"]["gate_net_krw"] = 999
+            it["net"]["passes_min_net"] = False
+            bd.write_json(bd.QUEUE_FILE, q)
+            res = bd.verify_all()
+            self.assertFalse(res["ok"])
+            self.assertTrue(any("실수령" in e or "price-check" in e for e in res["errors"]))
+
+    def test_verify_detects_fake_uploaded(self):
+        with temp_dist() as dst:
+            q = bd.load_json(bd.QUEUE_FILE)
+            it = q["items"][0]
+            it["queue_state"] = "uploaded"   # live_url·product_id 없이 uploaded → 허위 실적
+            bd.write_json(bd.QUEUE_FILE, q)
+            res = bd.verify_all()
+            self.assertFalse(res["ok"])
+            self.assertTrue(any("허위 실적" in e or "uploaded" in e for e in res["errors"]))
+
+
+class IngestAddStoreTest(unittest.TestCase):
+    def test_ingest_example_in_temp(self):
+        with temp_dist() as dst:
+            ex = os.path.join(dst, "ingest-example.json")
+            rc = bd.cmd_ingest(argparse_ns(ingest=ex))
+            self.assertEqual(rc, 0)
+            cat = bd.load_json(bd.CATALOG_FILE)
+            self.assertEqual(len(cat["acquired_books"]), 2)
+            self.assertTrue(os.path.exists(os.path.join(bd.ACQUIRED_DIR, "example-002-short-stories.json")))
+            self.assertTrue(os.path.exists(os.path.join(bd.LISTINGS_DIR, "example-002-short-stories.json")))
+            q = bd.load_json(bd.QUEUE_FILE)
+            new_items = [it for it in q["items"] if it["book_id"] == "example-002-short-stories"]
+            self.assertGreater(len(new_items), 0)
+            # 120쪽 → 표준 4,900원 / $3.99 자동 산정
+            nb = next(b for b in cat["acquired_books"] if b["book_id"] == "example-002-short-stories")
+            self.assertEqual(nb["price"]["krw"], 4900)
+            self.assertEqual(nb["price"]["usd"], 3.99)
+            # 중복 ingest 거부
+            self.assertEqual(bd.cmd_ingest(argparse_ns(ingest=ex)), 1)
+
+    def test_ingest_rejects_pii_and_forbidden(self):
+        with temp_dist() as dst:
+            p = os.path.join(dst, "ingest-example.json")
+            b = bd.load_json(p)
+            b["book_id"] = "bad-book-001"
+            b["listing"]["blurb_ko"] = "장평세가 만든 책 — Barnes & Noble 같은 곳"
+            b["ai_disclosure_ko"] = "장평세 연락 010-9101-3262"
+            bd.write_json(os.path.join(dst, "bad.json"), b)
+            rc = bd.cmd_ingest(argparse_ns(ingest=os.path.join(dst, "bad.json")))
+            self.assertEqual(rc, 1)
+            cat = bd.load_json(bd.CATALOG_FILE)
+            self.assertEqual(len(cat["acquired_books"]), 1)
+
+    def test_ingest_rejects_non_pd_or_late_author(self):
+        with temp_dist() as dst:
+            p = os.path.join(dst, "ingest-example.json")
+            b = bd.load_json(p)
+            b["book_id"] = "bad-book-002"
+            b["death_year"] = 1980
+            bd.write_json(os.path.join(dst, "bad2.json"), b)
+            self.assertEqual(bd.cmd_ingest(argparse_ns(ingest=os.path.join(dst, "bad2.json"))), 1)
+
+    def test_add_store_pass_block_and_forbidden(self):
+        with temp_dist() as dst:
+            # PASS → LIVE_READY
+            cand = bd.load_json(os.path.join(bd.DIST, "intake", "example-store.json"))
+            cand["id"] = "newstore-live"
+            cand["name"] = "NewStore Live"
+            cand["verification_checklist"]["tax_w8ben"] = True
+            p1 = os.path.join(dst, "new1.json")
+            bd.write_json(p1, cand)
+            self.assertEqual(bd.cmd_add_store(argparse_ns(add_store=p1)), 0)
+            s = bd.load_json(bd.STORES_FILE)
+            added = next(x for x in s["stores"] if x["id"] == "newstore-live")
+            self.assertEqual(added["status"], "live_ready")
+            self.assertEqual(added["daily_upload_cap_effective"], 1)
+            self.assertEqual(added["upload_cooldown_minutes"], 1440)
+            self.assertIn("검증 필요", added["cap_verification"])
+            self.assertEqual(bd.verify_all()["ok"], True)
+
+            # PAID → blocked_or_paid, 큐 편입 0
+            cand2 = copy.deepcopy(cand)
+            cand2["id"] = "newstore-paid"
+            cand2["verification_checklist"]["cost_zero"] = False
+            p2 = os.path.join(dst, "new2.json")
+            bd.write_json(p2, cand2)
+            self.assertEqual(bd.cmd_add_store(argparse_ns(add_store=p2)), 0)
+            s = bd.load_json(bd.STORES_FILE)
+            paid = next(x for x in s["stores"] if x["id"] == "newstore-paid")
+            self.assertEqual(paid["status"], "blocked_or_paid")
+            self.assertEqual(paid["block_code"], "paid")
+            q = bd.load_json(bd.QUEUE_FILE)
+            self.assertFalse(any(it["store_id"] == "newstore-paid" for it in q["items"]))
+
+            # FORBIDDEN → forbidden
+            cand3 = copy.deepcopy(cand)
+            cand3["id"] = "newstore-forbidden"
+            cand3["bulk_risk"] = "forbidden"
+            cand3["verification_checklist"]["account_ban_risk"] = "forbidden"
+            p3 = os.path.join(dst, "new3.json")
+            bd.write_json(p3, cand3)
+            self.assertEqual(bd.cmd_add_store(argparse_ns(add_store=p3)), 0)
+            s = bd.load_json(bd.STORES_FILE)
+            forb = next(x for x in s["stores"] if x["id"] == "newstore-forbidden")
+            self.assertEqual(forb["status"], "forbidden")
+            self.assertEqual(forb["daily_upload_cap"], 0)
+            q = bd.load_json(bd.QUEUE_FILE)
+            self.assertFalse(any(it["store_id"] == "newstore-forbidden" for it in q["items"]))
+
+    def test_add_store_rejects_missing_checklist(self):
+        with temp_dist() as dst:
+            cand = bd.load_json(os.path.join(bd.DIST, "intake", "example-store.json"))
+            cand["id"] = "newstore-bad"
+            del cand["verification_checklist"]["pd_allowed"]
+            p = os.path.join(dst, "bad-store.json")
+            bd.write_json(p, cand)
+            self.assertEqual(bd.cmd_add_store(argparse_ns(add_store=p)), 1)
+
+
+def argparse_ns(**kw):
+    import argparse
+    return argparse.Namespace(**kw)
+
+
+class DispatcherTest(unittest.TestCase):
+    def setUp(self):
+        self.stores, self.cat, self.queue, self.disc = load_all()
+        self.by = {s["id"]: s for s in self.stores["stores"]}
+        self.book = next(b for b in self.cat["acquired_books"] if b["book_id"] == "vol001-o-henry")
+        self.ldoc = bd.load_json(os.path.join(bd.LISTINGS_DIR, "vol001-o-henry.json"))
+        self.listing = self.ldoc["channels"]["gumroad"]
+        self.desc = self.ldoc["descriptions"][self.listing["description_ref"]]
+        self.item = next(it for it in self.queue["items"] if it["id"] == "vol001-o-henry-ko__gumroad")
+        self.empty_ledger = {"days": {}, "store_last_attempt_at": {}}
+
+    def passed_copy(self):
+        b = copy.deepcopy(self.book)
+        b["review_status"] = "passed"
+        for e in b["editions"]:
+            if e["edition_id"] == "vol001-o-henry-ko":
+                e["status"] = "ready"
+        return b
+
+    def test_dry_run_default_and_guard_blocks_review(self):
+        ev = ud.evaluate_item(self.item, self.by["gumroad"], self.book, self.listing, self.empty_ledger, description_md=self.desc)
+        self.assertFalse(ev["allowed"])
+        self.assertIn("review_not_passed", ev["reasons"])
+        self.assertEqual(ev["guards"]["effective_daily_cap"], 1)
+        self.assertEqual(ev["guards"]["upload_cooldown_minutes"], 1440)
+        # dry-run 은 네트워크 0건
+        self.assertEqual(ud.main(["--json"]), 0)
+        rep = bd.load_json(ud.REPORT_FILE)
+        self.assertEqual(rep["network_calls"], 0)
+        self.assertIn(rep["mode"], ("dry_run", "dry_run_no_token"))
+        self.assertEqual(rep["would_upload"], 0)
+
+    def test_guard_allows_only_when_review_passed(self):
+        b = self.passed_copy()
+        ev = ud.evaluate_item(self.item, self.by["gumroad"], b, self.listing, self.empty_ledger, description_md=self.desc)
+        self.assertTrue(ev["allowed"], ev["reasons"])
+        self.assertGreaterEqual(ev["net"]["gate_net_krw"], 1000)
+
+    def test_daily_cap_reached_carries_to_next_day(self):
+        b = self.passed_copy()
+        now = dt.datetime(2026, 12, 29, 15, 0, tzinfo=KST)
+        day = now.strftime("%Y-%m-%d")
+        ledger = {"days": {day: {"gumroad": {"attempts": 1, "uploaded": 1, "last_at": None}}}, "store_last_attempt_at": {}}
+        ev = ud.evaluate_item(self.item, self.by["gumroad"], b, self.listing, ledger, now=now, description_md=self.desc)
+        self.assertFalse(ev["allowed"])
+        self.assertIn("daily_cap_reached", ev["reasons"])
+        self.assertTrue(ev["guards"]["next_available_at"].startswith("2026-12-30T00:00:00"))
+
+    def test_cooldown_blocks(self):
+        b = self.passed_copy()
+        now = dt.datetime(2026, 12, 29, 15, 0, tzinfo=KST)
+        last = (now - dt.timedelta(minutes=60)).isoformat(timespec="seconds")
+        ledger = {"days": {}, "store_last_attempt_at": {"gumroad": last}}
+        ev = ud.evaluate_item(self.item, self.by["gumroad"], b, self.listing, ledger, now=now, description_md=self.desc)
+        self.assertFalse(ev["allowed"])
+        self.assertIn("cooldown_active", ev["reasons"])
+
+    def test_kdp_cap_three_and_bulk_risk_high(self):
+        b = self.passed_copy()
+        kdp_item = next(it for it in self.queue["items"] if it["store_id"] == "amazon-kdp")
+        now = dt.datetime(2026, 12, 29, 15, 0, tzinfo=KST)
+        day = now.strftime("%Y-%m-%d")
+        ledger = {"days": {day: {"amazon-kdp": {"attempts": 3, "uploaded": 3, "last_at": None}}}, "store_last_attempt_at": {}}
+        ev = ud.evaluate_item(kdp_item, self.by["amazon-kdp"], b, None, ledger, now=now)
+        self.assertIn("daily_cap_reached", ev["reasons"])
+        self.assertEqual(ev["guards"]["effective_daily_cap"], 3)
+        # bulk_risk high → 차단
+        fake_store = copy.deepcopy(self.by["gumroad"]); fake_store["bulk_risk"] = "high"
+        ev2 = ud.evaluate_item(self.item, fake_store, b, self.listing, self.empty_ledger, description_md=self.desc)
+        self.assertIn("high_bulk_risk_manual_review", ev2["reasons"])
+
+    def test_net_floor_blocks_cheap_price(self):
+        b = self.passed_copy()
+        b["price"] = dict(b["price"]); b["price"]["usd"] = 0.49
+        kdp_item = next(it for it in self.queue["items"] if it["store_id"] == "amazon-kdp")
+        ev = ud.evaluate_item(kdp_item, self.by["amazon-kdp"], b, None, self.empty_ledger)
+        self.assertIn("net_below_1000", ev["reasons"])
+
+    def test_gumroad_payload_shape(self):
+        p = ud.build_gumroad_payload(self.item, self.book, self.listing, self.desc)
+        self.assertEqual(p["endpoint"], "https://api.gumroad.com/v2/products")
+        self.assertEqual(p["form"]["price"], 399)
+        self.assertEqual(p["form"]["price_currency_type"], "usd")
+        self.assertEqual(p["form"]["native_type"], "ebook")
+        self.assertIn("<p>", p["form"]["description"])
+        self.assertEqual(p["upload_file"]["name"], "classic_vol001_o_henry_kr.pdf")
+        self.assertNotIn("access_token=", json.dumps(p["form"], ensure_ascii=False))
+        self.assertEqual(p["price_check"]["min_net_krw"], 1000)
+
+    def test_upload_mode_mapping(self):
+        self.assertEqual(ud.upload_mode_for(self.by["gumroad"]), "api_ready")
+        self.assertEqual(ud.upload_mode_for(self.by["payhip"]), "browser_queue")
+        self.assertEqual(ud.upload_mode_for(self.by["jakkawa"]), "browser_queue")
+        self.assertEqual(ud.upload_mode_for(self.by["bookk"]), "browser_queue")
+        self.assertEqual(ud.upload_mode_for(self.by["ctee"]), "browser_queue")
+        self.assertEqual(ud.upload_mode_for(self.by["kofi"]), "browser_queue")
+        self.assertEqual(ud.upload_mode_for(self.by["amazon-kdp"]), "needs_1time_auth")
+        self.assertEqual(ud.upload_mode_for(self.by["authors-republic"]), "needs_1time_auth")
+        self.assertEqual(ud.upload_mode_for(self.by["apple-books"]), "needs_1time_auth")
+        self.assertEqual(ud.upload_mode_for(self.by["lulu"]), "needs_1time_auth")
+        self.assertEqual(ud.upload_mode_for(self.by["bn-press"]), "blocked")
+        self.assertEqual(ud.upload_mode_for(self.by["voices-by-inaudio"]), "blocked")
+
+
+class PublicArtifactsTest(unittest.TestCase):
+    def test_books_html_markers_and_no_pii(self):
+        html = open(bd.BOOKS_HTML, encoding="utf-8").read()
+        for marker in ("제미나이", "피클", "세계 K2", "하드게이트", "data/book-distribution/summary.json",
+                       "입점 판매처", "책 카탈로그", "업로드 대기열", "신규 판매처 확장",
+                       "자동 API 가능", "브라우저 업로드 대기", "1회 인증 필요"):
+            self.assertIn(marker, html)
+        self.assertEqual(bd.scan_pii(html, "books.html"), [])
+
+    def test_public_files_pii_clean(self):
+        for root, _d, files in os.walk(bd.DIST):
+            for fn in files:
+                if fn.endswith((".json", ".md")):
+                    p = os.path.join(root, fn)
+                    txt = open(p, encoding="utf-8").read()
+                    self.assertEqual(bd.scan_pii(txt, fn), [], fn)
+
+    def test_cli_verify_exit_zero(self):
+        r = subprocess.run([sys.executable, os.path.join(HERE, "scripts", "book_distribution.py"), "--verify"],
+                           capture_output=True, text=True, cwd=HERE)
+        self.assertEqual(r.returncode, 0, r.stdout[-500:] + r.stderr[-500:])
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

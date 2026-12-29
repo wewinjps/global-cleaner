@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-29T13:55:33+09:00",
+ "total": 100,
+ "shard_size": 10,
+ "shards": [
+  {
+   "batch": "Batch_01",
+   "file": "data/book-distribution/catalog/batch_01.json",
+   "count": 10,
+   "vols": "#001~#010",
+   "bytes": 8598
+  },
+  {
+   "batch": "Batch_02",
+   "file": "data/book-distribution/catalog/batch_02.json",
+   "count": 10,
+   "vols": "#011~#020",
+   "bytes": 8884
+  },
+  {
+   "batch": "Batch_03",
+   "file": "data/book-distribution/catalog/batch_03.json",
+   "count": 10,
+   "vols": "#021~#030",
+   "bytes": 8985
+  },
+  {
+   "batch": "Batch_04",
+   "file": "data/book-distribution/catalog/batch_04.json",
+   "count": 10,
+   "vols": "#031~#040",
+   "bytes": 8224
+  },
+  {
+   "batch": "Batch_05",
+   "file": "data/book-distribution/catalog/batch_05.json",
+   "count": 10,
+   "vols": "#041~#050",
+   "bytes": 8234
+  },
+  {
+   "batch": "Batch_06",
+   "file": "data/book-distribution/catalog/batch_06.json",
+   "count": 10,
+   "vols": "#051~#060",
+   "bytes": 8409
+  },
+  {
+   "batch": "Batch_07",
+   "file": "data/book-distribution/catalog/batch_07.json",
+   "count": 10,
+   "vols": "#061~#070",
+   "bytes": 8583
+  },
+  {
+   "batch": "Batch_08",
+   "file": "data/book-distribution/catalog/batch_08.json",
+   "count": 10,
+   "vols": "#071~#080",
+   "bytes": 8521
+  },
+  {
+   "batch": "Batch_09",
+   "file": "data/book-distribution/catalog/batch_09.json",
+   "count": 10,
+   "vols": "#081~#090",
+   "bytes": 8572
+  },
+  {
+   "batch": "Batch_10",
+   "file": "data/book-distribution/catalog/batch_10.json",
+   "count": 10,
+   "vols": "#091~#100",
+   "bytes": 8848
+  }
+ ],
+ "acquired": [
+  {
+   "book_id": "vol001-o-henry",
+   "title_kr": "오 헨리 베스트 단편선",
+   "review_status": "fix_needed",
+   "pages": 132,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol001-o-henry.json"
+  }
+ ],
+ "scale_rule": {
+  "now": "100권 → 샤드 10개 (권당 배치 10권, 각 ≈10KB)",
+  "at_10000": "10,000권 → 샤드 100개(100권/샤드, 각 ≈80~100KB) + index.json(≈25KB). books.html 은 배치 선택 시 해당 샤드 1개만 지연 로드.",
+  "rule": "catalog.json 이 카탈로그 인덱스(요약)로 전환되면 books 대신 shards[] 를 읽는다. load_catalog_books() 가 두 형태 모두 지원."
+ }
+}

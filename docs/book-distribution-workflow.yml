@@ -1,0 +1,86 @@
+# ⚠ 1회 수동 적용 필요 — 이 파일은 GitHub Actions 워크플로 원본입니다.
+#   현재 GitHub 연결 토큰에 `workflows` 권한이 없어 `.github/workflows/book-distribution.yml` 로
+#   직접 푸시하면 GitHub 이 거부합니다(refusing to allow a GitHub App to create or update workflow ... without `workflows` permission).
+#   적용 방법(택1, 1회):
+#     1) GitHub 웹 에디터로 새 파일 `.github/workflows/book-distribution.yml` 을 만들어 이 파일 내용을 그대로 붙여넣고 커밋.
+#     2) 또는 `workflows` 쓰기 권한이 있는 토큰/계정으로 `cp docs/book-distribution-workflow.yml .github/workflows/book-distribution.yml && git push`.
+#   적용 전에도 push 트리거는 없을 뿐, `--verify`·단위 테스트·빌드 명령은 로컬/GitHub 어디서나 동일하게 동작합니다.
+#
+name: book-distribution
+
+# 세계 K2 — 도서 판매처·입점 전담 파이프 (0원 · 무료 GitHub Actions)
+# push(관련 경로) + 수동 실행 + 매일 1회 KST 07:17(UTC 22:17) → 하드게이트 검증 → 단위 테스트
+# → 큐·샤딩·리스팅·가격검산·요약 자동 갱신 → 변경 있을 때만 [skip ci] 커밋.
+# 실제 외부 업로드/결제 없음 (upload_dispatcher 는 dry-run 전용 · 토큰 미사용).
+
+on:
+  push:
+    paths:
+      - "data/book-distribution/**"
+      - "scripts/book_distribution.py"
+      - "scripts/upload_dispatcher.py"
+      - "tests/test_book_distribution.py"
+      - "books.html"
+      - ".github/workflows/book-distribution.yml"
+  workflow_dispatch:
+  schedule:
+    - cron: "17 22 * * *"   # KST 07:17 매일 1회 (비피크 오프셋)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: book-distribution
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 저장소 가져오기
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 파이썬 준비 (표준 라이브러리만 · pip 0건)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 하드게이트 전수 검증
+        run: python scripts/book_distribution.py --verify
+
+      - name: 단위 테스트
+        run: python -m unittest discover -s tests -p "test_book_distribution.py" -v
+
+      - name: 큐 재계산 (실제 확보 책 기준 컴팩트 큐)
+        run: python scripts/book_distribution.py --build-queue
+
+      - name: 카탈로그 샤딩 갱신
+        run: python scripts/book_distribution.py --build-shards
+
+      - name: 리스팅 초안 갱신
+        run: python scripts/book_distribution.py --build-listings
+
+      - name: 가격·실수령 검산
+        run: python scripts/book_distribution.py --price-check
+
+      - name: 요약 지표 갱신
+        run: python scripts/book_distribution.py --stats
+
+      - name: 업로드 디스패처 dry-run 점검 (네트워크 0건)
+        run: python scripts/upload_dispatcher.py --json > /dev/null
+
+      - name: 변경분 커밋 · 푸시
+        run: |
+          git config user.name "book-distribution[bot]"
+          git config user.email "book-distribution@users.noreply.github.com"
+          git add data/book-distribution/
+          if git diff --cached --quiet; then
+            echo "바뀐 것이 없습니다."
+            exit 0
+          fi
+          git commit -m "chore(book-dist): 자동 갱신 — 큐·샤딩·리스팅·요약 [skip ci]"
+          git pull --rebase --autostash origin main || true
+          git push origin HEAD:main

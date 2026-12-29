@@ -1,0 +1,226 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-29T13:55:58+09:00",
+ "updated_at_kst": "2026-12-29 13:55 KST",
+ "app": "세계 (글로벌클리너) — K2 도서 판매처·입점 전담 파이프",
+ "public_url": "https://wewinjps.github.io/global-cleaner/books.html",
+ "division_of_labor": [
+  {
+   "who": "제미나이",
+   "role": "책 제작",
+   "desc": "원고·번역·PDF/EPUB·표지·오디오북 제작 → 인테이크 JSON으로 전달 (--ingest 1줄 등록)"
+  },
+  {
+   "who": "피클",
+   "role": "전 세계 판매처 계속 연결·개통·신규 발굴",
+   "desc": "84곳 DB 갱신, W-8BEN 등 1회 인증 안내, 84곳 밖 신규 0원 판매처 발굴 → 7항목 검증 후 --add-store 편입"
+  },
+  {
+   "who": "세계 K2 앱",
+   "role": "각 사이트 업로드 실행·큐 관리·결과 추적",
+   "desc": "scripts/upload_dispatcher.py + upload-queue.json + books.html — 상한·쿨다운 하드가드로 계정 정지 0건 유지"
+  }
+ ],
+ "hard_gate": {
+  "status": "ON",
+  "rules": [
+   "AI·저작권(PD) 게이트",
+   "실수령 1,000원+ 하한",
+   "금지 브랜드 하드차단",
+   "PII·비밀값 0건",
+   "daily_upload_cap·쿨다운·bulk_risk 하드가드",
+   "허위 실적 0건(live_url+product_id 필수)"
+  ]
+ },
+ "kpi": {
+  "acquired_books": 1,
+  "catalog_master": 100,
+  "storefronts_total": 85,
+  "live_storefronts": 6,
+  "needs_1time_action_accounts": 6,
+  "needs_1time_action_storefronts": 9,
+  "upload_queue_total": 11,
+  "upload_queue_uploaded": 0,
+  "upload_queue_not_uploaded": 11,
+  "forbidden_hard_blocked": 5,
+  "blocked_or_paid": 21,
+  "original_only": 1,
+  "via_aggregator": 27,
+  "not_started": 16
+ },
+ "queue": {
+  "by_upload_mode": {
+   "api_ready": 1,
+   "browser_queue": 5,
+   "needs_1time_auth": 5,
+   "blocked": 0
+  },
+  "by_queue_state": {
+   "ready_for_api": 0,
+   "queued_browser": 0,
+   "needs_1time_auth": 0,
+   "waiting_asset": 2,
+   "needs_review_fix": 9,
+   "uploaded": 0,
+   "failed": 0,
+   "blocked": 0
+  }
+ },
+ "stores_by_status": {
+  "needs_1time_action": 9,
+  "live_ready": 6,
+  "not_started": 16,
+  "via_aggregator": 27,
+  "blocked_or_paid": 21,
+  "forbidden": 5,
+  "original_only": 1
+ },
+ "stores_by_region": {
+  "KR": 13,
+  "JP": 10,
+  "CN_TW": 6,
+  "NA": 17,
+  "UK_AU_NZ": 5,
+  "EU": 12,
+  "NORDICS_EE": 6,
+  "LATAM_ME_IN_SEA": 8,
+  "LIBRARY": 8
+ },
+ "store_status_labels": {
+  "live_ready": "LIVE — 계정 개통·무료·PD 허용. 즉시 업로드 가능",
+  "needs_1time_action": "1회 본인 인증/세무(W-8BEN 등) 후 업로드 가능",
+  "original_only": "오리지널(비PD) 신작 전용 — PD 고서 업로드 금지",
+  "blocked_or_paid": "현재 차단 또는 유료 경로뿐 (0원 원칙 제외)",
+  "forbidden": "절대 금지 — 하드차단",
+  "via_aggregator": "대행사·유통사 경유 전용 (직접 업로드 대상 아님)",
+  "not_started": "미개통 · 검증 필요"
+ },
+ "api_capable_stores": [
+  "gumroad"
+ ],
+ "catalog": {
+  "total": 100,
+  "acquired": 1,
+  "stats": {
+   "total": 100,
+   "batches": 10,
+   "authors": 46,
+   "avg_pages": 151.3,
+   "max_death_year": 1951,
+   "min_pages": 118,
+   "max_pages": 268,
+   "by_batch": {
+    "Batch_01": 10,
+    "Batch_02": 10,
+    "Batch_03": 10,
+    "Batch_04": 10,
+    "Batch_05": 10,
+    "Batch_06": 10,
+    "Batch_07": 10,
+    "Batch_08": 10,
+    "Batch_09": 10,
+    "Batch_10": 10
+   },
+   "by_genre": {
+    "미스터리/추리": 20,
+    "반전/휴먼 단편": 22,
+    "심리/환상/SF": 28,
+    "세계 문학": 20,
+    "한국 근대/동양 고전": 10
+   },
+   "by_tier": {
+    "standard": 79,
+    "featured": 19,
+    "premium": 2
+   }
+  },
+  "tier_counts": {
+   "standard": 79,
+   "featured": 19,
+   "premium": 2
+  },
+  "flags": {
+   "us_95_year_rule_check": [
+    "#062",
+    "#091",
+    "#092"
+   ],
+   "us_95_year_rule_note": "1951년 사망 3권 — 한국은 사후 70년 만료. 해외(미국 95년 룰) 발행 전 각 작품 초판 연도(≤1930) 개별 재확인 필요.",
+   "o_henry_overlap_review": [
+    "#021",
+    "#022",
+    "#023",
+    "#024",
+    "#025"
+   ],
+   "o_henry_overlap_note": "오 헨리 5권(#021~#025) — vol001 「오 헨리 베스트 단편선」(10편)과 중복 매핑 정리 필요."
+  }
+ },
+ "acquired": [
+  {
+   "book_id": "vol001-o-henry",
+   "title_kr": "오 헨리 베스트 단편선",
+   "title_en": "Selected Short Stories of O. Henry (Korean Edition)",
+   "review_status": "fix_needed",
+   "review_issues": [
+    {
+     "page": 5,
+     "issue": "차례 점선 CSS 어긋남",
+     "severity": "must_fix"
+    },
+    {
+     "page": 132,
+     "issue": "판권지 줄바꿈",
+     "severity": "must_fix"
+    }
+   ],
+   "pages": 132,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol001_o_henry_kr.pdf",
+     "kind": "pdf",
+     "bytes": 1655169
+    },
+    {
+     "name": "cover_vol001_o_henry.png",
+     "kind": "cover",
+     "bytes": 287363
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 6339
+    }
+   ],
+   "tier": "standard"
+  }
+ ],
+ "discovery": {
+  "candidates": 4,
+  "needs_verification": 4,
+  "excluded": 4
+ },
+ "scale_plan": {
+  "target_books": 10000,
+  "queueable_stores_per_book": 11,
+  "math": {
+   "all_store_combos_10000x85": 850000,
+   "queueable_combos_10000x11": 110000,
+   "catalog_shards_at_10000": "100 files × 100 books (≈80~100KB each) + index.json",
+   "queue_shards_at_10000": "55 files × 2,000 items (≈1.8MB each)",
+   "listings_at_10000": "10,000 files × ≈45~55KB ≈ 450MB — 활성 큐 책만 생성·지연 로드, 100권 단위 샤드로 묶으면 ≈100파일",
+   "stores_json": "85 → ≤300 rows (≈0.6MB max)",
+   "page_initial_load": "summary.json + stores.json + upload-queue.json(현재 1샤드) — 카탈로그·리스팅은 지연 로드"
+  },
+  "shard_rule": "catalog/index.json + catalog/batch_XX.json / 큐 2,000행 샤드 / 완료분 queue/archive/YYYY-MM.jsonl"
+ },
+ "verify": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 0
+ }
+}

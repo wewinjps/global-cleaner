@@ -1,0 +1,1787 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""🌍 세계 K2 — 도서 판매처·입점 전담 파이프 (book distribution pipeline, 표준 라이브러리만 · pip 0건).
+
+3분업 구조
+  · 제미나이   — 책 제작 (원고·번역·PDF/EPUB·표지·오디오북 → 인테이크 JSON 전달)
+  · 피클       — 전 세계 판매처 계속 연결·개통·신규 발굴 (84곳 DB 갱신, 1회 인증 안내, 신규 거래처 7항목 검증)
+  · 세계 K2 앱 — 각 사이트 업로드 실행·큐 관리·결과 추적 (이 스크립트 + upload_dispatcher.py + books.html)
+
+명령
+  --verify                  하드게이트 전수 검사 (금지 브랜드·유료 채널·PII·1,000원 하한·플래그·스키마·샤딩)
+  --price-check             장수×퀄리티 차등가 + 플랫폼별 실수령 검산 (1,000원 미달 시 자동 상향)
+  --ingest <book.json>      제미나이 신규 책 1권을 카탈로그·업로드 큐·리스팅에 자동 등록
+  --build-listings          책별·판매처별 복붙용 마크다운 리스팅 초안 생성
+  --build-shards            catalog/index.json + catalog/batch_XX.json 샤딩 재생성 (10,000권+ 확장)
+  --build-queue             upload-queue.json 재계산 (실제 확보 책 기준)
+  --add-store <store.json>  신규 거래처 7항목 검증 → 통과 시 LIVE_READY/NEEDS_1TIME_ACTION, 실패 시 자동 차단
+  --stats                   summary.json 갱신
+
+하드 룰
+  · 0원·무료 · 기존 타 앱/서버 영향 0% · 공개 저장소에 secrets/평문 키/개인정보 0건
+  · 금지 브랜드(B&N Press·Kobo W.L. PD·D2D·audiobook.jp·StreetLib·ACX 직접·Voices by INaudio[PD금지])는
+    업로드 큐에 절대 못 들어오게 코드 레벨 하드게이트로 차단
+  · 실수령 1,000원 미만이면 자동 상향. 허위 실적 0건 (live_url·platform_product_id 없으면 uploaded 아님)
+  · 미확인 상한·수수료는 지어내지 않고 null + '검증 필요'로 둔다
+"""
+import argparse
+import copy
+import datetime as dt
+import hashlib
+import json
+import os
+import re
+import sys
+from collections import Counter
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DIST = os.path.join(HERE, "data", "book-distribution")
+STORES_FILE = os.path.join(DIST, "stores.json")
+CATALOG_FILE = os.path.join(DIST, "catalog.json")
+QUEUE_FILE = os.path.join(DIST, "upload-queue.json")
+DISCOVERY_FILE = os.path.join(DIST, "storefront-discovery-log.json")
+SUMMARY_FILE = os.path.join(DIST, "summary.json")
+PRICE_CHECK_FILE = os.path.join(DIST, "price-check.json")
+VERIFY_FILE = os.path.join(DIST, "verify-report.json")
+LISTINGS_DIR = os.path.join(DIST, "listings")
+CATALOG_DIR = os.path.join(DIST, "catalog")
+ACQUIRED_DIR = os.path.join(DIST, "acquired")
+BOOKS_HTML = os.path.join(HERE, "books.html")
+README_DIST = os.path.join(DIST, "README.md")
+
+KST = dt.timezone(dt.timedelta(hours=9))
+USD_KRW = 1400
+MIN_NET_KRW = 1000
+KBASE = "https://wewinjps.github.io/global-cleaner/"
+
+# ── 상태·모드 열거 ─────────────────────────────────────────────────────────
+STORE_STATUSES = ("live_ready", "needs_1time_action", "original_only", "blocked_or_paid",
+                  "forbidden", "via_aggregator", "not_started")
+UPLOAD_MODES = ("api_ready", "browser_queue", "needs_1time_auth", "blocked")
+QUEUE_STATES = ("ready_for_api", "queued_browser", "needs_1time_auth", "waiting_asset",
+                "needs_review_fix", "uploaded", "failed", "blocked")
+BULK_RISKS = ("low", "medium", "high", "forbidden")
+CHECKLIST_KEYS = ("cost_zero", "pd_allowed", "ai_allowed", "lang_kr_or_en", "payout_kr",
+                  "tax_w8ben", "account_ban_risk")
+ALLOWED_BRANDS = ("MoneyArchiveLab", "Studio Haebom", "Haebom Studio", "꿀팁노트")
+
+EXPECTED_LIVE = {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee"}
+EXPECTED_FORBIDDEN = {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it"}
+EXPECTED_ORIGINAL_ONLY = {"voices-by-inaudio"}
+EXPECTED_NEEDS_ACCOUNTS = {"upaper", "amazon-kdp", "apple-books", "authors-republic", "spotify-for-authors", "lulu"}
+API_CAPABLE_STORES = {"gumroad"}
+
+# 금지 브랜드 — 업로드 큐·리스팅·페이로드에 절대 등장하면 안 된다 (하드게이트)
+FORBIDDEN_BRAND_TERMS = (
+    "Barnes & Noble", "Barnes and Noble", "B&N Press", "audiobook.jp", "StreetLib",
+    "ACX", "Kobo Writing Life", "Draft2Digital", "D2D", "Voices by INaudio",
+    "Google Play Books", "INaudio",
+)
+
+# ── PII / 비밀값 스캔 (생성 데이터·공개 화면 전용) ──────────────────────────
+PII_PATTERNS = [
+    r"장\s*평\s*세", r"평\s*세", r"Pyoung\s*Se", r"JANG\s*PYEONG",
+    r"그린마트", r"진주면사무소", r"위즈덤", r"온달맛집",
+    r"010[-\s]?9101", r"349[-\s]?0206", r"7000[-\s]?1858",
+    r"100458", r"10047777",
+    r"@nate\.com", r"@gmail\.com",
+    r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}",
+    r"주민등록번호\s*[:：]?\s*\d{6}", r"\b\d{6}[-\s]?\d{7}\b",
+]
+SECRET_PATTERNS = [
+    r"sk-[A-Za-z0-9]{20,}", r"ghp_[A-Za-z0-9]{20,}", r"github_pat_[A-Za-z0-9_]{20,}",
+    r"AIza[0-9A-Za-z_\-]{20,}", r"AKIA[0-9A-Z]{12,}",
+    r"Bearer\s+[A-Za-z0-9\-\._]{20,}",
+    r"eyJ[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{10,}",
+    r"(?:access_token|api_key|apikey|secret_key)\s*[=:]\s*['\"]?[A-Za-z0-9_\-]{16,}",
+]
+PII_COMPILED = [re.compile(p, re.I) for p in PII_PATTERNS]
+SECRET_COMPILED = [re.compile(p) for p in SECRET_PATTERNS]
+
+TIERS = [
+    {"tier": "light", "label": "경량 (30~99쪽 · 기본 편집)", "pages_min": 30, "pages_max": 99,
+     "krw": 2900, "usd": 2.99, "bundle_krw": 4900, "bundle_usd": 4.99},
+    {"tier": "standard", "label": "표준 (100~159쪽 · 주석·해설 완비)", "pages_min": 100, "pages_max": 159,
+     "krw": 4900, "usd": 3.99, "bundle_krw": 6900, "bundle_usd": 5.99},
+    {"tier": "featured", "label": "장편·고급 (160~239쪽 · 심화 주석·삽화·부록)", "pages_min": 160, "pages_max": 239,
+     "krw": 6900, "usd": 4.99, "bundle_krw": 8900, "bundle_usd": 6.99},
+    {"tier": "premium", "label": "특대·프리미엄 (240쪽+ 또는 전자책+오디오북 완전체)", "pages_min": 240, "pages_max": 9999,
+     "krw": 7900, "usd": 6.99, "bundle_krw": 9900, "bundle_usd": 8.99},
+]
+
+
+# ── 기본 IO ────────────────────────────────────────────────────────────────
+def now_kst():
+    return dt.datetime.now(KST)
+
+
+def now_iso():
+    return now_kst().isoformat(timespec="seconds")
+
+
+def today_kst():
+    return now_kst().strftime("%Y-%m-%d")
+
+
+def load_json(path):
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def write_json(path, obj):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+
+
+def sha256_file(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+# ── 스캔 ───────────────────────────────────────────────────────────────────
+def scan_pii(text, label="", limit=20):
+    hits = []
+    for pat in PII_COMPILED:
+        for m in pat.finditer(text):
+            s = max(0, m.start() - 18)
+            hits.append({"kind": "pii", "label": label, "match": m.group(0)[:40],
+                         "context": text[s:m.end() + 18].replace("\n", " ")[:120]})
+            if len(hits) >= limit:
+                return hits
+    for pat in SECRET_COMPILED:
+        for m in pat.finditer(text):
+            hits.append({"kind": "secret", "label": label, "match": m.group(0)[:20] + "…",
+                         "context": "(redacted)"})
+            if len(hits) >= limit:
+                return hits
+    return hits
+
+
+def scan_forbidden_terms(text, label=""):
+    hits = []
+    low = text.lower()
+    for term in FORBIDDEN_BRAND_TERMS:
+        if term.lower() in low:
+            idx = low.find(term.lower())
+            hits.append({"kind": "forbidden_brand", "label": label, "match": term,
+                         "context": text[max(0, idx - 20):idx + len(term) + 20].replace("\n", " ")[:120]})
+    return hits
+
+
+# ── 가격·실수령 ────────────────────────────────────────────────────────────
+def tier_for_pages(pages):
+    for t in TIERS:
+        if t["pages_min"] <= int(pages) <= t["pages_max"]:
+            return t
+    return TIERS[0]
+
+
+def default_price(pages):
+    t = tier_for_pages(pages)
+    return {"tier": t["tier"], "tier_label": t["label"], "krw": t["krw"], "usd": t["usd"],
+            "bundle_krw": t["bundle_krw"], "bundle_usd": t["bundle_usd"]}
+
+
+def file_mb_of(book):
+    """대표 본문(전자책) 파일 크기(MiB) — KDP 전송비 검산용."""
+    for f in book.get("files", []):
+        if f.get("kind") in ("pdf", "epub") and f.get("bytes"):
+            return round(f["bytes"] / 1048576.0, 2)
+    return 1.0
+
+
+def charge_currency(store):
+    fee = store.get("fee_model") or {}
+    return "KRW" if fee.get("type") == "krw" else "USD"
+
+
+def list_price(book_price, store):
+    if charge_currency(store) == "KRW":
+        return {"currency": "KRW", "amount": int(book_price["krw"])}
+    return {"currency": "USD", "amount": round(float(book_price["usd"]), 2)}
+
+
+def net_scenarios(fee, usd, krw, file_mb):
+    """플랫폼별 예상 실수령 검산. gate_net_krw = 보수 시나리오 중 최저."""
+    scenarios = []
+    if not fee:
+        return {"scenarios": [], "gate_net_krw": None, "passes_min_net": None}
+    t = fee.get("type")
+    if t == "krw":
+        pcts = [("standard", fee["pct"])]
+        if fee.get("alt_pct") is not None:
+            pcts.append(("alt", fee["alt_pct"]))
+        for name, pct in pcts:
+            net_krw = int(round(krw * pct))
+            scenarios.append({"name": name, "pct": pct, "net_krw": net_krw,
+                              "note": f"{int(round(pct * 100))}% 적용"})
+    elif t == "usd":
+        base = usd * fee["pct"] - fee.get("fixed_usd", 0.0)
+        scenarios.append({"name": "standard", "net_usd": round(base, 2),
+                          "net_krw": int(round(base * USD_KRW)), "note": "수수료·결제비 공제"})
+        if fee.get("withhold_conservative"):
+            cons = base * 0.9
+            scenarios.append({"name": "conservative_w8ben", "net_usd": round(cons, 2),
+                              "net_krw": int(round(cons * USD_KRW)), "note": "W-8BEN 10% 보수 차감"})
+    elif t == "kdp":
+        wh = 0.9 if fee.get("withhold_conservative") else 1.0
+        if fee["band_low"] <= usd <= fee["band_high"]:
+            high = (usd * fee["pct_high"] - file_mb * fee["delivery_per_mb"]) * wh
+            scenarios.append({"name": "royalty_70", "net_usd": round(high, 2),
+                              "net_krw": int(round(high * USD_KRW)),
+                              "note": f"70% − 전송비 ${round(file_mb * fee['delivery_per_mb'], 2)} − W-8BEN 10% 보수"})
+        low = usd * fee["pct_low"] * wh
+        scenarios.append({"name": "pd_cap_35", "net_usd": round(low, 2),
+                          "net_krw": int(round(low * USD_KRW)), "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"})
+    else:
+        return {"scenarios": [], "gate_net_krw": None, "passes_min_net": None}
+    gate = min(s["net_krw"] for s in scenarios)
+    return {"scenarios": scenarios, "gate_net_krw": gate, "passes_min_net": gate >= MIN_NET_KRW}
+
+
+def ensure_min_net(fee, usd, krw, file_mb):
+    """실수령 1,000원 미만이면 가격을 자동 상향해 돌려준다."""
+    if not fee:
+        return {"usd": usd, "krw": krw, "adjusted": False, "steps": 0, "gate_net_krw": None}
+    usd2, krw2 = float(usd), int(krw)
+    if fee.get("type") == "kdp" and usd2 < fee.get("min_price", 0.99):
+        usd2 = float(fee["min_price"])
+    steps = 0
+    for _ in range(400):
+        res = net_scenarios(fee, usd2, krw2, file_mb)
+        if res["gate_net_krw"] is None or res["gate_net_krw"] >= MIN_NET_KRW:
+            break
+        if fee.get("type") == "krw":
+            krw2 += 100
+        else:
+            usd2 = round(usd2 + 0.50, 2)
+        steps += 1
+    res = net_scenarios(fee, usd2, krw2, file_mb)
+    return {"usd": round(usd2, 2), "krw": int(krw2), "adjusted": steps > 0, "steps": steps,
+            "gate_net_krw": res["gate_net_krw"]}
+
+
+# ── 상한·쿨다운 하드가드 ────────────────────────────────────────────────────
+def effective_daily_cap(store):
+    cap = store.get("daily_upload_cap")
+    if store.get("status") == "forbidden":
+        return 0
+    if cap == 0:
+        return 0
+    if isinstance(cap, bool):
+        return 1
+    if isinstance(cap, int):
+        return cap
+    if cap == "20_per_week":
+        return 2
+    if cap == "1_sequential_review":
+        return 1
+    if store.get("status") in ("live_ready", "needs_1time_action"):
+        return 1  # 미확인 → 하드가드 기본 1건/일 (권고 1~2건/일 · 검증 필요)
+    return None
+
+
+def apply_guard_fields(store):
+    """신규 거래처에도 상한·쿨다운 하드가드 필드를 자동으로 채운다."""
+    eff = effective_daily_cap(store)
+    store["daily_upload_cap_effective"] = eff
+    if store.get("status") in ("live_ready", "needs_1time_action"):
+        cap = store.get("daily_upload_cap")
+        if cap is None:
+            store["cap_verification"] = "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
+            store["recommended_daily_cap"] = "1~2"
+        elif isinstance(cap, int):
+            store["cap_verification"] = "공식·실측" if not store.get("id", "").startswith("amazon-kdp") else "KDP 공식 정책(2023-09) — 계정당 1일 3 titles"
+            store["recommended_daily_cap"] = str(cap)
+        elif cap == "20_per_week":
+            store["cap_verification"] = "12-24 검증 장부: 주 20권 → 하루 2건 보수 환산"
+            store["recommended_daily_cap"] = "2"
+        elif cap == "1_sequential_review":
+            store["cap_verification"] = "12-24 실측: 추가 도서 1건 단위 순차 심사 → 하루 1건 이하"
+            store["recommended_daily_cap"] = "1"
+        else:
+            store["cap_verification"] = "검증 필요"
+            store["recommended_daily_cap"] = "1"
+        store["upload_cooldown_minutes"] = int(-(-1440 // eff)) if eff and eff > 0 else 1440
+        store["cooldown_basis"] = "공식 쿨다운 아님 — 일일 상한을 24시간에 균등 배분한 보수 간격 (하드가드)"
+    else:
+        store["cap_verification"] = "해당 없음 (업로드 대상 아님)" if store.get("status") != "blocked_or_paid" else "차단 상태"
+        store["recommended_daily_cap"] = "0"
+        store["upload_cooldown_minutes"] = None
+        store["cooldown_basis"] = None
+    return store
+
+
+def uploaded_today(ledger, store_id, date_str=None):
+    d = date_str or today_kst()
+    try:
+        return int(ledger.get("days", {}).get(d, {}).get(store_id, {}).get("uploaded", 0))
+    except Exception:
+        return 0
+
+
+def attempted_today(ledger, store_id, date_str=None):
+    d = date_str or today_kst()
+    try:
+        return int(ledger.get("days", {}).get(d, {}).get(store_id, {}).get("attempts", 0))
+    except Exception:
+        return 0
+
+
+# ── 업로드 모드·큐 ──────────────────────────────────────────────────────────
+def upload_mode_for(store):
+    if store["status"] == "forbidden" or store["status"] not in ("live_ready", "needs_1time_action"):
+        return "blocked"
+    if store["status"] == "needs_1time_action":
+        return "needs_1time_auth"
+    if store["id"] in API_CAPABLE_STORES:
+        return "api_ready"
+    return "browser_queue"
+
+
+def store_supports_edition(store, edition, book):
+    if edition.get("format") not in store.get("formats", []):
+        return False, "format_mismatch"
+    langs = store.get("language_support", [])
+    if "all" not in langs and edition.get("language") not in langs:
+        return False, "language_mismatch"
+    if book.get("is_pd"):
+        if not store.get("pd_allowed") or store.get("pd_policy") not in ("allowed", "conditional", "allowed_direct_only"):
+            return False, "pd_policy_not_allowed"
+    if store.get("bulk_risk") == "forbidden" or store.get("status") == "forbidden":
+        return False, "forbidden"
+    return True, None
+
+
+def planned_store_match(store, edition):
+    """미제작(planned) 에디션은 그 에디션이 있어야만 열리는 대표 판매처에만 큐를 만든다.
+    (예: 영문판 → Amazon KDP[한국어 미지원] / 오디오북 → Author's Republic)"""
+    if edition.get("format") == "ebook" and edition.get("language") == "en":
+        ls = store.get("language_support", [])
+        return "en" in ls and "ko" not in ls and "all" not in ls
+    if edition.get("format") == "audiobook":
+        return store.get("formats") == ["audiobook"] and store["id"] in ("authors-republic", "spotify-for-authors", "voices-by-inaudio")
+    return False
+
+
+def edition_files_available(edition, book):
+    if not edition.get("files"):
+        return False
+    have = {f.get("name") for f in book.get("files", []) if f.get("available")}
+    return all(fn in have for fn in edition["files"])
+
+
+def queue_state_for(book, edition, store):
+    blockers = []
+    files_ok = edition_files_available(edition, book)
+    review_ok = book.get("review_status") == "passed"
+    ed_status = edition.get("status")
+    if ed_status == "fix_needed" or (ed_status == "ready" and not review_ok):
+        state = "needs_review_fix"
+        blockers.append("review_fix_needed")
+    elif ed_status == "planned" or not files_ok:
+        state = "waiting_asset"
+        blockers.append("asset_missing")
+        if edition.get("language") == "en":
+            blockers.append("english_edition_missing")
+        if edition.get("format") == "audiobook":
+            blockers.append("audiobook_missing")
+    elif store.get("status") == "needs_1time_action":
+        state = "needs_1time_auth"
+        blockers.append("one_time_auth_needed")
+    elif store["id"] in API_CAPABLE_STORES:
+        state = "ready_for_api"
+    else:
+        state = "queued_browser"
+    if store.get("status") == "needs_1time_action" and "one_time_auth_needed" not in blockers:
+        blockers.append("one_time_auth_needed")
+    return state, blockers
+
+
+def market_variants_for(store, stores):
+    if not store.get("account_group"):
+        return []
+    return sorted(s["id"] for s in stores
+                  if s["id"] != store["id"] and s.get("account_group") == store["account_group"]
+                  and s.get("is_market_variant"))
+
+
+def build_queue_doc(stores, catalog):
+    store_list = stores["stores"]
+    items = []
+    exclusions = Counter()
+    exclusion_examples = {}
+    for book in catalog.get("acquired_books", []):
+        fm = file_mb_of(book)
+        for ed in book.get("editions", []):
+            for s in store_list:
+                if s["status"] not in ("live_ready", "needs_1time_action"):
+                    continue
+                if s.get("is_market_variant"):
+                    continue
+                is_primary = bool(book.get("editions")) and book["editions"][0].get("edition_id") == ed.get("edition_id")
+                if ed.get("status") == "planned" and not is_primary and not planned_store_match(s, ed):
+                    exclusions["planned_edition_not_target"] += 1
+                    exclusion_examples.setdefault("planned_edition_not_target", s["id"])
+                    continue
+                ok, why = store_supports_edition(s, ed, book)
+                if not ok:
+                    exclusions[why] += 1
+                    exclusion_examples.setdefault(why, s["id"])
+                    continue
+                price = list_price(book["price"], s)
+                fee = s.get("fee_model")
+                chk = ensure_min_net(fee, book["price"]["usd"], book["price"]["krw"], fm) if fee else None
+                if chk and chk["adjusted"]:
+                    if price["currency"] == "KRW":
+                        price["amount"] = chk["krw"]
+                    else:
+                        price["amount"] = chk["usd"]
+                nets = net_scenarios(fee, book["price"]["usd"], book["price"]["krw"], fm) if fee else None
+                if nets and nets["passes_min_net"] is False:
+                    # 상향 후 재계산
+                    nets = net_scenarios(fee, chk["usd"], chk["krw"], fm)
+                state, blockers = queue_state_for(book, ed, s)
+                mode = upload_mode_for(s)
+                item = {
+                    "id": f"{ed['edition_id']}__{s['id']}",
+                    "book_id": book["book_id"],
+                    "edition_id": ed["edition_id"],
+                    "language": ed["language"],
+                    "format": ed["format"],
+                    "store_id": s["id"],
+                    "store_name": s["name"],
+                    "account_group": s.get("account_group", s["id"]),
+                    "market_variants": market_variants_for(s, store_list),
+                    "upload_mode": mode,
+                    "queue_state": state,
+                    "blockers": blockers,
+                    "price": price,
+                    "price_auto_adjusted": bool(chk and chk["adjusted"]),
+                    "net": nets,
+                    "hard_gate": {
+                        "forbidden_brand": "pass",
+                        "pii_clean": "pass",
+                        "pd_allowed": "pass",
+                        "ai_disclosure_present": "pass",
+                        "net_ge_1000": "passed" if (nets and nets["passes_min_net"]) else ("auto_raised" if chk and chk["adjusted"] else "fail"),
+                        "review_passed": book.get("review_status") == "passed",
+                        "asset_ready": edition_files_available(ed, book),
+                        "bulk_risk": s.get("bulk_risk"),
+                        "daily_upload_cap": s.get("daily_upload_cap"),
+                        "daily_upload_cap_effective": s.get("daily_upload_cap_effective"),
+                        "upload_cooldown_minutes": s.get("upload_cooldown_minutes"),
+                        "cap_verification": s.get("cap_verification"),
+                    },
+                    "upload_guard": {
+                        "effective_daily_cap": s.get("daily_upload_cap_effective"),
+                        "cooldown_minutes": s.get("upload_cooldown_minutes"),
+                        "bulk_risk": s.get("bulk_risk"),
+                        "cap_note": s.get("daily_upload_cap_note") or s.get("cap_verification"),
+                    },
+                    "last_attempt_at": None,
+                    "live_url": None,
+                    "platform_product_id": None,
+                    "listing_ref": f"data/book-distribution/listings/{book['book_id']}.json#channels.{s['id']}",
+                    "notes": s.get("one_time_action") if s["status"] == "needs_1time_action" else None,
+                }
+                # 기존 실제 업로드 기록 보존 (허위 실적 0건: live_url·product_id 둘 다 있을 때만 uploaded)
+                items.append(item)
+
+    # 기존 upload-queue.json 이 있으면 실제 업로드 필드(last_attempt_at/live_url/platform_product_id/queue_state) 승계
+    prev = None
+    if os.path.exists(QUEUE_FILE):
+        try:
+            prev = load_json(QUEUE_FILE)
+        except Exception:
+            prev = None
+    if prev and isinstance(prev.get("items"), list):
+        pmap = {it["id"]: it for it in prev["items"] if isinstance(it, dict) and it.get("id")}
+        for it in items:
+            old = pmap.get(it["id"])
+            if not old:
+                continue
+            for k in ("last_attempt_at", "live_url", "platform_product_id"):
+                if old.get(k):
+                    it[k] = old[k]
+            if old.get("live_url") and old.get("platform_product_id"):
+                it["queue_state"] = "uploaded"
+            elif old.get("queue_state") == "failed" and old.get("last_attempt_at"):
+                it["queue_state"] = "failed"
+                it["last_error"] = old.get("last_error")
+
+    by_mode = Counter(it["upload_mode"] for it in items)
+    by_state = Counter(it["queue_state"] for it in items)
+    uploaded = sum(1 for it in items if it["queue_state"] == "uploaded")
+    doc = {
+        "schema": 1,
+        "generated_at": now_iso(),
+        "book": "세계 K2 — 도서 업로드 대기열 (실제 확보 책 기준 컴팩트 큐)",
+        "division": {
+            "제미나이": "책 제작 — 인테이크 JSON 전달",
+            "피클": "전 세계 판매처 연결·개통·신규 발굴 — 이 큐의 판매처·상한·1회 인증을 관리",
+            "세계 K2": "각 사이트 업로드 실행(scripts/upload_dispatcher.py) · 큐 관리 · 결과 추적",
+        },
+        "hard_gate": {
+            "status": "ON",
+            "rules": [
+                "금지 브랜드·유료 채널·PD 불가·ORIGINAL_ONLY·대행사 경유 전용은 큐에 0건 (코드 레벨 차단)",
+                "실수령 1,000원 미만이면 가격 자동 상향",
+                "도서 review_status != passed 이면 업로드 차단(needs_review_fix)",
+                "계정 정지 리스크 0건 최우선 — daily_upload_cap·bulk_risk·쿨다운을 upload_dispatcher.py 가 하드가드로 강제",
+                "미확인 상한은 null + '검증 필요' · 하드가드 기본 1건/일 (권고 1~2건/일)",
+                "업로드 완료는 live_url + platform_product_id 둘 다 있을 때만 uploaded 로 인정",
+            ],
+        },
+        "counts": {
+            "total": len(items), "uploaded": uploaded,
+            "not_uploaded": len(items) - uploaded,
+            "by_upload_mode": {m: by_mode.get(m, 0) for m in UPLOAD_MODES},
+            "by_queue_state": {s: by_state.get(s, 0) for s in QUEUE_STATES},
+        },
+        "exclusion_summary": {
+            "note": "84곳 중 아래 상태는 큐에 절대 들어오지 않는다 (하드게이트).",
+            "by_reason_this_build": dict(exclusions),
+            "examples": exclusion_examples,
+            "by_store_status": dict(Counter(s["status"] for s in store_list)),
+        },
+        "sharding": {
+            "active_file": "data/book-distribution/upload-queue.json",
+            "active_limit": 2000,
+            "shard_dir": "data/book-distribution/queue/",
+            "shard_size": 2000,
+            "archive_dir": "data/book-distribution/queue/archive/",
+            "rule": "활성 큐는 최대 2,000행(≈1.8MB) 유지. 초과분은 queue/shard_NNN.json 으로 분할, uploaded 완료분은 queue/archive/YYYY-MM.jsonl 로 이동.",
+            "scale_math": "10,000권 × 큐 대상 11판매처 ≈ 110,000행 → 2,000행 샤드 55개(각 ≈1.8MB). 84곳 전체(840,000행)를 한 파일에 쌓지 않는다.",
+        },
+        "items": items,
+    }
+    return doc
+
+
+# ── 마크다운 → 간단 HTML (Gumroad description 용) ────────────────────────────
+def esc_html(s):
+    return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
+
+
+def md_to_html(md):
+    out, in_ul, in_ol = [], False, False
+    for raw in md.split("\n"):
+        line = raw.rstrip()
+        if line.startswith("- "):
+            if in_ol:
+                out.append("</ol>"); in_ol = False
+            if not in_ul:
+                out.append("<ul>"); in_ul = True
+            out.append("<li>" + esc_html(line[2:]) + "</li>")
+            continue
+        if re.match(r"^\d+\. ", line):
+            if in_ul:
+                out.append("</ul>"); in_ul = False
+            if not in_ol:
+                out.append("<ol>"); in_ol = True
+            out.append("<li>" + esc_html(re.sub(r"^\d+\. ", "", line)) + "</li>")
+            continue
+        if in_ul:
+            out.append("</ul>"); in_ul = False
+        if in_ol:
+            out.append("</ol>"); in_ol = False
+        if not line.strip():
+            continue
+        if line.startswith("## "):
+            out.append("<h3>" + esc_html(line[3:]) + "</h3>")
+        elif line.startswith("# "):
+            out.append("<h2>" + esc_html(line[2:]) + "</h2>")
+        elif line.startswith("---"):
+            out.append("<hr>")
+        else:
+            out.append("<p>" + esc_html(line) + "</p>")
+    if in_ul:
+        out.append("</ul>")
+    if in_ol:
+        out.append("</ol>")
+    return "\n".join(out)
+
+
+# ── 리스팅 생성 ─────────────────────────────────────────────────────────────
+def listing_language(book, store):
+    if book.get("language") == "en":
+        return "en"
+    if store.get("region") == "KR":
+        return "ko"
+    if store["id"] in ("apple-books", "apple-books-jp"):
+        return "ko"
+    if store["id"] in ("amazon-kdp", "amazon-kdp-jp", "amazon-kdp-in", "authors-republic",
+                       "spotify-for-authors", "gumroad", "payhip", "kofi"):
+        return "en"
+    return "en"
+
+
+def story_count(book):
+    L = book.get("listing", {})
+    return len([t for t in L.get("toc", []) if isinstance(t, dict)]) or 10
+
+
+def plan_title(book, store, lang):
+    n = story_count(book)
+    if lang == "ko":
+        return f"{book['title_kr']} ({book['title_en']}) — {n}편 완역·해설·{book['pages']}쪽"
+    if store["id"] in ("authors-republic", "spotify-for-authors"):
+        return f"{book['title_en'].replace(' (Korean Edition)', '')} — Audiobook (Korean Edition)"
+    return f"{book['title_en']} — {n} stories, {book['pages']} pages, PDF"
+
+
+def build_description_md(book, store, lang):
+    L = book.get("listing", {})
+    n = story_count(book)
+    toc_lines = []
+    for i, t in enumerate(L.get("toc", []), 1):
+        toc_lines.append(f"{i}. {t['title_kr']} ({t['original_title']}) — p.{t['page']}")
+    appx = [f"- {a['title_kr']} ({a['original_title']}) — p.{a['page']}" for a in book.get("appendix", [])]
+    if lang == "ko":
+        lines = [f"## {L.get('headline_ko','')}", "", L.get("blurb_ko", ""), "", "## 이 책의 특징", ""]
+        lines += [f"- {h}" for h in L.get("highlights_ko", [])]
+        lines += ["", f"## 목차 (총 {book['pages']}페이지)", ""] + toc_lines + appx
+        lines += ["", "---", "", "## 저작권 및 퍼블릭 도메인 안내", "", book.get("pd_statement_ko", "")]
+        lines += ["", "## AI 보조 번역 고지", "", book.get("ai_disclosure_ko", "")]
+        lines += ["", "## 환불 안내", "", L.get("refund_note_ko", "")]
+    else:
+        lines = [f"## {book['title_en']} — {book['pages']} pages, {n} complete stories", "",
+                 "Korean Edition — written in Korean.", "", L.get("blurb_en", ""), "", "## What's inside", ""]
+        lines += [f"- {h}" for h in L.get("highlights_en", [])]
+        lines += ["", "## Contents", ""]
+        lines += [f"{i}. {t['title_kr']} ({t['original_title']}) — p.{t['page']}" for i, t in enumerate(L.get("toc", []), 1)]
+        lines += [f"- {a['title_kr']} ({a['original_title']}) — p.{a['page']}" for a in book.get("appendix", [])]
+        lines += ["", "---", "", "## Public Domain Statement", "", book.get("pd_statement_en", "")]
+        lines += ["", "## AI Disclosure", "", book.get("ai_disclosure_en", "")]
+        lines += ["", "## Refund", "", L.get("refund_note_en", "")]
+    return "\n".join(lines).strip() + "\n"
+
+
+def store_specific_rules(store):
+    sid = store["id"]
+    extra = {
+        "gumroad": "Gumroad API v2 자동 업로드 대상 — GUMROAD_ACCESS_TOKEN 환경변수 + --execute 일 때만 실제 호출. 기본은 dry-run(페이로드만 출력).",
+        "payhip": "무료 플랜 5% + PayPal 수수료. VAT·판매세 자동 처리. API 없음 → 브라우저 업로드 대기.",
+        "kofi": "Ko-fi Shop 상품 등록 — PayPal 연결 완료(12-24). API 없음 → 브라우저 업로드 대기.",
+        "jakkawa": "무료·ISBN 무료 · 1회 등록으로 교보·예스24·알라딘·리디·북큐브 유통. API 없음 → 브라우저 업로드 대기.",
+        "bookk": "전자책(PDF) 우선 등록. 추가 도서 1건 단위 순차 심사 → 하루 1건 이하(하드가드). API 없음 → 브라우저 업로드 대기.",
+        "ctee": "심사 없이 PDF·표지 즉시 판매. 월 2회 정산. API 없음 → 브라우저 업로드 대기.",
+        "upaper": "재신청 회신 대기 — 회신 오면 등록. ISBN/ECN 건당 1,000원(0원 원칙 유의). 1회 인증 대기.",
+        "apple-books": "Apple Books for Authors — 70% 정산, 최소 $0.99. 'AI Generated by' 표기 의무. W-8BEN·계좌 1회 조치 후.",
+        "amazon-kdp": "영문 판본만(한국어 미지원). AI 생성 콘텐츠 의무 신고. PD 차별화 없으면 35% 상한·Select 불가. W-8BEN 1회 후. 1일 3권 공식 상한.",
+        "authors-republic": "오디오북 전용 — MP3 파일 확보 후. 신원 인증 ✓ 완료(12-29), Tipalti 1회 대기. PD 체크항목 존재.",
+        "lulu": "Lulu Bookstore 직판 전용 — 전자책 로열티 90%·상품 수 무제한·PD 직판 허용. ⚠ 외부 Retail Distribution($4.99 유료·PD 금지) 절대 금지. 무료 계정+PayPal 수령 설정 1회 후.",
+    }
+    return extra.get(sid, store.get("status_reason", ""))
+
+
+def listing_lang_for(book, store):
+    """복붙 리스팅 언어: 국내·Apple=한국어, 해외(Gumroad·Payhip·Ko-fi·KDP·AR)=English."""
+    if book.get("language") == "en":
+        return "en"
+    if store.get("region") == "KR":
+        return "ko"
+    if store["id"] in ("apple-books", "apple-books-jp"):
+        return "ko"
+    return "en"
+
+
+def build_listing_channel(book, store, edition, queue_item):
+    lang = listing_lang_for(book, store)
+    planned = edition.get("status") == "planned"
+    L = book.get("listing", {})
+    title = plan_title(book, store, lang)
+    price = queue_item["price"]
+    nets = queue_item["net"] or {}
+    files = [{"name": f.get("name"), "kind": f.get("kind"), "bytes": f.get("bytes"), "sha256": f.get("sha256")} for f in book.get("files", []) if f.get("available")]
+    channel = {
+        "store_id": store["id"],
+        "store_name": store["name"],
+        "upload_mode": queue_item["upload_mode"],
+        "queue_state": queue_item["queue_state"],
+        "language": lang,
+        "copy_ready": not planned,
+        "asset_pending": planned,
+        "asset_note": edition.get("note") if planned else None,
+        "description_ref": None if planned else lang,
+        "target_url": store.get("storefront_url") or store.get("official_url"),
+        "title": title if not planned else f"[영문판 확보 후 확정] {book.get('title_en','').replace(' (Korean Edition)', '')} (English Edition)",
+        "price": price,
+        "net": nets,
+        "category": L.get("category_ko") if lang == "ko" else L.get("category_en"),
+        "tags": L.get("keywords_ko") if lang == "ko" else L.get("keywords_en"),
+        "files": files if not planned else [],
+        "cover": book.get("cover") if not planned else None,
+        "ai_disclosure": book.get("ai_disclosure_ko") if lang == "ko" else book.get("ai_disclosure_en"),
+        "pd_statement": book.get("pd_statement_ko") if lang == "ko" else book.get("pd_statement_en"),
+        "store_rules": store_specific_rules(store),
+        "market_variants": queue_item.get("market_variants", []),
+        "checklist": [
+            "표지 이미지 업로드" if not planned else "영문판 표지·원고 확보",
+            "본문 파일 업로드 (PDF)" if not planned else "영문판 PDF/EPUB·MP3 확보",
+            "제목·소개·카테고리·태그 붙여넣기",
+            f"가격 {price['amount']} {price['currency']} 설정",
+            "AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인",
+            "심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록",
+            "업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)",
+        ],
+        "guard": {
+            "effective_daily_cap": store.get("daily_upload_cap_effective"),
+            "cooldown_minutes": store.get("upload_cooldown_minutes"),
+            "bulk_risk": store.get("bulk_risk"),
+            "cap_verification": store.get("cap_verification"),
+            "product_limit": store.get("product_limit"),
+        },
+    }
+    if planned:
+        channel["listing_card_md"] = (
+            f"# {store['name']} — 업로드 준비 카드 (파일 확보 후 확정)\n\n"
+            f"- 도서: {book['title_kr']} / {book['title_en']}\n"
+            f"- 상태: **파일 미확보 (waiting_asset)** — {edition.get('note','')}\n"
+            f"- 예정가: {price['amount']} {price['currency']} · 예상 실수령 {nets.get('gate_net_krw','-')}원\n"
+            f"- 업로드 모드: {queue_item['upload_mode']} ({queue_item['queue_state']})\n"
+            f"- 판매처 규칙: {store_specific_rules(store)}\n"
+            f"- 체크리스트:\n" + "\n".join(f"  - [ ] {c}" for c in channel["checklist"]) + "\n"
+        )
+        return channel
+
+    parts = [
+        f"# {store['name']} 등록 카드 — {book['title_kr']}",
+        "",
+        "## 제목",
+        title,
+        "",
+        "## 가격",
+        f"{price['amount']} {price['currency']} (예상 실수령 {nets.get('gate_net_krw','-')}원 / 하한 1,000원)",
+        "",
+        "## 카테고리",
+        channel["category"] or "",
+        "",
+        "## 태그",
+        ", ".join(channel["tags"] or []),
+        "",
+        "## 본문 파일",
+        ", ".join(f"{f['name']} ({f['bytes']:,} B)" for f in files),
+        "",
+        "## 표지",
+        str(book.get("cover")),
+        "",
+        "## 판매처 규칙",
+        store_specific_rules(store),
+        "",
+        "## 체크리스트",
+    ]
+    parts += [f"- [ ] {c}" for c in channel["checklist"]]
+    channel["listing_card_md"] = "\n".join(parts).strip() + "\n"
+    return channel
+
+
+def build_listings_docs(stores, catalog, queue):
+    store_by_id = {s["id"]: s for s in stores["stores"]}
+    os.makedirs(LISTINGS_DIR, exist_ok=True)
+    index = {"schema": 1, "generated_at": now_iso(), "books": []}
+    for book in catalog.get("acquired_books", []):
+        qitems = [it for it in queue["items"] if it["book_id"] == book["book_id"]]
+        if not qitems:
+            continue
+        ed_by_id = {e["edition_id"]: e for e in book.get("editions", [])}
+        channels = {}
+        for it in qitems:
+            s = store_by_id[it["store_id"]]
+            ed = ed_by_id[it["edition_id"]]
+            prev = channels.get(s["id"])
+            ch = build_listing_channel(book, s, ed, it)
+            if prev and prev.get("copy_ready") and not ch.get("copy_ready"):
+                prev["market_variants"] = sorted(set(prev.get("market_variants", [])) | set(ch.get("market_variants", [])))
+                continue
+            channels[s["id"]] = ch
+        # 도서 소개 본문은 언어별 1회만 저장 (10,000권 확장 시 파일 크기 절감 — 채널별 중복 0)
+        descriptions = {"ko": build_description_md(book, None, "ko"), "en": build_description_md(book, None, "en")}
+        doc = {
+            "schema": 1,
+            "generated_at": now_iso(),
+            "book_id": book["book_id"],
+            "title_kr": book["title_kr"],
+            "publisher_brand": book.get("publisher_brand", "Studio Haebom"),
+            "review_status": book.get("review_status"),
+            "channel_count": len(channels),
+            "descriptions": descriptions,
+            "copy_note": "복붙 블록 = channel.listing_card_md + descriptions[channel.description_ref] (books.html 가 자동 결합, upload_dispatcher.py 는 md_to_html 로 변환).",
+            "channels": channels,
+        }
+        write_json(os.path.join(LISTINGS_DIR, f"{book['book_id']}.json"), doc)
+        index["books"].append({
+            "book_id": book["book_id"], "title_kr": book["title_kr"],
+            "file": f"data/book-distribution/listings/{book['book_id']}.json",
+            "stores": sorted(channels.keys()), "count": len(channels),
+        })
+    valid = {b["book_id"] for b in catalog.get("acquired_books", [])}
+    for fn in os.listdir(LISTINGS_DIR):
+        if fn.endswith(".json") and fn != "index.json" and fn[:-5] not in valid:
+            os.remove(os.path.join(LISTINGS_DIR, fn))
+    write_json(os.path.join(LISTINGS_DIR, "index.json"), index)
+    return index
+
+
+# ── 샤딩 (10,000권+ 확장) ────────────────────────────────────────────────────
+CATALOG_SHARD_SIZE = 10  # 현재 100권 = 배치 10개 × 10권. 10,000권이면 같은 규칙으로 100권/샤드 100개(README 참조).
+
+
+def build_shards_doc(catalog):
+    os.makedirs(CATALOG_DIR, exist_ok=True)
+    books = catalog.get("books", [])
+    shards = []
+    for i in range(0, len(books), CATALOG_SHARD_SIZE):
+        chunk = books[i:i + CATALOG_SHARD_SIZE]
+        batch = chunk[0]["batch"]
+        fn = f"batch_{chunk[0]['batch_no']:02d}.json"
+        path = os.path.join(CATALOG_DIR, fn)
+        doc = {"schema": 1, "generated_at": now_iso(), "batch": batch, "count": len(chunk), "books": chunk}
+        write_json(path, doc)
+        shards.append({
+            "batch": batch, "file": f"data/book-distribution/catalog/{fn}", "count": len(chunk),
+            "vols": f"{chunk[0]['vol_no']}~{chunk[-1]['vol_no']}", "bytes": os.path.getsize(path),
+        })
+    index = {
+        "schema": 1,
+        "generated_at": now_iso(),
+        "total": len(books),
+        "shard_size": CATALOG_SHARD_SIZE,
+        "shards": shards,
+        "acquired": catalog.get("acquired_index", []),
+        "scale_rule": {
+            "now": f"{len(books)}권 → 샤드 {len(shards)}개 (권당 배치 10권, 각 ≈10KB)",
+            "at_10000": "10,000권 → 샤드 100개(100권/샤드, 각 ≈80~100KB) + index.json(≈25KB). books.html 은 배치 선택 시 해당 샤드 1개만 지연 로드.",
+            "rule": "catalog.json 이 카탈로그 인덱스(요약)로 전환되면 books 대신 shards[] 를 읽는다. load_catalog_books() 가 두 형태 모두 지원.",
+        },
+    }
+    write_json(os.path.join(CATALOG_DIR, "index.json"), index)
+    return index
+
+
+def load_catalog_books(catalog):
+    """catalog.json 이 books 를 직접 담거나(현재), shards[] 인덱스면 샤드를 합쳐 읽는다."""
+    if catalog.get("books"):
+        return catalog["books"]
+    books = []
+    for sh in catalog.get("shards", []):
+        rel = sh["file"].replace("data/book-distribution/", "")
+        doc = load_json(os.path.join(DIST, rel))
+        books.extend(doc.get("books", []))
+    return books
+
+
+# ── 검증 ───────────────────────────────────────────────────────────────────
+def verify_all(strict_html=True):
+    errors, warnings = [], []
+
+    def err(msg):
+        errors.append(msg)
+
+    def warn(msg):
+        warnings.append(msg)
+
+    # stores
+    try:
+        stores = load_json(STORES_FILE)
+    except Exception as e:
+        return {"ok": False, "errors": [f"stores.json 로드 실패: {e}"], "warnings": []}
+    slist = stores.get("stores", [])
+    if stores.get("schema") != 1:
+        err("stores: schema != 1")
+    if len(slist) < 85:
+        err(f"stores: 기대 85곳 이상, 실제 {len(slist)}")
+    if stores.get("source", {}).get("pack_rows") != 84:
+        err("stores: pack_rows != 84")
+    ids = [s.get("id") for s in slist]
+    if len(set(ids)) != len(ids):
+        err("stores: 중복 id")
+    for s in slist:
+        for k in ("id", "name", "region", "region_group", "formats", "official_url", "status", "bulk_risk",
+                  "daily_upload_cap", "daily_upload_cap_effective", "verification_checklist",
+                  "last_verified_at", "status_reason"):
+            if k not in s:
+                err(f"stores[{s.get('id')}]: 필수 키 누락 {k}")
+        if s.get("status") not in STORE_STATUSES:
+            err(f"stores[{s.get('id')}]: 알 수 없는 status {s.get('status')}")
+        if s.get("bulk_risk") not in BULK_RISKS:
+            err(f"stores[{s.get('id')}]: bulk_risk {s.get('bulk_risk')}")
+        if s.get("pd_policy") not in ("allowed", "conditional", "allowed_direct_only", "unverified", "prohibited", "suspended"):
+            err(f"stores[{s.get('id')}]: pd_policy {s.get('pd_policy')}")
+        if s.get("id") == "lulu":
+            if not s.get("direct_sale_only") or "Retail Distribution" not in " ".join(s.get("blocked_features", [])):
+                err("stores[lulu]: 직판 전용·Retail Distribution 금지 플래그 누락")
+            if s.get("status") != "needs_1time_action" or s.get("pd_policy") != "allowed_direct_only":
+                err("stores[lulu]: 상태/PD 정책 불일치")
+        if s.get("id") in ("payhip", "kofi", "gumroad") and "product_limit" not in s:
+            err(f"stores[{s.get('id')}]: product_limit 누락")
+        chk = s.get("verification_checklist") or {}
+        if tuple(chk.keys()) != CHECKLIST_KEYS:
+            err(f"stores[{s.get('id')}]: verification_checklist 7항목 불일치 {list(chk.keys())}")
+        if chk.get("account_ban_risk") not in BULK_RISKS:
+            err(f"stores[{s.get('id')}]: checklist.account_ban_risk {chk.get('account_ban_risk')}")
+        if s.get("status") == "forbidden":
+            if s.get("bulk_risk") != "forbidden" or s.get("daily_upload_cap") != 0:
+                err(f"stores[{s['id']}]: forbidden 인데 하드가드 미설정")
+        if s.get("status") in ("live_ready", "needs_1time_action"):
+            if not isinstance(s.get("daily_upload_cap_effective"), int) or s["daily_upload_cap_effective"] < 0:
+                err(f"stores[{s['id']}]: daily_upload_cap_effective 누락")
+            if not isinstance(s.get("upload_cooldown_minutes"), int) or s["upload_cooldown_minutes"] <= 0:
+                err(f"stores[{s['id']}]: upload_cooldown_minutes 누락")
+            if s.get("daily_upload_cap") is None and "검증 필요" not in str(s.get("cap_verification", "")):
+                err(f"stores[{s['id']}]: 미확인 상한인데 '검증 필요' 표기 없음")
+            if s.get("bulk_risk") == "forbidden":
+                err(f"stores[{s['id']}]: 업로드 대상인데 bulk_risk=forbidden")
+    live = {s["id"] for s in slist if s.get("status") == "live_ready"}
+    if EXPECTED_LIVE - live:
+        err(f"stores: live_ready 필수 6곳 누락 {sorted(EXPECTED_LIVE - live)}")
+    forb = {s["id"] for s in slist if s.get("status") == "forbidden"}
+    if EXPECTED_FORBIDDEN - forb:
+        err(f"stores: forbidden 필수 5곳 누락 {sorted(EXPECTED_FORBIDDEN - forb)}")
+    orig = {s["id"] for s in slist if s.get("status") == "original_only"}
+    if EXPECTED_ORIGINAL_ONLY - orig:
+        err(f"stores: original_only 필수 누락 {sorted(EXPECTED_ORIGINAL_ONLY - orig)}")
+    acc = {s.get("account_group") for s in slist if s.get("status") == "needs_1time_action"}
+    if EXPECTED_NEEDS_ACCOUNTS - acc:
+        err(f"stores: needs_1time_action 필수 계정 누락 {sorted(EXPECTED_NEEDS_ACCOUNTS - acc)}")
+    bc = dict(Counter(s.get("status") for s in slist))
+    if bc != stores.get("counts", {}).get("by_status"):
+        err("stores: counts.by_status 불일치")
+    if "wewinjps" in json.dumps({k: v for k, v in stores.items() if k != "stores"}, ensure_ascii=False).lower():
+        warn("stores 메타에 wewinjps 문자열 존재(공개 GitHub 핸들)")
+
+    # catalog
+    try:
+        catalog = load_json(CATALOG_FILE)
+    except Exception as e:
+        return {"ok": False, "errors": [f"catalog.json 로드 실패: {e}"], "warnings": warnings}
+    books = catalog.get("books", [])
+    if len(books) != 100:
+        err(f"catalog: 기대 100권, 실제 {len(books)}")
+    vols = [b.get("vol_no") for b in books]
+    if vols != [f"#{i:03d}" for i in range(1, 101)]:
+        err("catalog: vol_no #001~#100 순서 불일치")
+    for b in books:
+        if int(b.get("death_year", 9999)) > 1954:
+            err(f"catalog[{b.get('vol_no')}]: death_year > 1954")
+        if int(b.get("est_pages_a5", 0)) < 100:
+            err(f"catalog[{b.get('vol_no')}]: est_pages_a5 < 100")
+        if "price" not in b or "tier" not in b:
+            err(f"catalog[{b.get('vol_no')}]: 차등가격 누락")
+    flags = catalog.get("flags", {})
+    if sorted(flags.get("us_95_year_rule_check", [])) != ["#062", "#091", "#092"]:
+        err("catalog: US 95년 룰 플래그 #062/#091/#092 누락")
+    if sorted(flags.get("o_henry_overlap_review", [])) != ["#021", "#022", "#023", "#024", "#025"]:
+        err("catalog: 오 헨리 중복 플래그 #021~#025 누락")
+    for b in books:
+        if b["vol_no"] in ("#062", "#091", "#092") and "us_95_year_rule_check" not in b.get("flags", []):
+            err(f"catalog[{b['vol_no']}]: us_95_year_rule_check 플래그 없음")
+        if b["vol_no"] in ("#021", "#022", "#023", "#024", "#025") and "o_henry_overlap_review" not in b.get("flags", []):
+            err(f"catalog[{b['vol_no']}]: o_henry_overlap_review 플래그 없음")
+
+    # acquired
+    acqs = catalog.get("acquired_books", [])
+    if not acqs:
+        err("catalog: acquired_books 비어 있음")
+    acq_ids = set()
+    for b in acqs:
+        acq_ids.add(b.get("book_id"))
+        if not b.get("ai_disclosure_ko") or not b.get("pd_statement_ko"):
+            err(f"acquired[{b.get('book_id')}]: AI 고지/PD 안내 누락")
+        if b.get("is_pd") and not (0 < int(b.get("death_year", 9999)) <= 1954):
+            err(f"acquired[{b.get('book_id')}]: PD death_year 검증 실패")
+        fpath = os.path.join(ACQUIRED_DIR, f"{b.get('book_id')}.json")
+        if not os.path.exists(fpath):
+            err(f"acquired: 파일 없음 {fpath}")
+        else:
+            if load_json(fpath) != b:
+                err(f"acquired[{b.get('book_id')}]: catalog.json 레코드와 acquired 파일 불일치")
+    v1 = next((b for b in acqs if b.get("book_id") == "vol001-o-henry"), None)
+    if not v1:
+        err("acquired: vol001-o-henry 없음")
+    else:
+        if v1.get("pages") != 132 or abs(v1.get("price", {}).get("krw", 0) - 4900) > 0 or abs(v1.get("price", {}).get("usd", 0) - 3.99) > 1e-6:
+            err("acquired[vol001-o-henry]: 132쪽·4,900원·$3.99 불일치")
+        if v1.get("review_status") != "fix_needed":
+            err("acquired[vol001-o-henry]: review_status 는 fix_needed 여야 함")
+        pages = sorted(i.get("page") for i in v1.get("review_issues", []))
+        if pages != [5, 132]:
+            err(f"acquired[vol001-o-henry]: 검수 이슈 페이지 {pages} != [5,132]")
+        for f in v1.get("files", []):
+            if not re.fullmatch(r"[0-9a-f]{64}", f.get("sha256", "")):
+                err(f"acquired[vol001]: sha256 형식 오류 {f.get('name')}")
+            if f.get("public_path"):
+                err(f"acquired[vol001]: 상품 파일이 public_path 로 노출됨 {f.get('name')}")
+
+    # shards
+    idx_path = os.path.join(CATALOG_DIR, "index.json")
+    if not os.path.exists(idx_path):
+        err("catalog/index.json 없음")
+    else:
+        cidx = load_json(idx_path)
+        merged = []
+        for sh in cidx.get("shards", []):
+            rel = sh["file"].replace("data/book-distribution/", "")
+            sp = os.path.join(DIST, rel)
+            if not os.path.exists(sp):
+                err(f"catalog shard 없음 {rel}")
+                continue
+            sd = load_json(sp)
+            if sd.get("count") != len(sd.get("books", [])):
+                err(f"catalog shard count 불일치 {rel}")
+            merged.extend(sd.get("books", []))
+        if merged != books:
+            err("catalog: 샤드 합계가 catalog.json books 와 불일치")
+        if cidx.get("total") != len(books):
+            err("catalog/index.json total 불일치")
+
+    # queue
+    try:
+        queue = load_json(QUEUE_FILE)
+    except Exception as e:
+        return {"ok": False, "errors": errors + [f"upload-queue.json 로드 실패: {e}"], "warnings": warnings}
+    store_by_id = {s["id"]: s for s in slist}
+    items = queue.get("items", [])
+    seen_ids = set()
+    for it in items:
+        iid = it.get("id")
+        if iid in seen_ids:
+            err(f"queue: 중복 id {iid}")
+        seen_ids.add(iid)
+        for k in ("book_id", "edition_id", "store_id", "upload_mode", "queue_state", "last_attempt_at",
+                  "live_url", "platform_product_id", "price", "net", "hard_gate", "listing_ref", "blockers"):
+            if k not in it:
+                err(f"queue[{iid}]: 필수 키 누락 {k}")
+        if it.get("upload_mode") not in UPLOAD_MODES:
+            err(f"queue[{iid}]: upload_mode {it.get('upload_mode')}")
+        if it.get("queue_state") not in QUEUE_STATES:
+            err(f"queue[{iid}]: queue_state {it.get('queue_state')}")
+        s = store_by_id.get(it.get("store_id"))
+        if not s:
+            err(f"queue[{iid}]: 알 수 없는 store_id")
+            continue
+        if s["status"] not in ("live_ready", "needs_1time_action"):
+            err(f"queue[{iid}]: 금지/차단/비대상 채널 혼입 ({s['id']} status={s['status']})")
+        if s["status"] == "forbidden" or s.get("bulk_risk") == "forbidden":
+            err(f"queue[{iid}]: forbidden 채널 하드게이트 뚫림 ({s['id']})")
+        if not s.get("pd_allowed"):
+            err(f"queue[{iid}]: PD 불가 채널 혼입 ({s['id']})")
+        if it.get("upload_mode") != upload_mode_for(s):
+            err(f"queue[{iid}]: upload_mode 가 판매처와 불일치")
+        if it.get("queue_state") == "uploaded":
+            if not it.get("live_url") or not it.get("platform_product_id"):
+                err(f"queue[{iid}]: uploaded 인데 live_url/platform_product_id 없음 (허위 실적 금지)")
+        if it.get("live_url") and not it.get("platform_product_id"):
+            err(f"queue[{iid}]: live_url 만 있고 product_id 없음")
+        if it.get("platform_product_id") and not it.get("live_url"):
+            err(f"queue[{iid}]: product_id 만 있고 live_url 없음")
+        net = it.get("net") or {}
+        if net.get("gate_net_krw") is None or net.get("gate_net_krw") < MIN_NET_KRW:
+            err(f"queue[{iid}]: 실수령 하한 미달 ({net.get('gate_net_krw')})")
+        p = it.get("price") or {}
+        if p.get("currency") not in ("KRW", "USD") or not p.get("amount") or p["amount"] <= 0:
+            err(f"queue[{iid}]: 가격 오류")
+        if it.get("language") not in ("ko", "en"):
+            err(f"queue[{iid}]: language {it.get('language')}")
+        if it.get("book_id") not in acq_ids:
+            err(f"queue[{iid}]: 미확보 책 {it.get('book_id')}")
+        if not it.get("listing_ref"):
+            err(f"queue[{iid}]: listing_ref 없음")
+    if not items:
+        err("queue: items 비어 있음")
+    v1_items = [it for it in items if it.get("book_id") == "vol001-o-henry"]
+    v1_live = sorted(it["store_id"] for it in v1_items if store_by_id.get(it["store_id"], {}).get("status") == "live_ready")
+    if not {"bookk", "ctee", "gumroad", "jakkawa", "kofi", "payhip"} <= set(v1_live):
+        err(f"queue: vol001 LIVE_READY 필수 6곳 누락 {v1_live}")
+    if any(it["store_id"] == "spotify-for-authors" for it in v1_items):
+        err("queue: Spotify for Authors(PD 정책 미확인)가 PD 도서 큐에 들어옴")
+    if any(it["upload_mode"] == "blocked" for it in items):
+        err("queue: blocked 항목이 큐에 있음")
+    q_counts = queue.get("counts", {})
+    if q_counts.get("total") != len(items):
+        err("queue: counts.total 불일치")
+    by_mode = dict(Counter(it["upload_mode"] for it in items))
+    if q_counts.get("by_upload_mode") != {m: by_mode.get(m, 0) for m in UPLOAD_MODES}:
+        err("queue: by_upload_mode 불일치")
+    if q_counts.get("uploaded") != sum(1 for it in items if it.get("queue_state") == "uploaded"):
+        err("queue: counts.uploaded 불일치")
+
+    # listings
+    lindex_path = os.path.join(LISTINGS_DIR, "index.json")
+    listing_texts = []
+    if not os.path.exists(lindex_path):
+        err("listings/index.json 없음")
+    else:
+        lindex = load_json(lindex_path)
+        for it in items:
+            lid = it["book_id"]
+            lp = os.path.join(LISTINGS_DIR, f"{lid}.json")
+            if not os.path.exists(lp):
+                err(f"listings: {lid}.json 없음")
+                continue
+            ldoc = load_json(lp)
+            ch = ldoc.get("channels", {}).get(it["store_id"])
+            if not ch:
+                err(f"listings[{lid}]: 채널 {it['store_id']} 없음")
+                continue
+            if not ch.get("ai_disclosure") or not ch.get("pd_statement") or not ch.get("checklist"):
+                err(f"listings[{lid}.{it['store_id']}]: AI고지/PD안내/체크리스트 누락")
+            if not ch.get("listing_card_md"):
+                err(f"listings[{lid}.{it['store_id']}]: listing_card_md 없음")
+            if ch.get("copy_ready"):
+                ref = ch.get("description_ref")
+                if not ref or not (ldoc.get("descriptions") or {}).get(ref):
+                    err(f"listings[{lid}.{it['store_id']}]: descriptions[{ref}] 없음")
+            if not ch.get("guard", {}).get("effective_daily_cap") and ch.get("guard", {}).get("effective_daily_cap") != 0:
+                err(f"listings[{lid}.{it['store_id']}]: guard.effective_daily_cap 누락")
+            listing_texts.append((f"listings/{lid}.json#{it['store_id']}", json.dumps(ch, ensure_ascii=False)))
+    for label, text in listing_texts:
+        for h in scan_forbidden_terms(text, label):
+            err(f"listings: 금지 브랜드 혼입 {label} → {h['match']}")
+
+    # discovery
+    try:
+        disc = load_json(DISCOVERY_FILE)
+        for c in disc.get("candidates", []):
+            if c.get("status") not in ("needs_verification", "verified_zero_cost", "excluded"):
+                err(f"discovery[{c.get('id')}]: status {c.get('status')}")
+            if not c.get("next_step"):
+                err(f"discovery[{c.get('id')}]: next_step 없음")
+        if not isinstance(disc.get("checklist_7"), list) or len(disc.get("checklist_7", [])) != 7:
+            err("discovery: checklist_7 은 7항목")
+    except Exception as e:
+        err(f"discovery 로드 실패: {e}")
+
+    # price-check
+    if not os.path.exists(PRICE_CHECK_FILE):
+        err("price-check.json 없음")
+    else:
+        pc = load_json(PRICE_CHECK_FILE)
+        if not pc.get("all_pass"):
+            err("price-check: all_pass != true")
+        for b in pc.get("books", []):
+            for ch in b.get("channels", []):
+                if not ch.get("passes"):
+                    err(f"price-check[{b.get('book_id')}.{ch.get('store_id')}]: 1,000원 하한 미달")
+
+    # PII / secret / forbidden term scan of public artifacts
+    public_files = [STORES_FILE, CATALOG_FILE, QUEUE_FILE, DISCOVERY_FILE, SUMMARY_FILE,
+                    PRICE_CHECK_FILE, VERIFY_FILE, README_DIST]
+    for root, _dirs, files in os.walk(CATALOG_DIR):
+        public_files += [os.path.join(root, f) for f in files if f.endswith(".json")]
+    for root, _dirs, files in os.walk(ACQUIRED_DIR):
+        public_files += [os.path.join(root, f) for f in files if f.endswith(".json")]
+    for root, _dirs, files in os.walk(LISTINGS_DIR):
+        public_files += [os.path.join(root, f) for f in files if f.endswith(".json")]
+    if os.path.exists(BOOKS_HTML):
+        public_files.append(BOOKS_HTML)
+    for p in public_files:
+        if not os.path.exists(p):
+            continue
+        try:
+            txt = open(p, encoding="utf-8").read()
+        except Exception:
+            continue
+        rel = os.path.relpath(p, HERE)
+        for h in scan_pii(txt, rel):
+            err(f"PII/비밀값 검출 {rel}: {h['kind']} '{h['match']}' ({h['context']})")
+
+    # books.html markers (brief)
+    if strict_html:
+        if not os.path.exists(BOOKS_HTML):
+            err("books.html 없음")
+        else:
+            html = open(BOOKS_HTML, encoding="utf-8").read()
+            for marker in ("제미나이", "피클", "세계 K2", "하드게이트", "data/book-distribution/summary.json",
+                           "입점 판매처", "책 카탈로그", "업로드 대기열", "신규 판매처 확장",
+                           "자동 API 가능", "브라우저 업로드 대기", "1회 인증 필요"):
+                if marker not in html:
+                    err(f"books.html: 필수 표기 누락 '{marker}'")
+
+    # summary consistency
+    if os.path.exists(SUMMARY_FILE):
+        sm = load_json(SUMMARY_FILE)
+        k = sm.get("kpi", {})
+        if k.get("storefronts_total") != len(slist):
+            err("summary: kpi.storefronts_total 불일치")
+        if k.get("catalog_master") != len(books):
+            err("summary: kpi.catalog_master 불일치")
+        if k.get("acquired_books") != len(acqs):
+            err("summary: kpi.acquired_books 불일치")
+        if k.get("upload_queue_total") != len(items):
+            err("summary: kpi.upload_queue_total 불일치")
+        if len(sm.get("division_of_labor", [])) != 3:
+            err("summary: division_of_labor 는 3분업 3항목")
+    else:
+        warn("summary.json 없음 — --stats 먼저 실행 권장")
+
+    return {
+        "ok": not errors,
+        "errors": errors,
+        "warnings": warnings,
+        "checked": {
+            "stores": len(slist), "catalog_books": len(books), "acquired_books": len(acqs),
+            "queue_items": len(items), "listings_channels": len(listing_texts),
+            "public_files_scanned": sum(1 for p in public_files if os.path.exists(p)),
+        },
+        "at": now_iso(),
+    }
+
+
+# ── 요약 통계 ───────────────────────────────────────────────────────────────
+def build_summary(stores, catalog, queue, discovery):
+    slist = stores["stores"]
+    books = catalog.get("books", [])
+    acqs = catalog.get("acquired_books", [])
+    items = queue.get("items", [])
+    by_status = dict(Counter(s["status"] for s in slist))
+    by_region = dict(Counter(s["region"] for s in slist))
+    needs_rows = sum(1 for s in slist if s["status"] == "needs_1time_action")
+    needs_acc = len({s["account_group"] for s in slist if s["status"] == "needs_1time_action"})
+    q_by_mode = dict(Counter(it["upload_mode"] for it in items))
+    q_by_state = dict(Counter(it["queue_state"] for it in items))
+    uploaded = sum(1 for it in items if it["queue_state"] == "uploaded")
+    tier_counts = dict(Counter(b["tier"] for b in books))
+    api_ready_stores = [s["id"] for s in slist if s["status"] == "live_ready" and s["id"] in API_CAPABLE_STORES]
+    summary = {
+        "schema": 1,
+        "generated_at": now_iso(),
+        "updated_at_kst": now_kst().strftime("%Y-%m-%d %H:%M KST"),
+        "app": "세계 (글로벌클리너) — K2 도서 판매처·입점 전담 파이프",
+        "public_url": KBASE + "books.html",
+        "division_of_labor": [
+            {"who": "제미나이", "role": "책 제작",
+             "desc": "원고·번역·PDF/EPUB·표지·오디오북 제작 → 인테이크 JSON으로 전달 (--ingest 1줄 등록)"},
+            {"who": "피클", "role": "전 세계 판매처 계속 연결·개통·신규 발굴",
+             "desc": "84곳 DB 갱신, W-8BEN 등 1회 인증 안내, 84곳 밖 신규 0원 판매처 발굴 → 7항목 검증 후 --add-store 편입"},
+            {"who": "세계 K2 앱", "role": "각 사이트 업로드 실행·큐 관리·결과 추적",
+             "desc": "scripts/upload_dispatcher.py + upload-queue.json + books.html — 상한·쿨다운 하드가드로 계정 정지 0건 유지"},
+        ],
+        "hard_gate": {
+            "status": "ON",
+            "rules": [
+                "AI·저작권(PD) 게이트", "실수령 1,000원+ 하한", "금지 브랜드 하드차단",
+                "PII·비밀값 0건", "daily_upload_cap·쿨다운·bulk_risk 하드가드", "허위 실적 0건(live_url+product_id 필수)",
+            ],
+        },
+        "kpi": {
+            "acquired_books": len(acqs),
+            "catalog_master": len(books),
+            "storefronts_total": len(slist),
+            "live_storefronts": by_status.get("live_ready", 0),
+            "needs_1time_action_accounts": needs_acc,
+            "needs_1time_action_storefronts": needs_rows,
+            "upload_queue_total": len(items),
+            "upload_queue_uploaded": uploaded,
+            "upload_queue_not_uploaded": len(items) - uploaded,
+            "forbidden_hard_blocked": by_status.get("forbidden", 0),
+            "blocked_or_paid": by_status.get("blocked_or_paid", 0),
+            "original_only": by_status.get("original_only", 0),
+            "via_aggregator": by_status.get("via_aggregator", 0),
+            "not_started": by_status.get("not_started", 0),
+        },
+        "queue": {"by_upload_mode": {m: q_by_mode.get(m, 0) for m in UPLOAD_MODES},
+                  "by_queue_state": {s: q_by_state.get(s, 0) for s in QUEUE_STATES}},
+        "stores_by_status": by_status,
+        "stores_by_region": by_region,
+        "store_status_labels": stores.get("statuses", {}),
+        "api_capable_stores": api_ready_stores,
+        "catalog": {
+            "total": len(books), "acquired": len(acqs),
+            "stats": catalog.get("stats", {}), "tier_counts": tier_counts,
+            "flags": catalog.get("flags", {}),
+        },
+        "acquired": [{
+            "book_id": b["book_id"], "title_kr": b["title_kr"], "title_en": b.get("title_en"),
+            "review_status": b.get("review_status"), "review_issues": b.get("review_issues", []),
+            "pages": b.get("pages"), "price": {"krw": b["price"]["krw"], "usd": b["price"]["usd"]},
+            "files": [{"name": f["name"], "kind": f["kind"], "bytes": f["bytes"]} for f in b.get("files", [])],
+            "tier": b["price"].get("tier"),
+        } for b in acqs],
+        "discovery": {
+            "candidates": len(discovery.get("candidates", [])),
+            "needs_verification": sum(1 for c in discovery.get("candidates", []) if c.get("status") == "needs_verification"),
+            "excluded": len(discovery.get("excluded", [])),
+        },
+        "scale_plan": {
+            "target_books": 10000,
+            "queueable_stores_per_book": 11,
+            "math": {
+                "all_store_combos_10000x85": 850000,
+                "queueable_combos_10000x11": 110000,
+                "catalog_shards_at_10000": "100 files × 100 books (≈80~100KB each) + index.json",
+                "queue_shards_at_10000": "55 files × 2,000 items (≈1.8MB each)",
+                "listings_at_10000": "10,000 files × ≈45~55KB ≈ 450MB — 활성 큐 책만 생성·지연 로드, 100권 단위 샤드로 묶으면 ≈100파일",
+                "stores_json": "85 → ≤300 rows (≈0.6MB max)",
+                "page_initial_load": "summary.json + stores.json + upload-queue.json(현재 1샤드) — 카탈로그·리스팅은 지연 로드",
+            },
+            "shard_rule": "catalog/index.json + catalog/batch_XX.json / 큐 2,000행 샤드 / 완료분 queue/archive/YYYY-MM.jsonl",
+        },
+        "verify": {"ok": None, "errors": 0, "warnings": 0},
+    }
+    return summary
+
+
+# ── 가격표·검산 문서 ────────────────────────────────────────────────────────
+def build_price_check_doc(stores, catalog, queue):
+    slist = stores["stores"]
+    store_by_id = {s["id"]: s for s in slist}
+    books_out = []
+    all_pass = True
+    for book in catalog.get("acquired_books", []):
+        fm = file_mb_of(book)
+        channels = []
+        for it in [x for x in queue["items"] if x["book_id"] == book["book_id"]]:
+            s = store_by_id[it["store_id"]]
+            fee = s.get("fee_model")
+            if not fee:
+                continue
+            nets = net_scenarios(fee, book["price"]["usd"], book["price"]["krw"], fm)
+            chk = ensure_min_net(fee, book["price"]["usd"], book["price"]["krw"], fm)
+            passes = bool(nets["passes_min_net"] or chk["adjusted"])
+            if not passes:
+                all_pass = False
+            channels.append({
+                "store_id": s["id"], "store_name": s["name"], "upload_mode": it["upload_mode"],
+                "currency": it["price"]["currency"], "list_price": it["price"]["amount"],
+                "fee_label": fee.get("label"), "fee_verified": fee.get("fee_verified"),
+                "gate_net_krw": nets["gate_net_krw"], "min_net_krw": MIN_NET_KRW, "passes": passes,
+                "scenarios": nets["scenarios"],
+                "auto_raise": {"adjusted": chk["adjusted"], "to_usd": chk["usd"], "to_krw": chk["krw"],
+                               "steps": chk["steps"]} if chk["adjusted"] else None,
+            })
+        books_out.append({
+            "book_id": book["book_id"], "title_kr": book["title_kr"], "pages": book["pages"],
+            "tier": book["price"].get("tier"), "tier_label": book["price"].get("tier_label"),
+            "price": {"krw": book["price"]["krw"], "usd": book["price"]["usd"]},
+            "file_mb": fm, "channels": channels, "all_pass": all(c["passes"] for c in channels),
+        })
+    doc = {
+        "schema": 1, "generated_at": now_iso(),
+        "usd_krw": USD_KRW, "min_net_krw": MIN_NET_KRW,
+        "rule": "플랫폼 수수료 + 결제수수료 + W-8BEN 10%(보수) + KDP 전송비($0.15/MB) 공제 후 실수령 1,000원 이상. 미달 시 자동 상향.",
+        "tier_table": TIERS,
+        "tier_count_from_catalog": dict(Counter(b["tier"] for b in catalog.get("books", []))),
+        "books": books_out,
+        "all_pass": all_pass,
+    }
+    return doc
+
+
+# ── CLI 명령 ────────────────────────────────────────────────────────────────
+def cmd_verify(args):
+    res = verify_all()
+    write_json(VERIFY_FILE, res)
+    print(json.dumps({k: v for k, v in res.items() if k != "errors"}, ensure_ascii=False, indent=1))
+    if res["errors"]:
+        print("ERRORS:", len(res["errors"]))
+        for e in res["errors"][:40]:
+            print(" -", e)
+    return 0 if res["ok"] else 1
+
+
+def cmd_price_check(args):
+    stores = load_json(STORES_FILE)
+    catalog = load_json(CATALOG_FILE)
+    queue = load_json(QUEUE_FILE)
+    doc = build_price_check_doc(stores, catalog, queue)
+    write_json(PRICE_CHECK_FILE, doc)
+    print(json.dumps({"all_pass": doc["all_pass"], "books": [
+        {"book_id": b["book_id"], "tier": b["tier"], "price": b["price"], "channels": [
+            {"store": c["store_id"], "list": f"{c['list_price']} {c['currency']}", "gate_net_krw": c["gate_net_krw"],
+             "passes": c["passes"]} for c in b["channels"]]} for b in doc["books"]]}, ensure_ascii=False, indent=1))
+    return 0 if doc["all_pass"] else 1
+
+
+def cmd_build_queue(args):
+    stores = load_json(STORES_FILE)
+    catalog = load_json(CATALOG_FILE)
+    doc = build_queue_doc(stores, catalog)
+    write_json(QUEUE_FILE, doc)
+    build_price_check_doc(stores, catalog, doc)  # 가격 검산 최신화
+    # price-check.json 도 갱신
+    write_json(PRICE_CHECK_FILE, build_price_check_doc(stores, catalog, doc))
+    print(json.dumps(doc["counts"], ensure_ascii=False, indent=1))
+    return 0
+
+
+def cmd_build_listings(args):
+    stores = load_json(STORES_FILE)
+    catalog = load_json(CATALOG_FILE)
+    queue = load_json(QUEUE_FILE)
+    idx = build_listings_docs(stores, catalog, queue)
+    print(json.dumps(idx, ensure_ascii=False, indent=1))
+    return 0
+
+
+def cmd_build_shards(args):
+    catalog = load_json(CATALOG_FILE)
+    idx = build_shards_doc(catalog)
+    print(json.dumps(idx, ensure_ascii=False, indent=1))
+    return 0
+
+
+def cmd_stats(args):
+    stores = load_json(STORES_FILE)
+    catalog = load_json(CATALOG_FILE)
+    queue = load_json(QUEUE_FILE)
+    discovery = load_json(DISCOVERY_FILE)
+    summary = build_summary(stores, catalog, queue, discovery)
+    write_json(SUMMARY_FILE, summary)
+    # verify after summary exists (so summary consistency check runs)
+    res = verify_all()
+    summary["verify"] = {"ok": res["ok"], "errors": len(res["errors"]), "warnings": len(res["warnings"])}
+    write_json(SUMMARY_FILE, summary)
+    write_json(VERIFY_FILE, res)
+    print(json.dumps({"kpi": summary["kpi"], "queue": summary["queue"], "verify": summary["verify"]},
+                     ensure_ascii=False, indent=1))
+    return 0 if res["ok"] else 1
+
+
+def validate_book_payload(book, existing_ids):
+    errs = []
+    req = ["book_id", "title_kr", "title_en", "author_kr", "author_en", "death_year", "language",
+           "is_pd", "pd_basis", "pages", "files", "review_status", "ai_disclosure_ko", "pd_statement_ko",
+           "publisher_brand", "listing"]
+    for k in req:
+        if k not in book:
+            errs.append(f"필수 키 누락: {k}")
+    bid = str(book.get("book_id", ""))
+    if not re.fullmatch(r"[a-z0-9][a-z0-9\-]{2,60}", bid):
+        errs.append(f"book_id 형식 오류: {bid}")
+    if bid in existing_ids:
+        errs.append(f"book_id 중복: {bid}")
+    if book.get("language") not in ("ko", "en"):
+        errs.append("language 는 ko 또는 en")
+    if book.get("review_status") not in ("passed", "fix_needed", "pending"):
+        errs.append("review_status 는 passed | fix_needed | pending")
+    if book.get("is_pd") is not True:
+        errs.append("is_pd 는 true 만 허용 (PD 고서 라인)")
+    try:
+        dy = int(book.get("death_year"))
+        if not (0 < dy <= 1954):
+            errs.append("death_year 는 1954 이하")
+    except Exception:
+        errs.append("death_year 숫자 오류")
+    try:
+        if int(book.get("pages", 0)) < 1:
+            errs.append("pages 는 1 이상")
+    except Exception:
+        errs.append("pages 숫자 오류")
+    if book.get("publisher_brand") not in ALLOWED_BRANDS:
+        errs.append(f"publisher_brand 는 {ALLOWED_BRANDS} 중 하나")
+    files = book.get("files") or []
+    if not isinstance(files, list) or not files:
+        errs.append("files 비어 있음")
+    else:
+        for f in files:
+            if f.get("kind") not in ("pdf", "epub", "cover", "mp3", "zip", "manuscript_md"):
+                errs.append(f"파일 kind 오류: {f.get('kind')}")
+            if not f.get("name") or not isinstance(f.get("bytes"), int):
+                errs.append(f"파일 레코드 오류: {f.get('name')}")
+            if f.get("sha256") and not re.fullmatch(r"[0-9a-f]{64}", f["sha256"]):
+                errs.append(f"sha256 형식 오류: {f.get('name')}")
+    if not str(book.get("ai_disclosure_ko", "")).strip():
+        errs.append("AI 고지 문구 누락")
+    if not str(book.get("pd_statement_ko", "")).strip():
+        errs.append("PD 안내 문구 누락")
+    blob = json.dumps(book, ensure_ascii=False)
+    for h in scan_pii(blob, f"ingest:{bid}"):
+        errs.append(f"PII/비밀값 검출: {h['kind']} '{h['match']}'")
+    for h in scan_forbidden_terms(blob, f"ingest:{bid}"):
+        errs.append(f"금지 브랜드 검출: {h['match']}")
+    return errs
+
+
+def normalize_ingested_book(book):
+    """인테이크 JSON → acquired 레코드 (가격 자동 산정·에디션 자동 생성·기본값)."""
+    b = copy.deepcopy(book)
+    pages = int(b["pages"])
+    dp = default_price(pages)
+    price = b.get("price") or {}
+    b["price"] = {
+        "tier": dp["tier"], "tier_label": dp["tier_label"],
+        "krw": int(price.get("krw", dp["krw"])), "usd": round(float(price.get("usd", dp["usd"])), 2),
+        "bundle_krw": int(price.get("bundle_krw", dp["bundle_krw"])), "bundle_usd": round(float(price.get("bundle_usd", dp["bundle_usd"])), 2),
+        "basis": f"{pages}쪽 = {dp['tier_label']} → 자동 산정",
+    }
+    b.setdefault("ai_disclosure_en", b["ai_disclosure_ko"])
+    b.setdefault("pd_statement_en", b["pd_statement_ko"])
+    b.setdefault("publisher_brand", "Studio Haebom")
+    b.setdefault("acquired_at", today_kst())
+    b.setdefault("upload_status", "not_uploaded")
+    b.setdefault("live_urls", {})
+    b.setdefault("platform_product_ids", {})
+    b.setdefault("last_attempt_at", None)
+    b.setdefault("review_issues", [])
+    b.setdefault("overlaps_catalog_vols", [])
+    b.setdefault("toc", [])
+    b.setdefault("appendix", [])
+    has_audio = any(f.get("kind") == "mp3" for f in b.get("files", []))
+    has_ebook = any(f.get("kind") in ("pdf", "epub") for f in b.get("files", []))
+    if not b.get("editions"):
+        eds = []
+        ed_status = {"passed": "ready", "fix_needed": "fix_needed", "pending": "planned"}[b["review_status"]]
+        if has_ebook:
+            eds.append({"edition_id": f"{b['book_id']}-{b['language']}", "language": b["language"], "format": "ebook",
+                        "status": ed_status, "files": [f["name"] for f in b["files"] if f.get("kind") in ("pdf", "epub", "cover")],
+                        "note": "확보 파일 기준 자동 생성"})
+        if has_audio:
+            eds.append({"edition_id": f"{b['book_id']}-audio", "language": b["language"], "format": "audiobook",
+                        "status": ed_status, "files": [f["name"] for f in b["files"] if f.get("kind") == "mp3"],
+                        "note": "확보 파일 기준 자동 생성"})
+        b["editions"] = eds
+    if "listing" not in b or not isinstance(b["listing"], dict):
+        b["listing"] = {}
+    L = b["listing"]
+    L.setdefault("headline_ko", b["title_kr"] + " — 신규 완역")
+    L.setdefault("blurb_ko", b.get("description_short", b["title_kr"] + " 신규 완역판."))
+    L.setdefault("highlights_ko", [])
+    L.setdefault("blurb_en", b.get("title_en", b["title_kr"]))
+    L.setdefault("highlights_en", [])
+    L.setdefault("toc", b.get("toc", []))
+    L.setdefault("keywords_ko", [])
+    L.setdefault("keywords_en", [])
+    L.setdefault("category_ko", "")
+    L.setdefault("category_en", "")
+    L.setdefault("refund_note_ko", "디지털 다운로드 상품 — 파일 전송 후 환불 제한, 파일 오류 시 재전송 또는 환불.")
+    L.setdefault("refund_note_en", "Digital download — refunds are limited once delivered; damaged files are re-sent or refunded.")
+    b["cover"] = b.get("cover") or next((f["name"] for f in b["files"] if f.get("kind") == "cover"), None)
+    b["primary_pdf"] = b.get("primary_pdf") or next((f["name"] for f in b["files"] if f.get("kind") == "pdf"), None)
+    return b
+
+
+def cmd_ingest(args):
+    path = args.ingest
+    if not os.path.exists(path):
+        print(json.dumps({"ok": False, "error": f"파일 없음: {path}"}, ensure_ascii=False))
+        return 1
+    try:
+        book = load_json(path)
+    except Exception as e:
+        print(json.dumps({"ok": False, "error": f"JSON 파싱 실패: {e}"}, ensure_ascii=False))
+        return 1
+    catalog = load_json(CATALOG_FILE)
+    existing = {b["book_id"] for b in catalog.get("acquired_books", [])}
+    errs = validate_book_payload(book, existing)
+    if errs:
+        print(json.dumps({"ok": False, "errors": errs}, ensure_ascii=False, indent=1))
+        return 1
+    nb = normalize_ingested_book(book)
+    catalog.setdefault("acquired_books", []).append(nb)
+    catalog.setdefault("acquired_index", []).append({
+        "book_id": nb["book_id"], "title_kr": nb["title_kr"], "review_status": nb["review_status"],
+        "pages": nb["pages"], "price": {"krw": nb["price"]["krw"], "usd": nb["price"]["usd"]},
+        "file": f"data/book-distribution/acquired/{nb['book_id']}.json",
+    })
+    catalog["generated_at"] = now_iso()
+    write_json(os.path.join(ACQUIRED_DIR, f"{nb['book_id']}.json"), nb)
+    write_json(CATALOG_FILE, catalog)
+    stores = load_json(STORES_FILE)
+    queue = build_queue_doc(stores, catalog)
+    write_json(QUEUE_FILE, queue)
+    write_json(PRICE_CHECK_FILE, build_price_check_doc(stores, catalog, queue))
+    build_listings_docs(stores, catalog, queue)
+    discovery = load_json(DISCOVERY_FILE)
+    summary = build_summary(stores, catalog, queue, discovery)
+    write_json(SUMMARY_FILE, summary)
+    res = verify_all()
+    summary["verify"] = {"ok": res["ok"], "errors": len(res["errors"]), "warnings": len(res["warnings"])}
+    write_json(SUMMARY_FILE, summary)
+    write_json(VERIFY_FILE, res)
+    new_items = [it for it in queue["items"] if it["book_id"] == nb["book_id"]]
+    print(json.dumps({"ok": res["ok"], "book_id": nb["book_id"], "tier": nb["price"]["tier"],
+                      "price": {"krw": nb["price"]["krw"], "usd": nb["price"]["usd"]},
+                      "queue_items": len(new_items),
+                      "by_mode": dict(Counter(it["upload_mode"] for it in new_items)),
+                      "by_state": dict(Counter(it["queue_state"] for it in new_items)),
+                      "verify_errors": res["errors"][:10]}, ensure_ascii=False, indent=1))
+    return 0 if res["ok"] else 1
+
+
+def decide_new_store_status(chk, store):
+    """7항목 검증 → 상태 판정. FORBIDDEN/PAID/PD_BLOCK 자동 차단, PASS → LIVE_READY/NEEDS_1TIME_ACTION."""
+    if store.get("bulk_risk") == "forbidden" or chk.get("account_ban_risk") == "forbidden":
+        return "forbidden", "hard_block", "bulk_risk=forbidden → 하드차단"
+    if chk.get("cost_zero") is False:
+        return "blocked_or_paid", "paid", "cost_zero=false → 유료 경로, 0원 원칙 제외"
+    if chk.get("pd_allowed") is False or store.get("pd_policy") == "prohibited":
+        return "blocked_or_paid", "pd_block", "pd_allowed=false → PD 도서 불가"
+    if chk.get("ai_allowed") is False:
+        return "blocked_or_paid", "ai_block", "ai_allowed=false → AI 보조 도서 불가"
+    hard = [chk.get("cost_zero"), chk.get("pd_allowed"), chk.get("lang_kr_or_en")]
+    if all(v is True for v in hard) and chk.get("account_ban_risk") in ("low", "medium"):
+        if chk.get("payout_kr") is True and chk.get("tax_w8ben") is True:
+            return "live_ready", None, "7항목 PASS + 정산·세무 준비 완료 → LIVE_READY"
+        return "needs_1time_action", None, "7항목 PASS + 정산/세무 1회 조치 필요 → NEEDS_1TIME_ACTION"
+    return "needs_1time_action", None, "일부 항목 미확인(null)·검토 필요 → NEEDS_1TIME_ACTION (추가 검증)"
+
+
+def cmd_add_store(args):
+    path = args.add_store
+    if not os.path.exists(path):
+        print(json.dumps({"ok": False, "error": f"파일 없음: {path}"}, ensure_ascii=False))
+        return 1
+    try:
+        cand = load_json(path)
+    except Exception as e:
+        print(json.dumps({"ok": False, "error": f"JSON 파싱 실패: {e}"}, ensure_ascii=False))
+        return 1
+    stores = load_json(STORES_FILE)
+    errs = []
+    for k in ("id", "name", "region_group", "country", "formats", "official_url", "royalty_summary",
+              "pd_policy", "ai_voice_translation_rule", "payout_rail", "verification_checklist",
+              "daily_upload_cap", "bulk_risk", "language_support"):
+        if k not in cand:
+            errs.append(f"필수 키 누락: {k}")
+    if not re.fullmatch(r"[a-z0-9][a-z0-9\-]{1,40}", str(cand.get("id", ""))):
+        errs.append("id 형식 오류 (소문자·숫자·하이픈)")
+    if any(s["id"] == cand.get("id") for s in stores["stores"]):
+        errs.append(f"이미 등록된 id: {cand.get('id')}")
+    chk = cand.get("verification_checklist") or {}
+    if tuple(chk.keys()) != CHECKLIST_KEYS:
+        errs.append(f"verification_checklist 7항목 키 불일치: {list(chk.keys())}")
+    if cand.get("bulk_risk") not in BULK_RISKS:
+        errs.append("bulk_risk 는 low|medium|high|forbidden")
+    cap = cand.get("daily_upload_cap", "__missing__")
+    if cap != "__missing__" and not (cap is None or isinstance(cap, (int, str))):
+        errs.append("daily_upload_cap 은 int | 문자열 | null")
+    blob = json.dumps(cand, ensure_ascii=False)
+    for h in scan_pii(blob, f"add-store:{cand.get('id')}"):
+        errs.append(f"PII/비밀값 검출: {h['kind']} '{h['match']}'")
+    if errs:
+        print(json.dumps({"ok": False, "errors": errs}, ensure_ascii=False, indent=1))
+        return 1
+
+    status, block_code, why = decide_new_store_status(chk, cand)
+    region_code = {"KR": "KR", "JP": "JP"}.get(cand.get("country", ""), cand.get("region", "NA"))
+    s = {
+        "id": cand["id"], "name": cand["name"], "region_group": cand["region_group"], "region": cand.get("region", region_code),
+        "country": cand["country"], "formats": cand["formats"], "official_url": cand["official_url"],
+        "storefront_url": cand.get("storefront_url"), "direct_or_aggregator": cand.get("direct_or_aggregator", "직접 (Direct)"),
+        "upfront_cost": cand.get("upfront_cost", "$0" if chk.get("cost_zero") else "유료"),
+        "free_entry": bool(chk.get("cost_zero") is True), "royalty_summary": cand["royalty_summary"],
+        "fee_model": cand.get("fee_model"), "pd_policy": cand["pd_policy"],
+        "pd_allowed": cand["pd_policy"] in ("allowed", "conditional"), "public_domain_policy": cand.get("public_domain_policy", cand["pd_policy"]),
+        "ai_voice_translation_rule": cand["ai_voice_translation_rule"], "ai_disclosure_required": cand.get("ai_disclosure_required"),
+        "payout_rail": cand["payout_rail"], "language_support": cand["language_support"],
+        "priority_tier": int(cand.get("priority_tier", 2)),
+        "status": status, "status_reason": why + (" · " + cand["status_reason"] if cand.get("status_reason") else ""),
+        "block_code": block_code, "one_time_action": cand.get("one_time_action"), "account_group": cand["id"],
+        "is_market_variant": False, "via": None, "route_verified": None,
+        "account_status": {"live_ready": "LIVE", "needs_1time_action": "NEEDS_1TIME_ACTION", "forbidden": "FORBIDDEN",
+                           "blocked_or_paid": "BLOCKED"}.get(status, "NEEDS_1TIME_ACTION"),
+        "last_verified_at": cand.get("last_verified_at", today_kst()),
+        "verified_source": cand.get("verified_source", "신규 거래처 접수 — 피클 7항목 검증 (" + today_kst() + ")"),
+        "notes_kr": cand.get("notes_kr", ""),
+        "daily_upload_cap": cand["daily_upload_cap"],
+        "daily_upload_cap_note": cand.get("daily_upload_cap_note") or ("공식 상한 미확인 — 검증 필요" if cand["daily_upload_cap"] is None else None),
+        "bulk_risk": cand["bulk_risk"], "verification_checklist": chk,
+    }
+    if status == "forbidden":
+        s["daily_upload_cap"] = 0
+        s["daily_upload_cap_note"] = "하드차단 — 업로드 0건"
+        s["bulk_risk"] = "forbidden"
+        s["verification_checklist"]["account_ban_risk"] = "forbidden"
+        s["pd_allowed"] = False if s["pd_policy"] == "prohibited" else s["pd_allowed"]
+    apply_guard_fields(s)
+    stores["stores"].append(s)
+    stores["counts"] = dict(Counter(x["status"] for x in stores["stores"]))
+    stores["counts"]["total"] = len(stores["stores"])
+    stores["counts"]["by_status"] = dict(Counter(x["status"] for x in stores["stores"]))
+    stores["counts"]["live_ready_rows"] = sum(1 for x in stores["stores"] if x["status"] == "live_ready")
+    stores["counts"]["forbidden_rows"] = sum(1 for x in stores["stores"] if x["status"] == "forbidden")
+    stores["counts"]["needs_1time_action_rows"] = sum(1 for x in stores["stores"] if x["status"] == "needs_1time_action")
+    stores["counts"]["needs_1time_action_accounts"] = len({x["account_group"] for x in stores["stores"] if x["status"] == "needs_1time_action"})
+    stores["generated_at"] = now_iso()
+    write_json(STORES_FILE, stores)
+
+    # discovery intake log
+    disc = load_json(DISCOVERY_FILE)
+    disc.setdefault("intake_log", []).append({
+        "at": now_iso(), "store_id": s["id"], "name": s["name"], "decision": status,
+        "block_code": block_code, "reason": why,
+        "checklist": chk,
+    })
+    write_json(DISCOVERY_FILE, disc)
+
+    catalog = load_json(CATALOG_FILE)
+    queue = build_queue_doc(stores, catalog)
+    write_json(QUEUE_FILE, queue)
+    write_json(PRICE_CHECK_FILE, build_price_check_doc(stores, catalog, queue))
+    build_listings_docs(stores, catalog, queue)
+    discovery = load_json(DISCOVERY_FILE)
+    summary = build_summary(stores, catalog, queue, discovery)
+    write_json(SUMMARY_FILE, summary)
+    res = verify_all()
+    summary["verify"] = {"ok": res["ok"], "errors": len(res["errors"]), "warnings": len(res["warnings"])}
+    write_json(SUMMARY_FILE, summary)
+    write_json(VERIFY_FILE, res)
+    print(json.dumps({"ok": res["ok"], "store_id": s["id"], "decision": status, "block_code": block_code,
+                      "reason": why, "daily_upload_cap": s["daily_upload_cap"],
+                      "daily_upload_cap_effective": s["daily_upload_cap_effective"],
+                      "upload_cooldown_minutes": s["upload_cooldown_minutes"],
+                      "bulk_risk": s["bulk_risk"],
+                      "queue_items_added": sum(1 for it in queue["items"] if it["store_id"] == s["id"]),
+                      "verify_errors": res["errors"][:10]}, ensure_ascii=False, indent=1))
+    return 0 if res["ok"] else 1
+
+
+def cmd_all(args):
+    rc = cmd_build_queue(args)
+    if rc:
+        return rc
+    rc = cmd_build_shards(args)
+    if rc:
+        return rc
+    rc = cmd_build_listings(args)
+    if rc:
+        return rc
+    rc = cmd_stats(args)
+    if rc:
+        return rc
+    return cmd_verify(args)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="세계 K2 — 도서 판매처·입점 전담 파이프")
+    ap.add_argument("--verify", action="store_true", help="하드게이트 전수 검사")
+    ap.add_argument("--price-check", action="store_true", help="가격·실수령 검산")
+    ap.add_argument("--ingest", metavar="BOOK_JSON", help="신규 책 1권 자동 등록")
+    ap.add_argument("--build-listings", action="store_true", help="복붙용 리스팅 초안 생성")
+    ap.add_argument("--build-queue", action="store_true", help="업로드 큐 재계산")
+    ap.add_argument("--build-shards", action="store_true", help="catalog 샤딩 재생성")
+    ap.add_argument("--add-store", metavar="STORE_JSON", help="신규 거래처 7항목 검증·편입")
+    ap.add_argument("--stats", action="store_true", help="summary.json 갱신")
+    ap.add_argument("--all", action="store_true", help="큐→샤딩→리스팅→요약→검증 일괄")
+    args = ap.parse_args(argv)
+    if args.verify:
+        return cmd_verify(args)
+    if args.price_check:
+        return cmd_price_check(args)
+    if args.ingest:
+        return cmd_ingest(args)
+    if args.build_queue:
+        return cmd_build_queue(args)
+    if args.build_shards:
+        return cmd_build_shards(args)
+    if args.build_listings:
+        return cmd_build_listings(args)
+    if args.add_store:
+        return cmd_add_store(args)
+    if args.stats:
+        return cmd_stats(args)
+    if args.all:
+        return cmd_all(args)
+    ap.print_help()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>세계 K2 · 도서 판매처·입점 전담 (책 배포 공장)</title>
+<meta name="description" content="세계 K2 — 도서 판매처·입점 전담 파이프. 제미나이 책 제작 → 피클 전 세계 판매처 연결·개통·신규 발굴 → 세계 K2 앱 각 사이트 업로드 실행·큐 관리·결과 추적. 85곳 입점 DB · 고전 100권 카탈로그 · 하드게이트 ON.">
+<meta name="theme-color" content="#070d1a">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="icon" href="./icons/icon-192.png">
+<style>
+  :root{
+    --bg:#070d1a; --bg2:#0b1526; --card:#0f1c30; --card2:#132441;
+    --line:rgba(233,201,118,.18); --line2:rgba(255,255,255,.08);
+    --gold:#e9c976; --gold-d:#c9a44e; --mint:#7ce8b0; --sky:#6cb6ff;
+    --red:#ff7a7a; --amber:#ffc46b; --violet:#b59cff;
+    --text:#eef3fb; --muted:#93a4bd; --dim:#6b7c96;
+    --shadow:0 10px 30px rgba(0,0,0,.45);
+    --r:16px;
+  }
+  @media (prefers-color-scheme: light){
+    :root{
+      --bg:#f4f7fc; --bg2:#eaf0f9; --card:#ffffff; --card2:#f2f6fc;
+      --line:rgba(20,40,70,.12); --line2:rgba(15,30,60,.08);
+      --gold:#a8802a; --gold-d:#8a6a1f; --mint:#0f9c6c; --sky:#1d6fd0;
+      --red:#c0392b; --amber:#b3720c; --violet:#6a4fd0;
+      --text:#0f1a2b; --muted:#54657d; --dim:#7d8ca1;
+      --shadow:0 8px 24px rgba(15,30,60,.08);
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(1200px 600px at 10% -10%, rgba(233,201,118,.10), transparent 60%),
+      radial-gradient(900px 500px at 100% 0%, rgba(108,182,255,.12), transparent 55%),
+      linear-gradient(180deg,var(--bg) 0%, var(--bg2) 100%);
+    background-attachment:fixed;
+    color:var(--text);
+    font-family:Pretendard,-apple-system,BlinkMacSystemFont,system-ui,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    font-size:15px; line-height:1.55;
+    padding:0 0 calc(30px + env(safe-area-inset-bottom));
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--sky);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:1120px;margin:0 auto;padding:14px 14px 0}
+  header.top{
+    display:flex;align-items:center;gap:12px;padding:12px 14px 10px;
+    border-bottom:1px solid var(--line2);
+    background:linear-gradient(180deg, rgba(233,201,118,.06), transparent);
+    position:sticky;top:0;z-index:30;backdrop-filter:blur(10px);
+  }
+  header.top img.mark{width:44px;height:44px;flex:0 0 44px;border-radius:12px;box-shadow:0 2px 10px rgba(233,201,118,.28)}
+  .titles{min-width:0;flex:1}
+  .titles h1{font-size:18px;margin:0;letter-spacing:-.02em;line-height:1.2}
+  .titles h1 .n{font-size:12px;color:var(--gold);font-weight:800;margin-left:4px}
+  .titles .en{font-size:11px;color:var(--muted);letter-spacing:.04em}
+  .top-act{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+  .btn{
+    display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);
+    background:var(--card);color:var(--text);border-radius:999px;padding:7px 11px;
+    font-size:12px;font-weight:700;cursor:pointer;text-decoration:none;white-space:nowrap;
+  }
+  .btn:hover{border-color:var(--gold);color:var(--gold);text-decoration:none}
+  .btn.gold{background:linear-gradient(160deg,var(--gold),var(--gold-d));color:#1d1305;border-color:transparent}
+  .btn.sm{padding:6px 10px;font-size:11.5px}
+  /* hero */
+  .hero{
+    margin-top:14px;border:1px solid var(--line);border-radius:var(--r);
+    background:linear-gradient(180deg, rgba(233,201,118,.10), rgba(15,28,48,.92));
+    padding:18px 16px 16px;box-shadow:var(--shadow);
+  }
+  .eyebrow{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--gold);text-transform:uppercase}
+  .hero h2{font-size:clamp(20px,3.4vw,28px);margin:6px 0 6px;letter-spacing:-.02em;line-height:1.22}
+  .hero h2 em{font-style:normal;color:var(--gold)}
+  .hero p.lead{margin:0 0 10px;color:var(--muted);font-size:13.5px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}
+  .chip{font-size:11px;font-weight:800;border-radius:999px;padding:5px 10px;border:1px solid var(--line2);color:var(--muted);background:rgba(255,255,255,.03)}
+  .chip.on{color:var(--mint);border-color:rgba(124,232,176,.4);background:rgba(124,232,176,.08)}
+  .chip.warn{color:var(--amber);border-color:rgba(255,196,107,.4);background:rgba(255,196,107,.08)}
+  .chip.bad{color:var(--red);border-color:rgba(255,122,122,.4);background:rgba(255,122,122,.08)}
+  /* 3-way division */
+  .division{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+  .div-card{background:var(--card);border:1px solid var(--line2);border-radius:12px;padding:10px 11px}
+  .div-card .who{font-size:12px;font-weight:900;color:var(--gold);display:flex;align-items:center;gap:6px}
+  .div-card .role{font-size:12.5px;font-weight:800;margin-top:3px}
+  .div-card .desc{font-size:11.5px;color:var(--muted);margin-top:3px;line-height:1.5}
+  .arrow{display:none}
+  @media (max-width:720px){ .division{grid-template-columns:1fr} }
+  /* kpi */
+  .stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:12px}
+  .stat{background:var(--card);border:1px solid var(--line2);border-radius:13px;padding:10px 10px 9px;min-width:0}
+  .stat b{display:block;font-size:22px;line-height:1.1;letter-spacing:-.02em}
+  .stat span{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+  .stat small{display:block;font-size:10.5px;color:var(--dim);margin-top:2px}
+  .stat.g b{color:var(--gold)} .stat.m b{color:var(--mint)} .stat.s b{color:var(--sky)}
+  .stat.a b{color:var(--amber)} .stat.r b{color:var(--red)} .stat.v b{color:var(--violet)}
+  @media (max-width:900px){ .stats{grid-template-columns:repeat(3,minmax(0,1fr))} }
+  @media (max-width:430px){ .stats{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  /* tabs */
+  nav.tabs{display:flex;gap:6px;overflow-x:auto;margin:14px 0 0;padding:2px 0 6px;scrollbar-width:none}
+  nav.tabs::-webkit-scrollbar{display:none}
+  .tab{
+    flex:0 0 auto;border:1px solid var(--line2);background:var(--card);color:var(--muted);
+    border-radius:999px;padding:9px 13px;font-size:12.5px;font-weight:800;cursor:pointer;
+  }
+  .tab[aria-selected="true"]{border-color:var(--gold);color:var(--gold);background:rgba(233,201,118,.10)}
+  section.space{display:none;margin-top:6px}
+  section.space.on{display:block}
+  .card{background:var(--card);border:1px solid var(--line2);border-radius:var(--r);padding:14px;margin-bottom:12px}
+  .card h2{font-size:16px;margin:0 0 8px;letter-spacing:-.01em}
+  .card h2 .hint{font-size:11.5px;color:var(--dim);font-weight:600;margin-left:6px}
+  .card h3{font-size:13.5px;margin:12px 0 6px;color:var(--gold)}
+  .muted{color:var(--muted)} .dim{color:var(--dim)} .small{font-size:11.5px}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 10px}
+  .filters select,.filters input[type=search]{
+    background:var(--card2);border:1px solid var(--line2);color:var(--text);border-radius:10px;
+    padding:8px 10px;font-size:12.5px;min-height:36px;
+  }
+  .filters input[type=search]{flex:1;min-width:160px}
+  .filters label{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--muted);cursor:pointer}
+  .count{font-size:11.5px;color:var(--dim);margin:0 0 8px}
+  /* store grid */
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  @media (max-width:760px){ .grid{grid-template-columns:1fr} }
+  .store{background:var(--card2);border:1px solid var(--line2);border-radius:12px;padding:11px 12px;min-width:0}
+  .store.off{opacity:.72}
+  .store-head{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap}
+  .store-name{font-weight:800;font-size:13.5px;flex:1;min-width:0;word-break:break-word}
+  .badge{display:inline-block;font-size:10.5px;font-weight:800;border-radius:999px;padding:3px 8px;border:1px solid var(--line2);white-space:nowrap}
+  .b-live{color:var(--mint);border-color:rgba(124,232,176,.45);background:rgba(124,232,176,.08)}
+  .b-needs{color:var(--sky);border-color:rgba(108,182,255,.45);background:rgba(108,182,255,.08)}
+  .b-orig{color:var(--violet);border-color:rgba(181,156,255,.45);background:rgba(181,156,255,.08)}
+  .b-blocked{color:var(--amber);border-color:rgba(255,196,107,.45);background:rgba(255,196,107,.08)}
+  .b-forbidden{color:var(--red);border-color:rgba(255,122,122,.5);background:rgba(255,122,122,.1)}
+  .b-via{color:var(--muted);border-color:var(--line2);background:rgba(255,255,255,.03)}
+  .b-new{color:var(--dim);border-color:var(--line2);background:rgba(255,255,255,.02)}
+  .store-meta{font-size:11.5px;color:var(--muted);margin-top:4px}
+  .store-reason{font-size:11.5px;color:var(--text);margin-top:5px;line-height:1.5;opacity:.85}
+  .tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+  .tag{font-size:10.5px;border-radius:6px;padding:2px 6px;background:rgba(255,255,255,.04);border:1px solid var(--line2);color:var(--muted)}
+  .tag.good{color:var(--mint)} .tag.warn{color:var(--amber)} .tag.bad{color:var(--red)} .tag.sky{color:var(--sky)}
+  /* tables */
+  .tbl-wrap{overflow-x:auto;border:1px solid var(--line2);border-radius:12px}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th,td{padding:8px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top}
+  th{font-size:11px;color:var(--dim);font-weight:800;white-space:nowrap;background:rgba(255,255,255,.02)}
+  tr:last-child td{border-bottom:0}
+  td.num,th.num{text-align:right;white-space:nowrap}
+  /* queue cards */
+  .qcard{background:var(--card2);border:1px solid var(--line2);border-radius:13px;padding:12px;margin-bottom:9px}
+  .qtop{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .qtop .name{font-weight:900;font-size:14px}
+  .qmeta{font-size:11.5px;color:var(--muted);margin-top:5px;display:flex;flex-wrap:wrap;gap:6px 14px}
+  .qmeta b{color:var(--text)}
+  .qactions{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+  .copy-ok{color:var(--mint)}
+  pre.listing{
+    white-space:pre-wrap;word-break:break-word;background:#050a14;color:#dbe6f7;border:1px solid var(--line2);
+    border-radius:12px;padding:12px;font-size:12px;line-height:1.55;max-height:460px;overflow:auto;
+    font-family:'SFMono-Regular',Consolas,monospace;
+  }
+  @media (prefers-color-scheme: light){ pre.listing{background:#0f1a2b;color:#e6eefb} }
+  details{border:1px solid var(--line2);border-radius:12px;padding:8px 10px;background:var(--card2);margin-top:8px}
+  details summary{cursor:pointer;font-weight:800;font-size:12.5px;color:var(--sky)}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:6px 0 0}
+  .steps li{counter-increment:s;position:relative;padding-left:26px;margin:6px 0;font-size:12.5px;color:var(--muted)}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:rgba(233,201,118,.18);color:var(--gold);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .checklist{list-style:none;padding:0;margin:6px 0 0}
+  .checklist li{padding:5px 0 5px 22px;position:relative;font-size:12.5px;color:var(--muted);border-bottom:1px dashed var(--line2)}
+  .checklist li:last-child{border-bottom:0}
+  .checklist li::before{content:"☐";position:absolute;left:2px;color:var(--gold)}
+  textarea.intake{
+    width:100%;min-height:230px;background:var(--card2);border:1px solid var(--line2);border-radius:12px;
+    color:var(--text);padding:10px;font-size:12px;font-family:'SFMono-Regular',Consolas,monospace;line-height:1.5;
+  }
+  .verdict{margin-top:8px;padding:10px 12px;border-radius:12px;border:1px solid var(--line2);font-size:12.5px;white-space:pre-wrap}
+  .verdict.pass{color:var(--mint);border-color:rgba(124,232,176,.45);background:rgba(124,232,176,.07)}
+  .verdict.block{color:var(--red);border-color:rgba(255,122,122,.45);background:rgba(255,122,122,.07)}
+  .verdict.wait{color:var(--sky);border-color:rgba(108,182,255,.45);background:rgba(108,182,255,.07)}
+  footer{text-align:center;font-size:10.5px;color:var(--dim);padding:18px 0 6px;line-height:1.7}
+  .errbox{border:1px solid rgba(255,122,122,.5);background:rgba(255,122,122,.08);color:var(--red);border-radius:12px;padding:10px 12px;font-size:12.5px;margin:10px 0}
+  .notice{font-size:11.5px;color:var(--muted);border-left:3px solid var(--gold);padding:2px 0 2px 9px;margin:8px 0}
+  .kbd{font-family:Consolas,monospace;font-size:11.5px;background:rgba(255,255,255,.05);border:1px solid var(--line2);border-radius:6px;padding:1px 5px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <img class="mark" src="icons/icon-192.png" width="44" height="44" alt="세계 로고">
+  <div class="titles">
+    <h1>세계 K2 · 도서 판매처·입점 전담<span class="n">[55 세계]</span></h1>
+    <div class="en">Global Cleaner K2 — Book Distribution Pipeline</div>
+  </div>
+  <div class="top-act">
+    <a class="btn sm" href="./index.html">💬 세계 AI 앱</a>
+    <a class="btn sm" href="./dashboard.html">📊 현황판</a>
+    <a class="btn sm" href="./home.html">🌐 홈피</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div id="loadErr"></div>
+
+  <section class="hero">
+    <div class="eyebrow">PICKLE × 세계 K2 · BOOK DISTRIBUTION</div>
+    <h2>피클 × 세계(K2) 도서 전담 파이프 — <em>제미나이 제작 → 검수 → 84+ 판매처 확장·업로드</em></h2>
+    <p class="lead">제미나이가 만들어 보내는 책(PDF·표지·오디오북)을 받아 <b>85곳 글로벌 판매처</b>를 꾸준히 늘리고, 입점·업로드·실적을 끝까지 추적하는 전담 파이프입니다.</p>
+    <div class="chips">
+      <span class="chip on">하드게이트 ON · AI·저작권·실수령 1,000원+</span>
+      <span class="chip on">daily_upload_cap · 쿨다운 · bulk_risk 하드가드</span>
+      <span class="chip">0원 · 완전 독립 · 타 앱 영향 0%</span>
+      <span class="chip">계정 정지 0건 최우선</span>
+      <span class="chip">공개 화면 PII 0건</span>
+    </div>
+    <div class="division">
+      <div class="div-card">
+        <div class="who">① 제미나이</div>
+        <div class="role">책 제작</div>
+        <div class="desc">원고·번역·PDF/EPUB·표지·오디오북 → 인테이크 JSON 전달</div>
+      </div>
+      <div class="div-card">
+        <div class="who">② 피클</div>
+        <div class="role">전 세계 판매처 계속 연결·개통·신규 발굴</div>
+        <div class="desc">85곳 DB 갱신 · W-8BEN 등 1회 인증 안내 · 84곳 밖 신규 0원 판매처 발굴 → 7항목 검증 후 편입</div>
+      </div>
+      <div class="div-card">
+        <div class="who">③ 세계 K2 앱</div>
+        <div class="role">각 사이트 업로드 실행·큐 관리·결과 추적</div>
+        <div class="desc">scripts/upload_dispatcher.py + upload-queue.json + 이 화면 — 상한·쿨다운 하드가드로 계정 정지 0건</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats" id="kpis"></div>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab" role="tab" data-tab="stores" aria-selected="true">① 입점 판매처 (85곳)</button>
+    <button class="tab" role="tab" data-tab="catalog" aria-selected="false">② 책 카탈로그 (100권+)</button>
+    <button class="tab" role="tab" data-tab="queue" aria-selected="false">③ 업로드 대기열</button>
+    <button class="tab" role="tab" data-tab="discover" aria-selected="false">④ 신규 판매처 확장</button>
+  </nav>
+
+  <!-- ① 입점 판매처 -->
+  <section class="space on" id="sp-stores" role="tabpanel">
+    <div class="card">
+      <h2>① 입점 판매처 <span class="hint" id="storeCount"></span></h2>
+      <div class="filters">
+        <select id="fStatus" aria-label="상태 필터"></select>
+        <select id="fRegion" aria-label="권역 필터"></select>
+        <label><input type="checkbox" id="fPd"> PD 허용만</label>
+        <label><input type="checkbox" id="fAi"> AI 고지 의무만</label>
+        <input type="search" id="fSearch" placeholder="판매처·국가·키워드 검색" aria-label="검색">
+      </div>
+      <p class="count" id="storeCountLine"></p>
+      <div class="grid" id="storeList"></div>
+    </div>
+  </section>
+
+  <!-- ② 책 카탈로그 -->
+  <section class="space" id="sp-catalog" role="tabpanel">
+    <div class="card">
+      <h2>② 확보 완료 책 <span class="hint">제미나이 제작 → 피클 실측 검수</span></h2>
+      <div id="acquiredList"></div>
+    </div>
+    <div class="card">
+      <h2>② 책 카탈로그 <span class="hint">고전 명작 100권 마스터 (#001~#100 · 10배치)</span></h2>
+      <div class="filters">
+        <select id="fBatch" aria-label="배치 선택"></select>
+        <select id="fTier" aria-label="가격 티어 필터">
+          <option value="">전체 가격 티어</option>
+          <option value="standard">표준 (100~159쪽 · 4,900원 / $3.99)</option>
+          <option value="featured">장편·고급 (160~239쪽 · 6,900원 / $4.99)</option>
+          <option value="premium">특대·프리미엄 (240쪽+ · 7,900원 / $6.99)</option>
+        </select>
+        <label><input type="checkbox" id="fFlag"> 플래그만 (US 95년 룰 · 오 헨리 중복)</label>
+        <input type="search" id="fCatSearch" placeholder="제목·작가 검색" aria-label="카탈로그 검색">
+      </div>
+      <p class="count" id="catCountLine">배치를 불러오는 중…</p>
+      <div class="tbl-wrap"><table id="catTable"><thead><tr>
+        <th>권</th><th>제목 (원제)</th><th>작가 (몰년)</th><th>장르</th><th class="num">쪽수</th><th class="num">가격</th><th>상태·플래그</th>
+      </tr></thead><tbody id="catBody"></tbody></table></div>
+      <p class="notice">가격은 장수×퀄리티 차등 가격표(표준 4,900원/$3.99 · 장편 6,900원/$4.99 · 특대 7,900원/$6.99). 실수령 1,000원 하한은 <span class="kbd">--price-check</span> 로 전 채널 검산합니다.</p>
+    </div>
+  </section>
+
+  <!-- ③ 업로드 대기열 -->
+  <section class="space" id="sp-queue" role="tabpanel">
+    <div class="card">
+      <h2>③ 업로드 대기열 <span class="hint" id="queueCount"></span></h2>
+      <p class="notice"><b>자동 API 가능</b> = Gumroad API v2(토큰은 환경변수로만) · <b>브라우저 업로드 대기</b> = API 없음, 복붙 리스팅+체크리스트 제공 · <b>1회 인증 필요</b> = W-8BEN·계정 생성·PayPal 등 1회 조치 후. <b>허위 실적 0건</b>: live_url + platform_product_id 둘 다 있을 때만 업로드 완료로 셉니다.</p>
+      <div class="filters">
+        <select id="fMode" aria-label="업로드 모드 필터">
+          <option value="">전체 업로드 모드</option>
+          <option value="api_ready">자동 API 가능 (api_ready)</option>
+          <option value="browser_queue">브라우저 업로드 대기 (browser_queue)</option>
+          <option value="needs_1time_auth">1회 인증 필요 (needs_1time_auth)</option>
+          <option value="blocked">차단 (blocked)</option>
+        </select>
+        <select id="fState" aria-label="큐 상태 필터"><option value="">전체 큐 상태</option></select>
+      </div>
+      <div id="queueList"></div>
+      <details id="listingDetail"><summary>리스팅 초안 보기 (복붙용 마크다운)</summary><pre class="listing" id="listingPre">리스팅 준비 중…</pre></details>
+    </div>
+  </section>
+
+  <!-- ④ 신규 판매처 확장 -->
+  <section class="space" id="sp-discover" role="tabpanel">
+    <div class="card">
+      <h2>④ 신규 판매처 확장 <span class="hint">84곳 밖 후보 발굴 → 피클 7항목 검증 → 자동 편입/차단</span></h2>
+      <div id="discoverSummary"></div>
+      <h3>최근 검증 편입 (공식 도움말 원문)</h3>
+      <div id="verifiedIntake"></div>
+      <h3>신규 거래처 접수·검증 흐름</h3>
+      <ol class="steps" id="intakeFlow"></ol>
+      <h3>7항목 검증 체크리스트</h3>
+      <ul class="checklist" id="checklist7"></ul>
+      <h3>발굴 후보 (검증 전 · needs_verification)</h3>
+      <div class="grid" id="candidates"></div>
+      <h3>제외 목록</h3>
+      <div class="grid" id="excluded"></div>
+      <h3>참고 메모</h3>
+      <ul class="checklist" id="refNotes"></ul>
+    </div>
+    <div class="card">
+      <h2>신규 거래처 7항목 셀프 점검 <span class="hint">--add-store 와 같은 규칙으로 미리 판정</span></h2>
+      <p class="small muted">아래 JSON을 수정해 붙여넣으면 브라우저 안에서만 판정합니다(네트워크 전송 0건). 실제 편입은 <span class="kbd">python3 scripts/book_distribution.py --add-store data/book-distribution/intake/&lt;id&gt;.json</span>.</p>
+      <textarea class="intake" id="intakeJson" spellcheck="false"></textarea>
+      <div class="qactions">
+        <button class="btn gold sm" id="btnIntakeCheck" type="button">7항목 검증 미리보기</button>
+        <button class="btn sm" id="btnIntakeExample" type="button">예시 JSON 다시 넣기</button>
+      </div>
+      <div class="verdict" id="intakeVerdict" hidden></div>
+    </div>
+  </section>
+
+  <footer>
+    세계 K2 도서 판매처·입점 전담 파이프 · <a href="./index.html">세계 AI 앱</a> · <a href="./dashboard.html">현황판</a> · <a href="./home.html">홈피</a><br>
+    데이터: data/book-distribution/summary.json · stores.json · catalog.json · upload-queue.json · storefront-discovery-log.json<br>
+    <span id="footNote">불러오는 중…</span>
+  </footer>
+</div>
+
+<script>
+"use strict";
+const D = "data/book-distribution/";
+const S = { summary:null, stores:null, queue:null, disc:null, price:null, verify:null, catIndex:null, batchCache:{}, listingIndex:null, listingCache:{} };
+
+const STATUS_LABEL = {
+  live_ready:"LIVE_READY", needs_1time_action:"NEEDS_1TIME_ACTION", original_only:"ORIGINAL_ONLY",
+  blocked_or_paid:"BLOCKED_OR_PAID", forbidden:"FORBIDDEN", via_aggregator:"VIA_AGGREGATOR", not_started:"NOT_STARTED"
+};
+const STATUS_CLASS = {
+  live_ready:"b-live", needs_1time_action:"b-needs", original_only:"b-orig",
+  blocked_or_paid:"b-blocked", forbidden:"b-forbidden", via_aggregator:"b-via", not_started:"b-new"
+};
+const STATUS_KO = {
+  live_ready:"LIVE — 즉시 업로드 가능", needs_1time_action:"1회 인증 대기", original_only:"오리지널 전용(PD 금지)",
+  blocked_or_paid:"차단·유료 경로", forbidden:"절대 금지 · 하드차단", via_aggregator:"대행사 경유 전용", not_started:"미개통 · 검증 필요"
+};
+const MODE_LABEL = { api_ready:"자동 API 가능", browser_queue:"브라우저 업로드 대기", needs_1time_auth:"1회 인증 필요", blocked:"차단" };
+const MODE_CLASS = { api_ready:"b-live", browser_queue:"b-needs", needs_1time_auth:"b-orig", blocked:"b-forbidden" };
+const STATE_LABEL = {
+  ready_for_api:"API 업로드 대기", queued_browser:"브라우저 업로드 대기", needs_1time_auth:"1회 인증 후 업로드",
+  waiting_asset:"파일 확보 대기", needs_review_fix:"검수 수정 대기", uploaded:"업로드 완료", failed:"시도 실패", blocked:"차단"
+};
+const REGION_KO = { KR:"한국", JP:"일본", CN_TW:"중화권", NA:"북미", UK_AU_NZ:"영국·호주·뉴질랜드", EU:"유럽", NORDICS_EE:"북유럽·동유럽", LATAM_ME_IN_SEA:"중남미·중동·인도·동남아", LIBRARY:"도서관·구독망" };
+const BLOCKER_KO = {
+  review_fix_needed:"검수 수정 필요", asset_missing:"파일 미확보", english_edition_missing:"영문판 미제작",
+  audiobook_missing:"오디오북 미제작", one_time_auth_needed:"1회 인증 필요"
+};
+
+function $(id){ return document.getElementById(id); }
+function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c])); }
+function fmt(n){ return Number(n||0).toLocaleString("ko-KR"); }
+function badge(text, cls){ return `<span class="badge ${cls||""}">${esc(text)}</span>`; }
+async function jget(path){
+  const r = await fetch(path, {cache:"no-store"});
+  if(!r.ok) throw new Error(path + " HTTP " + r.status);
+  return r.json();
+}
+
+function showErr(msg){
+  const box = $("loadErr");
+  box.innerHTML = `<div class="errbox">데이터 로드 오류: ${esc(msg)}</div>`;
+}
+
+/* ── KPI ─────────────────────────────────────────── */
+function renderKpis(){
+  const k = S.summary.kpi, q = S.summary.queue || {};
+  const m = q.by_upload_mode || {};
+  const items = [
+    {cls:"g", v:k.acquired_books, label:"확보 완료 책", sub:"검수 완료·수정 대기 포함"},
+    {cls:"s", v:k.catalog_master, label:"카탈로그 (100권)", sub:"고전 명작 마스터 #001~#100"},
+    {cls:"m", v:k.live_storefronts, label:"LIVE 판매처 (6곳)", sub:"Gumroad·Payhip·Ko-fi·작가와·부크크·크티"},
+    {cls:"a", v:k.needs_1time_action_accounts, label:"1회 인증 대기", sub:`계정 ${k.needs_1time_action_accounts}개 · 판매처 ${k.needs_1time_action_storefronts}행 (W-8BEN·계정·PayPal)`},
+    {cls:"v", v:k.upload_queue_total, label:"업로드 대기 큐", sub:`API ${m.api_ready||0} · 브라우저 ${m.browser_queue||0} · 1회인증 ${m.needs_1time_auth||0} · 업로드완료 ${k.upload_queue_uploaded}`},
+    {cls:"r", v:k.forbidden_hard_blocked, label:"절대 금지 (하드차단)", sub:`+ 유료·차단 ${k.blocked_or_paid} · 오리지널전용 ${k.original_only}`}
+  ];
+  $("kpis").innerHTML = items.map(x=>`<div class="stat ${x.cls}"><b>${fmt(x.v)}</b><span>${esc(x.label)}</span><small>${esc(x.sub)}</small></div>`).join("");
+  $("footNote").textContent = "데이터 갱신: " + (S.summary.updated_at_kst || S.summary.generated_at) + " · 하드게이트 " + (S.summary.hard_gate && S.summary.hard_gate.status || "ON");
+}
+
+/* ── ① 입점 판매처 ────────────────────────────────── */
+function initStoreFilters(){
+  const list = S.stores.stores;
+  const st = $("fStatus"), rg = $("fRegion");
+  st.innerHTML = `<option value="">전체 상태 (${list.length}곳)</option>` + Object.keys(STATUS_LABEL).map(k=>{
+    const c = list.filter(s=>s.status===k).length;
+    return `<option value="${k}">${STATUS_KO[k]} (${c})</option>`;
+  }).join("");
+  const regions = [...new Set(list.map(s=>s.region))];
+  rg.innerHTML = `<option value="">전체 권역</option>` + regions.map(r=>`<option value="${r}">${REGION_KO[r]||r} (${list.filter(s=>s.region===r).length})</option>`).join("");
+  ["fStatus","fRegion","fPd","fAi","fSearch"].forEach(id=>$(id).addEventListener("input", renderStores));
+}
+function renderStores(){
+  const list = S.stores.stores;
+  const st = $("fStatus").value, rg = $("fRegion").value, pd = $("fPd").checked, ai = $("fAi").checked;
+  const q = ($("fSearch").value||"").trim().toLowerCase();
+  const out = list.filter(s=>{
+    if(st && s.status!==st) return false;
+    if(rg && s.region!==rg) return false;
+    if(pd && !s.pd_allowed) return false;
+    if(ai && s.ai_disclosure_required!==true) return false;
+    if(q){
+      const hay = [s.name,s.id,s.country,s.region_group,s.royalty_summary,s.notes_kr,s.status_reason].join(" ").toLowerCase();
+      if(!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  $("storeCountLine").textContent = `표시 ${out.length}곳 / 전체 ${list.length}곳 (84곳 팩 + 작가와 보완 · Lulu Bookstore 직판 전용 실측 승격)`;
+  $("storeCount").textContent = `${list.length}곳`;
+  $("storeList").innerHTML = out.map(s=>{
+    const isQ = s.status==="live_ready" || s.status==="needs_1time_action";
+    const guard = isQ ? `일일 상한 <b>${s.daily_upload_cap===null?"미확인(검증 필요) → 보수 "+s.daily_upload_cap_effective+"건/일":esc(s.daily_upload_cap)+" (실효 "+s.daily_upload_cap_effective+")"}</b> · 쿨다운 ${s.upload_cooldown_minutes}분 · 위험도 <b>${esc(s.bulk_risk)}</b> · 상품 수 ${s.product_limit===null?"검증 필요":esc(s.product_limit)}` : `위험도 <b>${esc(s.bulk_risk)}</b>${s.daily_upload_cap===0?" · 업로드 0건(하드차단)":""}`;
+    const pdTag = s.pd_policy==="allowed" ? `<span class="tag good">PD 허용</span>` : s.pd_policy==="conditional" ? `<span class="tag good">PD 조건부 허용</span>` : s.pd_policy==="allowed_direct_only" ? `<span class="tag good">PD 직판만 허용</span>` : s.pd_policy==="prohibited" ? `<span class="tag bad">PD 불가</span>` : s.pd_policy==="suspended" ? `<span class="tag bad">접수 중단</span>` : `<span class="tag warn">PD 검증 필요</span>`;
+    const aiTag = s.ai_disclosure_required===true ? `<span class="tag sky">AI 고지 의무</span>` : `<span class="tag">AI 고지 확인 필요</span>`;
+    const url = s.storefront_url || s.official_url;
+    return `<div class="store ${isQ?"":"off"}">
+      <div class="store-head">
+        <div class="store-name">${esc(s.name)}</div>
+        ${badge(STATUS_LABEL[s.status], STATUS_CLASS[s.status])}
+      </div>
+      <div class="store-meta">${esc(REGION_KO[s.region]||s.region)} · ${esc(s.country)} · ${esc((s.formats||[]).join("/"))} · 1순위 ${s.priority_tier} · ${esc(s.direct_or_aggregator)}</div>
+      <div class="store-reason">${esc(s.status_reason)}</div>
+      <div class="store-meta">${guard}</div>
+      <div class="store-meta">수수료: ${esc(s.royalty_summary)}</div>
+      <div class="store-meta">정산: ${esc(s.payout_rail)}</div>
+      <div class="tags">
+        ${pdTag}${aiTag}
+        ${s.direct_sale_only?`<span class="tag bad">직판 전용 · Retail Distribution 금지</span>`:""}
+        ${s.via?`<span class="tag">경유: ${esc(s.via)}${s.route_verified?"":" (경로 미확인)"}</span>`:""}
+        ${s.one_time_action?`<span class="tag warn">1회 조치: ${esc(s.one_time_action).slice(0,70)}${s.one_time_action.length>70?"…":""}</span>`:""}
+        <span class="tag">검증 ${esc(s.last_verified_at)}</span>
+      </div>
+      <div class="store-meta"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">공식 페이지 열기 ↗</a></div>
+    </div>`;
+  }).join("") || `<p class="muted">조건에 맞는 판매처가 없습니다.</p>`;
+}
+
+/* ── ② 책 카탈로그 ────────────────────────────────── */
+function renderAcquired(){
+  const acq = S.summary.acquired || [];
+  $("acquiredList").innerHTML = acq.map(b=>{
+    const stTxt = b.review_status==="passed" ? badge("검수 통과 · 업로드 가능","b-live") : b.review_status==="fix_needed" ? badge("검수 수정 필요 (fix_needed)","b-blocked") : badge("검수 대기","b-new");
+    const issues = (b.review_issues||[]).map(i=>`<li>p.${i.page} — ${esc(i.issue)}</li>`).join("");
+    const files = (b.files||[]).map(f=>`<span class="tag">${esc(f.name)} · ${fmt(f.bytes)} B</span>`).join(" ");
+    return `<div class="qcard">
+      <div class="qtop"><span class="name">${esc(b.title_kr)}</span> ${stTxt}
+        ${badge("권장가 "+fmt(b.price.krw)+"원 / $"+b.price.usd,"b-via")} ${badge(b.pages+"쪽 · A5","b-via")} ${badge("AI 보조 번역 고지 포함","b-via")}</div>
+      <div class="qmeta"><span><b>${esc(b.title_en||"")}</b></span><span>PD 근거: 오 헨리 (1862–1910, 사후 70년 이상)</span></div>
+      ${issues?`<div class="qmeta"><span><b>검수 이슈</b> (업로드 하드게이트로 차단됨):</span></div><ul class="checklist">${issues}</ul>`:""}
+      <div class="tags" style="margin-top:6px">${files}</div>
+    </div>`;
+  }).join("") || `<p class="muted">아직 확보된 책이 없습니다. 제미나이 인테이크 JSON을 <span class="kbd">--ingest</span> 로 등록하세요.</p>`;
+}
+async function loadBatch(batchNo){
+  if(S.batchCache[batchNo]) return S.batchCache[batchNo];
+  const sh = S.catIndex.shards.find(x=>x.batch==="Batch_"+String(batchNo).padStart(2,"0"));
+  if(!sh) return [];
+  const doc = await jget(sh.file.replace("data/book-distribution/",""));
+  S.batchCache[batchNo] = doc.books || [];
+  return S.batchCache[batchNo];
+}
+function initCatalog(){
+  const sh = S.catIndex.shards;
+  $("fBatch").innerHTML = sh.map(s=>`<option value="${s.batch.replace("Batch_","")}">${esc(s.batch)} · ${esc(s.vols)} (${s.count}권)</option>`).join("");
+  ["fBatch","fTier","fFlag","fCatSearch"].forEach(id=>$(id).addEventListener("input", renderCatalog));
+  renderCatalog();
+}
+async function renderCatalog(){
+  const bno = $("fBatch").value;
+  const tier = $("fTier").value, flagOnly = $("fFlag").checked, q = ($("fCatSearch").value||"").trim().toLowerCase();
+  let books = [];
+  try { books = await loadBatch(bno); } catch(e){ $("catCountLine").textContent = "배치 로드 오류: " + e.message; return; }
+  const out = books.filter(b=>{
+    if(tier && b.tier!==tier) return false;
+    if(flagOnly && (!b.flags || !b.flags.length)) return false;
+    if(q && !(b.title_kr+" "+b.original_title+" "+b.author_kr+" "+b.author_en).toLowerCase().includes(q)) return false;
+    return true;
+  });
+  $("catCountLine").textContent = `표시 ${out.length}권 / 배치 ${books.length}권 / 전체 카탈로그 ${S.catIndex.total}권 (지연 로드: 선택 배치 1개 파일만 요청)`;
+  const flagLabel = { us_95_year_rule_check:"US 95년 룰 확인 필요", o_henry_overlap_review:"오 헨리 중복 정리" };
+  $("catBody").innerHTML = out.map(b=>{
+    const flags = (b.flags||[]).map(f=>`<span class="tag warn">${esc(flagLabel[f]||f)}</span>`).join(" ");
+    return `<tr>
+      <td><b>${esc(b.vol_no)}</b></td>
+      <td><b>${esc(b.title_kr)}</b><br><span class="dim small">${esc(b.original_title)}</span></td>
+      <td>${esc(b.author_kr)}<br><span class="dim small">${esc(b.author_en)} · ${b.death_year}</span></td>
+      <td><span class="small">${esc(b.genre_group)}</span></td>
+      <td class="num">${b.est_pages_a5}</td>
+      <td class="num">${fmt(b.price.krw)}원<br><span class="dim small">$${b.price.usd}</span></td>
+      <td>${badge(b.tier,"b-via")} ${flags}</td>
+    </tr>`;
+  }).join("") || `<tr><td colspan="7" class="muted">조건에 맞는 책이 없습니다.</td></tr>`;
+}
+
+/* ── ③ 업로드 대기열 ───────────────────────────────── */
+function initQueue(){
+  const states = [...new Set(S.queue.items.map(it=>it.queue_state))];
+  $("fState").innerHTML = `<option value="">전체 큐 상태</option>` + states.map(s=>`<option value="${s}">${STATE_LABEL[s]||s} (${S.queue.items.filter(i=>i.queue_state===s).length})</option>`).join("");
+  ["fMode","fState"].forEach(id=>$(id).addEventListener("input", renderQueue));
+  renderQueue();
+}
+async function getListing(bookId){
+  if(S.listingCache[bookId]) return S.listingCache[bookId];
+  if(!S.listingIndex) S.listingIndex = await jget(D+"listings/index.json");
+  const ent = (S.listingIndex.books||[]).find(b=>b.book_id===bookId);
+  if(!ent) return null;
+  const doc = await jget(ent.file.replace("data/book-distribution/",""));
+  S.listingCache[bookId] = doc;
+  return doc;
+}
+function renderQueue(){
+  const mode = $("fMode").value, state = $("fState").value;
+  const items = S.queue.items.filter(it=>(!mode||it.upload_mode===mode)&&(!state||it.queue_state===state));
+  $("queueCount").textContent = `${S.queue.items.length}건 · API ${S.queue.counts.by_upload_mode.api_ready} / 브라우저 ${S.queue.counts.by_upload_mode.browser_queue} / 1회 인증 ${S.queue.counts.by_upload_mode.needs_1time_auth} · 업로드 완료 ${S.queue.counts.uploaded}`;
+  $("queueList").innerHTML = items.map(it=>{
+    const g = it.upload_guard || {};
+    const blockers = (it.blockers||[]).map(b=>`<span class="tag warn">${esc(BLOCKER_KO[b]||b)}</span>`).join(" ");
+    const variants = (it.market_variants||[]).length ? `<span class="tag sky">시장 변형 동시 적용: ${esc(it.market_variants.join(", "))}</span>` : "";
+    const net = it.net && it.net.gate_net_krw ? `${fmt(it.net.gate_net_krw)}원 ≥ 1,000원 PASS` : "검산 없음";
+    const priceTxt = it.price.currency==="KRW" ? fmt(it.price.amount)+"원" : "$"+it.price.amount;
+    const uploaded = it.queue_state==="uploaded" && it.live_url && it.platform_product_id;
+    const live = uploaded ? `<a href="${esc(it.live_url)}" target="_blank" rel="noopener noreferrer">${esc(it.live_url)}</a>` : `<span class="dim">미업로드 (live_url·product_id 기록 없음)</span>`;
+    return `<div class="qcard" data-qid="${esc(it.id)}">
+      <div class="qtop">
+        <span class="name">${esc(it.store_name)}</span>
+        ${badge(MODE_LABEL[it.upload_mode]+" · "+it.upload_mode, MODE_CLASS[it.upload_mode])}
+        ${badge(STATE_LABEL[it.queue_state]||it.queue_state, it.queue_state==="uploaded"?"b-live":it.queue_state==="failed"?"b-forbidden":"b-via")}
+        ${blockers} ${variants}
+      </div>
+      <div class="qmeta">
+        <span><b>도서</b> ${esc(it.book_id)} · ${esc(it.edition_id)} (${esc(it.language)}/${esc(it.format)})</span>
+        <span><b>가격</b> ${esc(priceTxt)}${it.price_auto_adjusted?" (자동 상향)":""}</span>
+        <span><b>예상 실수령</b> ${esc(net)}</span>
+      </div>
+      <div class="qmeta">
+        <span><b>하드가드</b> 일일 상한 ${g.effective_daily_cap}건/일 (${esc(g.cap_note||"")}) · 쿨다운 ${g.cooldown_minutes}분 · 위험도 ${esc(g.bulk_risk)}</span>
+      </div>
+      <div class="qmeta">
+        <span><b>last_attempt_at</b> ${it.last_attempt_at?esc(it.last_attempt_at):"<span class='dim'>기록 없음</span>"}</span>
+        <span><b>platform_product_id</b> ${it.platform_product_id?esc(it.platform_product_id):"<span class='dim'>없음</span>"}</span>
+      </div>
+      <div class="qmeta"><span><b>live_url</b> ${live}</span></div>
+      ${it.notes?`<div class="qmeta"><span><b>안내</b> ${esc(it.notes)}</span></div>`:""}
+      <div class="qactions">
+        <button class="btn gold sm" type="button" data-copy="${esc(it.book_id)}|${esc(it.store_id)}">📋 리스팅 복사</button>
+        <button class="btn sm" type="button" data-view="${esc(it.book_id)}|${esc(it.store_id)}">📄 리스팅 보기</button>
+      </div>
+    </div>`;
+  }).join("") || `<p class="muted">조건에 맞는 대기열 항목이 없습니다.</p>`;
+  document.querySelectorAll("#queueList [data-copy]").forEach(b=>b.addEventListener("click", onCopyListing));
+  document.querySelectorAll("#queueList [data-view]").forEach(b=>b.addEventListener("click", onViewListing));
+}
+function composeListing(doc, ch){
+  if(!ch) return "";
+  let out = ch.listing_card_md || "";
+  if(ch.description_ref && doc.descriptions && doc.descriptions[ch.description_ref]){
+    out += "\n## 도서 소개 (복붙)\n\n" + doc.descriptions[ch.description_ref];
+  }
+  return out;
+}
+async function listingFor(btn){
+  const [bookId, storeId] = btn.getAttribute(btn.hasAttribute("data-copy")?"data-copy":"data-view").split("|");
+  const doc = await getListing(bookId);
+  return {doc, ch: doc && doc.channels ? doc.channels[storeId] : null, bookId, storeId};
+}
+async function onCopyListing(ev){
+  const btn = ev.currentTarget;
+  try{
+    const {doc, ch} = await listingFor(btn);
+    const txt = composeListing(doc, ch);
+    if(!ch || !txt){ alert("리스팅 초안이 없습니다."); return; }
+    let ok = false;
+    if(navigator.clipboard && navigator.clipboard.writeText){ try{ await navigator.clipboard.writeText(txt); ok = true; }catch(e){} }
+    if(!ok){
+      const ta = document.createElement("textarea"); ta.value = txt; document.body.appendChild(ta); ta.select();
+      try{ ok = document.execCommand("copy"); }catch(e){}
+      document.body.removeChild(ta);
+    }
+    btn.textContent = ok ? "✅ 복사됨" : "⚠ 복사 실패 — 리스팅 보기 사용";
+    setTimeout(()=>{ btn.textContent = "📋 리스팅 복사"; }, 2200);
+  }catch(e){ alert("리스팅 로드 오류: " + e.message); }
+}
+async function onViewListing(ev){
+  const btn = ev.currentTarget;
+  try{
+    const {doc, ch, bookId, storeId} = await listingFor(btn);
+    const det = $("listingDetail"); det.open = true;
+    const txt = composeListing(doc, ch);
+    $("listingPre").textContent = txt || `(${bookId} · ${storeId}) 리스팅 초안 없음`;
+    det.scrollIntoView({behavior:"smooth", block:"nearest"});
+  }catch(e){ alert("리스팅 로드 오류: " + e.message); }
+}
+
+/* ── ④ 신규 판매처 확장 ────────────────────────────── */
+const EXAMPLE_INTAKE = {
+  id: "newstore-demo",
+  name: "NewStore (예시)",
+  region_group: "북미 (US/CA)",
+  region: "NA",
+  country: "US",
+  formats: ["ebook"],
+  official_url: "https://example.com/",
+  royalty_summary: "예시: 전자책 80% 정산",
+  pd_policy: "conditional",
+  ai_voice_translation_rule: "허용(고지 시)",
+  payout_rail: "PayPal (한국 가능)",
+  language_support: ["all"],
+  priority_tier: 2,
+  daily_upload_cap: null,
+  bulk_risk: "medium",
+  fee_model: { type: "usd", pct: 0.8, fixed_usd: 0, withhold_conservative: true, label: "예시 80%" },
+  verification_checklist: {
+    cost_zero: true, pd_allowed: true, ai_allowed: true, lang_kr_or_en: true,
+    payout_kr: true, tax_w8ben: false, account_ban_risk: "medium"
+  },
+  verification_sources: ["공식 도움말 URL (예시)"],
+  notes_kr: "7항목 검증 결과를 적는 칸"
+};
+function renderDiscover(){
+  const d = S.disc;
+  $("discoverSummary").innerHTML = `<p class="small muted">발굴 후보 <b>${d.candidates.length}</b>곳(검증 전) · 검증 편입 <b>${(d.verified_intake||[]).length}</b>곳 · 제외 <b>${d.excluded.length}</b>곳 · ${esc(d.method)}</p>`;
+  $("verifiedIntake").innerHTML = (d.verified_intake||[]).map(v=>`<div class="qcard">
+    <div class="qtop"><span class="name">${esc(v.name)}</span> ${badge("편입 완료","b-live")} ${badge("needs_1time_action","b-needs")}</div>
+    <div class="qmeta"><span><b>0원</b> ${esc(v.zero_cost)}</span><span><b>로열티</b> ${esc(v.royalty)}</span><span><b>상품 수</b> ${esc(v.product_limit)}</span></div>
+    <div class="qmeta"><span><b>PD</b> ${esc(v.pd_allowed)}</span><span><b>AI</b> ${esc(v.ai_policy)}</span><span><b>정산</b> ${esc(v.payout)}</span></div>
+    <div class="qmeta"><span><b>세금</b> ${esc(v.tax)}</span><span><b>형식</b> ${esc(v.file_formats)}</span></div>
+    <div class="store-reason"><b>1회 조치:</b> ${esc(v.one_time_action)}</div>
+    <div class="store-reason" style="color:var(--red)"><b>⚠ ${esc(v.hard_warning)}</b></div>
+    <div class="tags">${(v.sources||[]).slice(0,5).map(u=>`<a class="tag sky" href="${esc(u)}" target="_blank" rel="noopener noreferrer">공식 도움말 ↗</a>`).join("")}</div>
+  </div>`).join("") || `<p class="muted">검증 편입 사례가 없습니다.</p>`;
+  $("intakeFlow").innerHTML = d.intake_flow.map(x=>`<li>${esc(x)}</li>`).join("");
+  $("checklist7").innerHTML = d.checklist_7.map(c=>`<li><b>${esc(c.label)}</b> <span class="kbd">${esc(c.key)}</span> — ${esc(c.meaning)}</li>`).join("");
+  $("candidates").innerHTML = d.candidates.map(c=>`<div class="store">
+    <div class="store-head"><div class="store-name">${esc(c.name)}</div> ${badge("needs_verification","b-blocked")}</div>
+    <div class="store-meta">${esc(c.category)} · 0원 ${esc(c.zero_cost)} · 정산 ${esc(c.payout)}</div>
+    <div class="store-reason">${esc(c.evidence)}</div>
+    <div class="store-meta">다음 단계: ${esc(c.next_step)}</div>
+    <div class="store-meta"><a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">사이트 열기 ↗</a></div>
+  </div>`).join("");
+  $("excluded").innerHTML = d.excluded.map(c=>`<div class="store off">
+    <div class="store-head"><div class="store-name">${esc(c.name)}</div> ${badge("excluded","b-forbidden")}</div>
+    <div class="store-reason">${esc(c.reason)}</div>
+  </div>`).join("");
+  $("refNotes").innerHTML = (d.reference_notes||[]).map(x=>`<li>${esc(x)}</li>`).join("");
+}
+function intakeDecide(o){
+  const chk = o.verification_checklist || {};
+  const keys = ["cost_zero","pd_allowed","ai_allowed","lang_kr_or_en","payout_kr","tax_w8ben","account_ban_risk"];
+  const missing = keys.filter(k=>!(k in chk));
+  if(missing.length) return {status:"blocked", msg:"❌ 7항목 키 누락: " + missing.join(", ")};
+  if(o.bulk_risk==="forbidden" || chk.account_ban_risk==="forbidden") return {status:"blocked", code:"FORBIDDEN", msg:"⛔ FORBIDDEN — 계정 정지 리스크 forbidden → 편입 차단(업로드 큐 0건)"};
+  if(chk.cost_zero===false) return {status:"blocked", code:"PAID", msg:"⛔ BLOCKED(PAID) — cost_zero=false → 유료 경로, 0원 원칙 제외"};
+  if(chk.pd_allowed===false || o.pd_policy==="prohibited") return {status:"blocked", code:"PD_BLOCK", msg:"⛔ BLOCKED(PD_BLOCK) — pd_allowed=false → PD 고서 불가"};
+  if(chk.ai_allowed===false) return {status:"blocked", code:"AI_BLOCK", msg:"⛔ BLOCKED — ai_allowed=false → AI 보조 도서 불가"};
+  const hardOk = chk.cost_zero===true && chk.pd_allowed===true && chk.lang_kr_or_en===true;
+  if(hardOk && (chk.account_ban_risk==="low"||chk.account_ban_risk==="medium")){
+    if(chk.payout_kr===true && chk.tax_w8ben===true) return {status:"pass", code:"LIVE_READY", msg:"✅ PASS → LIVE_READY (즉시 업로드 가능 채널로 연결)"};
+    return {status:"wait", code:"NEEDS_1TIME_ACTION", msg:"✅ PASS → NEEDS_1TIME_ACTION (정산·세무 1회 조치 후 연결: payout_kr=" + chk.payout_kr + ", tax_w8ben=" + chk.tax_w8ben + ")"};
+  }
+  return {status:"wait", code:"NEEDS_1TIME_ACTION", msg:"🟡 일부 항목 미확인(null)·검토 필요 → NEEDS_1TIME_ACTION (추가 검증 후 --add-store)"};
+}
+function initDiscover(){
+  renderDiscover();
+  $("intakeJson").value = JSON.stringify(EXAMPLE_INTAKE, null, 1);
+  $("btnIntakeExample").addEventListener("click", ()=>{ $("intakeJson").value = JSON.stringify(EXAMPLE_INTAKE, null, 1); $("intakeVerdict").hidden = true; });
+  $("btnIntakeCheck").addEventListener("click", ()=>{
+    const box = $("intakeVerdict"); box.hidden = false;
+    let o;
+    try { o = JSON.parse($("intakeJson").value); } catch(e){ box.className = "verdict block"; box.textContent = "❌ JSON 파싱 오류: " + e.message; return; }
+    if(!o.id || !/^[a-z0-9][a-z0-9\-]{1,40}$/.test(o.id)){ box.className="verdict block"; box.textContent = "❌ id 형식 오류 (소문자·숫자·하이픈, 2~41자)"; return; }
+    const r = intakeDecide(o);
+    box.className = "verdict " + (r.status==="pass" ? "pass" : r.status==="blocked" ? "block" : "wait");
+    box.textContent = `${r.msg}\n\n판정: ${r.code||"-"}\n실제 편입: python3 scripts/book_distribution.py --add-store data/book-distribution/intake/${o.id}.json\n(하드가드: daily_upload_cap null → 보수 1건/일 · 쿨다운 1440분 · bulk_risk ${o.bulk_risk||"-"})`;
+  });
+}
+
+/* ── 탭 ────────────────────────────────────────────── */
+function initTabs(){
+  document.querySelectorAll("nav.tabs .tab").forEach(btn=>{
+    btn.addEventListener("click", ()=>{
+      document.querySelectorAll("nav.tabs .tab").forEach(b=>b.setAttribute("aria-selected", String(b===btn)));
+      document.querySelectorAll("section.space").forEach(sec=>sec.classList.remove("on"));
+      const sec = $("sp-" + btn.dataset.tab);
+      if(sec) sec.classList.add("on");
+      if(btn.dataset.tab==="catalog" && S.catIndex) renderCatalog();
+    });
+  });
+}
+
+async function boot(){
+  try{
+    const [summary, stores, queue, disc, ver] = await Promise.all([
+      jget(D+"summary.json"), jget(D+"stores.json"), jget(D+"upload-queue.json"),
+      jget(D+"storefront-discovery-log.json"), jget(D+"verify-report.json").catch(()=>null)
+    ]);
+    S.summary = summary; S.stores = stores; S.queue = queue; S.disc = disc; S.verify = ver;
+    S.catIndex = await jget(D+"catalog/index.json");
+    renderKpis();
+    initStoreFilters(); renderStores();
+    initCatalog(); renderAcquired();
+    initQueue();
+    initDiscover();
+    initTabs();
+  }catch(e){ showErr(e.message); }
+}
+boot();
+</script>
+</body>
+</html>

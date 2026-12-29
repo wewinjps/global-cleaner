@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "checked": {
+  "stores": 85,
+  "catalog_books": 100,
+  "acquired_books": 1,
+  "queue_items": 11,
+  "listings_channels": 11,
+  "public_files_scanned": 23
+ },
+ "at": "2026-12-29T13:55:58+09:00"
+}
