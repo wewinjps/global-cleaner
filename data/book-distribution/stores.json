@@ -5814,7 +5814,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -5877,7 +5877,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -6066,7 +6066,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -6129,7 +6129,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -6828,7 +6828,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -6891,7 +6891,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -6954,7 +6954,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -7017,7 +7017,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -7081,7 +7081,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -8320,7 +8320,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -8831,7 +8831,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -8895,7 +8895,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -9023,7 +9023,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -9594,7 +9594,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -10168,7 +10168,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -10232,7 +10232,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -10488,7 +10488,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -10829,7 +10829,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -11018,7 +11018,7 @@
    "daily_upload_cap_note": "공식 상한 미확인 — 검증 필요",
    "bulk_risk": "medium",
    "verification_checklist": {
-    "cost_zero": true,
+    "cost_zero": null,
     "pd_allowed": null,
     "ai_allowed": null,
     "lang_kr_or_en": null,
@@ -11235,5 +11235,6 @@
   "ebook_upload_api": "공개 API로 전자책·디지털 상품 생성 및 파일 업로드 가능 (Gumroad API v2 · Fourthwall Platform API)",
   "pod_order_api": "종이책 POD 인쇄·주문 연동 API일 뿐 전자책 자동 업로드 API가 아님 (Mixam·Gelato·Printify·BookVault·Peecho·Lulu Direct)",
   "no_public_product_api": "공개 상품 생성·업로드 API 없음 — 수동 웹/브라우저 업로드(또는 조건상 사용 불가)"
- }
+ },
+ "verification_note": "검증 못 한 항목은 null — '주장·미검증'은 cost_zero=true로 올리지 않는다 (2026-12-29 정정)"
 }

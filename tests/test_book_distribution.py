@@ -105,6 +105,8 @@ class StoresTest(unittest.TestCase):
             self.assertEqual(ud.upload_mode_for(by[sid]), "blocked", sid)
             self.assertFalse(by[sid]["pd_allowed"], sid)
             self.assertEqual(by[sid]["source"], "mega_192_merge_20261229")
+            if "미검증" in by[sid]["upfront_cost"] or "주장" in by[sid]["upfront_cost"]:
+                self.assertIsNone(by[sid]["verification_checklist"]["cost_zero"], sid)
         # 제미나이 오표기 정정 대표 사례
         self.assertEqual(by["publishdrive"]["status"], "blocked_or_paid")
         self.assertFalse(by["publishdrive"]["free_entry"])
