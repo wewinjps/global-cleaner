@@ -21,7 +21,7 @@ window.CPT_CONFIG = {
       ko: "글로벌 수익 공장", ja: "グローバル収益工場", zh: "全球收益工厂",
       es: "Fábrica global de ingresos", fr: "Usine mondiale de revenus", de: "Globale Ertragsfabrik", en: "Global Revenue Factory"
     },
-    operator: "MoneyArchiveLab",
+    operator: "Haebom",
     contact: "wewinjps@gmail.com",
     site: "https://wewinjps.github.io/global-cleaner/"
   },

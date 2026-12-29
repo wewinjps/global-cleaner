@@ -631,7 +631,7 @@
       "pre{background:#f6f8fb;border:1px solid #e3e8f0;border-radius:8px;padding:12px;overflow:auto}" +
       "table{border-collapse:collapse;width:100%}th,td{border:1px solid #cfd7e3;padding:6px 9px;text-align:left}" +
       "th{background:#eef2f8}blockquote{border-left:3px solid #b0853c;margin:0;padding-left:12px;color:#4a5568}</style></head><body>" +
-      body + "<hr><p style=\"font-size:11px;color:#8a94a6\">Captain AI · MoneyArchiveLab · " + new Date().toLocaleDateString() + "</p></body></html>";
+      body + "<hr><p style=\"font-size:11px;color:#8a94a6\">Captain AI · Haebom · " + new Date().toLocaleDateString() + "</p></body></html>";
   }
 
   function makeFile(text, ext, titleHint) {

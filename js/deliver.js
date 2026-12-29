@@ -135,7 +135,7 @@
       "th{background:#eef2f8} blockquote{border-left:3px solid #b0853c;margin:0 0 .8em;padding:.2em 0 .2em 10px;color:#4a5568}" +
       "hr{border:0;border-top:1px solid #dde3ec;margin:1.1em 0} a{color:#1a4fb4;word-break:break-all}" +
       ".tablewrap{overflow:visible} .print-foot{margin-top:14px;font-size:8.4pt;color:#8a94a6;border-top:1px solid #e3e8f0;padding-top:6px}</style></head><body>" +
-      body + '<p class="print-foot">Captain AI · MoneyArchiveLab · ' +
+      body + '<p class="print-foot">Captain AI · Haebom · ' +
       new Date().toLocaleDateString("ko-KR") + "</p></body></html>";
     w.document.open();
     w.document.write(html);
