@@ -1,0 +1,268 @@
+{
+ "book_id": "vol033-bierce-jacobs",
+ "series": "고전 명작 단편선",
+ "series_no": 33,
+ "vol_no": "vol033",
+ "batch": "고전 명작 단편선 vol033 (제미나이 제작 · 피클 실측 검수)",
+ "genre_group": "반전/휴먼 단편",
+ "title_kr": "비어스·제이컵스 반전·괴담 단편선",
+ "title_en": "Twist & Horror Stories of Ambrose Bierce & W. W. Jacobs (Korean Edition)",
+ "original_title": "Selected Stories of Ambrose Bierce and W. W. Jacobs",
+ "author_kr": "앰브로스 비어스 · W. W. 제이컵스",
+ "author_en": "Ambrose Bierce & W. W. Jacobs",
+ "death_year": 1943,
+ "is_pd": true,
+ "pd_basis": "앰브로스 비어스(Ambrose Bierce, 1842–1914) 1914년 별세 — 대한민국 PD(1984년 만료). W. W. 제이컵스(1863–1943) 1943년 별세 — 대한민국 PD(2013년 만료). 수록 6편 초판 1889~1909년(모두 1930년 이전) → 미국 95년 룰에서도 PD.",
+ "pd_notes": "KR: 비어스 1984년·제이컵스 2013년 만료. US: 전 6편 초판 1889~1909년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 121,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "해봄",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 121쪽 · 2,376,163 B · sha256 ad3e193c76715d1c… · 추출 69,100자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "page_count_verified": 121,
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic-vol033-bierce-jacobs-kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol033-bierce-jacobs/extracted/classic-vol033-bierce-jacobs-kr.pdf",
+   "bytes": 2376163,
+   "sha256": "ad3e193c76715d1c1bdb5bdd528ea3a22a261c994a2622b6ff522b517d39d5ce",
+   "available": true,
+   "public_path": null,
+   "pages": 121,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "classic-vol033-bierce-jacobs-kr-cover.png",
+   "workspace_path": "deliverables/classics-100/vol033-bierce-jacobs/extracted/classic-vol033-bierce-jacobs-kr-cover.png",
+   "bytes": 170366,
+   "sha256": "500adcfaa8482987967842991a213c5acce11c9b65ad9bfdcfacdb693fc64be8",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol033-bierce-jacobs/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 4498,
+   "sha256": "f9ea67157efff7f36e800cb203077950ccba0d071ce07858529b1937d6ae0396",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고·플랫폼 리스팅 초안(내부) — 공개 리스팅은 해봄 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic-vol033-bierce-jacobs-kr.pdf",
+ "cover": "classic-vol033-bierce-jacobs-kr-cover.png",
+ "editions": [
+  {
+   "edition_id": "vol033-bierce-jacobs-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic-vol033-bierce-jacobs-kr.pdf",
+    "classic-vol033-bierce-jacobs-kr-cover.png"
+   ],
+   "note": "국문 PDF 121쪽(2,376,163 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol033-bierce-jacobs-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol033-bierce-jacobs-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "제1화 아울크릭 다리에서 일어난 일",
+   "original_title": "An Occurrence at Owl Creek Bridge (1890)",
+   "page": 9
+  },
+  {
+   "no": 2,
+   "title_kr": "제2화 치카모가",
+   "original_title": "Chickamauga (1889)",
+   "page": 27
+  },
+  {
+   "no": 3,
+   "title_kr": "제3화 저주받은 것",
+   "original_title": "The Damned Thing (1893)",
+   "page": 40
+  },
+  {
+   "no": 4,
+   "title_kr": "제4화 판자로 막힌 창문",
+   "original_title": "The Boarded Window (1891)",
+   "page": 58
+  },
+  {
+   "no": 5,
+   "title_kr": "제5화 원숭이 손",
+   "original_title": "The Monkey's Paw (1902)",
+   "page": 69
+  },
+  {
+   "no": 6,
+   "title_kr": "제6화 통행료 징수소",
+   "original_title": "The Toll-House (1909)",
+   "page": 93
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "부록 1 · 작가 생애 및 연보",
+   "original_title": "Author Chronologies",
+   "page": 114
+  },
+  {
+   "title_kr": "부록 2 · 검증된 퍼블릭 도메인 원전 출처",
+   "original_title": "Verified Public-Domain Sources",
+   "page": 116
+  },
+  {
+   "title_kr": "부록 3 · 비교 감상 및 독서 가이드",
+   "original_title": "Comparative Reading Guide",
+   "page": 118
+  },
+  {
+   "title_kr": "판권지 · AI 활용 번역 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 120
+  }
+ ],
+ "listing": {
+  "headline_ko": "반전과 괴담의 두 거장 — 비어스·제이컵스 단편 6편 신규 완역",
+  "blurb_ko": "《비어스·제이컵스 반전·괴담 단편선》은 앰브로스 비어스(1842–1914)의 「아울크릭 다리에서 일어난 일」·「치카모가」·「저주받은 것」·「판자로 막힌 창문」과 W. W. 제이컵스(1863–1943)의 「원숭이 손」·「통행료 징수소」까지, 반전과 괴담의 대표 단편 6편을 검증된 퍼블릭 도메인 원문에서 새로 번역한 선집입니다.",
+  "highlights_ko": [
+   "반전·괴담 단편 6편 완역 — 아울크릭 다리 · 치카모가 · 저주받은 것 · 판자로 막힌 창문 · 원숭이 손 · 통행료 징수소",
+   "작품별 해설 및 어휘 주석, 비교 감상 및 독서 가이드",
+   "A5 조판(121쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+   "부록 — 작가 연보, 검증된 PD 원전 출처, 판권지(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 121 pages, 6 complete stories by Ambrose Bierce and W. W. Jacobs: An Occurrence at Owl Creek Bridge, Chickamauga, The Damned Thing, The Boarded Window, The Monkey's Paw, The Toll-House.",
+  "highlights_en": [
+   "6 complete twist and horror stories",
+   "Commentary, vocabulary notes and reading guide",
+   "Clean A5 layout (121 pages) with verified table of contents",
+   "Appendices: chronologies, PD sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "제1화 아울크릭 다리에서 일어난 일",
+    "original_title": "An Occurrence at Owl Creek Bridge (1890)",
+    "page": 9
+   },
+   {
+    "no": 2,
+    "title_kr": "제2화 치카모가",
+    "original_title": "Chickamauga (1889)",
+    "page": 27
+   },
+   {
+    "no": 3,
+    "title_kr": "제3화 저주받은 것",
+    "original_title": "The Damned Thing (1893)",
+    "page": 40
+   },
+   {
+    "no": 4,
+    "title_kr": "제4화 판자로 막힌 창문",
+    "original_title": "The Boarded Window (1891)",
+    "page": 58
+   },
+   {
+    "no": 5,
+    "title_kr": "제5화 원숭이 손",
+    "original_title": "The Monkey's Paw (1902)",
+    "page": 69
+   },
+   {
+    "no": 6,
+    "title_kr": "제6화 통행료 징수소",
+    "original_title": "The Toll-House (1909)",
+    "page": 93
+   }
+  ],
+  "keywords_ko": [
+   "비어스",
+   "제이컵스",
+   "원숭이 손",
+   "아울크릭 다리",
+   "치카모가",
+   "반전 단편",
+   "괴담",
+   "고전 명작 단편선",
+   "완역본",
+   "해봄"
+  ],
+  "keywords_en": [
+   "Ambrose Bierce",
+   "W. W. Jacobs",
+   "The Monkey's Paw",
+   "Owl Creek Bridge",
+   "twist ending",
+   "horror",
+   "Korean edition",
+   "public domain",
+   "Haebom"
+  ],
+  "category_ko": "소설 > 공포/미스터리 > 고전 단편소설",
+  "category_en": "Fiction > Horror & Suspense / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "muse_dedup": {
+  "status": "unique_vs_muse",
+  "overlap_stories": [
+   "아울크릭 다리에서 일어난 일 (뮤즈 #8 올 크릭 다리에서 일어난 일)",
+   "원숭이 손 (뮤즈 #5 원숭이의 손)"
+  ],
+  "note": "6편 중 2편(아울크릭 다리·원숭이 손)이 뮤즈 102권과 겹침(수록작 33%·면적 약 37%) — 신규 4편(치카모가·저주받은 것·판자로 막힌 창문·통행료 징수소) 비중 뚜렷 → unique_vs_muse 부분 겹침",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
+ },
+ "acquired_at": "2026-12-30",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol033-bierce-jacobs, Drive 폴더 전달)",
+  "received": "2026-12-30",
+  "verified_by": "피클 실측 검수 (2026-12-30)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-30",
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "121쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ }
+}

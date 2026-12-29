@@ -89,7 +89,7 @@ NEW_ACQUIRED_20261229 = {
 BULK_RISKS = ("low", "medium", "high", "forbidden")
 CHECKLIST_KEYS = ("cost_zero", "pd_allowed", "ai_allowed", "lang_kr_or_en", "payout_kr",
                   "tax_w8ben", "account_ban_risk")
-ALLOWED_BRANDS = ("MoneyArchiveLab", "Studio Haebom", "Haebom Studio", "꿀팁노트")
+ALLOWED_BRANDS = ("해봄", "Haebom", "MoneyArchiveLab", "Studio Haebom", "Haebom Studio", "꿀팁노트")
 
 EXPECTED_LIVE = {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee"}
 EXPECTED_FORBIDDEN = {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it",
@@ -618,6 +618,7 @@ def build_queue_doc(stores, catalog):
                     "platform_product_id": None,
                     "listing_ref": f"data/book-distribution/listings/{book['book_id']}.json#channels.{s['id']}",
                     "notes": s.get("one_time_action") if s["status"] == "needs_1time_action" else None,
+                    "muse_dedup": book.get("muse_dedup"),
                 }
                 # 기존 실제 업로드 기록 보존 (허위 실적 0건: live_url·product_id 둘 다 있을 때만 uploaded)
                 items.append(item)
@@ -784,8 +785,12 @@ def build_description_md(book, store, lang):
         lines += ["", "## AI 보조 번역 고지", "", book.get("ai_disclosure_ko", "")]
         lines += ["", "## 환불 안내", "", L.get("refund_note_ko", "")]
     else:
-        lines = [f"## {book['title_en']} — {book['pages']} pages, {n} complete stories", "",
-                 "Korean Edition — written in Korean.", "", L.get("blurb_en", ""), "", "## What's inside", ""]
+        if book.get("language") == "en":
+            lines = [f"## {book['title_en']} — {book['pages']} pages, {n} complete stories", "",
+                     L.get("blurb_en", ""), "", "## What's inside", ""]
+        else:
+            lines = [f"## {book['title_en']} — {book['pages']} pages, {n} complete stories", "",
+                     "Korean Edition — written in Korean.", "", L.get("blurb_en", ""), "", "## What's inside", ""]
         lines += [f"- {h}" for h in L.get("highlights_en", [])]
         lines += ["", "## Contents", ""]
         lines += [f"{i}. {t['title_kr']} ({t['original_title']}) — p.{t['page']}" for i, t in enumerate(L.get("toc", []), 1)]

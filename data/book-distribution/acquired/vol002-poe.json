@@ -283,5 +283,17 @@
  "live_urls": {},
  "platform_product_ids": {},
  "last_attempt_at": null,
- "review_passed_at": "2026-12-29"
+ "review_passed_at": "2026-12-29",
+ "muse_dedup": {
+  "status": "partial_overlap",
+  "overlap_stories": [
+   "고자질하는 심장 (뮤즈 #3)",
+   "붉은 죽음의 가면무도회 (뮤즈 #21)",
+   "아몬티야도 술통 (뮤즈 #28)",
+   "어셔 가의 몰락 (뮤즈 #38)"
+  ],
+  "note": "8편 중 4편이 뮤즈 102권과 겹침(50%) — 기존 등록분, 대표 판단용 플래그",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
+  "flagged_at": "2026-12-30"
+ }
 }

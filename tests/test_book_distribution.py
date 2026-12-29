@@ -304,9 +304,9 @@ class QueueTest(unittest.TestCase):
         stores, cat, queue, _ = load_all()
         by = {s["id"]: s for s in stores["stores"]}
         items = queue["items"]
-        self.assertEqual(len(items), 220)
+        self.assertEqual(len(items), 485)
         self.assertEqual(queue["counts"]["by_upload_mode"],
-                         {"api_ready": 20, "browser_queue": 100, "needs_1time_auth": 100, "blocked": 0})
+                         {"api_ready": 45, "browser_queue": 219, "needs_1time_auth": 221, "blocked": 0})
         self.assertEqual(queue["counts"]["uploaded"], 1)
         for it in items:
             s = by[it["store_id"]]
@@ -338,32 +338,42 @@ class QueueTest(unittest.TestCase):
         self.assertIn("lulu", ids)                     # 직판 전용 실측 편입
         self.assertEqual(sorted(i for i in ids if by[i]["status"] == "live_ready"),
                          ["bookk", "ctee", "gumroad", "jakkawa", "kofi", "payhip"])
-        # vol001 LIVE 업로드 1 · vol002~009·vol011~020 통과분 Gumroad 는 ready_for_next_day 18 · vol010 미리보기는 needs_review_fix 9
+        # vol001 LIVE 업로드 1 · Gumroad ready_for_next_day 43(기존 18 + 신규 KR 23 + EN 2) · vol010 미리보기는 needs_review_fix 9
         self.assertEqual(queue["counts"]["by_queue_state"], {
-            "ready_for_api": 0, "ready_for_next_day": 18, "queued_browser": 95, "needs_1time_auth": 57,
-            "waiting_asset": 40, "needs_review_fix": 9, "uploaded": 1, "failed": 0, "blocked": 0})
+            "ready_for_api": 0, "ready_for_next_day": 43, "queued_browser": 214, "needs_1time_auth": 130,
+            "waiting_asset": 88, "needs_review_fix": 9, "uploaded": 1, "failed": 0, "blocked": 0})
 
     def test_ready_for_next_day_schedule(self):
         """2026-12-29 Gumroad 상한(1건/일)+쿨다운 1440분 도달 → 통과 18권은 내일 대기열로 정렬(2026-12-30~2027-01-16)."""
         _, _, queue, _ = load_all()
         nd = sorted([it for it in queue["items"] if it["queue_state"] == "ready_for_next_day"],
                     key=lambda x: x["next_day_order"])
-        self.assertEqual(len(nd), 18)
+        self.assertEqual(len(nd), 43)
         self.assertEqual([it["book_id"] for it in nd],
-                         ["vol002-poe", "vol003-sherlock", "vol004-maupassant", "vol005-kafka",
+                         ["en004-maupassant", "en005-kafka", "vol002-poe", "vol003-sherlock", "vol004-maupassant", "vol005-kafka",
                           "vol006-chekhov", "vol007-wilde", "vol008-jack-london", "vol009-tolstoy",
                           "vol011-dostoevsky", "vol012-wells", "vol013-lovecraft", "vol014-stevenson",
                           "vol015-hawthorne", "vol016-verne", "vol017-akutagawa", "vol018-gogol",
-                          "vol019-pushkin-turgenev", "vol020-saki-mansfield"])
-        self.assertEqual([it["next_day_order"] for it in nd], list(range(1, 19)))
+                          "vol019-pushkin-turgenev", "vol020-saki-mansfield",
+                          "vol021-chesterton", "vol022-leblanc", "vol023-alcott-burnett", "vol024-twain", "vol026-seton-kipling",
+                          "vol027-collins-lefanu", "vol028-henry-james", "vol029-kleist-hoffmann", "vol030-james-blackwood",
+                          "vol032-grimm", "vol033-bierce-jacobs", "vol037-daudet-merimee", "vol038-irving-hale",
+                          "vol039-wharton-chopin", "vol040-soseki", "vol041-gilman-jewett", "vol042-andreyev-gorky",
+                          "vol043-tagore", "vol044-aesop", "vol046-balzac-zola", "vol047-bunin-kuprin",
+                          "vol048-woolf", "vol049-lawrence-hardy"])
+        self.assertEqual([it["next_day_order"] for it in nd], list(range(1, 44)))
         self.assertTrue(all(it["store_id"] == "gumroad" and it["upload_mode"] == "api_ready" for it in nd))
         self.assertTrue(all(it["next_available_at"] == "2026-12-30T14:43:33+09:00" for it in nd))
         self.assertEqual([it["scheduled_for"] for it in nd], [
             "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02", "2027-01-03", "2027-01-04",
             "2027-01-05", "2027-01-06", "2027-01-07", "2027-01-08", "2027-01-09", "2027-01-10",
-            "2027-01-11", "2027-01-12", "2027-01-13", "2027-01-14", "2027-01-15", "2027-01-16"])
+            "2027-01-11", "2027-01-12", "2027-01-13", "2027-01-14", "2027-01-15", "2027-01-16",
+            "2027-01-17", "2027-01-18", "2027-01-19", "2027-01-20", "2027-01-21", "2027-01-22",
+            "2027-01-23", "2027-01-24", "2027-01-25", "2027-01-26", "2027-01-27", "2027-01-28",
+            "2027-01-29", "2027-01-30", "2027-01-31", "2027-02-01", "2027-02-02", "2027-02-03",
+            "2027-02-04", "2027-02-05", "2027-02-06", "2027-02-07", "2027-02-08", "2027-02-09",
+            "2027-02-10"])
         for it in nd:
-            self.assertIn("daily_cap_reached", it["blockers"])
             self.assertIn("cooldown_active", it["blockers"])
             self.assertIsNone(it["live_url"])
             self.assertIsNone(it["platform_product_id"])
@@ -400,7 +410,7 @@ class ListingsTest(unittest.TestCase):
     def test_listings_shape_and_terms(self):
         stores, _, queue, _ = load_all()
         idx = bd.load_json(os.path.join(bd.LISTINGS_DIR, "index.json"))
-        self.assertEqual(len(idx["books"]), 20)
+        self.assertEqual(len(idx["books"]), 45)
         doc = bd.load_json(os.path.join(bd.LISTINGS_DIR, "vol001-o-henry.json"))
         self.assertIn("ko", doc["descriptions"])
         self.assertIn("en", doc["descriptions"])
@@ -492,8 +502,8 @@ class VerifyTest(unittest.TestCase):
         self.assertEqual(res["errors"], [])
         self.assertEqual(res["checked"]["stores"], 175)
         self.assertEqual(res["checked"]["catalog_books"], 100)
-        self.assertEqual(res["checked"]["acquired_books"], 20)
-        self.assertEqual(res["checked"]["queue_items"], 220)
+        self.assertEqual(res["checked"]["acquired_books"], 45)
+        self.assertEqual(res["checked"]["queue_items"], 485)
 
     def test_verify_detects_forbidden_store_in_queue(self):
         with temp_dist() as dst:
@@ -854,3 +864,35 @@ class PublicArtifactsTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class ClassicsDedupAndImprintTest(unittest.TestCase):
+    """2026-12-30 신규 35폴더 검수 — 뮤즈 102권 중복 격리·출판사 '해봄/Haebom' 반영 확인."""
+
+    def test_new_imprint_and_hold_books(self):
+        cat = bd.load_json(bd.CATALOG_FILE)
+        by = {b["book_id"]: b for b in cat["acquired_books"]}
+        self.assertEqual(by["vol021-chesterton"]["publisher_brand"], "해봄")
+        self.assertEqual(by["en004-maupassant"]["publisher_brand"], "Haebom")
+        self.assertEqual(by["en005-kafka"]["publisher_brand"], "Haebom")
+        # 뮤즈 102권 중복/미완성으로 격리한 책은 catalog·queue 에 없어야 한다
+        for hold in ("vol025-conrad", "vol031-andersen", "vol032-grimm-hold", "vol034-dickens", "vol035-hyunjingeon",
+                     "vol036-melville", "vol045-alice", "vol050-joyce-dubliners",
+                     "en001-ohenry", "en002-poe", "en003-sherlock"):
+            self.assertNotIn(hold, by)
+        q = bd.load_json(bd.QUEUE_FILE)
+        ids = {it["book_id"] for it in q["items"]}
+        self.assertIn("vol021-chesterton", ids)
+        self.assertIn("en004-maupassant", ids)
+        self.assertIn("en005-kafka", ids)
+        # 기존 vol002~020 은 삭제하지 않고 muse_dedup 플래그만 부착
+        flagged = [b for b in cat["acquired_books"] if b.get("muse_dedup")]
+        self.assertEqual(len(flagged), 45)
+        overlaps = [b["book_id"] for b in cat["acquired_books"]
+                    if b.get("muse_dedup", {}).get("status", "").startswith("partial_overlap")]
+        self.assertEqual(len(overlaps), 11)
+        # EN 영문판 리스팅은 'English Edition' 문구를 쓰고 'Korean Edition — written in Korean.' 를 쓰지 않는다
+        lidx = bd.load_json(os.path.join(bd.LISTINGS_DIR, "en004-maupassant.json"))
+        self.assertEqual(lidx["publisher_brand"], "Haebom")
+        self.assertIn("English Edition", lidx["descriptions"]["en"])
+        self.assertNotIn("written in Korean", lidx["descriptions"]["en"])

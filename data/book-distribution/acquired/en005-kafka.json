@@ -1,0 +1,248 @@
+{
+ "book_id": "en005-kafka",
+ "series": "World Classic Short Stories (EN Master Edition)",
+ "series_no": 5,
+ "vol_no": "EN005",
+ "batch": "World Classic Short Stories (EN Master Edition) EN005 (제미나이 제작 · 피클 실측 검수)",
+ "genre_group": "World Literature",
+ "title_kr": "프란츠 카프카 선집 — 영문판 (English Edition)",
+ "title_en": "Franz Kafka: Selected Stories (English Edition)",
+ "original_title": "Franz Kafka: Selected Stories — The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law",
+ "author_kr": "프란츠 카프카",
+ "author_en": "Franz Kafka",
+ "death_year": 1924,
+ "is_pd": true,
+ "pd_basis": "Franz Kafka (1883–1924) — Korean PD 1994; US PD for all source texts published 1913–1922 (before 1931). Fresh English translations from public-domain German originals; no modern copyrighted translation (Muir, Hofmann, Mitchell) was copied.",
+ "pd_notes": "KR: 1994년 만료. US: 전 5편 초판 1913~1922년(≤1930) → PD 안전. 신규 영문 번역(기존 유명 영역본 미사용).",
+ "language": "en",
+ "pages": 120,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 120쪽 · 1,401,411 B · sha256 051785acbef81e40… · 추출 135,404자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new.",
+ "page_count_verified": 120,
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
+   "workspace_path": "deliverables/classics-100/en005-kafka/extracted/Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
+   "bytes": 1401411,
+   "sha256": "051785acbef81e40000da3a2973f14cb4936587d4b737b1ddde3c97c09771ffd",
+   "available": true,
+   "public_path": null,
+   "pages": 120,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_en_vol005_kafka.png",
+   "workspace_path": "deliverables/classics-100/en005-kafka/extracted/cover_en_vol005_kafka.png",
+   "bytes": 515313,
+   "sha256": "89b5c566d086caab2d8782d901405cd662e27bf115c54f1f7e6f3a95fb49d2f2",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_global_platform_listing_en.md",
+   "workspace_path": "deliverables/classics-100/en005-kafka/extracted/01_global_platform_listing_en.md",
+   "bytes": 7849,
+   "sha256": "1e4e9ec6814218dc6cb3a727b6cca2092d2f28a6b9552c0ed9a591a7efd039ad",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고·플랫폼 리스팅 초안(내부) — 공개 리스팅은 해봄 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
+ "cover": "cover_en_vol005_kafka.png",
+ "editions": [
+  {
+   "edition_id": "en005-kafka-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
+    "cover_en_vol005_kafka.png"
+   ],
+   "note": "영문 PDF 120쪽(1,401,411 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "en005-kafka-audio",
+   "language": "en",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "영문 오디오북 MP3 미제작(대본 02_audiobook_script_en.md 확보) — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "I. The Metamorphosis",
+   "original_title": "Die Verwandlung (1915)",
+   "page": 9
+  },
+  {
+   "no": 2,
+   "title_kr": "II. The Judgment",
+   "original_title": "Das Urteil (1913)",
+   "page": 52
+  },
+  {
+   "no": 3,
+   "title_kr": "III. In the Penal Colony",
+   "original_title": "In der Strafkolonie (1919)",
+   "page": 71
+  },
+  {
+   "no": 4,
+   "title_kr": "IV. A Hunger Artist",
+   "original_title": "Ein Hungerkünstler (1922)",
+   "page": 89
+  },
+  {
+   "no": 5,
+   "title_kr": "V. Before the Law",
+   "original_title": "Vor dem Gesetz (1915)",
+   "page": 105
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "Franz Kafka: Life in Prague (1883–1924)",
+   "original_title": "Author Biography",
+   "page": 112
+  },
+  {
+   "title_kr": "Chronology & Literary Timeline",
+   "original_title": "Chronology",
+   "page": 114
+  },
+  {
+   "title_kr": "Key Terms & Prague Glossary",
+   "original_title": "Glossary",
+   "page": 116
+  },
+  {
+   "title_kr": "Verified Public-Domain Source Register",
+   "original_title": "Sources",
+   "page": 118
+  },
+  {
+   "title_kr": "Colophon & 2026 AI Disclosure",
+   "original_title": "Colophon",
+   "page": 120
+  }
+ ],
+ "listing": {
+  "headline_ko": "Five Tales of Prague & the Absurd — 카프카 대표작 영문 신역판",
+  "blurb_ko": "Franz Kafka Selected Stories (English Edition)는 프란츠 카프카(1883–1924)의 대표작 5편—『변신』, 「선고」, 「유형지에서」, 「단식 예술가」, 「법 앞에서」—을 검증된 퍼블릭 도메인 독일어 원문에서 새로 번역한 영문판입니다.",
+  "highlights_ko": [
+   "영문 신역 5편 — The Metamorphosis · The Judgment · In the Penal Colony · A Hunger Artist · Before the Law",
+   "작품별 해설, 프라하 용어집, 작가 연보",
+   "A5 조판(120쪽) — EB Garamond, 2패스 검증 목차(p. 5)",
+   "부록 — PD 원전 등록부, 판권지(AI 고지)"
+  ],
+  "blurb_en": "English Edition — A5 PDF, 120 pages, fresh English translations of five Kafka works: The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law — with glossaries, chronology and contextual notes.",
+  "highlights_en": [
+   "5 complete works: The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law",
+   "Fresh translations from the German originals; glossary and chronology",
+   "Clean A5 layout (120 pages) with verified table of contents",
+   "Appendices: PD source register, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "I. The Metamorphosis",
+    "original_title": "Die Verwandlung (1915)",
+    "page": 9
+   },
+   {
+    "no": 2,
+    "title_kr": "II. The Judgment",
+    "original_title": "Das Urteil (1913)",
+    "page": 52
+   },
+   {
+    "no": 3,
+    "title_kr": "III. In the Penal Colony",
+    "original_title": "In der Strafkolonie (1919)",
+    "page": 71
+   },
+   {
+    "no": 4,
+    "title_kr": "IV. A Hunger Artist",
+    "original_title": "Ein Hungerkünstler (1922)",
+    "page": 89
+   },
+   {
+    "no": 5,
+    "title_kr": "V. Before the Law",
+    "original_title": "Vor dem Gesetz (1915)",
+    "page": 105
+   }
+  ],
+  "keywords_ko": [
+   "프란츠 카프카",
+   "변신",
+   "선고",
+   "유형지에서",
+   "단식 예술가",
+   "영문판",
+   "World Classic Short Stories",
+   "Haebom"
+  ],
+  "keywords_en": [
+   "Franz Kafka",
+   "The Metamorphosis",
+   "The Judgment",
+   "In the Penal Colony",
+   "A Hunger Artist",
+   "Before the Law",
+   "English edition",
+   "public domain",
+   "Haebom"
+  ],
+  "category_ko": "Fiction > World Literature / German Literature / Short Stories",
+  "category_en": "Fiction > World Literature / German Literature / Short Stories",
+  "reading_age": "General adult",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "muse_dedup": {
+  "status": "muse_kr_exists_en_new",
+  "overlap_stories": [],
+  "note": "한국어판(변신)이 뮤즈 102권에 존재하나 본 책은 영어 원서 신규 에디션 — global-cleaner/upload-ledger 영문판 중복 0건",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
+ },
+ "acquired_at": "2026-12-30",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / en005-kafka, Drive 폴더 전달)",
+  "received": "2026-12-30",
+  "verified_by": "피클 실측 검수 (2026-12-30)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-30",
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "120쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ }
+}

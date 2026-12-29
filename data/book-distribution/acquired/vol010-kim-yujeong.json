@@ -290,5 +290,12 @@
  "upload_status": "not_uploaded",
  "live_urls": {},
  "platform_product_ids": {},
- "last_attempt_at": null
+ "last_attempt_at": null,
+ "muse_dedup": {
+  "status": "unique_vs_muse",
+  "overlap_stories": [],
+  "note": "뮤즈 102권과 겹치는 수록작 0편(fix_needed 미리보기 — 발행 보류 유지)",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
+  "flagged_at": "2026-12-30"
+ }
 }

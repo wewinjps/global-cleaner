@@ -1,0 +1,240 @@
+{
+ "book_id": "vol040-soseki",
+ "series": "고전 명작 단편선",
+ "series_no": 40,
+ "vol_no": "vol040",
+ "batch": "고전 명작 단편선 vol040 (제미나이 제작 · 피클 실측 검수)",
+ "genre_group": "한국 근대/동양 고전",
+ "title_kr": "나쓰메 소세키 걸작 단편선",
+ "title_en": "Selected Short Stories of Natsume Sōseki (Korean Edition)",
+ "original_title": "夏目漱石 短編集 — 夢十夜 · 倫敦塔 · 文鳥 · 琴のそら音",
+ "author_kr": "나쓰메 소세키",
+ "author_en": "Natsume Sōseki",
+ "death_year": 1916,
+ "is_pd": true,
+ "pd_basis": "나쓰메 소세키(夏目漱石, 1867–1916) 1916년 별세 — 대한민국 PD(1986년 만료)·일본 PD(1966년 만료). 수록 4편 초판 1905~1908년(모두 1930년 이전) → 미국 95년 룰에서도 PD.",
+ "pd_notes": "KR: 1986년 만료. US: 전 4편 초판 1905~1908년(≤1930) → PD 안전. 일본 PD(1966년).",
+ "language": "ko",
+ "pages": 111,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "해봄",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 111쪽 · 1,162,437 B · sha256 42b3011757827bf3… · 추출 36,950자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "page_count_verified": 111,
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic-vol040-soseki-kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol040-soseki/extracted/classic-vol040-soseki-kr.pdf",
+   "bytes": 1162437,
+   "sha256": "42b3011757827bf393164913df9ae547a2b2e98ab5c81486801cbda989c59034",
+   "available": true,
+   "public_path": null,
+   "pages": 111,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "classic-vol040-soseki-kr-cover.png",
+   "workspace_path": "deliverables/classics-100/vol040-soseki/extracted/classic-vol040-soseki-kr-cover.png",
+   "bytes": 443328,
+   "sha256": "91b5ab1918b0ba70d2025c981ef509836554cf54e14840f7df6d2a42edfd346c",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol040-soseki/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 3511,
+   "sha256": "d718c2e09238377545456c054cd6dcc430d22ecf4de574d880d6c8420fdef559",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고·플랫폼 리스팅 초안(내부) — 공개 리스팅은 해봄 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic-vol040-soseki-kr.pdf",
+ "cover": "classic-vol040-soseki-kr-cover.png",
+ "editions": [
+  {
+   "edition_id": "vol040-soseki-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic-vol040-soseki-kr.pdf",
+    "classic-vol040-soseki-kr-cover.png"
+   ],
+   "note": "국문 PDF 111쪽(1,162,437 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol040-soseki-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol040-soseki-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "I. 몽십야",
+   "original_title": "夢十夜 (1908)",
+   "page": 6
+  },
+  {
+   "no": 2,
+   "title_kr": "II. 런던탑",
+   "original_title": "倫敦塔 (1905)",
+   "page": 49
+  },
+  {
+   "no": 3,
+   "title_kr": "III. 문조",
+   "original_title": "文鳥 (1908)",
+   "page": 70
+  },
+  {
+   "no": 4,
+   "title_kr": "IV. 금의 헛소리",
+   "original_title": "琴のそら音 (1905)",
+   "page": 85
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "메이지 문학과 소세키의 시대",
+   "original_title": "Meiji Literature & Sōseki",
+   "page": 99
+  },
+  {
+   "title_kr": "나쓰메 소세키 생애와 연보",
+   "original_title": "Natsume Sōseki (1867–1916)",
+   "page": 101
+  },
+  {
+   "title_kr": "검증된 원문 및 퍼블릭 도메인 출처",
+   "original_title": "Verified Public-Domain Sources",
+   "page": 106
+  },
+  {
+   "title_kr": "판권 및 AI 번역 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 111
+  }
+ ],
+ "listing": {
+  "headline_ko": "일본 근대문학의 거장 — 나쓰메 소세키 단편 4편 신규 완역",
+  "blurb_ko": "《나쓰메 소세키 걸작 단편선》은 『도련님』·『마음』의 작가 나쓰메 소세키(1867–1916)의 단편 4편—「몽십야」, 「런던탑」, 「문조」, 「금의 헛소리」—을 검증된 퍼블릭 도메인 원문에서 새로 번역한 완역본입니다. 작품별 해설·주석과 일본어 원문 대조를 수록했습니다.",
+  "highlights_ko": [
+   "소세키 단편 4편 완역 — 몽십야 · 런던탑 · 문조 · 금의 헛소리",
+   "작품별 해설·주석 및 일문 원문 대조",
+   "A5 조판(111쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+   "부록 — 메이지 문학 해설, 작가 연보, PD 원문 출처, 판권지(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 111 pages, 4 complete stories by Natsume Sōseki: Ten Nights of Dreams, The Tower of London, Bunchō, and Koto no sorane — with commentary and Japanese text comparisons.",
+  "highlights_en": [
+   "4 complete Sōseki stories including Ten Nights of Dreams",
+   "Commentary and parallel Japanese text comparison",
+   "Clean A5 layout (111 pages) with verified table of contents",
+   "Appendices: chronology, PD sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "I. 몽십야",
+    "original_title": "夢十夜 (1908)",
+    "page": 6
+   },
+   {
+    "no": 2,
+    "title_kr": "II. 런던탑",
+    "original_title": "倫敦塔 (1905)",
+    "page": 49
+   },
+   {
+    "no": 3,
+    "title_kr": "III. 문조",
+    "original_title": "文鳥 (1908)",
+    "page": 70
+   },
+   {
+    "no": 4,
+    "title_kr": "IV. 금의 헛소리",
+    "original_title": "琴のそら音 (1905)",
+    "page": 85
+   }
+  ],
+  "keywords_ko": [
+   "나쓰메 소세키",
+   "몽십야",
+   "런던탑",
+   "문조",
+   "금의 헛소리",
+   "일본 문학",
+   "메이지",
+   "고전 명작 단편선",
+   "완역본",
+   "해봄"
+  ],
+  "keywords_en": [
+   "Natsume Sōseki",
+   "Ten Nights of Dreams",
+   "The Tower of London",
+   "Japanese literature",
+   "Meiji",
+   "Korean edition",
+   "public domain",
+   "Haebom"
+  ],
+  "category_ko": "소설 > 세계문학 / 일본문학 / 고전 단편소설",
+  "category_en": "Fiction > World Literature / Japanese Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "muse_dedup": {
+  "status": "unique_vs_muse",
+  "overlap_stories": [],
+  "note": "뮤즈 #80 도련님·#84 마음과는 다른 작품 — 수록 4편 모두 뮤즈 102권 비겹침 → 완전 신규",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
+ },
+ "acquired_at": "2026-12-30",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol040-soseki, Drive 폴더 전달)",
+  "received": "2026-12-30",
+  "verified_by": "피클 실측 검수 (2026-12-30)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-30",
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "111쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ }
+}

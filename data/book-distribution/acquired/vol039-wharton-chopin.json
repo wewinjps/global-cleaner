@@ -1,0 +1,274 @@
+{
+ "book_id": "vol039-wharton-chopin",
+ "series": "고전 명작 단편선",
+ "series_no": 39,
+ "vol_no": "vol039",
+ "batch": "고전 명작 단편선 vol039 (제미나이 제작 · 피클 실측 검수)",
+ "genre_group": "세계 문학",
+ "title_kr": "에디스 워튼·케이트 쇼팽 여성 고전 단편선",
+ "title_en": "Women's Classic Stories of Edith Wharton & Kate Chopin (Korean Edition)",
+ "original_title": "Selected Stories of Edith Wharton and Kate Chopin",
+ "author_kr": "에디스 워튼 · 케이트 쇼팽",
+ "author_en": "Edith Wharton & Kate Chopin",
+ "death_year": 1937,
+ "is_pd": true,
+ "pd_basis": "에디스 워튼(Edith Wharton, 1862–1937) 1937년 별세 — 대한민국 PD(2008년 만료). 케이트 쇼팽(Kate Chopin, 1850–1904) 1904년 별세 — 대한민국 PD(1975년 만료). 수록 7편 초판·집필 1893~1911년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 「폭풍」은 1898년 집필·1969년 사후 초간 — 원저자 사후 70년 경과(미국 미출간 저작물 만료 규정 적용).",
+ "pd_notes": "KR: 워튼 2008년·쇼팽 1975년 만료. US: 전 7편 1893~1911년(≤1930) → PD 안전(「폭풍」은 1898 집필·1969 초간, 17 U.S.C. §302/§303상 PD).",
+ "language": "ko",
+ "pages": 142,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "해봄",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 142쪽 · 1,769,883 B · sha256 2e392b81db711557… · 추출 116,003자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "page_count_verified": 142,
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic-vol039-wharton-chopin-kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol039-wharton-chopin/extracted/classic-vol039-wharton-chopin-kr.pdf",
+   "bytes": 1769883,
+   "sha256": "2e392b81db7115575b4c2fc7523fd4154237192b40c0b3de2ca9bf632465aec8",
+   "available": true,
+   "public_path": null,
+   "pages": 142,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover-vol039-wharton-chopin-kr.png",
+   "workspace_path": "deliverables/classics-100/vol039-wharton-chopin/extracted/cover-vol039-wharton-chopin-kr.png",
+   "bytes": 235824,
+   "sha256": "a1bbd697727746b3f74edc89f6051d89e883c16f9b848c6e6e75727ea3cfbbca",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol039-wharton-chopin/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 7410,
+   "sha256": "4553c1df09bd85e3185a6f3ce3eb88d4c40a67e53aa587ab996f6987ec31aa93",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고·플랫폼 리스팅 초안(내부) — 공개 리스팅은 해봄 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic-vol039-wharton-chopin-kr.pdf",
+ "cover": "cover-vol039-wharton-chopin-kr.png",
+ "editions": [
+  {
+   "edition_id": "vol039-wharton-chopin-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic-vol039-wharton-chopin-kr.pdf",
+    "cover-vol039-wharton-chopin-kr.png"
+   ],
+   "note": "국문 PDF 142쪽(1,769,883 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol039-wharton-chopin-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol039-wharton-chopin-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "1. 다른 두 사람",
+   "original_title": "The Other Two (1904)",
+   "page": 9
+  },
+  {
+   "no": 2,
+   "title_kr": "2. 나중에",
+   "original_title": "Afterward (1910)",
+   "page": 37
+  },
+  {
+   "no": 3,
+   "title_kr": "3. 싱구",
+   "original_title": "Xingu (1911)",
+   "page": 75
+  },
+  {
+   "no": 4,
+   "title_kr": "4. 한 시간의 이야기",
+   "original_title": "The Story of an Hour (1894)",
+   "page": 110
+  },
+  {
+   "no": 5,
+   "title_kr": "5. 데지레의 아기",
+   "original_title": "Désirée's Baby (1893)",
+   "page": 115
+  },
+  {
+   "no": 6,
+   "title_kr": "6. 폭풍",
+   "original_title": "The Storm (집필 1898 / 초간 1969)",
+   "page": 124
+  },
+  {
+   "no": 7,
+   "title_kr": "7. 비단 스타킹 한 켤레",
+   "original_title": "A Pair of Silk Stockings (1897)",
+   "page": 132
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "부록 1. 두 작가 비교 읽기 및 독서 질문",
+   "original_title": "Comparative Reading & Questions",
+   "page": 139
+  },
+  {
+   "title_kr": "부록 2. 퍼블릭 도메인 원문 출처 및 저작권 확인표",
+   "original_title": "Sources & Copyright Table",
+   "page": 140
+  },
+  {
+   "title_kr": "판권지 (AI 보조 번역·편집 고지)",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 142
+  }
+ ],
+ "listing": {
+  "headline_ko": "여성 서사의 두 시선 — 에디스 워튼·케이트 쇼팽 고전 단편 7편 신규 완역",
+  "blurb_ko": "《에디스 워튼·케이트 쇼팽 여성 고전 단편선》은 에디스 워튼(1862–1937)의 「다른 두 사람」·「나중에」·「싱구」와 케이트 쇼팽(1850–1904)의 「한 시간의 이야기」·「데지레의 아기」·「폭풍」·「비단 스타킹 한 켤레」까지, 여성 작가의 대표 단편 7편을 검증된 퍼블릭 도메인 원문에서 새로 번역한 선집입니다.",
+  "highlights_ko": [
+   "여성 고전 단편 7편 완역 — 워튼 3편 + 쇼팽 4편",
+   "작품별 해설 및 어휘 주석, 비교 읽기 및 독서 질문, 저작권 확인표",
+   "A5 조판(142쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+   "부록 — 검증된 PD 원문 출처, 판권지(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 142 pages, 7 complete stories by Edith Wharton and Kate Chopin: The Other Two, Afterward, Xingu, The Story of an Hour, Désirée's Baby, The Storm, A Pair of Silk Stockings.",
+  "highlights_en": [
+   "7 complete stories by Wharton and Chopin",
+   "Commentary, vocabulary notes and copyright table",
+   "Clean A5 layout (142 pages) with verified table of contents",
+   "Appendices: PD sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "1. 다른 두 사람",
+    "original_title": "The Other Two (1904)",
+    "page": 9
+   },
+   {
+    "no": 2,
+    "title_kr": "2. 나중에",
+    "original_title": "Afterward (1910)",
+    "page": 37
+   },
+   {
+    "no": 3,
+    "title_kr": "3. 싱구",
+    "original_title": "Xingu (1911)",
+    "page": 75
+   },
+   {
+    "no": 4,
+    "title_kr": "4. 한 시간의 이야기",
+    "original_title": "The Story of an Hour (1894)",
+    "page": 110
+   },
+   {
+    "no": 5,
+    "title_kr": "5. 데지레의 아기",
+    "original_title": "Désirée's Baby (1893)",
+    "page": 115
+   },
+   {
+    "no": 6,
+    "title_kr": "6. 폭풍",
+    "original_title": "The Storm (집필 1898 / 초간 1969)",
+    "page": 124
+   },
+   {
+    "no": 7,
+    "title_kr": "7. 비단 스타킹 한 켤레",
+    "original_title": "A Pair of Silk Stockings (1897)",
+    "page": 132
+   }
+  ],
+  "keywords_ko": [
+   "에디스 워튼",
+   "케이트 쇼팽",
+   "한 시간의 이야기",
+   "데지레의 아기",
+   "폭풍",
+   "싱구",
+   "여성 문학",
+   "고전 명작 단편선",
+   "완역본",
+   "해봄"
+  ],
+  "keywords_en": [
+   "Edith Wharton",
+   "Kate Chopin",
+   "The Story of an Hour",
+   "Désirée's Baby",
+   "The Storm",
+   "Xingu",
+   "Korean edition",
+   "public domain",
+   "Haebom"
+  ],
+  "category_ko": "소설 > 세계문학 / 영미문학 / 고전 단편소설",
+  "category_en": "Fiction > World Literature / American Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "muse_dedup": {
+  "status": "unique_vs_muse",
+  "overlap_stories": [
+   "한 시간의 이야기 (뮤즈 #7)"
+  ],
+  "note": "7편 중 1편(한 시간의 이야기, 5쪽)만 뮤즈 102권과 겹침(면적 약 4%) — 신규 6편 비중 뚜렷 → unique_vs_muse 부분 겹침",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
+ },
+ "acquired_at": "2026-12-30",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol039-wharton-chopin, Drive 폴더 전달)",
+  "received": "2026-12-30",
+  "verified_by": "피클 실측 검수 (2026-12-30)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-30",
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "142쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ }
+}

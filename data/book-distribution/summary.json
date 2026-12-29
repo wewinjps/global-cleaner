@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T16:21:28+09:00",
- "updated_at_kst": "2026-12-29 16:21 KST",
+ "generated_at": "2026-12-30T04:50:50+09:00",
+ "updated_at_kst": "2026-12-30 04:50 KST",
  "app": "세계 (글로벌클리너) — K2 도서 판매처·입점 전담 파이프",
  "public_url": "https://wewinjps.github.io/global-cleaner/books.html",
  "division_of_labor": [
@@ -33,15 +33,15 @@
   ]
  },
  "kpi": {
-  "acquired_books": 20,
+  "acquired_books": 45,
   "catalog_master": 100,
   "storefronts_total": 175,
   "live_storefronts": 6,
   "needs_1time_action_accounts": 6,
   "needs_1time_action_storefronts": 11,
-  "upload_queue_total": 220,
+  "upload_queue_total": 485,
   "upload_queue_uploaded": 1,
-  "upload_queue_not_uploaded": 219,
+  "upload_queue_not_uploaded": 484,
   "forbidden_hard_blocked": 7,
   "blocked_or_paid": 33,
   "original_only": 1,
@@ -66,17 +66,17 @@
  },
  "queue": {
   "by_upload_mode": {
-   "api_ready": 20,
-   "browser_queue": 100,
-   "needs_1time_auth": 100,
+   "api_ready": 45,
+   "browser_queue": 219,
+   "needs_1time_auth": 221,
    "blocked": 0
   },
   "by_queue_state": {
    "ready_for_api": 0,
-   "ready_for_next_day": 18,
-   "queued_browser": 95,
-   "needs_1time_auth": 57,
-   "waiting_asset": 40,
+   "ready_for_next_day": 43,
+   "queued_browser": 214,
+   "needs_1time_auth": 130,
+   "waiting_asset": 88,
    "needs_review_fix": 9,
    "uploaded": 1,
    "failed": 0,
@@ -120,7 +120,7 @@
  ],
  "catalog": {
   "total": 100,
-  "acquired": 20,
+  "acquired": 45,
   "stats": {
    "total": 100,
    "batches": 10,
@@ -794,6 +794,756 @@
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
      "kind": "manuscript_md",
      "bytes": 7974
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "en004-maupassant",
+   "title_kr": "기 드 모파상 선집 — 영문판 (English Edition)",
+   "title_en": "Guy de Maupassant: Selected Stories (English Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 121,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
+     "kind": "pdf",
+     "bytes": 1277536
+    },
+    {
+     "name": "cover_en_vol004_maupassant.png",
+     "kind": "cover",
+     "bytes": 471495
+    },
+    {
+     "name": "01_global_platform_listing_en.md",
+     "kind": "manuscript_md",
+     "bytes": 6395
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "en005-kafka",
+   "title_kr": "프란츠 카프카 선집 — 영문판 (English Edition)",
+   "title_en": "Franz Kafka: Selected Stories (English Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 120,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
+     "kind": "pdf",
+     "bytes": 1401411
+    },
+    {
+     "name": "cover_en_vol005_kafka.png",
+     "kind": "cover",
+     "bytes": 515313
+    },
+    {
+     "name": "01_global_platform_listing_en.md",
+     "kind": "manuscript_md",
+     "bytes": 7849
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol021-chesterton",
+   "title_kr": "체스터턴 브라운 신부 추리 단편선",
+   "title_en": "Father Brown Mysteries of G. K. Chesterton (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 132,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol021-chesterton-kr.pdf",
+     "kind": "pdf",
+     "bytes": 2347994
+    },
+    {
+     "name": "classic-vol021-chesterton-kr-cover.png",
+     "kind": "cover",
+     "bytes": 184394
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 5548
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol022-leblanc",
+   "title_kr": "모리스 르블랑 괴도 뤼팽 단편선",
+   "title_en": "Arsène Lupin Stories of Maurice Leblanc (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 145,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol022-leblanc-kr.pdf",
+     "kind": "pdf",
+     "bytes": 1647964
+    },
+    {
+     "name": "classic-vol022-leblanc-kr-cover.png",
+     "kind": "cover",
+     "bytes": 468741
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 5219
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol023-alcott-burnett",
+   "title_kr": "올컷·버넷 고전 단편선",
+   "title_en": "Classic Short Stories of Louisa May Alcott & Frances Hodgson Burnett (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 139,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol023-alcott-burnett-kr.pdf",
+     "kind": "pdf",
+     "bytes": 1543173
+    },
+    {
+     "name": "cover_vol023_alcott_burnett.png",
+     "kind": "cover",
+     "bytes": 295286
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 6032
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol024-twain",
+   "title_kr": "마크 트웨인 유머·풍자 단편선",
+   "title_en": "Humorous & Satirical Tales of Mark Twain (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 111,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "고전명작_024권_마크트웨인단편선.pdf",
+     "kind": "pdf",
+     "bytes": 2428667
+    },
+    {
+     "name": "cover_vol024_twain_300dpi.png",
+     "kind": "cover",
+     "bytes": 253470
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 5624
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol026-seton-kipling",
+   "title_kr": "시튼·키플링 동물·모험 단편선",
+   "title_en": "Animal & Adventure Stories of Ernest Thompson Seton & Rudyard Kipling (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 109,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol026-seton-kipling-kr.pdf",
+     "kind": "pdf",
+     "bytes": 2177210
+    },
+    {
+     "name": "classic-vol026-seton-kipling-kr-cover.png",
+     "kind": "cover",
+     "bytes": 483560
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 3819
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol027-collins-lefanu",
+   "title_kr": "콜린스·르 파뉘 고딕·미스터리 단편선",
+   "title_en": "Gothic & Mystery Stories of Wilkie Collins & Sheridan Le Fanu (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 120,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol027-collins-lefanu-kr.pdf",
+     "kind": "pdf",
+     "bytes": 1192856
+    },
+    {
+     "name": "cover_vol027.png",
+     "kind": "cover",
+     "bytes": 775045
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 5407
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol028-henry-james",
+   "title_kr": "헨리 제임스 심리·고스트 단편선",
+   "title_en": "Psychological Ghost Stories of Henry James (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 108,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "고전명작_028권_헨리제임스_심리고스트단편선.pdf",
+     "kind": "pdf",
+     "bytes": 2089397
+    },
+    {
+     "name": "고전명작_028권_헨리제임스_표지.png",
+     "kind": "cover",
+     "bytes": 152178
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 3975
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol029-kleist-hoffmann",
+   "title_kr": "클라이스트·호프만 독일 낭만·환상 단편선",
+   "title_en": "German Romantic & Fantastic Stories of Kleist & Hoffmann (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 111,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol029_kleist_hoffmann_kr.pdf",
+     "kind": "pdf",
+     "bytes": 2006629
+    },
+    {
+     "name": "cover_vol029_a5_300dpi.png",
+     "kind": "cover",
+     "bytes": 714336
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 4684
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol030-james-blackwood",
+   "title_kr": "M. R. 제임스·블랙우드 유령·괴담 단편선",
+   "title_en": "Ghost & Weird Tales of M. R. James & Algernon Blackwood (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 123,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol030-james-blackwood-kr.pdf",
+     "kind": "pdf",
+     "bytes": 1436213
+    },
+    {
+     "name": "cover_vol030_james_blackwood_kr.png",
+     "kind": "cover",
+     "bytes": 1226638
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 3320
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol032-grimm",
+   "title_kr": "그림 형제 메르헨 베스트 단편선",
+   "title_en": "Best Fairy Tales of the Brothers Grimm (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 113,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "grimm_vol032_webtoolmarket.pdf",
+     "kind": "pdf",
+     "bytes": 2309640
+    },
+    {
+     "name": "cover_vol032_grimm_300dpi.png",
+     "kind": "cover",
+     "bytes": 308297
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 4828
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol033-bierce-jacobs",
+   "title_kr": "비어스·제이컵스 반전·괴담 단편선",
+   "title_en": "Twist & Horror Stories of Ambrose Bierce & W. W. Jacobs (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 121,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol033-bierce-jacobs-kr.pdf",
+     "kind": "pdf",
+     "bytes": 2376163
+    },
+    {
+     "name": "classic-vol033-bierce-jacobs-kr-cover.png",
+     "kind": "cover",
+     "bytes": 170366
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 4498
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol037-daudet-merimee",
+   "title_kr": "도데·메리메 프랑스 고전 단편선",
+   "title_en": "French Classic Stories of Alphonse Daudet & Prosper Mérimée (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 122,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "daudet_merimee_vol037.pdf",
+     "kind": "pdf",
+     "bytes": 1413627
+    },
+    {
+     "name": "cover_vol037_daudet_merimee.png",
+     "kind": "cover",
+     "bytes": 289172
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 4394
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol038-irving-hale",
+   "title_kr": "어빙·헤일 미국 초기 고전 단편선",
+   "title_en": "Early American Classic Stories of Washington Irving & Edward Everett Hale (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 104,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "고전명작_038권_어빙헤일_미국초기고전단편선.pdf",
+     "kind": "pdf",
+     "bytes": 1172580
+    },
+    {
+     "name": "cover_vol038_irving_hale.png",
+     "kind": "cover",
+     "bytes": 164606
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 4037
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol039-wharton-chopin",
+   "title_kr": "에디스 워튼·케이트 쇼팽 여성 고전 단편선",
+   "title_en": "Women's Classic Stories of Edith Wharton & Kate Chopin (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 142,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol039-wharton-chopin-kr.pdf",
+     "kind": "pdf",
+     "bytes": 1769883
+    },
+    {
+     "name": "cover-vol039-wharton-chopin-kr.png",
+     "kind": "cover",
+     "bytes": 235824
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 7410
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol040-soseki",
+   "title_kr": "나쓰메 소세키 걸작 단편선",
+   "title_en": "Selected Short Stories of Natsume Sōseki (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 111,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol040-soseki-kr.pdf",
+     "kind": "pdf",
+     "bytes": 1162437
+    },
+    {
+     "name": "classic-vol040-soseki-kr-cover.png",
+     "kind": "cover",
+     "bytes": 443328
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 3511
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol041-gilman-jewett",
+   "title_kr": "길먼·주잇 미국 여성 단편선",
+   "title_en": "American Women's Stories of Charlotte Perkins Gilman & Sarah Orne Jewett (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 140,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol041-gilman-jewett-kr.pdf",
+     "kind": "pdf",
+     "bytes": 2576984
+    },
+    {
+     "name": "classic-vol041-gilman-jewett-kr-cover.png",
+     "kind": "cover",
+     "bytes": 578669
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 5839
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol042-andreyev-gorky",
+   "title_kr": "안드레예프·고리키 러시아 리얼리즘 단편선",
+   "title_en": "Russian Realist Stories of Leonid Andreyev & Maxim Gorky (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 117,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol042_andreyev_gorky_kr.pdf",
+     "kind": "pdf",
+     "bytes": 2440773
+    },
+    {
+     "name": "cover_vol042_andreyev_gorky_a5_300dpi.png",
+     "kind": "cover",
+     "bytes": 498763
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 4119
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol043-tagore",
+   "title_kr": "타고르 인도 서정 단편선",
+   "title_en": "Indian Lyrical Stories of Rabindranath Tagore (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 119,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "고전명작043_타고르_인도서정단편선.pdf",
+     "kind": "pdf",
+     "bytes": 1568475
+    },
+    {
+     "name": "고전명작043_타고르_인도서정단편선_cover.png",
+     "kind": "cover",
+     "bytes": 462309
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 4385
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol044-aesop",
+   "title_kr": "이솝 우화 완역·해설 60선",
+   "title_en": "Aesop's Fables: 60 Complete Fables with Commentary (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 138,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "이솝_우화_완역_해설_60선.pdf",
+     "kind": "pdf",
+     "bytes": 2777292
+    },
+    {
+     "name": "cover_vol044_aesop_kr.png",
+     "kind": "cover",
+     "bytes": 548295
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 4339
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol046-balzac-zola",
+   "title_kr": "발자크·졸라 프랑스 리얼리즘 단편선",
+   "title_en": "French Realist Stories of Honoré de Balzac & Émile Zola (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 118,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol046-balzac-zola-kr.pdf",
+     "kind": "pdf",
+     "bytes": 2094717
+    },
+    {
+     "name": "classic-vol046-cover.png",
+     "kind": "cover",
+     "bytes": 850667
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 4149
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol047-bunin-kuprin",
+   "title_kr": "부닌·쿠프린 러시아 명작 단편선",
+   "title_en": "Russian Master Stories of Ivan Bunin & Alexander Kuprin (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 132,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol047-bunin-kuprin-kr.pdf",
+     "kind": "pdf",
+     "bytes": 1815595
+    },
+    {
+     "name": "cover_vol047_bunin_kuprin.png",
+     "kind": "cover",
+     "bytes": 350402
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 6523
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol048-woolf",
+   "title_kr": "버지니아 울프 초기 단편선",
+   "title_en": "Virginia Woolf Early Short Stories (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 109,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "virginia_woolf_early_short_stories_vol048.pdf",
+     "kind": "pdf",
+     "bytes": 1982273
+    },
+    {
+     "name": "virginia_woolf_early_short_stories_vol048_cover_300dpi.png",
+     "kind": "cover",
+     "bytes": 318910
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 4532
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol049-lawrence-hardy",
+   "title_kr": "로렌스·하디 영국 고전 단편선",
+   "title_en": "British Classic Stories of D. H. Lawrence & Thomas Hardy (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 151,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol049-lawrence-hardy-kr.pdf",
+     "kind": "pdf",
+     "bytes": 3146131
+    },
+    {
+     "name": "classic-vol049-lawrence-hardy-kr-cover.png",
+     "kind": "cover",
+     "bytes": 1607830
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 5047
     }
    ],
    "tier": "standard"

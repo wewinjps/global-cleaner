@@ -306,5 +306,16 @@
   "gumroad": "802mcS8l_OcrKInVKS0vcw=="
  },
  "last_attempt_at": "2026-12-29T14:43:33+09:00",
- "review_passed_at": "2026-12-29"
+ "review_passed_at": "2026-12-29",
+ "muse_dedup": {
+  "status": "partial_overlap",
+  "overlap_stories": [
+   "동방박사의 선물 (뮤즈 #1)",
+   "마지막 잎새 (뮤즈 #4)",
+   "붉은 추장의 몸값 (뮤즈 #11)"
+  ],
+  "note": "10편 중 3편이 뮤즈 102권과 겹침 — 7편 신규",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
+  "flagged_at": "2026-12-30"
+ }
 }

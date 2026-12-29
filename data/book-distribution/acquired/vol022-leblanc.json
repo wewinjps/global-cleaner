@@ -1,0 +1,246 @@
+{
+ "book_id": "vol022-leblanc",
+ "series": "고전 명작 단편선",
+ "series_no": 22,
+ "vol_no": "vol022",
+ "batch": "고전 명작 단편선 vol022 (제미나이 제작 · 피클 실측 검수)",
+ "genre_group": "미스터리/추리",
+ "title_kr": "모리스 르블랑 괴도 뤼팽 단편선",
+ "title_en": "Arsène Lupin Stories of Maurice Leblanc (Korean Edition)",
+ "original_title": "Arsène Lupin, Gentleman-Cambrioleur — Selected Lupin Stories (1905–1906)",
+ "author_kr": "모리스 르블랑",
+ "author_en": "Maurice Leblanc",
+ "death_year": 1941,
+ "is_pd": true,
+ "pd_basis": "모리스 르블랑(Maurice Leblanc, 1864–1941) 1941년 별세 — 대한민국 사후 70년 기준 PD(2012년 만료). 수록 5편 초판 1905~1906년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 검증된 퍼블릭 도메인 원문(Project Gutenberg #6133)만 기초로 신규 완역.",
+ "pd_notes": "KR: 2012년 만료. US: 전 5편 초판 1905~1906년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 145,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "해봄",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 145쪽 · 1,647,964 B · sha256 709da1911cb0061c… · 추출 92,756자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "page_count_verified": 145,
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic-vol022-leblanc-kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol022-leblanc/extracted/classic-vol022-leblanc-kr.pdf",
+   "bytes": 1647964,
+   "sha256": "709da1911cb0061cbd39deabb4d6c90ff75d6a8b78d290986785ab59434fe5a3",
+   "available": true,
+   "public_path": null,
+   "pages": 145,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "classic-vol022-leblanc-kr-cover.png",
+   "workspace_path": "deliverables/classics-100/vol022-leblanc/extracted/classic-vol022-leblanc-kr-cover.png",
+   "bytes": 468741,
+   "sha256": "c71a971341d519758e2478bf3449428540e55e100677d73f348c914c783199b7",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol022-leblanc/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 5219,
+   "sha256": "d781e1130f00ba0ee1dca240ac56bce1d02fab319b333b2ada5b309b107d0a92",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고·플랫폼 리스팅 초안(내부) — 공개 리스팅은 해봄 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic-vol022-leblanc-kr.pdf",
+ "cover": "classic-vol022-leblanc-kr-cover.png",
+ "editions": [
+  {
+   "edition_id": "vol022-leblanc-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic-vol022-leblanc-kr.pdf",
+    "classic-vol022-leblanc-kr-cover.png"
+   ],
+   "note": "국문 PDF 145쪽(1,647,964 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol022-leblanc-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol022-leblanc-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "제1편 · 아르센 뤼팽의 체포",
+   "original_title": "The Arrest of Arsène Lupin (1905)",
+   "page": 6
+  },
+  {
+   "no": 2,
+   "title_kr": "제2편 · 감옥 안의 아르센 뤼팽",
+   "original_title": "Arsène Lupin in Prison (1905)",
+   "page": 28
+  },
+  {
+   "no": 3,
+   "title_kr": "제3편 · 아르센 뤼팽의 탈출",
+   "original_title": "The Escape of Arsène Lupin (1906)",
+   "page": 61
+  },
+  {
+   "no": 4,
+   "title_kr": "제4편 · 수수께끼의 열차 승객",
+   "original_title": "The Mysterious Railway Passenger (1906)",
+   "page": 93
+  },
+  {
+   "no": 5,
+   "title_kr": "제5편 · 여왕의 목걸이",
+   "original_title": "The Queen's Necklace (1906)",
+   "page": 116
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "작가 생애 및 주요 연보",
+   "original_title": "Maurice Leblanc (1864–1941)",
+   "page": 143
+  },
+  {
+   "title_kr": "검증된 퍼블릭 도메인 원전 목록",
+   "original_title": "Verified Public-Domain Sources",
+   "page": 144
+  },
+  {
+   "title_kr": "판권기 및 AI 보조 번역 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 145
+  }
+ ],
+ "listing": {
+  "headline_ko": "벨 에포크 파리의 신사 괴도 — 모리스 르블랑 괴도 뤼팽 단편 5편 신규 완역",
+  "blurb_ko": "《모리스 르블랑 괴도 뤼팽 단편선》은 '신사 괴도' 아르센 뤼팽을 탄생시킨 모리스 르블랑(1864–1941)의 초기 뤼팽 연작에서 대표 단편 5편—「아르센 뤼팽의 체포」, 「감옥 안의 아르센 뤼팽」, 「아르센 뤼팽의 탈출」, 「수수께끼의 열차 승객」, 「여왕의 목걸이」—을 검증된 퍼블릭 도메인 원문(Project Gutenberg #6133)에서 새로 번역한 완역본입니다. 각 편에 작품 해설 및 어휘 주석을 수록했습니다.",
+  "highlights_ko": [
+   "괴도 뤼팽 단편 5편 완역 — 체포 · 감옥 안의 뤼팽 · 탈출 · 수수께끼의 열차 승객 · 여왕의 목걸이",
+   "작품별 해설 및 어휘 주석, 작가 생애 연보",
+   "A5 조판(145쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+   "부록 — 검증된 PD 원전 목록, 판권기(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 145 pages, 5 complete Arsène Lupin stories by Maurice Leblanc (The Arrest of Arsène Lupin, Arsène Lupin in Prison, The Escape of Arsène Lupin, The Mysterious Railway Passenger, The Queen's Necklace), freshly translated from verified public-domain sources.",
+  "highlights_en": [
+   "5 complete Arsène Lupin stories",
+   "Commentary and vocabulary notes; author chronology",
+   "Clean A5 layout (145 pages) with verified table of contents",
+   "Appendices: PD sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "제1편 · 아르센 뤼팽의 체포",
+    "original_title": "The Arrest of Arsène Lupin (1905)",
+    "page": 6
+   },
+   {
+    "no": 2,
+    "title_kr": "제2편 · 감옥 안의 아르센 뤼팽",
+    "original_title": "Arsène Lupin in Prison (1905)",
+    "page": 28
+   },
+   {
+    "no": 3,
+    "title_kr": "제3편 · 아르센 뤼팽의 탈출",
+    "original_title": "The Escape of Arsène Lupin (1906)",
+    "page": 61
+   },
+   {
+    "no": 4,
+    "title_kr": "제4편 · 수수께끼의 열차 승객",
+    "original_title": "The Mysterious Railway Passenger (1906)",
+    "page": 93
+   },
+   {
+    "no": 5,
+    "title_kr": "제5편 · 여왕의 목걸이",
+    "original_title": "The Queen's Necklace (1906)",
+    "page": 116
+   }
+  ],
+  "keywords_ko": [
+   "모리스 르블랑",
+   "아르센 뤼팽",
+   "괴도 뤼팽",
+   "여왕의 목걸이",
+   "고전 추리",
+   "프랑스 문학",
+   "고전 명작 단편선",
+   "완역본",
+   "해봄"
+  ],
+  "keywords_en": [
+   "Maurice Leblanc",
+   "Arsène Lupin",
+   "gentleman thief",
+   "French classic",
+   "short stories",
+   "Korean edition",
+   "public domain",
+   "Haebom"
+  ],
+  "category_ko": "소설 > 추리/미스터리 > 고전 추리소설",
+  "category_en": "Fiction > Mystery & Detective > Classic Crime / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "muse_dedup": {
+  "status": "unique_vs_muse",
+  "overlap_stories": [],
+  "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
+ },
+ "acquired_at": "2026-12-30",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol022-leblanc, Drive 폴더 전달)",
+  "received": "2026-12-30",
+  "verified_by": "피클 실측 검수 (2026-12-30)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-30",
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "145쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ }
+}

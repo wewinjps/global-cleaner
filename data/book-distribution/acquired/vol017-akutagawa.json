@@ -390,5 +390,15 @@
  "live_urls": {},
  "platform_product_ids": {},
  "last_attempt_at": null,
- "review_passed_at": "2026-12-29"
+ "review_passed_at": "2026-12-29",
+ "muse_dedup": {
+  "status": "partial_overlap_minor",
+  "overlap_stories": [
+   "라쇼몬 (뮤즈 #18)",
+   "덤불 속 (뮤즈 #22)"
+  ],
+  "note": "6편 중 2편이 뮤즈 102권과 겹침",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
+  "flagged_at": "2026-12-30"
+ }
 }

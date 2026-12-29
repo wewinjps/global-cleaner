@@ -1,0 +1,261 @@
+{
+ "book_id": "en004-maupassant",
+ "series": "World Classic Short Stories (EN Master Edition)",
+ "series_no": 4,
+ "vol_no": "EN004",
+ "batch": "World Classic Short Stories (EN Master Edition) EN004 (제미나이 제작 · 피클 실측 검수)",
+ "genre_group": "World Literature",
+ "title_kr": "기 드 모파상 선집 — 영문판 (English Edition)",
+ "title_en": "Guy de Maupassant: Selected Stories (English Edition)",
+ "original_title": "Guy de Maupassant: Selected Stories — Seven Masterworks of French Realism",
+ "author_kr": "기 드 모파상",
+ "author_en": "Guy de Maupassant",
+ "death_year": 1893,
+ "is_pd": true,
+ "pd_basis": "Guy de Maupassant (1850–1893), deceased more than 70 years (KR PD 1964; US PD). All seven French originals were published 1880–1887 and the English translations used are pre-1931 public-domain versions (Wikisource / Standard Ebooks) — public domain in the US and Korea.",
+ "pd_notes": "KR: 사후 70년 만료(1963). US: 원작 1880~1887·영역 저본 pre-1931(≤1930) → PD 안전. 영문 신역·교정 포함.",
+ "language": "en",
+ "pages": 121,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 121쪽 · 1,277,536 B · sha256 99aefbb529ae90a5… · 추출 156,497자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new.",
+ "page_count_verified": 121,
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
+   "workspace_path": "deliverables/classics-100/en004-maupassant/extracted/World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
+   "bytes": 1277536,
+   "sha256": "99aefbb529ae90a5c5e948ab437f2c2b47adb3dc259d8e592086f216bef6ba57",
+   "available": true,
+   "public_path": null,
+   "pages": 121,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_en_vol004_maupassant.png",
+   "workspace_path": "deliverables/classics-100/en004-maupassant/extracted/cover_en_vol004_maupassant.png",
+   "bytes": 471495,
+   "sha256": "7087a5484d4925f5566a887653b1a826ab19c1505fbd72cf91d3bf27c345224c",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_global_platform_listing_en.md",
+   "workspace_path": "deliverables/classics-100/en004-maupassant/extracted/01_global_platform_listing_en.md",
+   "bytes": 6395,
+   "sha256": "73f4075d5aff4a0c071df376fa7ef308fdb22d0fe88169d9f8a5780f40b862f7",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고·플랫폼 리스팅 초안(내부) — 공개 리스팅은 해봄 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
+ "cover": "cover_en_vol004_maupassant.png",
+ "editions": [
+  {
+   "edition_id": "en004-maupassant-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
+    "cover_en_vol004_maupassant.png"
+   ],
+   "note": "영문 PDF 121쪽(1,277,536 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "en004-maupassant-audio",
+   "language": "en",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "영문 오디오북 MP3 미제작(대본 02_audiobook_script_en.md 확보) — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "The Necklace",
+   "original_title": "La Parure (1884)",
+   "page": 10
+  },
+  {
+   "no": 2,
+   "title_kr": "Boule de Suif",
+   "original_title": "Boule de Suif (1880)",
+   "page": 26
+  },
+  {
+   "no": 3,
+   "title_kr": "A Piece of String",
+   "original_title": "La Ficelle (1883)",
+   "page": 46
+  },
+  {
+   "no": 4,
+   "title_kr": "The Horla",
+   "original_title": "Le Horla (1887)",
+   "page": 58
+  },
+  {
+   "no": 5,
+   "title_kr": "Two Friends",
+   "original_title": "Deux Amis (1883)",
+   "page": 86
+  },
+  {
+   "no": 6,
+   "title_kr": "Moonlight",
+   "original_title": "Clair de Lune (1882)",
+   "page": 98
+  },
+  {
+   "no": 7,
+   "title_kr": "Mademoiselle Fifi",
+   "original_title": "Mademoiselle Fifi (1882)",
+   "page": 107
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "Historical Context Appendix — The Franco-Prussian War & Belle Époque Paris",
+   "original_title": "Historical Context Appendix",
+   "page": 118
+  },
+  {
+   "title_kr": "Verified Public-Domain Sources",
+   "original_title": "Wikisource & Standard Ebooks Citations",
+   "page": 119
+  },
+  {
+   "title_kr": "Colophon & AI Disclosure",
+   "original_title": "2026 AI 기본법 & Global Publishing Standard",
+   "page": 121
+  }
+ ],
+ "listing": {
+  "headline_ko": "Seven Masterworks of French Realism — 영문판 완역 앤솔러지",
+  "blurb_ko": "Guy de Maupassant Selected Stories (English Edition)는 19세기 프랑스 사실주의의 거장 기 드 모파상(1850–1893)의 대표 단편 7편—「The Necklace」, 「Boule de Suif」, 「A Piece of String」, 「The Horla」, 「Two Friends」, 「Moonlight」, 「Mademoiselle Fifi」—을 검증된 퍼블릭 도메인 영문 저본에서 새로 다듬은 영문 완역·주석판입니다.",
+  "highlights_ko": [
+   "영문판 단편 7편 완역 — The Necklace · Boule de Suif · A Piece of String · The Horla · Two Friends · Moonlight · Mademoiselle Fifi",
+   "작품별 프랑스어 어휘·문화 주석, 독서 가이드, 역사 배경 부록",
+   "A5 조판(121쪽) — EB Garamond, 2패스 검증 목차(p. 5)",
+   "부록 — PD 원전 출처, 판권지(AI 고지)"
+  ],
+  "blurb_en": "English Edition — A5 PDF, 121 pages, 7 complete Maupassant stories with French-term glossaries, reading guides and a Franco-Prussian War context appendix, newly translated from verified pre-1931 public-domain sources.",
+  "highlights_en": [
+   "7 complete stories: The Necklace, Boule de Suif, A Piece of String, The Horla, Two Friends, Moonlight, Mademoiselle Fifi",
+   "French-term glossary, reading guides and historical context appendix",
+   "Clean A5 layout (121 pages) with verified table of contents",
+   "Appendices: PD sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "The Necklace",
+    "original_title": "La Parure (1884)",
+    "page": 10
+   },
+   {
+    "no": 2,
+    "title_kr": "Boule de Suif",
+    "original_title": "Boule de Suif (1880)",
+    "page": 26
+   },
+   {
+    "no": 3,
+    "title_kr": "A Piece of String",
+    "original_title": "La Ficelle (1883)",
+    "page": 46
+   },
+   {
+    "no": 4,
+    "title_kr": "The Horla",
+    "original_title": "Le Horla (1887)",
+    "page": 58
+   },
+   {
+    "no": 5,
+    "title_kr": "Two Friends",
+    "original_title": "Deux Amis (1883)",
+    "page": 86
+   },
+   {
+    "no": 6,
+    "title_kr": "Moonlight",
+    "original_title": "Clair de Lune (1882)",
+    "page": 98
+   },
+   {
+    "no": 7,
+    "title_kr": "Mademoiselle Fifi",
+    "original_title": "Mademoiselle Fifi (1882)",
+    "page": 107
+   }
+  ],
+  "keywords_ko": [
+   "모파상",
+   "The Necklace",
+   "Boule de Suif",
+   "The Horla",
+   "영문판",
+   "프랑스 문학",
+   "World Classic Short Stories",
+   "Haebom"
+  ],
+  "keywords_en": [
+   "Guy de Maupassant",
+   "The Necklace",
+   "Boule de Suif",
+   "The Horla",
+   "French realism",
+   "English edition",
+   "public domain",
+   "Haebom"
+  ],
+  "category_ko": "Fiction > World Literature / French Literature / Short Stories",
+  "category_en": "Fiction > World Literature / French Literature / Short Stories",
+  "reading_age": "General adult",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "muse_dedup": {
+  "status": "muse_kr_exists_en_new",
+  "overlap_stories": [],
+  "note": "한국어판(목걸이 등)이 뮤즈 102권에 존재하나 본 책은 영어 원서 신규 에디션 — global-cleaner/upload-ledger 영문판 중복 0건",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
+ },
+ "acquired_at": "2026-12-30",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / en004-maupassant, Drive 폴더 전달)",
+  "received": "2026-12-30",
+  "verified_by": "피클 실측 검수 (2026-12-30)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-30",
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "121쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ }
+}

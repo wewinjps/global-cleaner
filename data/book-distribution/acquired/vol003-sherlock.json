@@ -242,5 +242,16 @@
  "live_urls": {},
  "platform_product_ids": {},
  "last_attempt_at": null,
- "review_passed_at": "2026-12-29"
+ "review_passed_at": "2026-12-29",
+ "muse_dedup": {
+  "status": "partial_overlap",
+  "overlap_stories": [
+   "푸른 석류석 사건 (뮤즈 #10 · 푸른 카벙클의 모험)",
+   "보헤미아 스캔들 (뮤즈 #24)",
+   "얼룩 끈 사건 (뮤즈 #26)"
+  ],
+  "note": "5편 중 3편이 뮤즈 102권과 겹침 — 기존 등록분, 대표 판단용 플래그",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
+  "flagged_at": "2026-12-30"
+ }
 }

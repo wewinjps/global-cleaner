@@ -1,0 +1,261 @@
+{
+ "book_id": "vol027-collins-lefanu",
+ "series": "고전 명작 단편선",
+ "series_no": 27,
+ "vol_no": "vol027",
+ "batch": "고전 명작 단편선 vol027 (제미나이 제작 · 피클 실측 검수)",
+ "genre_group": "미스터리/추리",
+ "title_kr": "콜린스·르 파뉘 고딕·미스터리 단편선",
+ "title_en": "Gothic & Mystery Stories of Wilkie Collins & Sheridan Le Fanu (Korean Edition)",
+ "original_title": "Selected Gothic & Mystery Stories of Wilkie Collins and Sheridan Le Fanu",
+ "author_kr": "윌키 콜린스 · 셰리든 르 파뉘",
+ "author_en": "Wilkie Collins & Sheridan Le Fanu",
+ "death_year": 1889,
+ "is_pd": true,
+ "pd_basis": "윌키 콜린스(Wilkie Collins, 1824–1889) 1889년 별세 — 대한민국 PD(1959년 만료). 셰리든 르 파뉘(Sheridan Le Fanu, 1814–1873) 1873년 별세 — 대한민국 PD(1943년 만료). 수록 4편 초판 1852~1875년(모두 1930년 이전) → 미국 95년 룰에서도 PD.",
+ "pd_notes": "KR: 콜린스 1959년·르 파뉘 1943년 만료. US: 전 4편 초판 1852~1875년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 120,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "해봄",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 120쪽 · 1,192,856 B · sha256 2c2a26156074bbac… · 추출 55,761자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "page_count_verified": 120,
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic-vol027-collins-lefanu-kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol027-collins-lefanu/extracted/classic-vol027-collins-lefanu-kr.pdf",
+   "bytes": 1192856,
+   "sha256": "2c2a26156074bbac34f51db2056a24e0a80a05176708a3cb0e1fbf3977647269",
+   "available": true,
+   "public_path": null,
+   "pages": 120,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol027.png",
+   "workspace_path": "deliverables/classics-100/vol027-collins-lefanu/extracted/cover_vol027.png",
+   "bytes": 775045,
+   "sha256": "f68cc9846a8ecaf860d76d0e5099bedc03a23a272a902492a863868015262cad",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol027-collins-lefanu/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 5407,
+   "sha256": "69d60ffedcec6279980d16d61e9c5db0d82294c6b7faed0c9be5eb317094e7d3",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고·플랫폼 리스팅 초안(내부) — 공개 리스팅은 해봄 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic-vol027-collins-lefanu-kr.pdf",
+ "cover": "cover_vol027.png",
+ "editions": [
+  {
+   "edition_id": "vol027-collins-lefanu-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic-vol027-collins-lefanu-kr.pdf",
+    "cover_vol027.png"
+   ],
+   "note": "국문 PDF 120쪽(1,192,856 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol027-collins-lefanu-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol027-collins-lefanu-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "제1편 무시무시한 침대",
+   "original_title": "A Terribly Strange Bed (1852)",
+   "page": 6
+  },
+  {
+   "no": 2,
+   "title_kr": "제2편 제롬메트 양과 목사",
+   "original_title": "Miss Jéromette and the Clergyman (1875)",
+   "page": 24
+  },
+  {
+   "no": 3,
+   "title_kr": "제3편 카르밀라",
+   "original_title": "Carmilla (1872)",
+   "page": 50
+  },
+  {
+   "no": 4,
+   "title_kr": "제4편 녹차",
+   "original_title": "Green Tea (1869)",
+   "page": 81
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "작가 소개 및 연표: 윌키 콜린스",
+   "original_title": "Wilkie Collins (1824–1889)",
+   "page": 107
+  },
+  {
+   "title_kr": "작가 소개 및 연표: 셰리든 르 파뉘",
+   "original_title": "Sheridan Le Fanu (1814–1873)",
+   "page": 109
+  },
+  {
+   "title_kr": "비교 에세이: 빅토리아 고딕과 미스터리의 두 얼굴",
+   "original_title": "Comparative Essay",
+   "page": 111
+  },
+  {
+   "title_kr": "부록 1: 작품 비교 매트릭스 및 독서 토론 가이드",
+   "original_title": "Reading Guide",
+   "page": 113
+  },
+  {
+   "title_kr": "부록 2: 19세기 고딕·미스터리 문학 연보",
+   "original_title": "Gothic Chronology",
+   "page": 115
+  },
+  {
+   "title_kr": "부록 3: 네 작품 핵심 모티프 및 해석 가이드",
+   "original_title": "Motif & Interpretation Guide",
+   "page": 116
+  },
+  {
+   "title_kr": "퍼블릭 도메인 원전 출처 목록",
+   "original_title": "Verified Public-Domain Sources",
+   "page": 118
+  },
+  {
+   "title_kr": "판권지 및 AI 활용 번역 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 120
+  }
+ ],
+ "listing": {
+  "headline_ko": "빅토리아 고딕의 두 거장 — 콜린스·르 파뉘 미스터리 단편 4편 신규 완역",
+  "blurb_ko": "《콜린스·르 파뉘 고딕·미스터리 단편선》은 『월장석』의 윌키 콜린스(1824–1889)와 『카르밀라』의 셰리든 르 파뉘(1814–1873)의 고딕·미스터리 단편 4편—「무시무시한 침대」, 「제롬메트 양과 목사」, 「카르밀라」, 「녹차」—을 검증된 퍼블릭 도메인 원문에서 새로 번역한 선집입니다.",
+  "highlights_ko": [
+   "고딕·미스터리 단편 4편 완역 — 카르밀라 · 녹차 · 무시무시한 침대 · 제롬메트 양과 목사",
+   "작품별 해설 및 어휘 주석, 비교 에세이·독서 토론 가이드",
+   "A5 조판(120쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+   "부록 — 빅토리아 고딕 연보, PD 원전 출처, 판권지(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 120 pages, 4 complete Gothic and mystery stories by Wilkie Collins and Sheridan Le Fanu: A Terribly Strange Bed, Miss Jéromette and the Clergyman, Carmilla, Green Tea.",
+  "highlights_en": [
+   "4 complete Gothic/mystery stories including Carmilla and Green Tea",
+   "Commentary, vocabulary notes and reading guide",
+   "Clean A5 layout (120 pages) with verified table of contents",
+   "Appendices: Gothic chronology, PD sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "제1편 무시무시한 침대",
+    "original_title": "A Terribly Strange Bed (1852)",
+    "page": 6
+   },
+   {
+    "no": 2,
+    "title_kr": "제2편 제롬메트 양과 목사",
+    "original_title": "Miss Jéromette and the Clergyman (1875)",
+    "page": 24
+   },
+   {
+    "no": 3,
+    "title_kr": "제3편 카르밀라",
+    "original_title": "Carmilla (1872)",
+    "page": 50
+   },
+   {
+    "no": 4,
+    "title_kr": "제4편 녹차",
+    "original_title": "Green Tea (1869)",
+    "page": 81
+   }
+  ],
+  "keywords_ko": [
+   "윌키 콜린스",
+   "셰리든 르 파뉘",
+   "카르밀라",
+   "녹차",
+   "무시무시한 침대",
+   "고딕",
+   "빅토리아 문학",
+   "고전 명작 단편선",
+   "완역본",
+   "해봄"
+  ],
+  "keywords_en": [
+   "Wilkie Collins",
+   "Sheridan Le Fanu",
+   "Carmilla",
+   "Green Tea",
+   "gothic horror",
+   "Victorian",
+   "Korean edition",
+   "public domain",
+   "Haebom"
+  ],
+  "category_ko": "소설 > 공포/미스터리 > 고딕 소설",
+  "category_en": "Fiction > Horror & Mystery > Gothic Literature",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "muse_dedup": {
+  "status": "unique_vs_muse",
+  "overlap_stories": [],
+  "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
+ },
+ "acquired_at": "2026-12-30",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol027-collins-lefanu, Drive 폴더 전달)",
+  "received": "2026-12-30",
+  "verified_by": "피클 실측 검수 (2026-12-30)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-30",
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "120쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ }
+}

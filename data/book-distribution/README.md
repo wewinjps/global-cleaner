@@ -1,6 +1,6 @@
 # 세계 K2 — 도서 판매처·입점 전담 파이프 정본 데이터 (`data/book-distribution/`)
 
-기준일: `2026-12-29 KST` · 화면: <https://wewinjps.github.io/global-cleaner/books.html>
+기준일: `2026-12-30 KST` · 화면: <https://wewinjps.github.io/global-cleaner/books.html>
 하드게이트 상태: **ON** (AI·저작권(PD)·실수령 1,000원+·금지 브랜드·PII 0건·상한/쿨다운)
 
 ## 3분업 구조
@@ -11,7 +11,7 @@
 | **피클** | 전 세계 판매처 계속 연결·개통·신규 발굴 — 175곳 DB 갱신, W-8BEN 등 1회 인증 안내, 신규 0원 판매처 7항목 검증 | `stores.json` · `storefront-discovery-log.json` (`--add-store`) |
 | **세계 K2 앱** | 각 사이트 업로드 실행·큐 관리·결과 추적 — 상한·쿨다운 하드가드로 계정 정지 0건 | `upload-queue.json` · `listings/` · `scripts/upload_dispatcher.py` · `books.html` |
 
-## 현재 실측 상태 (2026-12-29)
+## 현재 실측 상태 (2026-12-30)
 
 - **판매처 175곳** = 기존 85곳 정본(84곳 팩 + 작가와 보완 1곳) + **192곳 통합 DB 병합 90곳** (2026-12-29).
   192행 중 기존 매칭 84 · 내부 중복 정리 18행 · 신규 편입 90곳 — 상세 감사는 `merge-192-audit.json`.
@@ -24,13 +24,17 @@
   - `BLOCKED_OR_PAID` **33곳**: Google Play Books(비승인) · Kobo Writing Life 계열(PD 금지) · Draft2Digital · PublishDrive(2026-12 무료 플랜 폐지, $16.99/월~) · Soundwise($47/월~) · Substack(한국 Stripe 정산 불가) · Shopify·WooCommerce·Etsy·Podia·Sellfy·Stan Store·Kajabi·Teachable(유료) · 네이버 오디오클립(2025-12-31 종료) 등
   - `VIA_AGGREGATOR` **75곳** · `NOT_STARTED` **16곳**
   - **API 구분(`api_kind`)**: `ebook_upload_api` 2곳(Gumroad·Fourthwall) · `pod_order_api` 6곳(Mixam·Gelato·Printify·BookVault·Peecho·Lulu Direct) · `no_public_product_api` 167곳
-- **카탈로그**: 고전 명작 100권 마스터(`#001~#100`, Batch_01~10) + **실제 확보 책 20권** `vol001-o-henry` ~ `vol020-saki-mansfield`
-  - `passed` 19권: vol001(오 헨리) · vol002(포) · vol003(셜록 홈즈) · vol004(모파상) · vol005(카프카) · vol006(체호프) · vol007(와일드) · vol008(잭 런던) · vol009(톨스토이) · **vol011(도스토옙스키) · vol012(H. G. 웰스) · vol013(러브크래프트) · vol014(스티븐슨) · vol015(호손) · vol016(쥘 베른) · vol017(아쿠타가와) · vol018(고골) · vol019(푸시킨·투르게네프) · vol020(사키·맨스필드)** — 2026-12-29 전수 검수 PASS(차례 실측 대조·PII 0·KR/US PD 확인·육안 4컷). vol013(1919~1928)·vol017(1915~1922)·vol020(1911~1922) 모두 초판 ≤1930 → US PD 안전(`kr_only` 0권)
+- **카탈로그**: 고전 명작 100권 마스터(`#001~#100`, Batch_01~10) + **실제 확보 책 45권** — `vol001-o-henry`~`vol020-saki-mansfield`(20권) + **2026-12-30 신규 25권**(국문 23권 `vol021`~`vol049` + 영문 2권 `en004-maupassant`·`en005-kafka`)
+  - `passed` 44권: 기존 19권(vol001~009·vol011~020) + **2026-12-30 신규 25권** — ① 뮤즈 102권 완전 비겹침 `unique_vs_muse` 18권(vol021 체스터턴 · vol022 르블랑 · vol023 올컷·버넷 · vol024 트웨인 · vol027 콜린스·르 파뉘 · vol028 헨리 제임스 · vol029 클라이스트·호프만 · vol030 M. R. 제임스·블랙우드 · vol037 도데·메리메 · vol038 어빙·헤일 · vol040 나쓰메 소세키 · vol042 안드레예프·고리키 · vol043 타고르 · vol044 이솝 우화 60선 · vol046 발자크·졸라 · vol047 부닌·쿠프린 · vol048 버지니아 울프 · vol049 로렌스·하디) · ② 부분 겹침·신규 비중 뚜렷 `unique_vs_muse` 5권(vol026 시튼·키플링[리키 티키 타비·모글리의 형제들↔뮤즈 #87 정글북 선집, 면적 25%] · vol032 그림 형제[백설공주·헨젤과 그레텔↔#30·#37, 35%] · vol033 비어스·제이컵스[아울크릭 다리·원숭이 손↔#8·#5, 37%] · vol039 워튼·쇼팽[한 시간의 이야기↔#7, 4%] · vol041 길먼·주잇[노란 벽지↔#9, 21%]) · ③ 영문판 `muse_kr_exists_en_new` 2권(en004 기 드 모파상 Selected Stories 121쪽 · en005 프란츠 카프카 Selected Stories 120쪽 — 영문 신역·global-cleaner 영문판 중복 0건). 전 권 실측 검수 PASS(PDF 쪽수·글자 수·`U+FFFD`/`□` 0·PII 0·차례 대조·육안 4컷·KR/US PD 확인)
   - `fix_needed` 1권: **vol010(김유정)** — 제출 PDF가 14쪽 `layout_preview`(8편 본문 ‘원문 삽입 위치’ 플레이스홀더·차례 ‘—’)라 업로드 보류. 미국 95년 룰(초판 1933~1937 → 2029~2033 US PD) 주의 메모 `pd_notes` 포함
+  - `muse_overlap` / `hold_dedup` 6권(큐 미적재 — 뮤즈 102권과 수록작 대부분 겹침): **vol025 콘래드**(어둠의 심장 1/3·면적 ≈51% ↔ 뮤즈 #58) · **vol031 안데르센**(5/6편 ↔ #19·#20·#25·#29·#50, 76%) · **vol034 디킨스**(크리스마스 캐럴 91/127쪽 72% ↔ #60) · **vol036 멜빌**(필경사 바틀비 1/2·44% ↔ #34) · **vol045 이상한 나라의 앨리스**(100% ↔ #66) · **vol050 더블린 사람들**(7편 ↔ #86 더블린 사람들 대표작 선집)
+  - `fix_needed` 2026-12-30 추가 4권(큐 미적재): **vol035 현진건** — 원문 본문 없이 해설·강독 가이드만(원문은 위키문헌 URL·로컬 빌더로 대체, ‘완역’ 미충족) · **en001 오 헨리** 21쪽 증명용 PDF(8편 본문 슬롯) · **en002 포** 52쪽(7편 중 4편만 본문·3편 슬롯) · **en003 셜록** 19쪽 에디토리얼만(본문 0편)
+  - 뮤즈 102권 대조 플래그: 기존 등록분 vol001~020 중 11권에 `muse_dedup` 필드만 부착(`partial_overlap` vol002·003·006·014 + `partial_overlap_minor` vol001·004·005·007·011·017·020) · 삭제 없음 · 신규 25권은 모두 `muse_dedup.status` 기록
+  - **출판사 임프린트(2026-12-30 확정)**: 신규 등록분부터 **`해봄`**(국문) / **`Haebom`**(영문). 기존 vol001~020 레코드·리스팅은 `Studio Haebom` 표기 유지(변경 필요 20권 — 대표 판단 대기)
   - 플래그: US 95년 룰 확인 `#062 · #091 · #092` / 오 헨리 중복 정리 `#021~#025`
-- **업로드 대기열 220건** (20권 × 11판매처): `api_ready` 20 (Gumroad 20) · `browser_queue` 100 (책당 Payhip·Ko-fi·작가와·부크크·크티) · `needs_1time_auth` 100 (책당 유페이퍼·Apple Books·Lulu·Amazon KDP(en)·Author's Republic(audio)) · `blocked` 0
-  - 현재 `queue_state`: `uploaded` 1(vol001 Gumroad, 2026-12-29) · **`ready_for_next_day` 18**(vol002~009·vol011~020 Gumroad — 오늘 상한·쿨다운 도달로 2026-12-30 14:43 KST부터 하루 1건 순번 `next_day_order` 1~18 · `scheduled_for` 2026-12-30~2027-01-16, 신규 10권은 순번 9~18 = 2027-01-07~2027-01-16) · `queued_browser` 95 · `needs_1time_auth` 57 · `waiting_asset` 40 · `needs_review_fix` 9(vol010 국문판)
-- **가격(장수×퀄리티 차등)**: 표준(100~159쪽) 4,900원/$3.99 = vol001·vol002·vol005·vol006·vol007·vol008·vol009·vol011~vol020 · 장편(160~239쪽) 6,900원/$4.99 = vol003·vol004 · 경량(30~99쪽) 2,900원/$2.99 = vol010(미리보기 임시, 완성본 재산정). 전 채널 실수령 1,000원 이상 검산 PASS(`price-check.json`).
+- **업로드 대기열 485건** (기존 20권×11=220 + 신규 국문 23권×11=253 + 영문 2권×6=12): `api_ready` 45 (Gumroad 45) · `browser_queue` 219 · `needs_1time_auth` 221 · `blocked` 0
+  - 현재 `queue_state`: `uploaded` 1(vol001 Gumroad, 2026-12-29) · **`ready_for_next_day` 43**(Gumroad, `next_day_order` 1~43 · `scheduled_for` 2026-12-30~2027-02-10: 1 en004 2026-12-30 · 2 en005 2026-12-31 · 3~20 기존 vol002~020 2027-01-01~18 · 21~43 신규 국문 23권 2027-01-19~02-10) · `queued_browser` 214 · `needs_1time_auth` 130 · `waiting_asset` 88 · `needs_review_fix` 9(vol010 국문판) · `uploaded` 1
+- **가격(장수×퀄리티 차등)**: 표준(100~159쪽) 4,900원/$3.99 = vol001·vol002·vol005·vol006·vol007·vol008·vol009·vol011~vol020 · 장편(160~239쪽) 6,900원/$4.99 = vol003·vol004 · 경량(30~99쪽) 2,900원/$2.99 = vol010(미리보기 임시, 완성본 재산정). 전 채널 실수령 1,000원 이상 검산 PASS(`price-check.json`). 2026-12-30 신규 25권은 전권 100~159쪽 표준(4,900원/$3.99).
 
 ## 파일 지도
 

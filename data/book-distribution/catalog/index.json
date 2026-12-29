@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T16:21:45+09:00",
+ "generated_at": "2026-12-30T04:50:50+09:00",
  "total": 100,
  "shard_size": 10,
  "shards": [
@@ -295,6 +295,281 @@
     "usd": 3.99
    },
    "file": "data/book-distribution/acquired/vol020-saki-mansfield.json"
+  },
+  {
+   "book_id": "en004-maupassant",
+   "title_kr": "기 드 모파상 선집 — 영문판 (English Edition)",
+   "review_status": "passed",
+   "pages": 121,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/en004-maupassant.json"
+  },
+  {
+   "book_id": "en005-kafka",
+   "title_kr": "프란츠 카프카 선집 — 영문판 (English Edition)",
+   "review_status": "passed",
+   "pages": 120,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/en005-kafka.json"
+  },
+  {
+   "book_id": "vol021-chesterton",
+   "title_kr": "체스터턴 브라운 신부 추리 단편선",
+   "review_status": "passed",
+   "pages": 132,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol021-chesterton.json"
+  },
+  {
+   "book_id": "vol022-leblanc",
+   "title_kr": "모리스 르블랑 괴도 뤼팽 단편선",
+   "review_status": "passed",
+   "pages": 145,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol022-leblanc.json"
+  },
+  {
+   "book_id": "vol023-alcott-burnett",
+   "title_kr": "올컷·버넷 고전 단편선",
+   "review_status": "passed",
+   "pages": 139,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol023-alcott-burnett.json"
+  },
+  {
+   "book_id": "vol024-twain",
+   "title_kr": "마크 트웨인 유머·풍자 단편선",
+   "review_status": "passed",
+   "pages": 111,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol024-twain.json"
+  },
+  {
+   "book_id": "vol026-seton-kipling",
+   "title_kr": "시튼·키플링 동물·모험 단편선",
+   "review_status": "passed",
+   "pages": 109,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol026-seton-kipling.json"
+  },
+  {
+   "book_id": "vol027-collins-lefanu",
+   "title_kr": "콜린스·르 파뉘 고딕·미스터리 단편선",
+   "review_status": "passed",
+   "pages": 120,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol027-collins-lefanu.json"
+  },
+  {
+   "book_id": "vol028-henry-james",
+   "title_kr": "헨리 제임스 심리·고스트 단편선",
+   "review_status": "passed",
+   "pages": 108,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol028-henry-james.json"
+  },
+  {
+   "book_id": "vol029-kleist-hoffmann",
+   "title_kr": "클라이스트·호프만 독일 낭만·환상 단편선",
+   "review_status": "passed",
+   "pages": 111,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol029-kleist-hoffmann.json"
+  },
+  {
+   "book_id": "vol030-james-blackwood",
+   "title_kr": "M. R. 제임스·블랙우드 유령·괴담 단편선",
+   "review_status": "passed",
+   "pages": 123,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol030-james-blackwood.json"
+  },
+  {
+   "book_id": "vol032-grimm",
+   "title_kr": "그림 형제 메르헨 베스트 단편선",
+   "review_status": "passed",
+   "pages": 113,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol032-grimm.json"
+  },
+  {
+   "book_id": "vol033-bierce-jacobs",
+   "title_kr": "비어스·제이컵스 반전·괴담 단편선",
+   "review_status": "passed",
+   "pages": 121,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol033-bierce-jacobs.json"
+  },
+  {
+   "book_id": "vol037-daudet-merimee",
+   "title_kr": "도데·메리메 프랑스 고전 단편선",
+   "review_status": "passed",
+   "pages": 122,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol037-daudet-merimee.json"
+  },
+  {
+   "book_id": "vol038-irving-hale",
+   "title_kr": "어빙·헤일 미국 초기 고전 단편선",
+   "review_status": "passed",
+   "pages": 104,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol038-irving-hale.json"
+  },
+  {
+   "book_id": "vol039-wharton-chopin",
+   "title_kr": "에디스 워튼·케이트 쇼팽 여성 고전 단편선",
+   "review_status": "passed",
+   "pages": 142,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol039-wharton-chopin.json"
+  },
+  {
+   "book_id": "vol040-soseki",
+   "title_kr": "나쓰메 소세키 걸작 단편선",
+   "review_status": "passed",
+   "pages": 111,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol040-soseki.json"
+  },
+  {
+   "book_id": "vol041-gilman-jewett",
+   "title_kr": "길먼·주잇 미국 여성 단편선",
+   "review_status": "passed",
+   "pages": 140,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol041-gilman-jewett.json"
+  },
+  {
+   "book_id": "vol042-andreyev-gorky",
+   "title_kr": "안드레예프·고리키 러시아 리얼리즘 단편선",
+   "review_status": "passed",
+   "pages": 117,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol042-andreyev-gorky.json"
+  },
+  {
+   "book_id": "vol043-tagore",
+   "title_kr": "타고르 인도 서정 단편선",
+   "review_status": "passed",
+   "pages": 119,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol043-tagore.json"
+  },
+  {
+   "book_id": "vol044-aesop",
+   "title_kr": "이솝 우화 완역·해설 60선",
+   "review_status": "passed",
+   "pages": 138,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol044-aesop.json"
+  },
+  {
+   "book_id": "vol046-balzac-zola",
+   "title_kr": "발자크·졸라 프랑스 리얼리즘 단편선",
+   "review_status": "passed",
+   "pages": 118,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol046-balzac-zola.json"
+  },
+  {
+   "book_id": "vol047-bunin-kuprin",
+   "title_kr": "부닌·쿠프린 러시아 명작 단편선",
+   "review_status": "passed",
+   "pages": 132,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol047-bunin-kuprin.json"
+  },
+  {
+   "book_id": "vol048-woolf",
+   "title_kr": "버지니아 울프 초기 단편선",
+   "review_status": "passed",
+   "pages": 109,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol048-woolf.json"
+  },
+  {
+   "book_id": "vol049-lawrence-hardy",
+   "title_kr": "로렌스·하디 영국 고전 단편선",
+   "review_status": "passed",
+   "pages": 151,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol049-lawrence-hardy.json"
   }
  ],
  "scale_rule": {

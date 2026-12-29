@@ -1,0 +1,524 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-30T04:49:03+09:00",
+ "book_id": "en004-maupassant",
+ "title_kr": "기 드 모파상 선집 — 영문판 (English Edition)",
+ "publisher_brand": "Haebom",
+ "review_status": "passed",
+ "channel_count": 6,
+ "descriptions": {
+  "ko": "## Seven Masterworks of French Realism — 영문판 완역 앤솔러지\n\nGuy de Maupassant Selected Stories (English Edition)는 19세기 프랑스 사실주의의 거장 기 드 모파상(1850–1893)의 대표 단편 7편—「The Necklace」, 「Boule de Suif」, 「A Piece of String」, 「The Horla」, 「Two Friends」, 「Moonlight」, 「Mademoiselle Fifi」—을 검증된 퍼블릭 도메인 영문 저본에서 새로 다듬은 영문 완역·주석판입니다.\n\n## 이 책의 특징\n\n- 영문판 단편 7편 완역 — The Necklace · Boule de Suif · A Piece of String · The Horla · Two Friends · Moonlight · Mademoiselle Fifi\n- 작품별 프랑스어 어휘·문화 주석, 독서 가이드, 역사 배경 부록\n- A5 조판(121쪽) — EB Garamond, 2패스 검증 목차(p. 5)\n- 부록 — PD 원전 출처, 판권지(AI 고지)\n\n## 목차 (총 121페이지)\n\n1. The Necklace (La Parure (1884)) — p.10\n2. Boule de Suif (Boule de Suif (1880)) — p.26\n3. A Piece of String (La Ficelle (1883)) — p.46\n4. The Horla (Le Horla (1887)) — p.58\n5. Two Friends (Deux Amis (1883)) — p.86\n6. Moonlight (Clair de Lune (1882)) — p.98\n7. Mademoiselle Fifi (Mademoiselle Fifi (1882)) — p.107\n- Historical Context Appendix — The Franco-Prussian War & Belle Époque Paris (Historical Context Appendix) — p.118\n- Verified Public-Domain Sources (Wikisource & Standard Ebooks Citations) — p.119\n- Colophon & AI Disclosure (2026 AI 기본법 & Global Publishing Standard) — p.121\n\n---\n\n## 저작권 및 퍼블릭 도메인 안내\n\n원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.\n\n## AI 보조 번역 고지\n\n이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.\n\n## 환불 안내\n\n디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.\n",
+  "en": "## Guy de Maupassant: Selected Stories (English Edition) — 121 pages, 7 complete stories\n\nEnglish Edition — A5 PDF, 121 pages, 7 complete Maupassant stories with French-term glossaries, reading guides and a Franco-Prussian War context appendix, newly translated from verified pre-1931 public-domain sources.\n\n## What's inside\n\n- 7 complete stories: The Necklace, Boule de Suif, A Piece of String, The Horla, Two Friends, Moonlight, Mademoiselle Fifi\n- French-term glossary, reading guides and historical context appendix\n- Clean A5 layout (121 pages) with verified table of contents\n- Appendices: PD sources, colophon\n\n## Contents\n\n1. The Necklace (La Parure (1884)) — p.10\n2. Boule de Suif (Boule de Suif (1880)) — p.26\n3. A Piece of String (La Ficelle (1883)) — p.46\n4. The Horla (Le Horla (1887)) — p.58\n5. Two Friends (Deux Amis (1883)) — p.86\n6. Moonlight (Clair de Lune (1882)) — p.98\n7. Mademoiselle Fifi (Mademoiselle Fifi (1882)) — p.107\n- Historical Context Appendix — The Franco-Prussian War & Belle Époque Paris (Historical Context Appendix) — p.118\n- Verified Public-Domain Sources (Wikisource & Standard Ebooks Citations) — p.119\n- Colophon & AI Disclosure (2026 AI 기본법 & Global Publishing Standard) — p.121\n\n---\n\n## Public Domain Statement\n\nPublic Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.\n\n## AI Disclosure\n\nAI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.\n\n## Refund\n\nDigital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately.\n"
+ },
+ "copy_note": "복붙 블록 = channel.listing_card_md + descriptions[channel.description_ref] (books.html 가 자동 결합, upload_dispatcher.py 는 md_to_html 로 변환).",
+ "channels": {
+  "amazon-kdp": {
+   "store_id": "amazon-kdp",
+   "store_name": "Amazon KDP",
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "language": "en",
+   "copy_ready": true,
+   "asset_pending": false,
+   "asset_note": null,
+   "description_ref": "en",
+   "target_url": "https://kdp.amazon.com",
+   "title": "Guy de Maupassant: Selected Stories (English Edition) — 7 stories, 121 pages, PDF",
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "net": {
+    "scenarios": [
+     {
+      "name": "royalty_70",
+      "net_usd": 2.35,
+      "net_krw": 3289,
+      "note": "70% − 전송비 $0.18 − W-8BEN 10% 보수"
+     },
+     {
+      "name": "pd_cap_35",
+      "net_usd": 1.26,
+      "net_krw": 1760,
+      "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+     }
+    ],
+    "gate_net_krw": 1760,
+    "passes_min_net": true
+   },
+   "category": "Fiction > World Literature / French Literature / Short Stories",
+   "tags": [
+    "Guy de Maupassant",
+    "The Necklace",
+    "Boule de Suif",
+    "The Horla",
+    "French realism",
+    "English edition",
+    "public domain",
+    "Haebom"
+   ],
+   "files": [
+    {
+     "name": "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
+     "kind": "pdf",
+     "bytes": 1277536,
+     "sha256": "99aefbb529ae90a5c5e948ab437f2c2b47adb3dc259d8e592086f216bef6ba57"
+    },
+    {
+     "name": "cover_en_vol004_maupassant.png",
+     "kind": "cover",
+     "bytes": 471495,
+     "sha256": "7087a5484d4925f5566a887653b1a826ab19c1505fbd72cf91d3bf27c345224c"
+    },
+    {
+     "name": "01_global_platform_listing_en.md",
+     "kind": "manuscript_md",
+     "bytes": 6395,
+     "sha256": "73f4075d5aff4a0c071df376fa7ef308fdb22d0fe88169d9f8a5780f40b862f7"
+    }
+   ],
+   "cover": "cover_en_vol004_maupassant.png",
+   "ai_disclosure": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+   "pd_statement": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+   "store_rules": "영문 판본만(한국어 미지원). AI 생성 콘텐츠 의무 신고. PD 차별화 없으면 35% 상한·Select 불가. W-8BEN 1회 후. 1일 3권 공식 상한.",
+   "market_variants": [
+    "amazon-kdp-br",
+    "amazon-kdp-in",
+    "amazon-kdp-jp",
+    "amazon-kdp-mx"
+   ],
+   "checklist": [
+    "표지 이미지 업로드",
+    "본문 파일 업로드 (PDF)",
+    "제목·소개·카테고리·태그 붙여넣기",
+    "가격 3.99 USD 설정",
+    "AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인",
+    "심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록",
+    "업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)"
+   ],
+   "guard": {
+    "effective_daily_cap": 3,
+    "cooldown_minutes": 480,
+    "bulk_risk": "medium",
+    "cap_verification": "KDP 공식 정책(2023-09) — 계정당 1일 3 titles",
+    "product_limit": null
+   },
+   "listing_card_md": "# Amazon KDP 등록 카드 — 기 드 모파상 선집 — 영문판 (English Edition)\n\n## 제목\nGuy de Maupassant: Selected Stories (English Edition) — 7 stories, 121 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 1760원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / French Literature / Short Stories\n\n## 태그\nGuy de Maupassant, The Necklace, Boule de Suif, The Horla, French realism, English edition, public domain, Haebom\n\n## 본문 파일\nWorld_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf (1,277,536 B), cover_en_vol004_maupassant.png (471,495 B), 01_global_platform_listing_en.md (6,395 B)\n\n## 표지\ncover_en_vol004_maupassant.png\n\n## 판매처 규칙\n영문 판본만(한국어 미지원). AI 생성 콘텐츠 의무 신고. PD 차별화 없으면 35% 상한·Select 불가. W-8BEN 1회 후. 1일 3권 공식 상한.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+  },
+  "lulu": {
+   "store_id": "lulu",
+   "store_name": "Lulu Bookstore (직판 전용)",
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "needs_1time_auth",
+   "language": "en",
+   "copy_ready": true,
+   "asset_pending": false,
+   "asset_note": null,
+   "description_ref": "en",
+   "target_url": "https://www.lulu.com/",
+   "title": "Guy de Maupassant: Selected Stories (English Edition) — 7 stories, 121 pages, PDF",
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.59,
+      "net_krw": 5027,
+      "note": "수수료·결제비 공제"
+     }
+    ],
+    "gate_net_krw": 5027,
+    "passes_min_net": true
+   },
+   "category": "Fiction > World Literature / French Literature / Short Stories",
+   "tags": [
+    "Guy de Maupassant",
+    "The Necklace",
+    "Boule de Suif",
+    "The Horla",
+    "French realism",
+    "English edition",
+    "public domain",
+    "Haebom"
+   ],
+   "files": [
+    {
+     "name": "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
+     "kind": "pdf",
+     "bytes": 1277536,
+     "sha256": "99aefbb529ae90a5c5e948ab437f2c2b47adb3dc259d8e592086f216bef6ba57"
+    },
+    {
+     "name": "cover_en_vol004_maupassant.png",
+     "kind": "cover",
+     "bytes": 471495,
+     "sha256": "7087a5484d4925f5566a887653b1a826ab19c1505fbd72cf91d3bf27c345224c"
+    },
+    {
+     "name": "01_global_platform_listing_en.md",
+     "kind": "manuscript_md",
+     "bytes": 6395,
+     "sha256": "73f4075d5aff4a0c071df376fa7ef308fdb22d0fe88169d9f8a5780f40b862f7"
+    }
+   ],
+   "cover": "cover_en_vol004_maupassant.png",
+   "ai_disclosure": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+   "pd_statement": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+   "store_rules": "Lulu Bookstore 직판 전용 — 전자책 로열티 90%·상품 수 무제한·PD 직판 허용. ⚠ 외부 Retail Distribution($4.99 유료·PD 금지) 절대 금지. 무료 계정+PayPal 수령 설정 1회 후.",
+   "market_variants": [],
+   "checklist": [
+    "표지 이미지 업로드",
+    "본문 파일 업로드 (PDF)",
+    "제목·소개·카테고리·태그 붙여넣기",
+    "가격 3.99 USD 설정",
+    "AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인",
+    "심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록",
+    "업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)"
+   ],
+   "guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
+    "product_limit": "unlimited"
+   },
+   "listing_card_md": "# Lulu Bookstore (직판 전용) 등록 카드 — 기 드 모파상 선집 — 영문판 (English Edition)\n\n## 제목\nGuy de Maupassant: Selected Stories (English Edition) — 7 stories, 121 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 5027원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / French Literature / Short Stories\n\n## 태그\nGuy de Maupassant, The Necklace, Boule de Suif, The Horla, French realism, English edition, public domain, Haebom\n\n## 본문 파일\nWorld_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf (1,277,536 B), cover_en_vol004_maupassant.png (471,495 B), 01_global_platform_listing_en.md (6,395 B)\n\n## 표지\ncover_en_vol004_maupassant.png\n\n## 판매처 규칙\nLulu Bookstore 직판 전용 — 전자책 로열티 90%·상품 수 무제한·PD 직판 허용. ⚠ 외부 Retail Distribution($4.99 유료·PD 금지) 절대 금지. 무료 계정+PayPal 수령 설정 1회 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+  },
+  "gumroad": {
+   "store_id": "gumroad",
+   "store_name": "Gumroad",
+   "upload_mode": "api_ready",
+   "queue_state": "ready_for_next_day",
+   "language": "en",
+   "copy_ready": true,
+   "asset_pending": false,
+   "asset_note": null,
+   "description_ref": "en",
+   "target_url": "https://moneyarchivelab.gumroad.com",
+   "title": "Guy de Maupassant: Selected Stories (English Edition) — 7 stories, 121 pages, PDF",
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.68,
+      "net_krw": 3745,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.41,
+      "net_krw": 3371,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3371,
+    "passes_min_net": true
+   },
+   "category": "Fiction > World Literature / French Literature / Short Stories",
+   "tags": [
+    "Guy de Maupassant",
+    "The Necklace",
+    "Boule de Suif",
+    "The Horla",
+    "French realism",
+    "English edition",
+    "public domain",
+    "Haebom"
+   ],
+   "files": [
+    {
+     "name": "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
+     "kind": "pdf",
+     "bytes": 1277536,
+     "sha256": "99aefbb529ae90a5c5e948ab437f2c2b47adb3dc259d8e592086f216bef6ba57"
+    },
+    {
+     "name": "cover_en_vol004_maupassant.png",
+     "kind": "cover",
+     "bytes": 471495,
+     "sha256": "7087a5484d4925f5566a887653b1a826ab19c1505fbd72cf91d3bf27c345224c"
+    },
+    {
+     "name": "01_global_platform_listing_en.md",
+     "kind": "manuscript_md",
+     "bytes": 6395,
+     "sha256": "73f4075d5aff4a0c071df376fa7ef308fdb22d0fe88169d9f8a5780f40b862f7"
+    }
+   ],
+   "cover": "cover_en_vol004_maupassant.png",
+   "ai_disclosure": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+   "pd_statement": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+   "store_rules": "Gumroad API v2 자동 업로드 대상 — GUMROAD_ACCESS_TOKEN 환경변수 + --execute 일 때만 실제 호출. 기본은 dry-run(페이로드만 출력).",
+   "market_variants": [],
+   "checklist": [
+    "표지 이미지 업로드",
+    "본문 파일 업로드 (PDF)",
+    "제목·소개·카테고리·태그 붙여넣기",
+    "가격 3.99 USD 설정",
+    "AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인",
+    "심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록",
+    "업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)"
+   ],
+   "guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
+    "product_limit": null
+   },
+   "listing_card_md": "# Gumroad 등록 카드 — 기 드 모파상 선집 — 영문판 (English Edition)\n\n## 제목\nGuy de Maupassant: Selected Stories (English Edition) — 7 stories, 121 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3371원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / French Literature / Short Stories\n\n## 태그\nGuy de Maupassant, The Necklace, Boule de Suif, The Horla, French realism, English edition, public domain, Haebom\n\n## 본문 파일\nWorld_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf (1,277,536 B), cover_en_vol004_maupassant.png (471,495 B), 01_global_platform_listing_en.md (6,395 B)\n\n## 표지\ncover_en_vol004_maupassant.png\n\n## 판매처 규칙\nGumroad API v2 자동 업로드 대상 — GUMROAD_ACCESS_TOKEN 환경변수 + --execute 일 때만 실제 호출. 기본은 dry-run(페이로드만 출력).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+  },
+  "payhip": {
+   "store_id": "payhip",
+   "store_name": "Payhip",
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "language": "en",
+   "copy_ready": true,
+   "asset_pending": false,
+   "asset_note": null,
+   "description_ref": "en",
+   "target_url": "https://payhip.com/moneyarchivelab",
+   "title": "Guy de Maupassant: Selected Stories (English Edition) — 7 stories, 121 pages, PDF",
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "category": "Fiction > World Literature / French Literature / Short Stories",
+   "tags": [
+    "Guy de Maupassant",
+    "The Necklace",
+    "Boule de Suif",
+    "The Horla",
+    "French realism",
+    "English edition",
+    "public domain",
+    "Haebom"
+   ],
+   "files": [
+    {
+     "name": "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
+     "kind": "pdf",
+     "bytes": 1277536,
+     "sha256": "99aefbb529ae90a5c5e948ab437f2c2b47adb3dc259d8e592086f216bef6ba57"
+    },
+    {
+     "name": "cover_en_vol004_maupassant.png",
+     "kind": "cover",
+     "bytes": 471495,
+     "sha256": "7087a5484d4925f5566a887653b1a826ab19c1505fbd72cf91d3bf27c345224c"
+    },
+    {
+     "name": "01_global_platform_listing_en.md",
+     "kind": "manuscript_md",
+     "bytes": 6395,
+     "sha256": "73f4075d5aff4a0c071df376fa7ef308fdb22d0fe88169d9f8a5780f40b862f7"
+    }
+   ],
+   "cover": "cover_en_vol004_maupassant.png",
+   "ai_disclosure": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+   "pd_statement": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+   "store_rules": "무료 플랜 5% + PayPal 수수료. VAT·판매세 자동 처리. API 없음 → 브라우저 업로드 대기.",
+   "market_variants": [],
+   "checklist": [
+    "표지 이미지 업로드",
+    "본문 파일 업로드 (PDF)",
+    "제목·소개·카테고리·태그 붙여넣기",
+    "가격 3.99 USD 설정",
+    "AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인",
+    "심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록",
+    "업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)"
+   ],
+   "guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
+    "product_limit": "unlimited"
+   },
+   "listing_card_md": "# Payhip 등록 카드 — 기 드 모파상 선집 — 영문판 (English Edition)\n\n## 제목\nGuy de Maupassant: Selected Stories (English Edition) — 7 stories, 121 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / French Literature / Short Stories\n\n## 태그\nGuy de Maupassant, The Necklace, Boule de Suif, The Horla, French realism, English edition, public domain, Haebom\n\n## 본문 파일\nWorld_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf (1,277,536 B), cover_en_vol004_maupassant.png (471,495 B), 01_global_platform_listing_en.md (6,395 B)\n\n## 표지\ncover_en_vol004_maupassant.png\n\n## 판매처 규칙\n무료 플랜 5% + PayPal 수수료. VAT·판매세 자동 처리. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+  },
+  "kofi": {
+   "store_id": "kofi",
+   "store_name": "Ko-fi",
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "language": "en",
+   "copy_ready": true,
+   "asset_pending": false,
+   "asset_note": null,
+   "description_ref": "en",
+   "target_url": "https://ko-fi.com/moneyarchivelab",
+   "title": "Guy de Maupassant: Selected Stories (English Edition) — 7 stories, 121 pages, PDF",
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.31,
+      "net_krw": 4641,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.98,
+      "net_krw": 4177,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4177,
+    "passes_min_net": true
+   },
+   "category": "Fiction > World Literature / French Literature / Short Stories",
+   "tags": [
+    "Guy de Maupassant",
+    "The Necklace",
+    "Boule de Suif",
+    "The Horla",
+    "French realism",
+    "English edition",
+    "public domain",
+    "Haebom"
+   ],
+   "files": [
+    {
+     "name": "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
+     "kind": "pdf",
+     "bytes": 1277536,
+     "sha256": "99aefbb529ae90a5c5e948ab437f2c2b47adb3dc259d8e592086f216bef6ba57"
+    },
+    {
+     "name": "cover_en_vol004_maupassant.png",
+     "kind": "cover",
+     "bytes": 471495,
+     "sha256": "7087a5484d4925f5566a887653b1a826ab19c1505fbd72cf91d3bf27c345224c"
+    },
+    {
+     "name": "01_global_platform_listing_en.md",
+     "kind": "manuscript_md",
+     "bytes": 6395,
+     "sha256": "73f4075d5aff4a0c071df376fa7ef308fdb22d0fe88169d9f8a5780f40b862f7"
+    }
+   ],
+   "cover": "cover_en_vol004_maupassant.png",
+   "ai_disclosure": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+   "pd_statement": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+   "store_rules": "Ko-fi Shop 상품 등록 — PayPal 연결 완료(12-24). API 없음 → 브라우저 업로드 대기.",
+   "market_variants": [],
+   "checklist": [
+    "표지 이미지 업로드",
+    "본문 파일 업로드 (PDF)",
+    "제목·소개·카테고리·태그 붙여넣기",
+    "가격 3.99 USD 설정",
+    "AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인",
+    "심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록",
+    "업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)"
+   ],
+   "guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "low",
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
+    "product_limit": 600
+   },
+   "listing_card_md": "# Ko-fi 등록 카드 — 기 드 모파상 선집 — 영문판 (English Edition)\n\n## 제목\nGuy de Maupassant: Selected Stories (English Edition) — 7 stories, 121 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / French Literature / Short Stories\n\n## 태그\nGuy de Maupassant, The Necklace, Boule de Suif, The Horla, French realism, English edition, public domain, Haebom\n\n## 본문 파일\nWorld_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf (1,277,536 B), cover_en_vol004_maupassant.png (471,495 B), 01_global_platform_listing_en.md (6,395 B)\n\n## 표지\ncover_en_vol004_maupassant.png\n\n## 판매처 규칙\nKo-fi Shop 상품 등록 — PayPal 연결 완료(12-24). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+  },
+  "authors-republic": {
+   "store_id": "authors-republic",
+   "store_name": "Author's Republic",
+   "upload_mode": "needs_1time_auth",
+   "queue_state": "waiting_asset",
+   "language": "en",
+   "copy_ready": false,
+   "asset_pending": true,
+   "asset_note": "영문 오디오북 MP3 미제작(대본 02_audiobook_script_en.md 확보) — 준비 후 Author's Republic 경유.",
+   "description_ref": null,
+   "target_url": "https://www.authorsrepublic.com",
+   "title": "[영문판 확보 후 확정] Guy de Maupassant: Selected Stories (English Edition) (English Edition)",
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 3.19,
+      "net_krw": 4469,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.87,
+      "net_krw": 4022,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 4022,
+    "passes_min_net": true
+   },
+   "category": "Fiction > World Literature / French Literature / Short Stories",
+   "tags": [
+    "Guy de Maupassant",
+    "The Necklace",
+    "Boule de Suif",
+    "The Horla",
+    "French realism",
+    "English edition",
+    "public domain",
+    "Haebom"
+   ],
+   "files": [],
+   "cover": null,
+   "ai_disclosure": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+   "pd_statement": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+   "store_rules": "오디오북 전용 — MP3 파일 확보 후. 신원 인증 ✓ 완료(12-29), Tipalti 1회 대기. PD 체크항목 존재.",
+   "market_variants": [],
+   "checklist": [
+    "영문판 표지·원고 확보",
+    "영문판 PDF/EPUB·MP3 확보",
+    "제목·소개·카테고리·태그 붙여넣기",
+    "가격 3.99 USD 설정",
+    "AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인",
+    "심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록",
+    "업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)"
+   ],
+   "guard": {
+    "effective_daily_cap": 1,
+    "cooldown_minutes": 1440,
+    "bulk_risk": "medium",
+    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
+    "product_limit": null
+   },
+   "listing_card_md": "# Author's Republic — 업로드 준비 카드 (파일 확보 후 확정)\n\n- 도서: 기 드 모파상 선집 — 영문판 (English Edition) / Guy de Maupassant: Selected Stories (English Edition)\n- 상태: **파일 미확보 (waiting_asset)** — 영문 오디오북 MP3 미제작(대본 02_audiobook_script_en.md 확보) — 준비 후 Author's Republic 경유.\n- 예정가: 3.99 USD · 예상 실수령 4022원\n- 업로드 모드: needs_1time_auth (waiting_asset)\n- 판매처 규칙: 오디오북 전용 — MP3 파일 확보 후. 신원 인증 ✓ 완료(12-29), Tipalti 1회 대기. PD 체크항목 존재.\n- 체크리스트:\n  - [ ] 영문판 표지·원고 확보\n  - [ ] 영문판 PDF/EPUB·MP3 확보\n  - [ ] 제목·소개·카테고리·태그 붙여넣기\n  - [ ] 가격 3.99 USD 설정\n  - [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n  - [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n  - [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+  }
+ }
+}

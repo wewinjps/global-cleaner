@@ -287,5 +287,15 @@
  "live_urls": {},
  "platform_product_ids": {},
  "last_attempt_at": null,
- "review_passed_at": "2026-12-29"
+ "review_passed_at": "2026-12-29",
+ "muse_dedup": {
+  "status": "partial_overlap_minor",
+  "overlap_stories": [
+   "내기 (뮤즈 #15)",
+   "개를 데리고 다니는 여인 (뮤즈 #27)"
+  ],
+  "note": "8편 중 2편만 뮤즈 102권과 겹침",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
+  "flagged_at": "2026-12-30"
+ }
 }

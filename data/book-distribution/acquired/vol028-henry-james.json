@@ -1,0 +1,220 @@
+{
+ "book_id": "vol028-henry-james",
+ "series": "고전 명작 단편선",
+ "series_no": 28,
+ "vol_no": "vol028",
+ "batch": "고전 명작 단편선 vol028 (제미나이 제작 · 피클 실측 검수)",
+ "genre_group": "심리/환상/SF",
+ "title_kr": "헨리 제임스 심리·고스트 단편선",
+ "title_en": "Psychological Ghost Stories of Henry James (Korean Edition)",
+ "original_title": "The Turn of the Screw & The Real Thing",
+ "author_kr": "헨리 제임스",
+ "author_en": "Henry James",
+ "death_year": 1916,
+ "is_pd": true,
+ "pd_basis": "헨리 제임스(Henry James, 1843–1916) 1916년 별세 — 대한민국 PD(1986년 만료). 수록 2편 초판 1892년(『진짜』)·1898년(『나사의 회전』) — 모두 1930년 이전 → 미국 95년 룰에서도 PD.",
+ "pd_notes": "KR: 1986년 만료. US: 두 작품 초판 1892·1898년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 108,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "해봄",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 108쪽 · 2,089,397 B · sha256 5beb75f40211531e… · 추출 52,699자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "page_count_verified": 108,
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "고전명작_028권_헨리제임스_심리고스트단편선.pdf",
+   "workspace_path": "deliverables/classics-100/vol028-henry-james/extracted/고전명작_028권_헨리제임스_심리고스트단편선.pdf",
+   "bytes": 2089397,
+   "sha256": "5beb75f40211531e7f2bf3bc09736b0872502fb43d6106c9740d09daf47fd097",
+   "available": true,
+   "public_path": null,
+   "pages": 108,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "고전명작_028권_헨리제임스_표지.png",
+   "workspace_path": "deliverables/classics-100/vol028-henry-james/extracted/고전명작_028권_헨리제임스_표지.png",
+   "bytes": 152178,
+   "sha256": "f90afeecb070f36a43fcf4997cc2908b18819298c68f5a8adff5b4caa1c9888a",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol028-henry-james/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 3975,
+   "sha256": "470fea10627f0cdb28544b5914b924047a94523f6aa8e8beb28785d8a7307cc4",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고·플랫폼 리스팅 초안(내부) — 공개 리스팅은 해봄 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "고전명작_028권_헨리제임스_심리고스트단편선.pdf",
+ "cover": "고전명작_028권_헨리제임스_표지.png",
+ "editions": [
+  {
+   "edition_id": "vol028-henry-james-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "고전명작_028권_헨리제임스_심리고스트단편선.pdf",
+    "고전명작_028권_헨리제임스_표지.png"
+   ],
+   "note": "국문 PDF 108쪽(2,089,397 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol028-henry-james-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol028-henry-james-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "제1부 · 나사의 회전 (1898)",
+   "original_title": "The Turn of the Screw",
+   "page": 8
+  },
+  {
+   "no": 2,
+   "title_kr": "제2부 · 진짜 (1892)",
+   "original_title": "The Real Thing",
+   "page": 89
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "작품 해설 및 어휘 주해 · 「나사의 회전」",
+   "original_title": "Commentary: The Turn of the Screw",
+   "page": 87
+  },
+  {
+   "title_kr": "작품 해설 및 어휘 주해 · 「진짜」",
+   "original_title": "Commentary: The Real Thing",
+   "page": 103
+  },
+  {
+   "title_kr": "작가 소개 및 연보 (Henry James, 1843–1916)",
+   "original_title": "Henry James: Biography & Chronology",
+   "page": 105
+  },
+  {
+   "title_kr": "검증된 퍼블릭 도메인 원문 출처",
+   "original_title": "Verified Public-Domain Sources",
+   "page": 107
+  },
+  {
+   "title_kr": "판권지 및 AI 활용 번역·편집 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 108
+  }
+ ],
+ "listing": {
+  "headline_ko": "고스트 스토리의 원형 — 헨리 제임스 『나사의 회전』·『진짜』 신규 완역",
+  "blurb_ko": "《헨리 제임스 심리·고스트 단편선》은 심리소설의 거장 헨리 제임스(1843–1916)의 대표 중·단편 「나사의 회전(The Turn of the Screw, 1898)」과 「진짜(The Real Thing, 1892)」를 검증된 퍼블릭 도메인 원문에서 새로 번역한 완역본입니다. 작품별 해설·어휘 주해와 작가 연보를 수록했습니다.",
+  "highlights_ko": [
+   "『나사의 회전』·『진짜』 완역 — 24장 전 챕터 수록",
+   "작품 해설 및 어휘 주해, 작가 소개 및 연보",
+   "A5 조판(108쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+   "부록 — 검증된 PD 원문 출처, 판권지(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 108 pages, complete Korean translations of Henry James's The Turn of the Screw (1898) and The Real Thing (1892), with commentary, vocabulary notes and chronology.",
+  "highlights_en": [
+   "Complete The Turn of the Screw and The Real Thing",
+   "Commentary, vocabulary notes and author chronology",
+   "Clean A5 layout (108 pages) with verified table of contents",
+   "Appendices: PD sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "제1부 · 나사의 회전 (1898)",
+    "original_title": "The Turn of the Screw",
+    "page": 8
+   },
+   {
+    "no": 2,
+    "title_kr": "제2부 · 진짜 (1892)",
+    "original_title": "The Real Thing",
+    "page": 89
+   }
+  ],
+  "keywords_ko": [
+   "헨리 제임스",
+   "나사의 회전",
+   "진짜",
+   "고스트 스토리",
+   "심리소설",
+   "영미문학",
+   "고전 명작 단편선",
+   "완역본",
+   "해봄"
+  ],
+  "keywords_en": [
+   "Henry James",
+   "The Turn of the Screw",
+   "The Real Thing",
+   "ghost story",
+   "psychological fiction",
+   "Korean edition",
+   "public domain",
+   "Haebom"
+  ],
+  "category_ko": "소설 > 세계문학 / 영미문학 / 고전 단편소설",
+  "category_en": "Fiction > World Literature / American Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "muse_dedup": {
+  "status": "unique_vs_muse",
+  "overlap_stories": [],
+  "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
+ },
+ "acquired_at": "2026-12-30",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol028-henry-james, Drive 폴더 전달)",
+  "received": "2026-12-30",
+  "verified_by": "피클 실측 검수 (2026-12-30)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-30",
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "108쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ }
+}

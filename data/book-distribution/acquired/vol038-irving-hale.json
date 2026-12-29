@@ -1,0 +1,235 @@
+{
+ "book_id": "vol038-irving-hale",
+ "series": "고전 명작 단편선",
+ "series_no": 38,
+ "vol_no": "vol038",
+ "batch": "고전 명작 단편선 vol038 (제미나이 제작 · 피클 실측 검수)",
+ "genre_group": "세계 문학",
+ "title_kr": "어빙·헤일 미국 초기 고전 단편선",
+ "title_en": "Early American Classic Stories of Washington Irving & Edward Everett Hale (Korean Edition)",
+ "original_title": "Selected Early American Stories of Washington Irving and Edward Everett Hale",
+ "author_kr": "워싱턴 어빙 · 에드워드 에버릿 헤일",
+ "author_en": "Washington Irving & Edward Everett Hale",
+ "death_year": 1909,
+ "is_pd": true,
+ "pd_basis": "워싱턴 어빙(Washington Irving, 1783–1859) 1859년 별세, 에드워드 에버릿 헤일(Edward Everett Hale, 1822–1909) 1909년 별세 — 대한민국·미국 모두 PD. 수록 4편 초판 1819~1863년(모두 1930년 이전) → 미국 95년 룰에서도 PD.",
+ "pd_notes": "KR: 어빙 1929년·헤일 1979년 만료. US: 전 4편 초판 1819~1863년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 104,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "해봄",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 104쪽 · 1,172,580 B · sha256 ddbf3f5a30eb5ee2… · 추출 49,507자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "page_count_verified": 104,
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "고전명작_038권_어빙헤일_미국초기고전단편선.pdf",
+   "workspace_path": "deliverables/classics-100/vol038-irving-hale/extracted/고전명작_038권_어빙헤일_미국초기고전단편선.pdf",
+   "bytes": 1172580,
+   "sha256": "ddbf3f5a30eb5ee24a80b2ad4f91afd10ac73fe45e149bf3e3288e36ffbae283",
+   "available": true,
+   "public_path": null,
+   "pages": 104,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol038_irving_hale.png",
+   "workspace_path": "deliverables/classics-100/vol038-irving-hale/extracted/cover_vol038_irving_hale.png",
+   "bytes": 164606,
+   "sha256": "61b455fa81ce6fc93fc67471403b5635b89f70ba028d9203d468ecd44adc835b",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol038-irving-hale/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 4037,
+   "sha256": "10f9adcad9cf53811a61f6b874867b00d9e67a674e4d5007085dc28414a00d50",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고·플랫폼 리스팅 초안(내부) — 공개 리스팅은 해봄 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "고전명작_038권_어빙헤일_미국초기고전단편선.pdf",
+ "cover": "cover_vol038_irving_hale.png",
+ "editions": [
+  {
+   "edition_id": "vol038-irving-hale-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "고전명작_038권_어빙헤일_미국초기고전단편선.pdf",
+    "cover_vol038_irving_hale.png"
+   ],
+   "note": "국문 PDF 104쪽(1,172,580 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol038-irving-hale-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol038-irving-hale-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "1. 립 밴 윙클",
+   "original_title": "Rip Van Winkle (1819)",
+   "page": 10
+  },
+  {
+   "no": 2,
+   "title_kr": "2. 슬리피 할로의 전설",
+   "original_title": "The Legend of Sleepy Hollow (1820)",
+   "page": 36
+  },
+  {
+   "no": 3,
+   "title_kr": "3. 악마와 톰 워커",
+   "original_title": "The Devil and Tom Walker (1824)",
+   "page": 62
+  },
+  {
+   "no": 4,
+   "title_kr": "4. 조국 없는 사나이",
+   "original_title": "The Man Without a Country (1863)",
+   "page": 84
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "원전 검증 목록 및 퍼블릭 도메인 출처",
+   "original_title": "Verified Public-Domain Sources",
+   "page": 101
+  },
+  {
+   "title_kr": "미국 초기 문학과 두 작가의 시대 연표",
+   "original_title": "Early American Literature Chronology",
+   "page": 102
+  },
+  {
+   "title_kr": "판권지 (AI 보조 번역 고지)",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 104
+  }
+ ],
+ "listing": {
+  "headline_ko": "미국 문학의 출발점 — 어빙·헤일 초기 단편 4편 신규 완역",
+  "blurb_ko": "《어빙·헤일 미국 초기 고전 단편선》은 미국 문학의 아버지 워싱턴 어빙(1783–1859)의 「립 밴 윙클」·「슬리피 할로의 전설」·「악마와 톰 워커」와 에드워드 에버릿 헤일(1822–1909)의 「조국 없는 사나이」를 검증된 퍼블릭 도메인 원문에서 새로 번역한 선집입니다.",
+  "highlights_ko": [
+   "미국 초기 고전 단편 4편 완역 — 립 밴 윙클 · 슬리피 할로 · 악마와 톰 워커 · 조국 없는 사나이",
+   "작품별 해설 및 어휘·배경 주석, 미국 초기 문학 연표",
+   "A5 조판(104쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+   "부록 — 검증된 PD 원전 출처, 판권지(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 104 pages, 4 complete early American stories by Washington Irving and Edward Everett Hale: Rip Van Winkle, The Legend of Sleepy Hollow, The Devil and Tom Walker, The Man Without a Country.",
+  "highlights_en": [
+   "4 complete early American stories",
+   "Commentary, vocabulary and background notes; chronology",
+   "Clean A5 layout (104 pages) with verified table of contents",
+   "Appendices: PD sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "1. 립 밴 윙클",
+    "original_title": "Rip Van Winkle (1819)",
+    "page": 10
+   },
+   {
+    "no": 2,
+    "title_kr": "2. 슬리피 할로의 전설",
+    "original_title": "The Legend of Sleepy Hollow (1820)",
+    "page": 36
+   },
+   {
+    "no": 3,
+    "title_kr": "3. 악마와 톰 워커",
+    "original_title": "The Devil and Tom Walker (1824)",
+    "page": 62
+   },
+   {
+    "no": 4,
+    "title_kr": "4. 조국 없는 사나이",
+    "original_title": "The Man Without a Country (1863)",
+    "page": 84
+   }
+  ],
+  "keywords_ko": [
+   "워싱턴 어빙",
+   "립 밴 윙클",
+   "슬리피 할로",
+   "에드워드 에버릿 헤일",
+   "조국 없는 사나이",
+   "미국 문학",
+   "고전 명작 단편선",
+   "완역본",
+   "해봄"
+  ],
+  "keywords_en": [
+   "Washington Irving",
+   "Rip Van Winkle",
+   "Sleepy Hollow",
+   "Edward Everett Hale",
+   "The Man Without a Country",
+   "American literature",
+   "Korean edition",
+   "public domain",
+   "Haebom"
+  ],
+  "category_ko": "소설 > 세계문학 / 영미문학 / 고전 단편소설",
+  "category_en": "Fiction > World Literature / American Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "muse_dedup": {
+  "status": "unique_vs_muse",
+  "overlap_stories": [],
+  "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
+ },
+ "acquired_at": "2026-12-30",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol038-irving-hale, Drive 폴더 전달)",
+  "received": "2026-12-30",
+  "verified_by": "피클 실측 검수 (2026-12-30)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-30",
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "104쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ }
+}

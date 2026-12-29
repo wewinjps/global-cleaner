@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T16:21:28+09:00",
+ "generated_at": "2026-12-30T04:49:15+09:00",
  "usd_krw": 1400,
  "min_net_krw": 1000,
  "rule": "플랫폼 수수료 + 결제수수료 + W-8BEN 10%(보수) + KDP 전송비($0.15/MB) 공제 후 실수령 1,000원 이상. 미달 시 자동 상향.",
@@ -6012,6 +6012,7248 @@
        "net_usd": 1.97,
        "net_krw": 2752,
        "note": "70% − 전송비 $0.61 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "en004-maupassant",
+   "title_kr": "기 드 모파상 선집 — 영문판 (English Edition)",
+   "pages": 121,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.22,
+   "channels": [
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.35,
+       "net_krw": 3289,
+       "note": "70% − 전송비 $0.18 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "en005-kafka",
+   "title_kr": "프란츠 카프카 선집 — 영문판 (English Edition)",
+   "pages": 120,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.34,
+   "channels": [
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.33,
+       "net_krw": 3266,
+       "note": "70% − 전송비 $0.2 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol021-chesterton",
+   "title_kr": "체스터턴 브라운 신부 추리 단편선",
+   "pages": 132,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 2.24,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.21,
+       "net_krw": 3096,
+       "note": "70% − 전송비 $0.34 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol022-leblanc",
+   "title_kr": "모리스 르블랑 괴도 뤼팽 단편선",
+   "pages": 145,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.57,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.3,
+       "net_krw": 3222,
+       "note": "70% − 전송비 $0.24 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol023-alcott-burnett",
+   "title_kr": "올컷·버넷 고전 단편선",
+   "pages": 139,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.47,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.32,
+       "net_krw": 3241,
+       "note": "70% − 전송비 $0.22 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol024-twain",
+   "title_kr": "마크 트웨인 유머·풍자 단편선",
+   "pages": 111,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 2.32,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.2,
+       "net_krw": 3081,
+       "note": "70% − 전송비 $0.35 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol026-seton-kipling",
+   "title_kr": "시튼·키플링 동물·모험 단편선",
+   "pages": 109,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 2.08,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.23,
+       "net_krw": 3126,
+       "note": "70% − 전송비 $0.31 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol027-collins-lefanu",
+   "title_kr": "콜린스·르 파뉘 고딕·미스터리 단편선",
+   "pages": 120,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.14,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.36,
+       "net_krw": 3304,
+       "note": "70% − 전송비 $0.17 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol028-henry-james",
+   "title_kr": "헨리 제임스 심리·고스트 단편선",
+   "pages": 108,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.99,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.25,
+       "net_krw": 3143,
+       "note": "70% − 전송비 $0.3 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol029-kleist-hoffmann",
+   "title_kr": "클라이스트·호프만 독일 낭만·환상 단편선",
+   "pages": 111,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.91,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.26,
+       "net_krw": 3158,
+       "note": "70% − 전송비 $0.29 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol030-james-blackwood",
+   "title_kr": "M. R. 제임스·블랙우드 유령·괴담 단편선",
+   "pages": 123,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.37,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.33,
+       "net_krw": 3260,
+       "note": "70% − 전송비 $0.21 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol032-grimm",
+   "title_kr": "그림 형제 메르헨 베스트 단편선",
+   "pages": 113,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 2.2,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.22,
+       "net_krw": 3103,
+       "note": "70% − 전송비 $0.33 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol033-bierce-jacobs",
+   "title_kr": "비어스·제이컵스 반전·괴담 단편선",
+   "pages": 121,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 2.27,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.21,
+       "net_krw": 3090,
+       "note": "70% − 전송비 $0.34 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol037-daudet-merimee",
+   "title_kr": "도데·메리메 프랑스 고전 단편선",
+   "pages": 122,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.35,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.33,
+       "net_krw": 3264,
+       "note": "70% − 전송비 $0.2 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol038-irving-hale",
+   "title_kr": "어빙·헤일 미국 초기 고전 단편선",
+   "pages": 104,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.12,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.36,
+       "net_krw": 3308,
+       "note": "70% − 전송비 $0.17 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol039-wharton-chopin",
+   "title_kr": "에디스 워튼·케이트 쇼팽 여성 고전 단편선",
+   "pages": 142,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.69,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.29,
+       "net_krw": 3200,
+       "note": "70% − 전송비 $0.25 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol040-soseki",
+   "title_kr": "나쓰메 소세키 걸작 단편선",
+   "pages": 111,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.11,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.36,
+       "net_krw": 3309,
+       "note": "70% − 전송비 $0.17 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol041-gilman-jewett",
+   "title_kr": "길먼·주잇 미국 여성 단편선",
+   "pages": 140,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 2.46,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.18,
+       "net_krw": 3054,
+       "note": "70% − 전송비 $0.37 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol042-andreyev-gorky",
+   "title_kr": "안드레예프·고리키 러시아 리얼리즘 단편선",
+   "pages": 117,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 2.33,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.2,
+       "net_krw": 3079,
+       "note": "70% − 전송비 $0.35 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol043-tagore",
+   "title_kr": "타고르 인도 서정 단편선",
+   "pages": 119,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.5,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.31,
+       "net_krw": 3236,
+       "note": "70% − 전송비 $0.22 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol044-aesop",
+   "title_kr": "이솝 우화 완역·해설 60선",
+   "pages": 138,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 2.65,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.16,
+       "net_krw": 3018,
+       "note": "70% − 전송비 $0.4 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol046-balzac-zola",
+   "title_kr": "발자크·졸라 프랑스 리얼리즘 단편선",
+   "pages": 118,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 2.0,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.24,
+       "net_krw": 3141,
+       "note": "70% − 전송비 $0.3 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol047-bunin-kuprin",
+   "title_kr": "부닌·쿠프린 러시아 명작 단편선",
+   "pages": 132,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.73,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.28,
+       "net_krw": 3192,
+       "note": "70% − 전송비 $0.26 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol048-woolf",
+   "title_kr": "버지니아 울프 초기 단편선",
+   "pages": 109,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 1.89,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.26,
+       "net_krw": 3162,
+       "note": "70% − 전송비 $0.28 − W-8BEN 10% 보수"
+      },
+      {
+       "name": "pd_cap_35",
+       "net_usd": 1.26,
+       "net_krw": 1760,
+       "note": "PD 차별화 없음 상한 35% · W-8BEN 10% 보수"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "authors-republic",
+     "store_name": "Author's Republic",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
+     "fee_verified": true,
+     "gate_net_krw": 4022,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.19,
+       "net_krw": 4469,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.87,
+       "net_krw": 4022,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    }
+   ],
+   "all_pass": true
+  },
+  {
+   "book_id": "vol049-lawrence-hardy",
+   "title_kr": "로렌스·하디 영국 고전 단편선",
+   "pages": 151,
+   "tier": "standard",
+   "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file_mb": 3.0,
+   "channels": [
+    {
+     "store_id": "upaper",
+     "store_name": "유페이퍼 (uPaper)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자사 70% / 제휴 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "bookk",
+     "store_name": "부크크 (Bookk)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "자체 70% / 외부 유통 60% (하한 60% 보수)",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.7,
+       "net_krw": 3430,
+       "note": "70% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "ctee",
+     "store_name": "크티 (CTEE)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "실수령 약 84% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 4116,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.84,
+       "net_krw": 4116,
+       "note": "84% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "apple-books",
+     "store_name": "Apple Books",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70% · W-8BEN 10% 보수 · 최소 $0.99",
+     "fee_verified": true,
+     "gate_net_krw": 3519,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.79,
+       "net_krw": 3910,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.51,
+       "net_krw": 3519,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "lulu",
+     "store_name": "Lulu Bookstore (직판 전용)",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
+     "fee_verified": true,
+     "gate_net_krw": 5027,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.59,
+       "net_krw": 5027,
+       "note": "수수료·결제비 공제"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "gumroad",
+     "store_name": "Gumroad",
+     "upload_mode": "api_ready",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "10% + $0.50 + 카드 2.9% + $0.30 (0.871P − $0.80) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3371,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.68,
+       "net_krw": 3745,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.41,
+       "net_krw": 3371,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "payhip",
+     "store_name": "Payhip",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "kofi",
+     "store_name": "Ko-fi",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "5% + PayPal 4.4% + $0.30 (0.906P − $0.30) · W-8BEN −10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4177,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.31,
+       "net_krw": 4641,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.98,
+       "net_krw": 4177,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "jakkawa",
+     "store_name": "작가와 (jakkawa)",
+     "upload_mode": "browser_queue",
+     "currency": "KRW",
+     "list_price": 4900,
+     "fee_label": "작가 몫 약 60% (12-24 실측) · 정산 후 재확인",
+     "fee_verified": true,
+     "gate_net_krw": 2940,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      },
+      {
+       "name": "alt",
+       "pct": 0.6,
+       "net_krw": 2940,
+       "note": "60% 적용"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
+     "store_id": "amazon-kdp",
+     "store_name": "Amazon KDP",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "70%($2.99~$9.99, −$0.15/MB) / PD 35% 상한 · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1760,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "royalty_70",
+       "net_usd": 2.11,
+       "net_krw": 2952,
+       "note": "70% − 전송비 $0.45 − W-8BEN 10% 보수"
       },
       {
        "name": "pd_cap_35",

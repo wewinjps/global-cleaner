@@ -1,0 +1,263 @@
+{
+ "book_id": "vol026-seton-kipling",
+ "series": "고전 명작 단편선",
+ "series_no": 26,
+ "vol_no": "vol026",
+ "batch": "고전 명작 단편선 vol026 (제미나이 제작 · 피클 실측 검수)",
+ "genre_group": "세계 문학",
+ "title_kr": "시튼·키플링 동물·모험 단편선",
+ "title_en": "Animal & Adventure Stories of Ernest Thompson Seton & Rudyard Kipling (Korean Edition)",
+ "original_title": "Selected Animal & Adventure Stories of Ernest Thompson Seton and Rudyard Kipling",
+ "author_kr": "어니스트 톰슨 시튼 · 러디어드 키플링",
+ "author_en": "Ernest Thompson Seton & Rudyard Kipling",
+ "death_year": 1946,
+ "is_pd": true,
+ "pd_basis": "어니스트 톰슨 시튼(Ernest Thompson Seton, 1860–1946) 1946년 별세 — 대한민국 PD(2017년 만료). 러디어드 키플링(Rudyard Kipling, 1865–1936) 1936년 별세 — 대한민국 PD(2007년 만료). 수록 6편 초판 1888~1898년(모두 1930년 이전) → 미국 95년 룰에서도 PD.",
+ "pd_notes": "KR: 시튼 2017년·키플링 2007년 만료. US: 전 6편 초판 1888~1898년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 109,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "해봄",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 109쪽 · 2,177,210 B · sha256 4d4166432f152867… · 추출 57,408자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "page_count_verified": 109,
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic-vol026-seton-kipling-kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol026-seton-kipling/extracted/classic-vol026-seton-kipling-kr.pdf",
+   "bytes": 2177210,
+   "sha256": "4d4166432f15286775e419a2516936ebdc5beae114bcbd6185d9d29c3c62b0ad",
+   "available": true,
+   "public_path": null,
+   "pages": 109,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "classic-vol026-seton-kipling-kr-cover.png",
+   "workspace_path": "deliverables/classics-100/vol026-seton-kipling/extracted/classic-vol026-seton-kipling-kr-cover.png",
+   "bytes": 483560,
+   "sha256": "ed01cdc8e3344747664c709f9c98566e614c78561606774bd96f0126bce992b4",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol026-seton-kipling/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 3819,
+   "sha256": "baaf46286732afc39aae07ed09707fef39085f9f78d70ea3f9d7743b37b559be",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고·플랫폼 리스팅 초안(내부) — 공개 리스팅은 해봄 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic-vol026-seton-kipling-kr.pdf",
+ "cover": "classic-vol026-seton-kipling-kr-cover.png",
+ "editions": [
+  {
+   "edition_id": "vol026-seton-kipling-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic-vol026-seton-kipling-kr.pdf",
+    "classic-vol026-seton-kipling-kr-cover.png"
+   ],
+   "note": "국문 PDF 109쪽(2,177,210 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol026-seton-kipling-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol026-seton-kipling-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "제1편 로보, 커럼포의 왕",
+   "original_title": "Lobo, King of Currumpaw (1894)",
+   "page": 10
+  },
+  {
+   "no": 2,
+   "title_kr": "제2편 래기러그 — 솜꼬리토끼 이야기",
+   "original_title": "Raggylug, the Story of a Cottontail Rabbit (1898)",
+   "page": 29
+  },
+  {
+   "no": 3,
+   "title_kr": "제3편 빙고 — 나의 개 이야기",
+   "original_title": "Bingo, the Story of My Dog (1898)",
+   "page": 42
+  },
+  {
+   "no": 4,
+   "title_kr": "제4편 리키 티키 타비",
+   "original_title": "Rikki-Tikki-Tavi (1894)",
+   "page": 63
+  },
+  {
+   "no": 5,
+   "title_kr": "제5편 모글리의 형제들",
+   "original_title": "Mowgli's Brothers (1894)",
+   "page": 77
+  },
+  {
+   "no": 6,
+   "title_kr": "제6편 왕이 되려던 사나이",
+   "original_title": "The Man Who Would Be King (1888)",
+   "page": 90
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "종합 해설 · 야생을 바라보는 두 가지 시선",
+   "original_title": "Comparative Essay: Seton & Kipling",
+   "page": 102
+  },
+  {
+   "title_kr": "저작권 및 검증된 원문 출처 목록",
+   "original_title": "PD Verification & Sources",
+   "page": 105
+  },
+  {
+   "title_kr": "판권지 · AI 번역 활용 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 108
+  }
+ ],
+ "listing": {
+  "headline_ko": "자연을 그린 화가와 제국의 이야기꾼 — 시튼·키플링 동물·모험 단편 6편 신규 완역",
+  "blurb_ko": "《시튼·키플링 동물·모험 단편선》은 근대 동물문학의 개척자 어니스트 톰슨 시튼(1860–1946)과 『정글북』의 러디어드 키플링(1865–1936)의 대표 단편 6편—「로보, 커럼포의 왕」, 「래기러그」, 「빙고」, 「리키 티키 타비」, 「모글리의 형제들」, 「왕이 되려던 사나이」—을 검증된 퍼블릭 도메인 원문에서 새로 완역한 선집입니다.",
+  "highlights_ko": [
+   "시튼 3편 + 키플링 3편, 총 6편 완역 — 리키 티키 타비 · 모글리의 형제들 포함",
+   "작품별 해설 및 어휘 주석, 종합 해설(시튼과 키플링 비교)",
+   "A5 조판(109쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+   "부록 — 검증된 PD 원문 출처, 판권지(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 109 pages, 6 complete stories by Ernest Thompson Seton and Rudyard Kipling: Lobo, Raggylug, Bingo, Rikki-Tikki-Tavi, Mowgli's Brothers, The Man Who Would Be King.",
+  "highlights_en": [
+   "3 Seton stories and 3 Kipling stories, including Rikki-Tikki-Tavi and Mowgli's Brothers",
+   "Story commentary and vocabulary notes; comparative essay",
+   "Clean A5 layout (109 pages) with verified table of contents",
+   "Appendices: PD sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "제1편 로보, 커럼포의 왕",
+    "original_title": "Lobo, King of Currumpaw (1894)",
+    "page": 10
+   },
+   {
+    "no": 2,
+    "title_kr": "제2편 래기러그 — 솜꼬리토끼 이야기",
+    "original_title": "Raggylug, the Story of a Cottontail Rabbit (1898)",
+    "page": 29
+   },
+   {
+    "no": 3,
+    "title_kr": "제3편 빙고 — 나의 개 이야기",
+    "original_title": "Bingo, the Story of My Dog (1898)",
+    "page": 42
+   },
+   {
+    "no": 4,
+    "title_kr": "제4편 리키 티키 타비",
+    "original_title": "Rikki-Tikki-Tavi (1894)",
+    "page": 63
+   },
+   {
+    "no": 5,
+    "title_kr": "제5편 모글리의 형제들",
+    "original_title": "Mowgli's Brothers (1894)",
+    "page": 77
+   },
+   {
+    "no": 6,
+    "title_kr": "제6편 왕이 되려던 사나이",
+    "original_title": "The Man Who Would Be King (1888)",
+    "page": 90
+   }
+  ],
+  "keywords_ko": [
+   "시튼",
+   "키플링",
+   "리키 티키 타비",
+   "모글리의 형제들",
+   "로보",
+   "왕이 되려던 사나이",
+   "동물문학",
+   "정글북",
+   "고전 명작 단편선",
+   "해봄"
+  ],
+  "keywords_en": [
+   "Ernest Thompson Seton",
+   "Rudyard Kipling",
+   "Rikki-Tikki-Tavi",
+   "Mowgli's Brothers",
+   "Lobo",
+   "animal stories",
+   "Korean edition",
+   "public domain",
+   "Haebom"
+  ],
+  "category_ko": "소설 > 세계문학 / 영미문학 / 고전 단편소설",
+  "category_en": "Fiction > World Literature / British & American Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "muse_dedup": {
+  "status": "unique_vs_muse",
+  "overlap_stories": [
+   "리키 티키 타비 (뮤즈 #87 정글북 선집 수록 추정)",
+   "모글리의 형제들 (뮤즈 #87 정글북 선집 수록 추정)"
+  ],
+  "note": "6편 중 2편(리키 티키 타비·모글리의 형제들)이 뮤즈 #87 정글북 선집과 겹칠 수 있음(면적 약 25%) — 시튼 3편+왕이 되려던 사나이 등 신규 4편(75%) 비중 뚜렷 → unique_vs_muse 부분 겹침",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
+ },
+ "acquired_at": "2026-12-30",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol026-seton-kipling, Drive 폴더 전달)",
+  "received": "2026-12-30",
+  "verified_by": "피클 실측 검수 (2026-12-30)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-30",
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "109쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ }
+}

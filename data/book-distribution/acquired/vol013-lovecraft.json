@@ -301,5 +301,12 @@
  "live_urls": {},
  "platform_product_ids": {},
  "last_attempt_at": null,
- "review_passed_at": "2026-12-29"
+ "review_passed_at": "2026-12-29",
+ "muse_dedup": {
+  "status": "unique_vs_muse",
+  "overlap_stories": [],
+  "note": "뮤즈 102권과 겹치는 수록작 0편",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
+  "flagged_at": "2026-12-30"
+ }
 }

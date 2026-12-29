@@ -1,0 +1,246 @@
+{
+ "book_id": "vol046-balzac-zola",
+ "series": "고전 명작 단편선",
+ "series_no": 46,
+ "vol_no": "vol046",
+ "batch": "고전 명작 단편선 vol046 (제미나이 제작 · 피클 실측 검수)",
+ "genre_group": "세계 문학",
+ "title_kr": "발자크·졸라 프랑스 리얼리즘 단편선",
+ "title_en": "French Realist Stories of Honoré de Balzac & Émile Zola (Korean Edition)",
+ "original_title": "Anthologie du réalisme français — Selected Stories of Balzac and Zola",
+ "author_kr": "오노레 드 발자크 · 에밀 졸라",
+ "author_en": "Honoré de Balzac & Émile Zola",
+ "death_year": 1902,
+ "is_pd": true,
+ "pd_basis": "오노레 드 발자크(Honoré de Balzac, 1799–1850) 1850년 별세, 에밀 졸라(Émile Zola, 1840–1902) 1902년 별세 — 대한민국·미국 모두 PD. 수록 5편 초판 1830~1882년(모두 1930년 이전) → 미국 95년 룰에서도 PD.",
+ "pd_notes": "KR: 발자크 1920년·졸라 1972년 만료. US: 전 5편 초판 1830~1882년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 118,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "해봄",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 118쪽 · 2,094,717 B · sha256 07855513c83dba36… · 추출 53,610자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "page_count_verified": 118,
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic-vol046-balzac-zola-kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol046-balzac-zola/extracted/classic-vol046-balzac-zola-kr.pdf",
+   "bytes": 2094717,
+   "sha256": "07855513c83dba36b2fc580e0f043768f63fbfbee2dd08db7d73d32d3db8c8d9",
+   "available": true,
+   "public_path": null,
+   "pages": 118,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "classic-vol046-cover.png",
+   "workspace_path": "deliverables/classics-100/vol046-balzac-zola/extracted/classic-vol046-cover.png",
+   "bytes": 850667,
+   "sha256": "d37fc82b880973e1b009453c1ec9fbefa22cf785add4a230f36ec83b688a2093",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol046-balzac-zola/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 4149,
+   "sha256": "084f77675dbc22a998b5dba08d3e6b3e3f60c0d733e8b1b70f78cc096e40a2c2",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고·플랫폼 리스팅 초안(내부) — 공개 리스팅은 해봄 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic-vol046-balzac-zola-kr.pdf",
+ "cover": "classic-vol046-cover.png",
+ "editions": [
+  {
+   "edition_id": "vol046-balzac-zola-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic-vol046-balzac-zola-kr.pdf",
+    "classic-vol046-cover.png"
+   ],
+   "note": "국문 PDF 118쪽(2,094,717 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol046-balzac-zola-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol046-balzac-zola-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "작품 01 · 사막의 정열",
+   "original_title": "Une passion dans le désert (1830)",
+   "page": 12
+  },
+  {
+   "no": 2,
+   "title_kr": "작품 02 · 미지의 걸작",
+   "original_title": "Le Chef-d'œuvre inconnu (1831)",
+   "page": 39
+  },
+  {
+   "no": 3,
+   "title_kr": "작품 03 · 샤베르 대령",
+   "original_title": "Le Colonel Chabert (1832)",
+   "page": 62
+  },
+  {
+   "no": 4,
+   "title_kr": "작품 04 · 방앗간 공격",
+   "original_title": "L'Attaque du moulin (1880)",
+   "page": 82
+  },
+  {
+   "no": 5,
+   "title_kr": "작품 05 · 부를 대위",
+   "original_title": "Le Capitaine Burle (1882)",
+   "page": 99
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "비교 감상 및 독서 가이드",
+   "original_title": "Comparative Reading Guide",
+   "page": 114
+  },
+  {
+   "title_kr": "검증된 퍼블릭 도메인 원문 출처",
+   "original_title": "Verified Public-Domain Sources",
+   "page": 116
+  },
+  {
+   "title_kr": "판권지 및 AI 보조 번역 투명성 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 118
+  }
+ ],
+ "listing": {
+  "headline_ko": "리얼리즘의 탄생 — 발자크·졸라 프랑스 고전 단편 5편 신규 완역",
+  "blurb_ko": "《발자크·졸라 프랑스 리얼리즘 단편선》은 오노레 드 발자크(1799–1850)의 「사막의 정열」·「미지의 걸작」·「샤베르 대령」과 에밀 졸라(1840–1902)의 「방앗간 공격」·「부를 대위」를 검증된 퍼블릭 도메인 원문에서 새로 번역한 선집입니다.",
+  "highlights_ko": [
+   "프랑스 리얼리즘 단편 5편 완역 — 발자크 3편 + 졸라 2편",
+   "작품별 해설 및 어휘 주석, 비교 감상 및 독서 가이드",
+   "A5 조판(118쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+   "부록 — 검증된 PD 원전 출처, 판권지(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 118 pages, 5 complete French realist stories by Balzac and Zola: A Passion in the Desert, The Unknown Masterpiece, Colonel Chabert, The Attack on the Mill, Captain Burle.",
+  "highlights_en": [
+   "5 complete stories by Balzac and Zola",
+   "Commentary, vocabulary notes and reading guide",
+   "Clean A5 layout (118 pages) with verified table of contents",
+   "Appendices: PD sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "작품 01 · 사막의 정열",
+    "original_title": "Une passion dans le désert (1830)",
+    "page": 12
+   },
+   {
+    "no": 2,
+    "title_kr": "작품 02 · 미지의 걸작",
+    "original_title": "Le Chef-d'œuvre inconnu (1831)",
+    "page": 39
+   },
+   {
+    "no": 3,
+    "title_kr": "작품 03 · 샤베르 대령",
+    "original_title": "Le Colonel Chabert (1832)",
+    "page": 62
+   },
+   {
+    "no": 4,
+    "title_kr": "작품 04 · 방앗간 공격",
+    "original_title": "L'Attaque du moulin (1880)",
+    "page": 82
+   },
+   {
+    "no": 5,
+    "title_kr": "작품 05 · 부를 대위",
+    "original_title": "Le Capitaine Burle (1882)",
+    "page": 99
+   }
+  ],
+  "keywords_ko": [
+   "발자크",
+   "졸라",
+   "샤베르 대령",
+   "미지의 걸작",
+   "사막의 정열",
+   "방앗간 공격",
+   "프랑스 문학",
+   "고전 명작 단편선",
+   "해봄"
+  ],
+  "keywords_en": [
+   "Honoré de Balzac",
+   "Émile Zola",
+   "Colonel Chabert",
+   "The Unknown Masterpiece",
+   "French realism",
+   "Korean edition",
+   "public domain",
+   "Haebom"
+  ],
+  "category_ko": "소설 > 세계문학 / 프랑스문학 / 고전 단편소설",
+  "category_en": "Fiction > World Literature / French Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "muse_dedup": {
+  "status": "unique_vs_muse",
+  "overlap_stories": [],
+  "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
+ },
+ "acquired_at": "2026-12-30",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol046-balzac-zola, Drive 폴더 전달)",
+  "received": "2026-12-30",
+  "verified_by": "피클 실측 검수 (2026-12-30)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-30",
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "118쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ }
+}

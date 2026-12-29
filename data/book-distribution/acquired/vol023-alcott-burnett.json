@@ -1,0 +1,252 @@
+{
+ "book_id": "vol023-alcott-burnett",
+ "series": "고전 명작 단편선",
+ "series_no": 23,
+ "vol_no": "vol023",
+ "batch": "고전 명작 단편선 vol023 (제미나이 제작 · 피클 실측 검수)",
+ "genre_group": "세계 문학",
+ "title_kr": "올컷·버넷 고전 단편선",
+ "title_en": "Classic Short Stories of Louisa May Alcott & Frances Hodgson Burnett (Korean Edition)",
+ "original_title": "Selected Short Stories of Louisa May Alcott & Frances Hodgson Burnett",
+ "author_kr": "루이자 메이 올컷 · 프랜시스 호지슨 버넷",
+ "author_en": "Louisa May Alcott & Frances Hodgson Burnett",
+ "death_year": 1924,
+ "is_pd": true,
+ "pd_basis": "루이자 메이 올컷(Louisa May Alcott, 1832–1888) 1888년 별세 — 대한민국 PD(1958년 만료). 프랜시스 호지슨 버넷(Frances Hodgson Burnett, 1849–1924) 1924년 별세 — 대한민국 PD(1994년 만료). 수록 5편은 모두 19세기 말 이전 발표(또는 1888년 이전) → 미국 95년 룰에서도 PD.",
+ "pd_notes": "KR: 올컷 1958년·버넷 1994년 만료. US: 수록 5편 초판 모두 1930년 이전(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 139,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "해봄",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 퍼블릭 도메인 원문과의 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
+ "pd_statement_ko": "원작자는 대한민국 저작권법(사후 70년) 및 미국 저작권법(1931년 이전 발행) 기준 보호 기간이 만료된 공공저작물(Public Domain)입니다. 검증된 퍼블릭 도메인 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 139쪽 · 1,543,173 B · sha256 c7cd6a81ed0d1ff1… · 추출 132,689자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "page_count_verified": 139,
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic-vol023-alcott-burnett-kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol023-alcott-burnett/extracted/classic-vol023-alcott-burnett-kr.pdf",
+   "bytes": 1543173,
+   "sha256": "c7cd6a81ed0d1ff1190744e68864db6c8a69ab716084512bdb4a7eb6f0819ade",
+   "available": true,
+   "public_path": null,
+   "pages": 139,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol023_alcott_burnett.png",
+   "workspace_path": "deliverables/classics-100/vol023-alcott-burnett/extracted/cover_vol023_alcott_burnett.png",
+   "bytes": 295286,
+   "sha256": "d256f346ba41063da75103e281d4d6b9dc35eba8ff48f7ba4b49ab920ede46d3",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol023-alcott-burnett/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 6032,
+   "sha256": "35f26822a981c61115f519304950ac0091f262e8baf81b0025f721a279b9fcea",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고·플랫폼 리스팅 초안(내부) — 공개 리스팅은 해봄 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic-vol023-alcott-burnett-kr.pdf",
+ "cover": "cover_vol023_alcott_burnett.png",
+ "editions": [
+  {
+   "edition_id": "vol023-alcott-burnett-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic-vol023-alcott-burnett-kr.pdf",
+    "cover_vol023_alcott_burnett.png"
+   ],
+   "note": "국문 PDF 139쪽(1,543,173 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol023-alcott-burnett-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol023-alcott-burnett-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "제1작. 옛날식 추수감사절",
+   "original_title": "An Old-Fashioned Thanksgiving (1882)",
+   "page": 6
+  },
+  {
+   "no": 2,
+   "title_kr": "제2작. 사탕 나라",
+   "original_title": "The Candy Country (1885)",
+   "page": 30
+  },
+  {
+   "no": 3,
+   "title_kr": "제3작. 나의 형제",
+   "original_title": "The Brothers (My Contraband, 1863)",
+   "page": 48
+  },
+  {
+   "no": 4,
+   "title_kr": "제4작. 세라 크루 — 소공녀 원작 중편",
+   "original_title": "Sara Crewe (1888)",
+   "page": 73
+  },
+  {
+   "no": 5,
+   "title_kr": "제5작. 에디사의 도둑",
+   "original_title": "Editha's Burglar (1888)",
+   "page": 117
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "작가 소개 및 연보 ① 루이자 메이 올컷",
+   "original_title": "Louisa May Alcott (1832–1888)",
+   "page": 135
+  },
+  {
+   "title_kr": "작가 소개 및 연보 ② 프랜시스 호지슨 버넷",
+   "original_title": "Frances Hodgson Burnett (1849–1924)",
+   "page": 136
+  },
+  {
+   "title_kr": "검증된 퍼블릭 도메인 원문 출처",
+   "original_title": "Verified Public-Domain Sources",
+   "page": 137
+  },
+  {
+   "title_kr": "판권지 및 AI 활용 고지",
+   "original_title": "Colophon & AI Disclosure",
+   "page": 139
+  }
+ ],
+ "listing": {
+  "headline_ko": "『작은 아씨들』과 『소공녀』의 작가들 — 올컷·버넷 고전 단편 5편 신규 완역",
+  "blurb_ko": "《올컷·버넷 고전 단편선》은 『작은 아씨들』의 루이자 메이 올컷(1832–1888)과 『소공녀』·『비밀의 화원』의 프랜시스 호지슨 버넷(1849–1924)의 단편 5편—「옛날식 추수감사절」, 「사탕 나라」, 「나의 형제」, 「세라 크루」, 「에디사의 도둑」—을 검증된 퍼블릭 도메인 원문에서 새로 번역한 완역본입니다. 각 작품 말미에 해설 및 어휘 풀이를 수록했습니다.",
+  "highlights_ko": [
+   "올컷 3편 + 버넷 2편, 총 5편 완역 — 「소공녀」 원작 중편 「세라 크루」 포함",
+   "작품별 해설 및 어휘 풀이, 두 작가의 생애 연보",
+   "A5 조판(139쪽) — Noto Serif CJK KR, 2패스 검증 목차(p. 5)",
+   "부록 — 검증된 PD 원문 출처, 판권지(AI 고지)"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 139 pages, 5 complete stories by Louisa May Alcott and Frances Hodgson Burnett: An Old-Fashioned Thanksgiving, The Candy Country, The Brothers (My Contraband), Sara Crewe, Editha's Burglar — freshly translated from verified public-domain sources.",
+  "highlights_en": [
+   "3 stories by Alcott and 2 by Burnett, including Sara Crewe (the novella behind A Little Princess)",
+   "Story commentary and vocabulary notes; author chronologies",
+   "Clean A5 layout (139 pages) with verified table of contents",
+   "Appendices: PD sources, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "제1작. 옛날식 추수감사절",
+    "original_title": "An Old-Fashioned Thanksgiving (1882)",
+    "page": 6
+   },
+   {
+    "no": 2,
+    "title_kr": "제2작. 사탕 나라",
+    "original_title": "The Candy Country (1885)",
+    "page": 30
+   },
+   {
+    "no": 3,
+    "title_kr": "제3작. 나의 형제",
+    "original_title": "The Brothers (My Contraband, 1863)",
+    "page": 48
+   },
+   {
+    "no": 4,
+    "title_kr": "제4작. 세라 크루 — 소공녀 원작 중편",
+    "original_title": "Sara Crewe (1888)",
+    "page": 73
+   },
+   {
+    "no": 5,
+    "title_kr": "제5작. 에디사의 도둑",
+    "original_title": "Editha's Burglar (1888)",
+    "page": 117
+   }
+  ],
+  "keywords_ko": [
+   "루이자 메이 올컷",
+   "프랜시스 호지슨 버넷",
+   "소공녀",
+   "세라 크루",
+   "옛날식 추수감사절",
+   "에디사의 도둑",
+   "고전 단편",
+   "영미문학",
+   "고전 명작 단편선",
+   "해봄"
+  ],
+  "keywords_en": [
+   "Louisa May Alcott",
+   "Frances Hodgson Burnett",
+   "Sara Crewe",
+   "An Old-Fashioned Thanksgiving",
+   "classic short stories",
+   "Korean edition",
+   "public domain",
+   "Haebom"
+  ],
+  "category_ko": "소설 > 세계문학 / 영미문학 / 고전 단편소설",
+  "category_en": "Fiction > World Literature / British & American Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "muse_dedup": {
+  "status": "unique_vs_muse",
+  "overlap_stories": [],
+  "note": "수록 5편 모두 뮤즈 102권 비겹침 — 완전 신규(작가의 장편 『작은 아씨들』·『비밀의 화원』은 뮤즈 선집에 있으나 수록작과 무관)",
+  "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
+ },
+ "acquired_at": "2026-12-30",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol023-alcott-burnett, Drive 폴더 전달)",
+  "received": "2026-12-30",
+  "verified_by": "피클 실측 검수 (2026-12-30)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-30",
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "139쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ }
+}
