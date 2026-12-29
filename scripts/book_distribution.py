@@ -838,7 +838,7 @@ def store_specific_rules(store):
         "amazon-kdp": "영문 판본만(한국어 미지원). AI 생성 콘텐츠 의무 신고. PD 차별화 없으면 35% 상한·Select 불가. W-8BEN 1회 후. 1일 3권 공식 상한.",
         "authors-republic": "오디오북 전용 — MP3 파일 확보 후. 신원 인증 ✓ 완료(12-29), Tipalti 1회 대기. PD 체크항목 존재.",
         "lulu": "Lulu Bookstore 직판 전용 — 전자책 로열티 90%·상품 수 무제한·PD 직판 허용. ⚠ 외부 Retail Distribution($4.99 유료·PD 금지) 절대 금지. 무료 계정+PayPal 수령 설정 1회 후.",
-        "booth": "BOOTH 다운로드 상품 — 서비스이용료 5.6% + 45엔(JPY 표기, PayPal 출금 0엔). 큐의 USD 가격·실수령은 0.944P−$0.30 근사치(수수료 45엔을 ≈$0.30으로 환산한 참고값 — 실제 정산·표시가는 JPY 기준) · 대량·연속 출품 시 검색 제외 위험 → 하루 1건 하드가드. 저자=원작 고전 작가, 편집·번역=Haebom, 출판사=해봄 출판사 (Haebom Publishing).",
+        "booth": "BOOTH 다운로드 상품 — 서비스이용료 5.6% + 45엔(JPY 표기, PayPal 출금 0엔). 큐의 USD 가격·실수령은 0.944P−$0.30 근사치(수수료 45엔을 ≈$0.30으로 환산한 참고값 — 실제 정산·표시가는 JPY 기준) · 대량·연속 출품 시 검색 제외 위험 → 하루 1건 하드가드. 저자=원작 고전 작가, 편집·번역=Haebom, 출판사=해봄 (Haebom).",
         "fourthwall": "Fourthwall Shop(Free $0 플랜·상품 50개) — 디지털 5% + 국제카드 3.9% + $0.30. Open API 자격증명은 vault 보관(rate limit 5 req/min/shop). 남은 1회: Settings → Billing and payouts → Set up Stripe payouts(본인 입력). 샵은 Coming soon 유지 — 첫 상품 등록·디자인 세팅 후 Site design → Live 전환. 디지털 상품은 Fourthwall 파일 전달만(외부 링크 배달 금지).",
         "buymeacoffee": "Buy Me a Coffee Shop — 거래 5% + Stripe 국제 3.9% + $0.30 + payout 0.5%. Stripe Express 연결 완료. 남은 1회: Studio → Shop → Complete verification(본인 KYC) 완료 전까지 Shop 비공개(unlisted). 자체 번역·편집 에디션만 판매(타인 제작 전자책 재판매 금지).",
     }

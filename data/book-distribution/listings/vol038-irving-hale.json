@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T05:49:25+09:00",
+ "generated_at": "2026-12-30T06:09:33+09:00",
  "book_id": "vol038-irving-hale",
  "title_kr": "어빙·헤일 미국 초기 고전 단편선",
  "publisher_brand": "해봄",
@@ -336,7 +336,7 @@
    "cover": "cover_vol038_irving_hale.png",
    "ai_disclosure": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
    "pd_statement": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
-   "store_rules": "BOOTH 다운로드 상품 — 서비스이용료 5.6% + 45엔(JPY 표기, PayPal 출금 0엔). 큐의 USD 가격·실수령은 0.944P−$0.30 근사치(수수료 45엔을 ≈$0.30으로 환산한 참고값 — 실제 정산·표시가는 JPY 기준) · 대량·연속 출품 시 검색 제외 위험 → 하루 1건 하드가드. 저자=원작 고전 작가, 편집·번역=Haebom, 출판사=해봄 출판사 (Haebom Publishing).",
+   "store_rules": "BOOTH 다운로드 상품 — 서비스이용료 5.6% + 45엔(JPY 표기, PayPal 출금 0엔). 큐의 USD 가격·실수령은 0.944P−$0.30 근사치(수수료 45엔을 ≈$0.30으로 환산한 참고값 — 실제 정산·표시가는 JPY 기준) · 대량·연속 출품 시 검색 제외 위험 → 하루 1건 하드가드. 저자=원작 고전 작가, 편집·번역=Haebom, 출판사=해봄 (Haebom).",
    "market_variants": [],
    "checklist": [
     "표지 이미지 업로드",
@@ -354,7 +354,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# BOOTH 등록 카드 — 어빙·헤일 미국 초기 고전 단편선\n\n## 제목\nEarly American Classic Stories of Washington Irving & Edward Everett Hale (Korean Edition) — 4 stories, 104 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4853원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / American Literature / Short Stories\n\n## 태그\nWashington Irving, Rip Van Winkle, Sleepy Hollow, Edward Everett Hale, The Man Without a Country, American literature, Korean edition, public domain, Haebom\n\n## 본문 파일\n고전명작_038권_어빙헤일_미국초기고전단편선.pdf (1,172,580 B), cover_vol038_irving_hale.png (164,606 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,037 B)\n\n## 표지\ncover_vol038_irving_hale.png\n\n## 판매처 규칙\nBOOTH 다운로드 상품 — 서비스이용료 5.6% + 45엔(JPY 표기, PayPal 출금 0엔). 큐의 USD 가격·실수령은 0.944P−$0.30 근사치(수수료 45엔을 ≈$0.30으로 환산한 참고값 — 실제 정산·표시가는 JPY 기준) · 대량·연속 출품 시 검색 제외 위험 → 하루 1건 하드가드. 저자=원작 고전 작가, 편집·번역=Haebom, 출판사=해봄 출판사 (Haebom Publishing).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# BOOTH 등록 카드 — 어빙·헤일 미국 초기 고전 단편선\n\n## 제목\nEarly American Classic Stories of Washington Irving & Edward Everett Hale (Korean Edition) — 4 stories, 104 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4853원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / American Literature / Short Stories\n\n## 태그\nWashington Irving, Rip Van Winkle, Sleepy Hollow, Edward Everett Hale, The Man Without a Country, American literature, Korean edition, public domain, Haebom\n\n## 본문 파일\n고전명작_038권_어빙헤일_미국초기고전단편선.pdf (1,172,580 B), cover_vol038_irving_hale.png (164,606 B), 01_부크크_유페이퍼_크몽_등록원고.md (4,037 B)\n\n## 표지\ncover_vol038_irving_hale.png\n\n## 판매처 규칙\nBOOTH 다운로드 상품 — 서비스이용료 5.6% + 45엔(JPY 표기, PayPal 출금 0엔). 큐의 USD 가격·실수령은 0.944P−$0.30 근사치(수수료 45엔을 ≈$0.30으로 환산한 참고값 — 실제 정산·표시가는 JPY 기준) · 대량·연속 출품 시 검색 제외 위험 → 하루 1건 하드가드. 저자=원작 고전 작가, 편집·번역=Haebom, 출판사=해봄 (Haebom).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "apple-books": {
    "store_id": "apple-books",
