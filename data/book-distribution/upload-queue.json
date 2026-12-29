@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T14:11:03+09:00",
+ "generated_at": "2026-12-29T14:43:35+09:00",
  "book": "세계 K2 — 도서 업로드 대기열 (실제 확보 책 기준 컴팩트 큐)",
  "division": {
   "제미나이": "책 제작 — 인테이크 JSON 전달",
@@ -20,8 +20,8 @@
  },
  "counts": {
   "total": 11,
-  "uploaded": 0,
-  "not_uploaded": 11,
+  "uploaded": 1,
+  "not_uploaded": 10,
   "by_upload_mode": {
    "api_ready": 1,
    "browser_queue": 5,
@@ -30,11 +30,11 @@
   },
   "by_queue_state": {
    "ready_for_api": 0,
-   "queued_browser": 0,
-   "needs_1time_auth": 0,
+   "queued_browser": 5,
+   "needs_1time_auth": 3,
    "waiting_asset": 2,
-   "needs_review_fix": 9,
-   "uploaded": 0,
+   "needs_review_fix": 0,
+   "uploaded": 1,
    "failed": 0,
    "blocked": 0
   }
@@ -85,9 +85,8 @@
    "account_group": "upaper",
    "market_variants": [],
    "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_review_fix",
+   "queue_state": "needs_1time_auth",
    "blockers": [
-    "review_fix_needed",
     "one_time_auth_needed"
    ],
    "price": {
@@ -119,7 +118,7 @@
     "pd_allowed": "pass",
     "ai_disclosure_present": "pass",
     "net_ge_1000": "passed",
-    "review_passed": false,
+    "review_passed": true,
     "asset_ready": true,
     "bulk_risk": "medium",
     "daily_upload_cap": null,
@@ -150,10 +149,8 @@
    "account_group": "bookk",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "needs_review_fix",
-   "blockers": [
-    "review_fix_needed"
-   ],
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "KRW",
     "amount": 4900
@@ -183,7 +180,7 @@
     "pd_allowed": "pass",
     "ai_disclosure_present": "pass",
     "net_ge_1000": "passed",
-    "review_passed": false,
+    "review_passed": true,
     "asset_ready": true,
     "bulk_risk": "medium",
     "daily_upload_cap": "1_sequential_review",
@@ -214,10 +211,8 @@
    "account_group": "ctee",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "needs_review_fix",
-   "blockers": [
-    "review_fix_needed"
-   ],
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "KRW",
     "amount": 4900
@@ -241,7 +236,7 @@
     "pd_allowed": "pass",
     "ai_disclosure_present": "pass",
     "net_ge_1000": "passed",
-    "review_passed": false,
+    "review_passed": true,
     "asset_ready": true,
     "bulk_risk": "low",
     "daily_upload_cap": null,
@@ -274,9 +269,8 @@
     "apple-books-jp"
    ],
    "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_review_fix",
+   "queue_state": "needs_1time_auth",
    "blockers": [
-    "review_fix_needed",
     "one_time_auth_needed"
    ],
    "price": {
@@ -308,7 +302,7 @@
     "pd_allowed": "pass",
     "ai_disclosure_present": "pass",
     "net_ge_1000": "passed",
-    "review_passed": false,
+    "review_passed": true,
     "asset_ready": true,
     "bulk_risk": "medium",
     "daily_upload_cap": null,
@@ -339,9 +333,8 @@
    "account_group": "lulu",
    "market_variants": [],
    "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_review_fix",
+   "queue_state": "needs_1time_auth",
    "blockers": [
-    "review_fix_needed",
     "one_time_auth_needed"
    ],
    "price": {
@@ -367,7 +360,7 @@
     "pd_allowed": "pass",
     "ai_disclosure_present": "pass",
     "net_ge_1000": "passed",
-    "review_passed": false,
+    "review_passed": true,
     "asset_ready": true,
     "bulk_risk": "medium",
     "daily_upload_cap": null,
@@ -398,10 +391,8 @@
    "account_group": "gumroad",
    "market_variants": [],
    "upload_mode": "api_ready",
-   "queue_state": "needs_review_fix",
-   "blockers": [
-    "review_fix_needed"
-   ],
+   "queue_state": "uploaded",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -431,7 +422,7 @@
     "pd_allowed": "pass",
     "ai_disclosure_present": "pass",
     "net_ge_1000": "passed",
-    "review_passed": false,
+    "review_passed": true,
     "asset_ready": true,
     "bulk_risk": "low",
     "daily_upload_cap": null,
@@ -445,9 +436,9 @@
     "bulk_risk": "low",
     "cap_note": "공식 상한 미확인 — 검증 필요"
    },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
+   "last_attempt_at": "2026-12-29T14:43:33+09:00",
+   "live_url": "https://moneyarchivelab.gumroad.com/l/o-henry-selected-stories-kr",
+   "platform_product_id": "802mcS8l_OcrKInVKS0vcw==",
    "listing_ref": "data/book-distribution/listings/vol001-o-henry.json#channels.gumroad",
    "notes": null
   },
@@ -462,10 +453,8 @@
    "account_group": "payhip",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "needs_review_fix",
-   "blockers": [
-    "review_fix_needed"
-   ],
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -495,7 +484,7 @@
     "pd_allowed": "pass",
     "ai_disclosure_present": "pass",
     "net_ge_1000": "passed",
-    "review_passed": false,
+    "review_passed": true,
     "asset_ready": true,
     "bulk_risk": "low",
     "daily_upload_cap": null,
@@ -526,10 +515,8 @@
    "account_group": "kofi",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "needs_review_fix",
-   "blockers": [
-    "review_fix_needed"
-   ],
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -559,7 +546,7 @@
     "pd_allowed": "pass",
     "ai_disclosure_present": "pass",
     "net_ge_1000": "passed",
-    "review_passed": false,
+    "review_passed": true,
     "asset_ready": true,
     "bulk_risk": "low",
     "daily_upload_cap": null,
@@ -590,10 +577,8 @@
    "account_group": "jakkawa",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "needs_review_fix",
-   "blockers": [
-    "review_fix_needed"
-   ],
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "KRW",
     "amount": 4900
@@ -623,7 +608,7 @@
     "pd_allowed": "pass",
     "ai_disclosure_present": "pass",
     "net_ge_1000": "passed",
-    "review_passed": false,
+    "review_passed": true,
     "asset_ready": true,
     "bulk_risk": "low",
     "daily_upload_cap": null,
@@ -675,7 +660,7 @@
      {
       "name": "royalty_70",
       "net_usd": 2.3,
-      "net_krw": 3221,
+      "net_krw": 3222,
       "note": "70% − 전송비 $0.24 − W-8BEN 10% 보수"
      },
      {
@@ -694,7 +679,7 @@
     "pd_allowed": "pass",
     "ai_disclosure_present": "pass",
     "net_ge_1000": "passed",
-    "review_passed": false,
+    "review_passed": true,
     "asset_ready": false,
     "bulk_risk": "medium",
     "daily_upload_cap": 3,
@@ -760,7 +745,7 @@
     "pd_allowed": "pass",
     "ai_disclosure_present": "pass",
     "net_ge_1000": "passed",
-    "review_passed": false,
+    "review_passed": true,
     "asset_ready": false,
     "bulk_risk": "medium",
     "daily_upload_cap": null,

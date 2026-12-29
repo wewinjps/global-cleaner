@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T14:11:03+09:00",
+ "generated_at": "2026-12-29T14:43:35+09:00",
  "book_id": "vol001-o-henry",
  "title_kr": "오 헨리 베스트 단편선",
  "publisher_brand": "Studio Haebom",
- "review_status": "fix_needed",
+ "review_status": "passed",
  "channel_count": 11,
  "descriptions": {
   "ko": "## 뉴욕의 밤과 평범한 사람들을 비추는 가장 따뜻한 반전 — 오 헨리 대표 단편 10선 신규 완역본\n\n20세기 초 뉴욕의 상류 사교계는 스스로를 '사백(Four Hundred)'이라 불렀습니다. 오 헨리는 그 숫자 앞에서 유쾌하게 고개를 저으며, 진짜 이야기는 지하철과 싸구려 하숙방과 밤샘 식당 사이를 오가는 '사백만(Four Million)' 평범한 사람들 속에 있다고 말했습니다.\n\n《오 헨리 베스트 단편선》은 세계 단편 문학의 거장 오 헨리의 작품 가운데 가장 사랑받는 대표작 10편을 엄선해 전편 완역한 소장판입니다. 기존 한국어 번역본을 일체 참조하지 않고 검증된 영문 퍼블릭 도메인 원문만을 바탕으로 새롭게 번역해, 오래된 번역투 없이 따뜻하고 읽기 편한 현대 한국어 문체로 담아냈습니다.\n\n## 이 책의 특징\n\n- 대표 단편 10편 전편 완역 — 요약·발췌 없는 온전한 이야기 10편\n- 가독성 중심의 A5/신국판 편집(132쪽) — 편안한 바탕체, 넉넉한 줄 간격과 여백\n- 작품별 맞춤 도비라·해설·어휘 메모 수록 — 1900년대 뉴욕과 미국 남부의 시대적 배경 안내\n- 부록 — 오 헨리 생애 및 연보, 검증된 영문 원문 출처 목록\n- 시리즈 전용 빈티지 표지 — 에메랄드·네이비·골드 표지\n\n## 목차 (총 132페이지)\n\n1. 동방박사의 선물 (The Gift of the Magi) — p.6\n2. 마지막 잎새 (The Last Leaf) — p.17\n3. 20년 후 (After Twenty Years) — p.29\n4. 경찰과 찬송가 (The Cop and the Anthem) — p.37\n5. 붉은 추장의 몸값 (The Ransom of Red Chief) — p.50\n6. 되찾은 개심 (A Retrieved Reformation) — p.69\n7. 주문 제작 봄날 (Springtime à la Carte) — p.83\n8. 가구 딸린 방 (The Furnished Room) — p.94\n9. 천창이 있는 방 (The Skylight Room) — p.106\n10. 자동차가 기다리는 동안 (While the Auto Waits) — p.118\n- 작가 소개 및 연보 (William Sydney Porter) — p.128\n- 원문 출처 및 퍼블릭 도메인 목록 (Sources & Public Domain) — p.130\n\n---\n\n## 저작권 및 퍼블릭 도메인 안내\n\n원작자 오 헨리(본명 윌리엄 시드니 포터, 1862–1910)는 1910년 별세하여 대한민국 저작권법 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 검증된 영문 PD 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.\n\n## AI 보조 번역 고지\n\n이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 원문 1:1 대조와 표현 윤문, 해설 작성 등 인간의 충분한 통제와 검증을 거쳐 완성했습니다.\n\n## 환불 안내\n\n디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.\n",
@@ -16,7 +16,7 @@
    "store_id": "upaper",
    "store_name": "유페이퍼 (uPaper)",
    "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_review_fix",
+   "queue_state": "needs_1time_auth",
    "language": "ko",
    "copy_ready": true,
    "asset_pending": false,
@@ -62,8 +62,8 @@
     {
      "name": "classic_vol001_o_henry_kr.pdf",
      "kind": "pdf",
-     "bytes": 1655169,
-     "sha256": "00157f6b9a0ed5435f4ab9e689a9008c404d39f1de8e09d98d84113fa22f80fb"
+     "bytes": 1642180,
+     "sha256": "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada"
     },
     {
      "name": "cover_vol001_o_henry.png",
@@ -99,13 +99,13 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# 유페이퍼 (uPaper) 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\n오 헨리 베스트 단편선 (Selected Short Stories of O. Henry (Korean Edition)) — 10편 완역·해설·132쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 단편소설 / 고전문학\n\n## 태그\n오헨리, 단편선, 세계고전, 동방박사의선물, 마지막잎새, 반전소설, 완역본, 고전명작100, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,655,169 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\n재신청 회신 대기 — 회신 오면 등록. ISBN/ECN 건당 1,000원(0원 원칙 유의). 1회 인증 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# 유페이퍼 (uPaper) 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\n오 헨리 베스트 단편선 (Selected Short Stories of O. Henry (Korean Edition)) — 10편 완역·해설·132쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 단편소설 / 고전문학\n\n## 태그\n오헨리, 단편선, 세계고전, 동방박사의선물, 마지막잎새, 반전소설, 완역본, 고전명작100, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,642,180 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\n재신청 회신 대기 — 회신 오면 등록. ISBN/ECN 건당 1,000원(0원 원칙 유의). 1회 인증 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "bookk": {
    "store_id": "bookk",
    "store_name": "부크크 (Bookk)",
    "upload_mode": "browser_queue",
-   "queue_state": "needs_review_fix",
+   "queue_state": "queued_browser",
    "language": "ko",
    "copy_ready": true,
    "asset_pending": false,
@@ -151,8 +151,8 @@
     {
      "name": "classic_vol001_o_henry_kr.pdf",
      "kind": "pdf",
-     "bytes": 1655169,
-     "sha256": "00157f6b9a0ed5435f4ab9e689a9008c404d39f1de8e09d98d84113fa22f80fb"
+     "bytes": 1642180,
+     "sha256": "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada"
     },
     {
      "name": "cover_vol001_o_henry.png",
@@ -188,13 +188,13 @@
     "cap_verification": "12-24 실측: 추가 도서 1건 단위 순차 심사 → 하루 1건 이하",
     "product_limit": null
    },
-   "listing_card_md": "# 부크크 (Bookk) 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\n오 헨리 베스트 단편선 (Selected Short Stories of O. Henry (Korean Edition)) — 10편 완역·해설·132쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 단편소설 / 고전문학\n\n## 태그\n오헨리, 단편선, 세계고전, 동방박사의선물, 마지막잎새, 반전소설, 완역본, 고전명작100, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,655,169 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\n전자책(PDF) 우선 등록. 추가 도서 1건 단위 순차 심사 → 하루 1건 이하(하드가드). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# 부크크 (Bookk) 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\n오 헨리 베스트 단편선 (Selected Short Stories of O. Henry (Korean Edition)) — 10편 완역·해설·132쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 단편소설 / 고전문학\n\n## 태그\n오헨리, 단편선, 세계고전, 동방박사의선물, 마지막잎새, 반전소설, 완역본, 고전명작100, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,642,180 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\n전자책(PDF) 우선 등록. 추가 도서 1건 단위 순차 심사 → 하루 1건 이하(하드가드). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "ctee": {
    "store_id": "ctee",
    "store_name": "크티 (CTEE)",
    "upload_mode": "browser_queue",
-   "queue_state": "needs_review_fix",
+   "queue_state": "queued_browser",
    "language": "ko",
    "copy_ready": true,
    "asset_pending": false,
@@ -234,8 +234,8 @@
     {
      "name": "classic_vol001_o_henry_kr.pdf",
      "kind": "pdf",
-     "bytes": 1655169,
-     "sha256": "00157f6b9a0ed5435f4ab9e689a9008c404d39f1de8e09d98d84113fa22f80fb"
+     "bytes": 1642180,
+     "sha256": "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada"
     },
     {
      "name": "cover_vol001_o_henry.png",
@@ -271,13 +271,13 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# 크티 (CTEE) 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\n오 헨리 베스트 단편선 (Selected Short Stories of O. Henry (Korean Edition)) — 10편 완역·해설·132쪽\n\n## 가격\n4900 KRW (예상 실수령 4116원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 단편소설 / 고전문학\n\n## 태그\n오헨리, 단편선, 세계고전, 동방박사의선물, 마지막잎새, 반전소설, 완역본, 고전명작100, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,655,169 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\n심사 없이 PDF·표지 즉시 판매. 월 2회 정산. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# 크티 (CTEE) 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\n오 헨리 베스트 단편선 (Selected Short Stories of O. Henry (Korean Edition)) — 10편 완역·해설·132쪽\n\n## 가격\n4900 KRW (예상 실수령 4116원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 단편소설 / 고전문학\n\n## 태그\n오헨리, 단편선, 세계고전, 동방박사의선물, 마지막잎새, 반전소설, 완역본, 고전명작100, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,642,180 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\n심사 없이 PDF·표지 즉시 판매. 월 2회 정산. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "apple-books": {
    "store_id": "apple-books",
    "store_name": "Apple Books",
    "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_review_fix",
+   "queue_state": "needs_1time_auth",
    "language": "ko",
    "copy_ready": true,
    "asset_pending": false,
@@ -323,8 +323,8 @@
     {
      "name": "classic_vol001_o_henry_kr.pdf",
      "kind": "pdf",
-     "bytes": 1655169,
-     "sha256": "00157f6b9a0ed5435f4ab9e689a9008c404d39f1de8e09d98d84113fa22f80fb"
+     "bytes": 1642180,
+     "sha256": "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada"
     },
     {
      "name": "cover_vol001_o_henry.png",
@@ -362,13 +362,13 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Apple Books 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\n오 헨리 베스트 단편선 (Selected Short Stories of O. Henry (Korean Edition)) — 10편 완역·해설·132쪽\n\n## 가격\n3.99 USD (예상 실수령 3519원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 단편소설 / 고전문학\n\n## 태그\n오헨리, 단편선, 세계고전, 동방박사의선물, 마지막잎새, 반전소설, 완역본, 고전명작100, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,655,169 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\nApple Books for Authors — 70% 정산, 최소 $0.99. 'AI Generated by' 표기 의무. W-8BEN·계좌 1회 조치 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Apple Books 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\n오 헨리 베스트 단편선 (Selected Short Stories of O. Henry (Korean Edition)) — 10편 완역·해설·132쪽\n\n## 가격\n3.99 USD (예상 실수령 3519원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 단편소설 / 고전문학\n\n## 태그\n오헨리, 단편선, 세계고전, 동방박사의선물, 마지막잎새, 반전소설, 완역본, 고전명작100, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,642,180 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\nApple Books for Authors — 70% 정산, 최소 $0.99. 'AI Generated by' 표기 의무. W-8BEN·계좌 1회 조치 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "lulu": {
    "store_id": "lulu",
    "store_name": "Lulu Bookstore (직판 전용)",
    "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_review_fix",
+   "queue_state": "needs_1time_auth",
    "language": "en",
    "copy_ready": true,
    "asset_pending": false,
@@ -408,8 +408,8 @@
     {
      "name": "classic_vol001_o_henry_kr.pdf",
      "kind": "pdf",
-     "bytes": 1655169,
-     "sha256": "00157f6b9a0ed5435f4ab9e689a9008c404d39f1de8e09d98d84113fa22f80fb"
+     "bytes": 1642180,
+     "sha256": "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada"
     },
     {
      "name": "cover_vol001_o_henry.png",
@@ -445,13 +445,13 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": "unlimited"
    },
-   "listing_card_md": "# Lulu Bookstore (직판 전용) 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\nSelected Short Stories of O. Henry (Korean Edition) — 10 stories, 132 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 5027원 / 하한 1,000원)\n\n## 카테고리\nFiction > Short Stories & Anthologies / Classics\n\n## 태그\nO. Henry, short stories, classics, Korean edition, The Gift of the Magi, The Last Leaf, public domain, translated classics, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,655,169 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\nLulu Bookstore 직판 전용 — 전자책 로열티 90%·상품 수 무제한·PD 직판 허용. ⚠ 외부 Retail Distribution($4.99 유료·PD 금지) 절대 금지. 무료 계정+PayPal 수령 설정 1회 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Lulu Bookstore (직판 전용) 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\nSelected Short Stories of O. Henry (Korean Edition) — 10 stories, 132 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 5027원 / 하한 1,000원)\n\n## 카테고리\nFiction > Short Stories & Anthologies / Classics\n\n## 태그\nO. Henry, short stories, classics, Korean edition, The Gift of the Magi, The Last Leaf, public domain, translated classics, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,642,180 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\nLulu Bookstore 직판 전용 — 전자책 로열티 90%·상품 수 무제한·PD 직판 허용. ⚠ 외부 Retail Distribution($4.99 유료·PD 금지) 절대 금지. 무료 계정+PayPal 수령 설정 1회 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "gumroad": {
    "store_id": "gumroad",
    "store_name": "Gumroad",
    "upload_mode": "api_ready",
-   "queue_state": "needs_review_fix",
+   "queue_state": "uploaded",
    "language": "en",
    "copy_ready": true,
    "asset_pending": false,
@@ -497,8 +497,8 @@
     {
      "name": "classic_vol001_o_henry_kr.pdf",
      "kind": "pdf",
-     "bytes": 1655169,
-     "sha256": "00157f6b9a0ed5435f4ab9e689a9008c404d39f1de8e09d98d84113fa22f80fb"
+     "bytes": 1642180,
+     "sha256": "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada"
     },
     {
      "name": "cover_vol001_o_henry.png",
@@ -534,13 +534,13 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Gumroad 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\nSelected Short Stories of O. Henry (Korean Edition) — 10 stories, 132 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3371원 / 하한 1,000원)\n\n## 카테고리\nFiction > Short Stories & Anthologies / Classics\n\n## 태그\nO. Henry, short stories, classics, Korean edition, The Gift of the Magi, The Last Leaf, public domain, translated classics, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,655,169 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\nGumroad API v2 자동 업로드 대상 — GUMROAD_ACCESS_TOKEN 환경변수 + --execute 일 때만 실제 호출. 기본은 dry-run(페이로드만 출력).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Gumroad 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\nSelected Short Stories of O. Henry (Korean Edition) — 10 stories, 132 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3371원 / 하한 1,000원)\n\n## 카테고리\nFiction > Short Stories & Anthologies / Classics\n\n## 태그\nO. Henry, short stories, classics, Korean edition, The Gift of the Magi, The Last Leaf, public domain, translated classics, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,642,180 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\nGumroad API v2 자동 업로드 대상 — GUMROAD_ACCESS_TOKEN 환경변수 + --execute 일 때만 실제 호출. 기본은 dry-run(페이로드만 출력).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "payhip": {
    "store_id": "payhip",
    "store_name": "Payhip",
    "upload_mode": "browser_queue",
-   "queue_state": "needs_review_fix",
+   "queue_state": "queued_browser",
    "language": "en",
    "copy_ready": true,
    "asset_pending": false,
@@ -586,8 +586,8 @@
     {
      "name": "classic_vol001_o_henry_kr.pdf",
      "kind": "pdf",
-     "bytes": 1655169,
-     "sha256": "00157f6b9a0ed5435f4ab9e689a9008c404d39f1de8e09d98d84113fa22f80fb"
+     "bytes": 1642180,
+     "sha256": "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada"
     },
     {
      "name": "cover_vol001_o_henry.png",
@@ -623,13 +623,13 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": "unlimited"
    },
-   "listing_card_md": "# Payhip 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\nSelected Short Stories of O. Henry (Korean Edition) — 10 stories, 132 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > Short Stories & Anthologies / Classics\n\n## 태그\nO. Henry, short stories, classics, Korean edition, The Gift of the Magi, The Last Leaf, public domain, translated classics, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,655,169 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\n무료 플랜 5% + PayPal 수수료. VAT·판매세 자동 처리. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Payhip 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\nSelected Short Stories of O. Henry (Korean Edition) — 10 stories, 132 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > Short Stories & Anthologies / Classics\n\n## 태그\nO. Henry, short stories, classics, Korean edition, The Gift of the Magi, The Last Leaf, public domain, translated classics, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,642,180 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\n무료 플랜 5% + PayPal 수수료. VAT·판매세 자동 처리. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "kofi": {
    "store_id": "kofi",
    "store_name": "Ko-fi",
    "upload_mode": "browser_queue",
-   "queue_state": "needs_review_fix",
+   "queue_state": "queued_browser",
    "language": "en",
    "copy_ready": true,
    "asset_pending": false,
@@ -675,8 +675,8 @@
     {
      "name": "classic_vol001_o_henry_kr.pdf",
      "kind": "pdf",
-     "bytes": 1655169,
-     "sha256": "00157f6b9a0ed5435f4ab9e689a9008c404d39f1de8e09d98d84113fa22f80fb"
+     "bytes": 1642180,
+     "sha256": "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada"
     },
     {
      "name": "cover_vol001_o_henry.png",
@@ -712,13 +712,13 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": 600
    },
-   "listing_card_md": "# Ko-fi 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\nSelected Short Stories of O. Henry (Korean Edition) — 10 stories, 132 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > Short Stories & Anthologies / Classics\n\n## 태그\nO. Henry, short stories, classics, Korean edition, The Gift of the Magi, The Last Leaf, public domain, translated classics, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,655,169 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\nKo-fi Shop 상품 등록 — PayPal 연결 완료(12-24). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Ko-fi 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\nSelected Short Stories of O. Henry (Korean Edition) — 10 stories, 132 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > Short Stories & Anthologies / Classics\n\n## 태그\nO. Henry, short stories, classics, Korean edition, The Gift of the Magi, The Last Leaf, public domain, translated classics, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,642,180 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\nKo-fi Shop 상품 등록 — PayPal 연결 완료(12-24). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "jakkawa": {
    "store_id": "jakkawa",
    "store_name": "작가와 (jakkawa)",
    "upload_mode": "browser_queue",
-   "queue_state": "needs_review_fix",
+   "queue_state": "queued_browser",
    "language": "ko",
    "copy_ready": true,
    "asset_pending": false,
@@ -764,8 +764,8 @@
     {
      "name": "classic_vol001_o_henry_kr.pdf",
      "kind": "pdf",
-     "bytes": 1655169,
-     "sha256": "00157f6b9a0ed5435f4ab9e689a9008c404d39f1de8e09d98d84113fa22f80fb"
+     "bytes": 1642180,
+     "sha256": "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada"
     },
     {
      "name": "cover_vol001_o_henry.png",
@@ -801,7 +801,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# 작가와 (jakkawa) 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\n오 헨리 베스트 단편선 (Selected Short Stories of O. Henry (Korean Edition)) — 10편 완역·해설·132쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 단편소설 / 고전문학\n\n## 태그\n오헨리, 단편선, 세계고전, 동방박사의선물, 마지막잎새, 반전소설, 완역본, 고전명작100, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,655,169 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\n무료·ISBN 무료 · 1회 등록으로 교보·예스24·알라딘·리디·북큐브 유통. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# 작가와 (jakkawa) 등록 카드 — 오 헨리 베스트 단편선\n\n## 제목\n오 헨리 베스트 단편선 (Selected Short Stories of O. Henry (Korean Edition)) — 10편 완역·해설·132쪽\n\n## 가격\n4900 KRW (예상 실수령 2940원 / 하한 1,000원)\n\n## 카테고리\n소설 > 영미소설 > 단편소설 / 고전문학\n\n## 태그\n오헨리, 단편선, 세계고전, 동방박사의선물, 마지막잎새, 반전소설, 완역본, 고전명작100, Studio Haebom\n\n## 본문 파일\nclassic_vol001_o_henry_kr.pdf (1,642,180 B), cover_vol001_o_henry.png (287,363 B), 01_부크크_유페이퍼_크몽_등록원고.md (6,339 B)\n\n## 표지\ncover_vol001_o_henry.png\n\n## 판매처 규칙\n무료·ISBN 무료 · 1회 등록으로 교보·예스24·알라딘·리디·북큐브 유통. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 4900 KRW 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "amazon-kdp": {
    "store_id": "amazon-kdp",
@@ -824,7 +824,7 @@
      {
       "name": "royalty_70",
       "net_usd": 2.3,
-      "net_krw": 3221,
+      "net_krw": 3222,
       "note": "70% − 전송비 $0.24 − W-8BEN 10% 보수"
      },
      {

@@ -267,8 +267,14 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(v1["pages"], 132)
         self.assertEqual(v1["price"]["krw"], 4900)
         self.assertEqual(v1["price"]["usd"], 3.99)
-        self.assertEqual(v1["review_status"], "fix_needed")
-        self.assertEqual(sorted(i["page"] for i in v1["review_issues"]), [5, 132])
+        self.assertEqual(v1["review_status"], "passed")
+        self.assertEqual(v1["review_issues"], [])
+        pdf = next(f for f in v1["files"] if f["kind"] == "pdf")
+        self.assertEqual(pdf["bytes"], 1642180)
+        self.assertEqual(pdf["sha256"], "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada")
+        self.assertIn("v2-fixed", pdf["workspace_path"])
+        ko = next(e for e in v1["editions"] if e["edition_id"] == "vol001-o-henry-ko")
+        self.assertEqual(ko["status"], "ready")
         self.assertTrue(v1["ai_disclosure_ko"])
         self.assertTrue(v1["pd_statement_ko"])
         self.assertEqual(v1["publisher_brand"], "Studio Haebom")
@@ -300,7 +306,7 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(len(items), 11)
         self.assertEqual(queue["counts"]["by_upload_mode"],
                          {"api_ready": 1, "browser_queue": 5, "needs_1time_auth": 5, "blocked": 0})
-        self.assertEqual(queue["counts"]["uploaded"], 0)
+        self.assertEqual(queue["counts"]["uploaded"], 1)
         for it in items:
             s = by[it["store_id"]]
             self.assertIn(s["status"], ("live_ready", "needs_1time_action"), it["id"])
@@ -312,26 +318,36 @@ class QueueTest(unittest.TestCase):
             self.assertIn(it["queue_state"], bd.QUEUE_STATES)
             for k in ("last_attempt_at", "live_url", "platform_product_id"):
                 self.assertIn(k, it)
-                self.assertIsNone(it[k], f"{it['id']} {k} 는 실제 업로드 전까지 null")
+            if it["store_id"] == "gumroad":
+                # 실제 LIVE 발행 완료(Gumroad API v2) — live_url·product_id 둘 다 있을 때만 uploaded
+                self.assertEqual(it["queue_state"], "uploaded")
+                self.assertTrue(it["live_url"])
+                self.assertTrue(it["platform_product_id"])
+                self.assertTrue(it["last_attempt_at"])
+            else:
+                for k in ("last_attempt_at", "live_url", "platform_product_id"):
+                    self.assertIsNone(it[k], f"{it['id']} {k} 는 실제 업로드 전까지 null")
+                self.assertNotIn("uploaded", it["queue_state"])
             self.assertIsNotNone(it["net"]["gate_net_krw"])
             self.assertGreaterEqual(it["net"]["gate_net_krw"], 1000, it["id"])
             self.assertTrue(it["listing_ref"])
-            self.assertNotIn("uploaded", it["queue_state"])
         ids = {it["store_id"] for it in items}
         self.assertNotIn("spotify-for-authors", ids)   # PD 정책 미확인 → PD 도서 큐 제외
         self.assertNotIn("voices-by-inaudio", ids)     # ORIGINAL_ONLY
         self.assertIn("lulu", ids)                     # 직판 전용 실측 편입
         self.assertEqual(sorted(i for i in ids if by[i]["status"] == "live_ready"),
                          ["bookk", "ctee", "gumroad", "jakkawa", "kofi", "payhip"])
-        # 상태: 검수 수정 대기 9 + 파일 확보 대기 2
-        self.assertEqual(queue["counts"]["by_queue_state"]["needs_review_fix"], 9)
-        self.assertEqual(queue["counts"]["by_queue_state"]["waiting_asset"], 2)
+        # v2 검수 PASS + Gumroad LIVE: 업로드 1 · 브라우저 대기 5 · 1회 인증 3 · 파일 확보 대기 2
+        self.assertEqual(queue["counts"]["by_queue_state"], {
+            "ready_for_api": 0, "queued_browser": 5, "needs_1time_auth": 3, "waiting_asset": 2,
+            "needs_review_fix": 0, "uploaded": 1, "failed": 0, "blocked": 0})
 
     def test_edition_levels(self):
         _, _, queue, _ = load_all()
         by_id = {it["id"]: it for it in queue["items"]}
         self.assertEqual(by_id["vol001-o-henry-ko__gumroad"]["upload_mode"], "api_ready")
-        self.assertEqual(by_id["vol001-o-henry-ko__gumroad"]["queue_state"], "needs_review_fix")
+        self.assertEqual(by_id["vol001-o-henry-ko__gumroad"]["queue_state"], "uploaded")
+        self.assertTrue(by_id["vol001-o-henry-ko__gumroad"]["live_url"].startswith("https://"))
         self.assertEqual(by_id["vol001-o-henry-ko__lulu"]["upload_mode"], "needs_1time_auth")
         self.assertEqual(by_id["vol001-o-henry-ko__upaper"]["upload_mode"], "needs_1time_auth")
         kdp = by_id["vol001-o-henry-en__amazon-kdp"]
@@ -598,17 +614,27 @@ class DispatcherTest(unittest.TestCase):
         return b
 
     def test_dry_run_default_and_guard_blocks_review(self):
-        ev = ud.evaluate_item(self.item, self.by["gumroad"], self.book, self.listing, self.empty_ledger, description_md=self.desc)
+        # 검수 미통과(fix_needed) 사본은 하드가드가 차단한다
+        blocked = copy.deepcopy(self.book)
+        blocked["review_status"] = "fix_needed"
+        blocked["review_issues"] = [{"page": 5, "issue": "차례 점선", "severity": "must_fix"}]
+        for e in blocked["editions"]:
+            if e["edition_id"] == "vol001-o-henry-ko":
+                e["status"] = "fix_needed"
+        ev = ud.evaluate_item(self.item, self.by["gumroad"], blocked, self.listing, self.empty_ledger, description_md=self.desc)
         self.assertFalse(ev["allowed"])
         self.assertIn("review_not_passed", ev["reasons"])
         self.assertEqual(ev["guards"]["effective_daily_cap"], 1)
         self.assertEqual(ev["guards"]["upload_cooldown_minutes"], 1440)
-        # dry-run 은 네트워크 0건
+        # 현재 도서(v2 검수 PASS)는 빈 원장에서 review_not_passed 없이 통과
+        ev2 = ud.evaluate_item(self.item, self.by["gumroad"], self.book, self.listing, self.empty_ledger, description_md=self.desc)
+        self.assertNotIn("review_not_passed", ev2["reasons"])
+        # dry-run 은 네트워크 0건 · uploaded_api 액션 0건
         self.assertEqual(ud.main(["--json"]), 0)
         rep = bd.load_json(ud.REPORT_FILE)
         self.assertEqual(rep["network_calls"], 0)
         self.assertIn(rep["mode"], ("dry_run", "dry_run_no_token"))
-        self.assertEqual(rep["would_upload"], 0)
+        self.assertFalse(any(r["action"] == "uploaded_api" for r in rep["results"]))
 
     def test_guard_allows_only_when_review_passed(self):
         b = self.passed_copy()

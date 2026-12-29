@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T13:57:42+09:00",
+ "generated_at": "2026-12-29T14:40:33+09:00",
  "usd_krw": 1400,
  "min_net_krw": 1000,
  "rule": "플랫폼 수수료 + 결제수수료 + W-8BEN 10%(보수) + KDP 전송비($0.15/MB) 공제 후 실수령 1,000원 이상. 미달 시 자동 상향.",
@@ -62,7 +62,7 @@
     "krw": 4900,
     "usd": 3.99
    },
-   "file_mb": 1.58,
+   "file_mb": 1.57,
    "channels": [
     {
      "store_id": "upaper",
@@ -310,7 +310,7 @@
       {
        "name": "royalty_70",
        "net_usd": 2.3,
-       "net_krw": 3221,
+       "net_krw": 3222,
        "note": "70% − 전송비 $0.24 − W-8BEN 10% 보수"
       },
       {

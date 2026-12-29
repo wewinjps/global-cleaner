@@ -1038,11 +1038,22 @@ def verify_all(strict_html=True):
     else:
         if v1.get("pages") != 132 or abs(v1.get("price", {}).get("krw", 0) - 4900) > 0 or abs(v1.get("price", {}).get("usd", 0) - 3.99) > 1e-6:
             err("acquired[vol001-o-henry]: 132쪽·4,900원·$3.99 불일치")
-        if v1.get("review_status") != "fix_needed":
-            err("acquired[vol001-o-henry]: review_status 는 fix_needed 여야 함")
-        pages = sorted(i.get("page") for i in v1.get("review_issues", []))
-        if pages != [5, 132]:
-            err(f"acquired[vol001-o-henry]: 검수 이슈 페이지 {pages} != [5,132]")
+        # v2 수정본 검수 PASS(2026-12-29): p.5 차례 점선·p.132 판권지 수정 확인
+        if v1.get("review_status") != "passed":
+            err("acquired[vol001-o-henry]: review_status 는 passed 여야 함 (v2 검수 PASS)")
+        if v1.get("review_issues"):
+            err(f"acquired[vol001-o-henry]: review_issues 는 비어 있어야 함 {v1.get('review_issues')}")
+        v1_pdf = next((f for f in v1.get("files", []) if f.get("kind") == "pdf"), None)
+        if not v1_pdf:
+            err("acquired[vol001-o-henry]: PDF 파일 레코드 없음")
+        else:
+            if v1_pdf.get("bytes") != 1642180 or v1_pdf.get("sha256") != "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada":
+                err("acquired[vol001-o-henry]: v2 PDF bytes/sha256 불일치")
+            if "v2-fixed" not in str(v1_pdf.get("workspace_path", "")):
+                err("acquired[vol001-o-henry]: v2 PDF workspace_path 불일치")
+        v1_ed = next((e for e in v1.get("editions", []) if e.get("edition_id") == "vol001-o-henry-ko"), None)
+        if not v1_ed or v1_ed.get("status") != "ready":
+            err("acquired[vol001-o-henry]: 국문판 edition status 는 ready 여야 함")
         for f in v1.get("files", []):
             if not re.fullmatch(r"[0-9a-f]{64}", f.get("sha256", "")):
                 err(f"acquired[vol001]: sha256 형식 오류 {f.get('name')}")
