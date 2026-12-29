@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T14:43:35+09:00",
- "updated_at_kst": "2026-12-29 14:43 KST",
+ "generated_at": "2026-12-29T15:56:41+09:00",
+ "updated_at_kst": "2026-12-29 15:56 KST",
  "app": "세계 (글로벌클리너) — K2 도서 판매처·입점 전담 파이프",
  "public_url": "https://wewinjps.github.io/global-cleaner/books.html",
  "division_of_labor": [
@@ -33,15 +33,15 @@
   ]
  },
  "kpi": {
-  "acquired_books": 1,
+  "acquired_books": 10,
   "catalog_master": 100,
   "storefronts_total": 175,
   "live_storefronts": 6,
   "needs_1time_action_accounts": 6,
   "needs_1time_action_storefronts": 11,
-  "upload_queue_total": 11,
+  "upload_queue_total": 110,
   "upload_queue_uploaded": 1,
-  "upload_queue_not_uploaded": 10,
+  "upload_queue_not_uploaded": 109,
   "forbidden_hard_blocked": 7,
   "blocked_or_paid": 33,
   "original_only": 1,
@@ -66,17 +66,18 @@
  },
  "queue": {
   "by_upload_mode": {
-   "api_ready": 1,
-   "browser_queue": 5,
-   "needs_1time_auth": 5,
+   "api_ready": 10,
+   "browser_queue": 50,
+   "needs_1time_auth": 50,
    "blocked": 0
   },
   "by_queue_state": {
    "ready_for_api": 0,
-   "queued_browser": 5,
-   "needs_1time_auth": 3,
-   "waiting_asset": 2,
-   "needs_review_fix": 0,
+   "ready_for_next_day": 8,
+   "queued_browser": 45,
+   "needs_1time_auth": 27,
+   "waiting_asset": 20,
+   "needs_review_fix": 9,
    "uploaded": 1,
    "failed": 0,
    "blocked": 0
@@ -119,7 +120,7 @@
  ],
  "catalog": {
   "total": 100,
-  "acquired": 1,
+  "acquired": 10,
   "stats": {
    "total": 100,
    "batches": 10,
@@ -205,6 +206,297 @@
     }
    ],
    "tier": "standard"
+  },
+  {
+   "book_id": "vol002-poe",
+   "title_kr": "에드거 앨런 포 미스터리·공포 단편선",
+   "title_en": "Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 136,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol002_poe_kr.pdf",
+     "kind": "pdf",
+     "bytes": 1876493
+    },
+    {
+     "name": "cover_vol002_poe.png",
+     "kind": "cover",
+     "bytes": 404293
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 6191
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol003-sherlock",
+   "title_kr": "셜록 홈즈 베스트 단편선",
+   "title_en": "Selected Short Stories of Sherlock Holmes (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 176,
+   "price": {
+    "krw": 6900,
+    "usd": 4.99
+   },
+   "files": [
+    {
+     "name": "classic_vol003_sherlock_kr.pdf",
+     "kind": "pdf",
+     "bytes": 1689259
+    },
+    {
+     "name": "cover_vol003_sherlock.png",
+     "kind": "cover",
+     "bytes": 267698
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 8603
+    }
+   ],
+   "tier": "featured"
+  },
+  {
+   "book_id": "vol004-maupassant",
+   "title_kr": "모파상 베스트 단편선",
+   "title_en": "Selected Short Stories of Guy de Maupassant (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 163,
+   "price": {
+    "krw": 6900,
+    "usd": 4.99
+   },
+   "files": [
+    {
+     "name": "classic_vol004_maupassant_kr.pdf",
+     "kind": "pdf",
+     "bytes": 3522456
+    },
+    {
+     "name": "cover_vol004_maupassant.png",
+     "kind": "cover",
+     "bytes": 580020
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 7491
+    }
+   ],
+   "tier": "featured"
+  },
+  {
+   "book_id": "vol005-kafka",
+   "title_kr": "프란츠 카프카 변신 외 단편선",
+   "title_en": "The Metamorphosis and Other Stories — Franz Kafka (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 118,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic_vol005_kafka_kr.pdf",
+     "kind": "pdf",
+     "bytes": 2136364
+    },
+    {
+     "name": "cover_vol005_kafka.png",
+     "kind": "cover",
+     "bytes": 143955
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 5470
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol006-chekhov",
+   "title_kr": "안톤 체호프 베스트 단편선",
+   "title_en": "Best Short Stories of Anton Chekhov (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 104,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "고전명작_006권_안톤체호프_베스트단편선.pdf",
+     "kind": "pdf",
+     "bytes": 3284566
+    },
+    {
+     "name": "cover_vol006_chekhov.png",
+     "kind": "cover",
+     "bytes": 1882585
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 5703
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol007-wilde",
+   "title_kr": "오스카 와일드 단편선",
+   "title_en": "Selected Tales of Oscar Wilde (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 124,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
+     "kind": "pdf",
+     "bytes": 1839393
+    },
+    {
+     "name": "cover_vol007_wilde.png",
+     "kind": "cover",
+     "bytes": 432726
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 7188
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol008-jack-london",
+   "title_kr": "잭 런던 베스트 단편선",
+   "title_en": "Best Short Stories of Jack London (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 106,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol008-jack-london-kr.pdf",
+     "kind": "pdf",
+     "bytes": 1475504
+    },
+    {
+     "name": "cover_vol008_jack_london.png",
+     "kind": "cover",
+     "bytes": 319111
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 6378
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol009-tolstoy",
+   "title_kr": "톨스토이 사람은 무엇으로 사는가 외 단편선",
+   "title_en": "What Men Live By and Other Stories — Leo Tolstoy (Korean Edition)",
+   "review_status": "passed",
+   "review_issues": [],
+   "pages": 133,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "files": [
+    {
+     "name": "classic-vol009-tolstoy-kr.pdf",
+     "kind": "pdf",
+     "bytes": 1764870
+    },
+    {
+     "name": "cover_vol009_tolstoy.png",
+     "kind": "cover",
+     "bytes": 642065
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 5752
+    }
+   ],
+   "tier": "standard"
+  },
+  {
+   "book_id": "vol010-kim-yujeong",
+   "title_kr": "김유정 동백꽃·봄봄 외 단편선",
+   "title_en": "Kim Yujeong — Dongbaekkkot, Bomm and Other Stories (Korean Edition)",
+   "review_status": "fix_needed",
+   "review_issues": [
+    {
+     "page": 4,
+     "issue": "차례 페이지 번호가 전부 ‘—’로 미확정 — 본문 미삽입 상태",
+     "severity": "must_fix"
+    },
+    {
+     "page": 5,
+     "issue": "p.5~12 8편 본문이 모두 ‘원문 삽입 위치 (story-0X)’ 플레이스홀더로 비어 있음",
+     "severity": "must_fix"
+    },
+    {
+     "page": 14,
+     "issue": "제출 PDF가 14쪽 layout_preview뿐 — README 목표 ‘100쪽 이상 완성본’ 아님 (HTML도 21KB 껍데기)",
+     "severity": "must_fix"
+    },
+    {
+     "page": 1,
+     "issue": "미국 95년 룰: 수록작 초판 1933~1937년 → 미국 PD는 2029~2033년 (KR만 PD) — 글로벌 스토어 판매 금지",
+     "severity": "note"
+    }
+   ],
+   "pages": 14,
+   "price": {
+    "krw": 2900,
+    "usd": 2.99
+   },
+   "files": [
+    {
+     "name": "classic-vol010-kim-yujeong-kr_layout_preview.pdf",
+     "kind": "pdf",
+     "bytes": 1135317
+    },
+    {
+     "name": "cover_vol010_kim_yujeong.png",
+     "kind": "cover",
+     "bytes": 253397
+    },
+    {
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "kind": "manuscript_md",
+     "bytes": 4721
+    }
+   ],
+   "tier": "light"
   }
  ],
  "discovery": {

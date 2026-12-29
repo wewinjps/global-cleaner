@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T14:43:33+09:00",
+ "generated_at": "2026-12-29T15:56:33+09:00",
  "source": {
   "pack": "deliverables/classics-100/extracted/classics-100-master-catalog/classics_100_catalog.csv",
   "tracker": "deliverables/classics-100/TRACKER.md",
@@ -2926,6 +2926,105 @@
     "usd": 3.99
    },
    "file": "data/book-distribution/acquired/vol001-o-henry.json"
+  },
+  {
+   "book_id": "vol002-poe",
+   "title_kr": "에드거 앨런 포 미스터리·공포 단편선",
+   "review_status": "passed",
+   "pages": 136,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol002-poe.json"
+  },
+  {
+   "book_id": "vol003-sherlock",
+   "title_kr": "셜록 홈즈 베스트 단편선",
+   "review_status": "passed",
+   "pages": 176,
+   "price": {
+    "krw": 6900,
+    "usd": 4.99
+   },
+   "file": "data/book-distribution/acquired/vol003-sherlock.json"
+  },
+  {
+   "book_id": "vol004-maupassant",
+   "title_kr": "모파상 베스트 단편선",
+   "review_status": "passed",
+   "pages": 163,
+   "price": {
+    "krw": 6900,
+    "usd": 4.99
+   },
+   "file": "data/book-distribution/acquired/vol004-maupassant.json"
+  },
+  {
+   "book_id": "vol005-kafka",
+   "title_kr": "프란츠 카프카 변신 외 단편선",
+   "review_status": "passed",
+   "pages": 118,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol005-kafka.json"
+  },
+  {
+   "book_id": "vol006-chekhov",
+   "title_kr": "안톤 체호프 베스트 단편선",
+   "review_status": "passed",
+   "pages": 104,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol006-chekhov.json"
+  },
+  {
+   "book_id": "vol007-wilde",
+   "title_kr": "오스카 와일드 단편선",
+   "review_status": "passed",
+   "pages": 124,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol007-wilde.json"
+  },
+  {
+   "book_id": "vol008-jack-london",
+   "title_kr": "잭 런던 베스트 단편선",
+   "review_status": "passed",
+   "pages": 106,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol008-jack-london.json"
+  },
+  {
+   "book_id": "vol009-tolstoy",
+   "title_kr": "톨스토이 사람은 무엇으로 사는가 외 단편선",
+   "review_status": "passed",
+   "pages": 133,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol009-tolstoy.json"
+  },
+  {
+   "book_id": "vol010-kim-yujeong",
+   "title_kr": "김유정 동백꽃·봄봄 외 단편선",
+   "review_status": "fix_needed",
+   "pages": 14,
+   "price": {
+    "krw": 2900,
+    "usd": 2.99
+   },
+   "file": "data/book-distribution/acquired/vol010-kim-yujeong.json"
   }
  ],
  "acquired_books": [
@@ -3238,6 +3337,2440 @@
    },
    "last_attempt_at": "2026-12-29T14:43:33+09:00",
    "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol002-poe",
+   "series": "고전 명작 단편선",
+   "series_no": 2,
+   "vol_no": "vol002",
+   "batch": "고전 명작 단편선 시리즈 vol002 (제미나이 제작)",
+   "genre_group": "미스터리/추리",
+   "title_kr": "에드거 앨런 포 미스터리·공포 단편선",
+   "title_en": "Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)",
+   "original_title": "Tales of Mystery & Terror",
+   "author_kr": "에드거 앨런 포",
+   "author_en": "Edgar Allan Poe",
+   "death_year": 1849,
+   "is_pd": true,
+   "pd_basis": "에드거 앨런 포(Edgar Allan Poe, 1809–1849) 1849년 별세 — 대한민국 사후 70년 기준 PD. 수록 8편 초판 1839~1846년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원문(Wikisource)만 기초로 신규 완역.",
+   "pd_notes": "KR: 사후 70년 만료(1970년 이전). US: 전 수록작 초판 1839~1846년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 136,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 영문 퍼블릭 도메인 원문과의 철저한 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 웹툴마켓에서 제작했습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자 에드거 앨런 포(Edgar Allan Poe, 1809–1849)는 1849년 별세하여 대한민국 저작권법 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 검증된 영문 PD 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: Edgar Allan Poe (1809–1849) died in 1849; all eight stories were first published between 1839 and 1846 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (Wikisource); no existing Korean translation was consulted.",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 136쪽 · 1,876,493 B · sha256 7ce3887bd1b514f9… · 추출 86,067자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 136,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "136쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic_vol002_poe_kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol002-poe/extracted/classic_vol002_poe_kr.pdf",
+     "bytes": 1876493,
+     "sha256": "7ce3887bd1b514f9d95b199f7223f5ae7865dfbbef4766f4656daeb2d037c774",
+     "available": true,
+     "public_path": null,
+     "pages": 136,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol002_poe.png",
+     "workspace_path": "deliverables/classics-100/vol002-poe/extracted/cover_vol002_poe.png",
+     "bytes": 404293,
+     "sha256": "f46c568edef9691f73aed17e3fdb9fe337f1c70a52ef82f5834a6b7650c6f471",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol002-poe/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 6191,
+     "sha256": "b65a60ec6e2bff11f2e5c0aba5b311db909bfaf2e6220531d0225950bec38919",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic_vol002_poe_kr.pdf",
+   "cover": "cover_vol002_poe.png",
+   "editions": [
+    {
+     "edition_id": "vol002-poe-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic_vol002_poe_kr.pdf",
+      "cover_vol002_poe.png"
+     ],
+     "note": "국문 PDF 136쪽(1,876,493 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol002-poe-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol002-poe-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "검은 고양이",
+     "original_title": "The Black Cat",
+     "page": 6
+    },
+    {
+     "no": 2,
+     "title_kr": "고자질하는 심장",
+     "original_title": "The Tell-Tale Heart",
+     "page": 21
+    },
+    {
+     "no": 3,
+     "title_kr": "어셔 가의 몰락",
+     "original_title": "The Fall of the House of Usher",
+     "page": 31
+    },
+    {
+     "no": 4,
+     "title_kr": "붉은 죽음의 가면",
+     "original_title": "The Masque of the Red Death",
+     "page": 57
+    },
+    {
+     "no": 5,
+     "title_kr": "아몬틸라도의 술통",
+     "original_title": "The Cask of Amontillado",
+     "page": 67
+    },
+    {
+     "no": 6,
+     "title_kr": "구덩이와 진자",
+     "original_title": "The Pit and the Pendulum",
+     "page": 80
+    },
+    {
+     "no": 7,
+     "title_kr": "도둑맞은 편지",
+     "original_title": "The Purloined Letter",
+     "page": 102
+    },
+    {
+     "no": 8,
+     "title_kr": "타원형 초상화",
+     "original_title": "The Oval Portrait",
+     "page": 128
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "작가 소개 및 연보",
+     "original_title": "Edgar Allan Poe (1809–1849)",
+     "page": 134
+    },
+    {
+     "title_kr": "원문 출처 및 퍼블릭 도메인 목록",
+     "original_title": "Sources & Public Domain",
+     "page": 135
+    },
+    {
+     "title_kr": "판권지",
+     "original_title": "Colophon",
+     "page": 136
+    }
+   ],
+   "listing": {
+    "headline_ko": "어둠의 심연과 치밀한 추리의 탄생 — 에드거 앨런 포 대표 단편 8선 신규 완역본",
+    "blurb_ko": "에드거 앨런 포의 단편은 단순한 괴담이나 공포물이 아닙니다. 그가 19세기 중엽의 어두운 잉크로 그려 낸 것은 유령의 성이나 피 묻은 칼날 너머, 인간 이성이 가장 취약해지는 내면의 심연입니다.\n\n《에드거 앨런 포 미스터리·공포 단편선》은 고딕 공포의 정수로 꼽히는 〈검은 고양이〉, 〈고자질하는 심장〉, 〈어셔 가의 몰락〉, 〈붉은 죽음의 가면〉, 〈아몬틸라도의 술통〉, 〈구덩이와 진자〉, 〈타원형 초상화〉와 더불어 현대 추리문학의 원형인 〈도둑맞은 편지〉까지 여덟 편의 대표작을 생략 없는 완역본으로 묶었습니다. 기존 한국어 번역본을 일체 참조하지 않고 검증된 영문 퍼블릭 도메인 원문만을 바탕으로 새롭게 번역했습니다.",
+    "highlights_ko": [
+     "대표 단편 8편 전편 완역 — 〈어셔 가의 몰락〉 속 시와 액자 소설까지 누락 없이 번역",
+     "작품별 해설 & 어휘·배경 메모 — 고딕 문학의 상징과 시대적 맥락 풀이",
+     "편안한 종이책급 A5 조판(136쪽) — Noto Serif CJK KR 10.6pt, 행간 1.84, 어절 단위 줄바꿈",
+     "부록 — 작가 소개 및 연보(1809–1849), 원문 출처 및 퍼블릭 도메인 목록, 판권지"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 136 pages, 8 complete stories in Korean. Edgar Allan Poe's essential tales of mystery and terror, freshly translated from verified public-domain English sources (Wikisource). No existing Korean translation was consulted.\n\nThe book pairs gothic horror landmarks with the origin of modern detective fiction: The Black Cat, The Tell-Tale Heart, The Fall of the House of Usher, The Masque of the Red Death, The Cask of Amontillado, The Pit and the Pendulum, The Purloined Letter and The Oval Portrait — each with an editorial note, a vocabulary memo, an author chronology and a full list of public-domain sources.",
+    "highlights_en": [
+     "8 complete, unabridged stories — The Black Cat, The Tell-Tale Heart, The Fall of the House of Usher, The Masque of the Red Death, The Cask of Amontillado, The Pit and the Pendulum, The Purloined Letter, The Oval Portrait",
+     "Story-by-story commentary and vocabulary notes on gothic symbols and setting",
+     "Readable A5 layout (136 pages) with generous leading and clean Korean typography",
+     "Appendices: author chronology, verified public-domain source list, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "검은 고양이",
+      "original_title": "The Black Cat",
+      "page": 6
+     },
+     {
+      "no": 2,
+      "title_kr": "고자질하는 심장",
+      "original_title": "The Tell-Tale Heart",
+      "page": 21
+     },
+     {
+      "no": 3,
+      "title_kr": "어셔 가의 몰락",
+      "original_title": "The Fall of the House of Usher",
+      "page": 31
+     },
+     {
+      "no": 4,
+      "title_kr": "붉은 죽음의 가면",
+      "original_title": "The Masque of the Red Death",
+      "page": 57
+     },
+     {
+      "no": 5,
+      "title_kr": "아몬틸라도의 술통",
+      "original_title": "The Cask of Amontillado",
+      "page": 67
+     },
+     {
+      "no": 6,
+      "title_kr": "구덩이와 진자",
+      "original_title": "The Pit and the Pendulum",
+      "page": 80
+     },
+     {
+      "no": 7,
+      "title_kr": "도둑맞은 편지",
+      "original_title": "The Purloined Letter",
+      "page": 102
+     },
+     {
+      "no": 8,
+      "title_kr": "타원형 초상화",
+      "original_title": "The Oval Portrait",
+      "page": 128
+     }
+    ],
+    "keywords_ko": [
+     "에드거 앨런 포",
+     "검은 고양이",
+     "고자질하는 심장",
+     "어셔 가의 몰락",
+     "붉은 죽음의 가면",
+     "아몬틸라도의 술통",
+     "구덩이와 진자",
+     "도둑맞은 편지",
+     "타원형 초상화",
+     "고딕 공포",
+     "추리소설 고전",
+     "고전 명작 단편선",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Edgar Allan Poe",
+     "The Black Cat",
+     "The Tell-Tale Heart",
+     "The Fall of the House of Usher",
+     "The Masque of the Red Death",
+     "The Cask of Amontillado",
+     "The Pit and the Pendulum",
+     "The Purloined Letter",
+     "The Oval Portrait",
+     "gothic horror",
+     "classic mystery",
+     "Korean edition",
+     "public domain",
+     "translated classics",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 영미소설 > 추리/미스터리/공포 / 세계문학 고전",
+    "category_en": "Fiction > Mystery & Detective / Horror / Classics",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol002, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol003-sherlock",
+   "series": "고전 명작 단편선",
+   "series_no": 3,
+   "vol_no": "vol003",
+   "batch": "고전 명작 단편선 시리즈 vol003 (제미나이 제작)",
+   "genre_group": "미스터리/추리",
+   "title_kr": "셜록 홈즈 베스트 단편선",
+   "title_en": "Selected Short Stories of Sherlock Holmes (Korean Edition)",
+   "original_title": "Selected Short Stories of Sherlock Holmes",
+   "author_kr": "아서 코난 도일",
+   "author_en": "Arthur Conan Doyle",
+   "death_year": 1930,
+   "is_pd": true,
+   "pd_basis": "아서 코난 도일(Arthur Conan Doyle, 1859–1930) 1930년 별세 — 대한민국 사후 70년 기준 PD(2001년 만료). 수록 5편 초판 1891~1892년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 영문 PD 원문(Wikisource 1892 Harper & Brothers 판·The Strand Magazine)만 기초로 신규 완역.",
+   "pd_notes": "KR: 사후 70년 만료(2001년). US: 전 수록작 초판 1891~1892년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 176,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 원문 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자 아서 코난 도일(Arthur Conan Doyle, 1859–1930)은 1930년 별세하여 사후 70년 이상 경과하였으며, 수록된 모든 원작 텍스트는 대한민국 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 검증된 1892년 영문 PD 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: Arthur Conan Doyle (1859–1930) died in 1930; all five stories were first published in 1891–1892 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (1892 Harper & Brothers edition, The Strand Magazine via Wikisource).",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 176쪽 · 1,689,259 B · sha256 3955691b666706c5… · 추출 124,243자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(5편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 176,
+   "price": {
+    "tier": "featured",
+    "tier_label": "장편·고급 (160~239쪽 · 심화 주석·삽화·부록)",
+    "krw": 6900,
+    "usd": 4.99,
+    "bundle_krw": 8900,
+    "bundle_usd": 6.99,
+    "basis": "176쪽 = 장편·고급 (160~239쪽 · 심화 주석·삽화·부록) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic_vol003_sherlock_kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol003-sherlock/extracted/classic_vol003_sherlock_kr.pdf",
+     "bytes": 1689259,
+     "sha256": "3955691b666706c57c150f2a8ed3f02205f61f5e35a6d6d12d244a2ec98cb597",
+     "available": true,
+     "public_path": null,
+     "pages": 176,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol003_sherlock.png",
+     "workspace_path": "deliverables/classics-100/vol003-sherlock/extracted/cover_vol003_sherlock.png",
+     "bytes": 267698,
+     "sha256": "2e4541c461d73d91117f15fc1dac05cc25b23de6c94a5c46c1d1d34a816ee910",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol003-sherlock/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 8603,
+     "sha256": "4157aef68945ebff7e30711e9f3f79b9ce2d919fddc18b4f19d635577e36a9e8",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic_vol003_sherlock_kr.pdf",
+   "cover": "cover_vol003_sherlock.png",
+   "editions": [
+    {
+     "edition_id": "vol003-sherlock-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic_vol003_sherlock_kr.pdf",
+      "cover_vol003_sherlock.png"
+     ],
+     "note": "국문 PDF 176쪽(1,689,259 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol003-sherlock-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol003-sherlock-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "보헤미아의 스캔들",
+     "original_title": "A Scandal in Bohemia",
+     "page": 6
+    },
+    {
+     "no": 2,
+     "title_kr": "붉은 머리 연맹",
+     "original_title": "The Red-Headed League",
+     "page": 43
+    },
+    {
+     "no": 3,
+     "title_kr": "다섯 개의 오렌지 씨앗",
+     "original_title": "The Five Orange Pips",
+     "page": 78
+    },
+    {
+     "no": 4,
+     "title_kr": "푸른 카벙클의 모험",
+     "original_title": "The Adventure of the Blue Carbuncle",
+     "page": 106
+    },
+    {
+     "no": 5,
+     "title_kr": "얼룩 끈의 모험",
+     "original_title": "The Adventure of the Speckled Band",
+     "page": 137
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "작가 소개 및 연보",
+     "original_title": "Arthur Conan Doyle (1859–1930)",
+     "page": 174
+    },
+    {
+     "title_kr": "원문 출처 및 퍼블릭 도메인 목록",
+     "original_title": "Public Domain Sources & Citations",
+     "page": 175
+    },
+    {
+     "title_kr": "판권 정보",
+     "original_title": "Colophon",
+     "page": 176
+    }
+   ],
+   "listing": {
+    "headline_ko": "안개 낀 런던 베이커가 221B에서 시작되는 가장 매혹적인 추리 고전 — 1892년 오리지널 영문 원문으로 새롭게 완역한 셜록 홈즈 대표 단편 5편",
+    "blurb_ko": "아서 코난 도일이 1892년 《셜록 홈즈의 모험(The Adventures of Sherlock Holmes)》에 발표한 초기 대표작 가운데 추리 문학사에서 가장 사랑받는 다섯 편을 엄선해, 19세기 영문 오리지널 텍스트를 바탕으로 처음부터 새롭게 완역했습니다.\n\n〈보헤미아의 스캔들〉의 아이린 애들러, 〈붉은 머리 연맹〉의 기묘한 구인 광고, 〈다섯 개의 오렌지 씨앗〉의 연쇄 죽음, 〈푸른 카벙클의 모험〉의 크리스마스 거위, 그리고 도일 스스로 최고작으로 꼽은 〈얼룩 끈의 모험〉까지 — 불필요한 축약 없이 원작의 치밀한 논리 전개와 빅토리아 시대 런던의 분위기를 온전히 살렸습니다.",
+    "highlights_ko": [
+     "대표 단편 5편 전편 완역 — 보헤미아의 스캔들 · 붉은 머리 연맹 · 다섯 개의 오렌지 씨앗 · 푸른 카벙클의 모험 · 얼룩 끈의 모험",
+     "100% 원문 기반 신규 완역 — 1892년 영문 초판 계열 원문(Wikisource) 직접 번역",
+     "깔끔한 한글 A5 조판(176쪽) — 어절 단위 줄바꿈, 2-pass 검증 목차, 1.84 행간",
+     "부록 — 작가 소개 및 연보, 수록작 원문 출처 및 퍼블릭 도메인 안내, 판권 정보"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 176 pages, 5 complete stories in Korean. Five landmark Sherlock Holmes tales from The Adventures of Sherlock Holmes (1892), freshly translated from verified public-domain English sources (Wikisource). No existing Korean translation was consulted.\n\nContents: A Scandal in Bohemia, The Red-Headed League, The Five Orange Pips, The Adventure of the Blue Carbuncle and The Adventure of the Speckled Band — with an author chronology, a full list of public-domain sources and a colophon.",
+    "highlights_en": [
+     "5 complete, unabridged stories — A Scandal in Bohemia, The Red-Headed League, The Five Orange Pips, The Adventure of the Blue Carbuncle, The Adventure of the Speckled Band",
+     "Fresh translation from the 1892 English public-domain text",
+     "Clean A5 layout (176 pages) with generous leading and verified table of contents",
+     "Appendices: author chronology, public-domain source list, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "보헤미아의 스캔들",
+      "original_title": "A Scandal in Bohemia",
+      "page": 6
+     },
+     {
+      "no": 2,
+      "title_kr": "붉은 머리 연맹",
+      "original_title": "The Red-Headed League",
+      "page": 43
+     },
+     {
+      "no": 3,
+      "title_kr": "다섯 개의 오렌지 씨앗",
+      "original_title": "The Five Orange Pips",
+      "page": 78
+     },
+     {
+      "no": 4,
+      "title_kr": "푸른 카벙클의 모험",
+      "original_title": "The Adventure of the Blue Carbuncle",
+      "page": 106
+     },
+     {
+      "no": 5,
+      "title_kr": "얼룩 끈의 모험",
+      "original_title": "The Adventure of the Speckled Band",
+      "page": 137
+     }
+    ],
+    "keywords_ko": [
+     "셜록 홈즈",
+     "아서 코난 도일",
+     "보헤미아의 스캔들",
+     "붉은 머리 연맹",
+     "다섯 개의 오렌지 씨앗",
+     "푸른 카벙클의 모험",
+     "얼룩 끈의 모험",
+     "추리소설",
+     "고전 명작 단편선",
+     "완역본",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Sherlock Holmes",
+     "Arthur Conan Doyle",
+     "A Scandal in Bohemia",
+     "The Red-Headed League",
+     "The Five Orange Pips",
+     "The Blue Carbuncle",
+     "The Speckled Band",
+     "classic detective fiction",
+     "Korean edition",
+     "public domain",
+     "translated classics",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 추리/미스터리 > 영미소설 / 고전명작",
+    "category_en": "Fiction > Mystery & Detective / Classics",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol003, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol004-maupassant",
+   "series": "고전 명작 단편선",
+   "series_no": 4,
+   "vol_no": "vol004",
+   "batch": "고전 명작 단편선 시리즈 vol004 (제미나이 제작)",
+   "genre_group": "세계 문학",
+   "title_kr": "모파상 베스트 단편선",
+   "title_en": "Selected Short Stories of Guy de Maupassant (Korean Edition)",
+   "original_title": "Selected Short Stories of Guy de Maupassant",
+   "author_kr": "기 드 모파상",
+   "author_en": "Guy de Maupassant",
+   "death_year": 1893,
+   "is_pd": true,
+   "pd_basis": "기 드 모파상(Guy de Maupassant, 1850–1893) 1893년 별세 — 대한민국 사후 70년 기준 PD. 수록 7편 초판 1879~1887년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원문(Wikisource·Project Gutenberg)만 기초로 신규 완역.",
+   "pd_notes": "KR: 사후 70년 만료(1964년). US: 전 수록작 초판 1879~1887년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 163,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "본 도서는 검증된 퍼블릭 도메인 영문 원문을 바탕으로 인공지능(AI) 보조 번역 기술을 활용하여 초역을 작성한 뒤, 문맥·어조·고유명사·한국어 어문 규범을 면밀히 검토하고 다듬어 편집한 웹툴마켓 오리지널 한국어 완역본입니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자 기 드 모파상(Guy de Maupassant, 1850–1893)은 1893년 타계하여 대한민국 저작권법(사후 70년) 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 검증된 영문 PD 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: Guy de Maupassant (1850–1893) died in 1893; all seven stories were first published between 1879 and 1887 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (Wikisource, Project Gutenberg).",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 163쪽 · 3,522,456 B · sha256 cc000488bf6a1f4b… · 추출 111,798자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(7편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 163,
+   "price": {
+    "tier": "featured",
+    "tier_label": "장편·고급 (160~239쪽 · 심화 주석·삽화·부록)",
+    "krw": 6900,
+    "usd": 4.99,
+    "bundle_krw": 8900,
+    "bundle_usd": 6.99,
+    "basis": "163쪽 = 장편·고급 (160~239쪽 · 심화 주석·삽화·부록) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic_vol004_maupassant_kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol004-maupassant/extracted/classic_vol004_maupassant_kr.pdf",
+     "bytes": 3522456,
+     "sha256": "cc000488bf6a1f4b3d62bfd6a7f0e19144f2fec13abd74b637ca6b1dd25b2f47",
+     "available": true,
+     "public_path": null,
+     "pages": 163,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol004_maupassant.png",
+     "workspace_path": "deliverables/classics-100/vol004-maupassant/extracted/cover_vol004_maupassant.png",
+     "bytes": 580020,
+     "sha256": "ed7a877698b7f3e5dfddf857882f79cf068ec2b0e44328dc67ae4ff9d18ad737",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol004-maupassant/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 7491,
+     "sha256": "10cdf496a90db65ad569ee21dcc0fd4b92df02e3d68f8055a710805e4ab3f037",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic_vol004_maupassant_kr.pdf",
+   "cover": "cover_vol004_maupassant.png",
+   "editions": [
+    {
+     "edition_id": "vol004-maupassant-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic_vol004_maupassant_kr.pdf",
+      "cover_vol004_maupassant.png"
+     ],
+     "note": "국문 PDF 163쪽(3,522,456 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol004-maupassant-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol004-maupassant-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "목걸이",
+     "original_title": "The Necklace (La Parure)",
+     "page": 6
+    },
+    {
+     "no": 2,
+     "title_kr": "노끈 한 토막",
+     "original_title": "A Piece of String (La Ficelle)",
+     "page": 21
+    },
+    {
+     "no": 3,
+     "title_kr": "두 친구",
+     "original_title": "Two Friends (Deux Amis)",
+     "page": 33
+    },
+    {
+     "no": 4,
+     "title_kr": "달빛",
+     "original_title": "In the Moonlight (Clair de Lune)",
+     "page": 44
+    },
+    {
+     "no": 5,
+     "title_kr": "시몽의 아빠",
+     "original_title": "Simon's Papa (Le Papa de Simon)",
+     "page": 52
+    },
+    {
+     "no": 6,
+     "title_kr": "오를라",
+     "original_title": "The Horla (Le Horla)",
+     "page": 67
+    },
+    {
+     "no": 7,
+     "title_kr": "비계 덩어리",
+     "original_title": "Boule de Suif",
+     "page": 102
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "작가 소개 및 연보",
+     "original_title": "Guy de Maupassant (1850–1893)",
+     "page": 160
+    },
+    {
+     "title_kr": "원문 출처 및 퍼블릭 도메인 목록",
+     "original_title": "Sources & Public Domain",
+     "page": 161
+    },
+    {
+     "title_kr": "판권지",
+     "original_title": "Colophon",
+     "page": 163
+    }
+   ],
+   "listing": {
+    "headline_ko": "단 하나의 목걸이, 한 토막의 노끈, 그리고 전쟁의 밤 — 인간 본성의 민낯을 꿰뚫는 모파상 불멸의 단편 7선 신규 완역",
+    "blurb_ko": "단편소설의 역사에서 기 드 모파상(1850–1893)만큼 날카로운 시선과 절제된 문장으로 인간 본성의 이면을 파헤친 작가는 드뭅니다. 스승 귀스타브 플로베르에게서 ‘정확한 단 하나의 단어(le mot juste)’를 찾아내는 혹독한 훈련을 받은 그는, 불과 10여 년의 전성기 동안 300편에 가까운 단편을 쏟아내며 19세기 프랑스 사실주의 문학의 정점에 섰습니다.\n\n《모파상 베스트 단편선》은 〈목걸이〉, 〈노끈 한 토막〉, 〈두 친구〉, 〈달빛〉, 〈시몽의 아빠〉, 〈오를라〉와 함께 사실주의 중편 데뷔작 〈비계 덩어리〉까지 7편을 한 권에 모았습니다. 각 작품 끝에는 작품 해설과 어휘 메모를 덧붙였습니다.",
+    "highlights_ko": [
+     "대표 단편 7편 전편 완역 — 〈목걸이〉에서 〈비계 덩어리〉까지",
+     "작품별 해설 & 어휘 메모 — 시대 배경과 문학적 의의, 낯선 고유명사 풀이",
+     "종이책 감성의 A5 조판(163쪽) — Noto Serif CJK KR 10.6pt, 행간 1.84, 어절 단위 줄바꿈",
+     "부록 — 작가 소개 및 연보, 원문 출처 및 퍼블릭 도메인 목록, 판권지"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 163 pages, 7 complete stories in Korean. Guy de Maupassant's finest short fiction, freshly translated from verified public-domain English sources (Wikisource, Project Gutenberg). No existing Korean translation was consulted.\n\nContents: The Necklace, A Piece of String, Two Friends, In the Moonlight, Simon's Papa, The Horla and Boule de Suif — each with commentary and vocabulary notes, plus an author chronology and a public-domain source list.",
+    "highlights_en": [
+     "7 complete, unabridged stories — The Necklace, A Piece of String, Two Friends, In the Moonlight, Simon's Papa, The Horla, Boule de Suif",
+     "Commentary and vocabulary notes for each story",
+     "A5 layout (163 pages) with generous leading and clean Korean typography",
+     "Appendices: author chronology, public-domain source list, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "목걸이",
+      "original_title": "The Necklace (La Parure)",
+      "page": 6
+     },
+     {
+      "no": 2,
+      "title_kr": "노끈 한 토막",
+      "original_title": "A Piece of String (La Ficelle)",
+      "page": 21
+     },
+     {
+      "no": 3,
+      "title_kr": "두 친구",
+      "original_title": "Two Friends (Deux Amis)",
+      "page": 33
+     },
+     {
+      "no": 4,
+      "title_kr": "달빛",
+      "original_title": "In the Moonlight (Clair de Lune)",
+      "page": 44
+     },
+     {
+      "no": 5,
+      "title_kr": "시몽의 아빠",
+      "original_title": "Simon's Papa (Le Papa de Simon)",
+      "page": 52
+     },
+     {
+      "no": 6,
+      "title_kr": "오를라",
+      "original_title": "The Horla (Le Horla)",
+      "page": 67
+     },
+     {
+      "no": 7,
+      "title_kr": "비계 덩어리",
+      "original_title": "Boule de Suif",
+      "page": 102
+     }
+    ],
+    "keywords_ko": [
+     "모파상",
+     "목걸이",
+     "노끈 한 토막",
+     "두 친구",
+     "오를라",
+     "비계 덩어리",
+     "프랑스소설",
+     "고전단편",
+     "세계문학",
+     "고전 명작 단편선",
+     "완역본",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Guy de Maupassant",
+     "The Necklace",
+     "A Piece of String",
+     "The Horla",
+     "Boule de Suif",
+     "French literature",
+     "short stories",
+     "classic literature",
+     "Korean edition",
+     "public domain",
+     "translated classics",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 세계명작 / 프랑스문학 / 고전단편소설",
+    "category_en": "Fiction > World Literature / French Literature / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol004, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol005-kafka",
+   "series": "고전 명작 단편선",
+   "series_no": 5,
+   "vol_no": "vol005",
+   "batch": "고전 명작 단편선 시리즈 vol005 (제미나이 제작)",
+   "genre_group": "심리/환상/SF",
+   "title_kr": "프란츠 카프카 변신 외 단편선",
+   "title_en": "The Metamorphosis and Other Stories — Franz Kafka (Korean Edition)",
+   "original_title": "Die Verwandlung und andere Erzählungen",
+   "author_kr": "프란츠 카프카",
+   "author_en": "Franz Kafka",
+   "death_year": 1924,
+   "is_pd": true,
+   "pd_basis": "프란츠 카프카(Franz Kafka, 1883–1924) 1924년 별세 — 대한민국 사후 70년 기준 PD(1995년 만료). 수록 6편 초판 1913~1922년(모두 1930년 이전, 생전 발표작) → 미국 95년 룰에서도 PD. 독일어 원전(de.wikisource.org 초판 교열본)만 기초로 신규 완역.",
+   "pd_notes": "KR: 사후 70년 만료(1995년). US: 전 수록작 초판 1913~1922년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 118,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "본 판본은 기존 한국어 번역본을 일절 참조하지 않고, 독일어 위키문헌(Wikisource)의 검증된 초판 교열 원문을 바탕으로 AI 번역 보조를 활용하여 새롭게 완역한 뒤 문체·용어·호흡과 조판을 정비하여 제작했습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "수록된 모든 작품은 프란츠 카프카(Franz Kafka, 1883–1924)가 1913년부터 1922년 사이에 독일어로 발표한 원저작물로, 저작자 사후 70년이 경과하여 대한민국 및 주요국 기준 저작권 보호기간이 만료된 공공저작물(Public Domain)입니다. 기존 한국어 번역본은 일절 참조하지 않았습니다.",
+   "pd_statement_en": "Public Domain: Franz Kafka (1883–1924) died in 1924; all six works were first published between 1913 and 1922 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on the German original texts (de.wikisource.org); no existing Korean translation was consulted.",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 118쪽 · 2,136,364 B · sha256 657457bcd0e22a27… · 추출 88,861자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(6편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 118,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "118쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic_vol005_kafka_kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol005-kafka/extracted/classic_vol005_kafka_kr.pdf",
+     "bytes": 2136364,
+     "sha256": "657457bcd0e22a2736cf8cf99836887f2e49cd8a3e1b9d03c11aa712520330f8",
+     "available": true,
+     "public_path": null,
+     "pages": 118,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol005_kafka.png",
+     "workspace_path": "deliverables/classics-100/vol005-kafka/extracted/cover_vol005_kafka.png",
+     "bytes": 143955,
+     "sha256": "8b60c65320a7ef92c32f796def15ce7d639dbe54e87bf87804e8c0adc76264f9",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol005-kafka/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 5470,
+     "sha256": "8f6d2126fbf00e74333880718c3f4caaf155efc7d1621ba246c9c1ee4eaad1fb",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic_vol005_kafka_kr.pdf",
+   "cover": "cover_vol005_kafka.png",
+   "editions": [
+    {
+     "edition_id": "vol005-kafka-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic_vol005_kafka_kr.pdf",
+      "cover_vol005_kafka.png"
+     ],
+     "note": "국문 PDF 118쪽(2,136,364 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol005-kafka-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol005-kafka-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "변신",
+     "original_title": "Die Verwandlung",
+     "page": 5
+    },
+    {
+     "no": 2,
+     "title_kr": "선고",
+     "original_title": "Das Urteil",
+     "page": 68
+    },
+    {
+     "no": 3,
+     "title_kr": "법 앞에서",
+     "original_title": "Vor dem Gesetz",
+     "page": 84
+    },
+    {
+     "no": 4,
+     "title_kr": "시골 의사",
+     "original_title": "Ein Landarzt",
+     "page": 88
+    },
+    {
+     "no": 5,
+     "title_kr": "황제의 전갈",
+     "original_title": "Eine kaiserliche Botschaft",
+     "page": 97
+    },
+    {
+     "no": 6,
+     "title_kr": "단식 광대",
+     "original_title": "Ein Hungerkünstler",
+     "page": 100
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "작품 해설",
+     "original_title": "Afterword — Kafka's Short Fiction",
+     "page": 113
+    },
+    {
+     "title_kr": "프란츠 카프카 연보",
+     "original_title": "Chronology (1883–1924)",
+     "page": 115
+    },
+    {
+     "title_kr": "원전 출처 및 판권",
+     "original_title": "Sources & Colophon",
+     "page": 117
+    }
+   ],
+   "listing": {
+    "headline_ko": "어느 날 아침 거대한 해충으로 변한 사내의 첫 걱정은 지각이었다 — 독일어 원전 신규 완역으로 만나는 카프카의 문턱과 침묵",
+    "blurb_ko": "프란츠 카프카의 문장은 언제나 가장 평범한 아침에서 문을 엽니다. 그레고르 잠자가 거대한 해충으로 변한 순간조차 그의 첫 걱정은 자신의 기괴한 몸이 아니라 다섯 시 기차를 놓친 일과 상사의 눈초리입니다.\n\n《프란츠 카프카 변신 외 단편선》은 카프카가 생전에 발표한 대표 중·단편 6편 — 「변신」 전문, 「선고」, 「법 앞에서」, 「시골 의사」, 「황제의 전갈」, 「단식 광대」 — 를 독일어 초판 교열 원문에서 새롭게 완역해 한 권에 담았습니다.",
+    "highlights_ko": [
+     "대표 중·단편 6편 전편 완역 — 변신(Ⅰ·Ⅱ·Ⅲ장) · 선고 · 법 앞에서 · 시골 의사 · 황제의 전갈 · 단식 광대",
+     "독일어 원전(de.wikisource.org) 기반 신규 완역 — 기존 한국어 번역본 일절 미참조",
+     "A5 독서 친화 조판(118쪽) — 엮은이의 말 · 작품 해설 · 카프카 연보 수록",
+     "2-pass 검증 목차 — 모든 장·작품 페이지 번호 실측 대조"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 118 pages, 6 complete stories in Korean. Franz Kafka's essential shorter works, freshly translated from the German public-domain texts (de.wikisource.org). No existing Korean translation was consulted.\n\nContents: The Metamorphosis (parts I–III), The Judgment, Before the Law, A Country Doctor, An Imperial Message and A Hunger Artist — with an editor's preface, an afterword and a Kafka chronology.",
+    "highlights_en": [
+     "6 complete, unabridged works — The Metamorphosis (I–III), The Judgment, Before the Law, A Country Doctor, An Imperial Message, A Hunger Artist",
+     "Fresh translation from the German original text (de.wikisource.org)",
+     "A5 layout (118 pages) with preface, afterword and chronology",
+     "Verified table of contents with measured page numbers"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "변신",
+      "original_title": "Die Verwandlung",
+      "page": 5
+     },
+     {
+      "no": 2,
+      "title_kr": "선고",
+      "original_title": "Das Urteil",
+      "page": 68
+     },
+     {
+      "no": 3,
+      "title_kr": "법 앞에서",
+      "original_title": "Vor dem Gesetz",
+      "page": 84
+     },
+     {
+      "no": 4,
+      "title_kr": "시골 의사",
+      "original_title": "Ein Landarzt",
+      "page": 88
+     },
+     {
+      "no": 5,
+      "title_kr": "황제의 전갈",
+      "original_title": "Eine kaiserliche Botschaft",
+      "page": 97
+     },
+     {
+      "no": 6,
+      "title_kr": "단식 광대",
+      "original_title": "Ein Hungerkünstler",
+      "page": 100
+     }
+    ],
+    "keywords_ko": [
+     "프란츠 카프카",
+     "변신",
+     "선고",
+     "법 앞에서",
+     "시골 의사",
+     "황제의 전갈",
+     "단식 광대",
+     "세계문학",
+     "독문학",
+     "고전 명작 단편선",
+     "완역",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Franz Kafka",
+     "The Metamorphosis",
+     "The Judgment",
+     "Before the Law",
+     "A Country Doctor",
+     "A Hunger Artist",
+     "German literature",
+     "classic short stories",
+     "Korean edition",
+     "public domain",
+     "translated classics",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 고전소설 / 세계문학 > 독일문학 / 단편소설",
+    "category_en": "Fiction > Classics / German Literature / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol005, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol006-chekhov",
+   "series": "고전 명작 단편선",
+   "series_no": 6,
+   "vol_no": "vol006",
+   "batch": "고전 명작 단편선 시리즈 vol006 (제미나이 제작)",
+   "genre_group": "세계 문학",
+   "title_kr": "안톤 체호프 베스트 단편선",
+   "title_en": "Best Short Stories of Anton Chekhov (Korean Edition)",
+   "original_title": "Best Short Stories of Anton Chekhov",
+   "author_kr": "안톤 체호프",
+   "author_en": "Anton Chekhov",
+   "death_year": 1904,
+   "is_pd": true,
+   "pd_basis": "안톤 체호프(Anton Chekhov, 1860–1904) 1904년 별세 — 대한민국 사후 70년 기준 PD. 수록 8편 초판 1883~1899년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원전(Project Gutenberg·Wikisource)만 기초로 신규 완역.",
+   "pd_notes": "KR: 사후 70년 만료(1974년). US: 전 수록작 초판 1883~1899년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 104,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 도서의 한국어 본문은 퍼블릭 도메인 영문 원전을 바탕으로 AI 보조를 활용하여 새롭게 번역·윤문한 작업물입니다. 국내 기존 번역본의 문장, 각주, 해설은 일절 사용하지 않았습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자 안톤 파블로비치 체호프(Anton Pavlovich Chekhov, 1860–1904)는 1904년 별세하여 사후 120년 이상 경과한 퍼블릭 도메인(Public Domain) 저작물입니다. 검증된 영문 PD 원전만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: Anton Chekhov (1860–1904) died in 1904; all eight stories were first published between 1883 and 1899 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on verified public-domain English sources (Project Gutenberg, Wikisource).",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 104쪽 · 3,284,566 B · sha256 3de722c0d7f770f4… · 추출 62,403자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 104,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "104쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "고전명작_006권_안톤체호프_베스트단편선.pdf",
+     "workspace_path": "deliverables/classics-100/vol006-chekhov/extracted/고전명작_006권_안톤체호프_베스트단편선.pdf",
+     "bytes": 3284566,
+     "sha256": "3de722c0d7f770f4bc7f2cefd67249403ff2ebda8dc36e10b306ece8366d479c",
+     "available": true,
+     "public_path": null,
+     "pages": 104,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol006_chekhov.png",
+     "workspace_path": "deliverables/classics-100/vol006-chekhov/extracted/cover_vol006_chekhov.png",
+     "bytes": 1882585,
+     "sha256": "8ff30375f58a307a8f0eac6919cd309f80d027d5c375017626354928c457349b",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol006-chekhov/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 5703,
+     "sha256": "fe588be905f49df909de35e2981e51ee7ef56562ea25cc64dffc7ee6a6c48ae7",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "고전명작_006권_안톤체호프_베스트단편선.pdf",
+   "cover": "cover_vol006_chekhov.png",
+   "editions": [
+    {
+     "edition_id": "vol006-chekhov-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "고전명작_006권_안톤체호프_베스트단편선.pdf",
+      "cover_vol006_chekhov.png"
+     ],
+     "note": "국문 PDF 104쪽(3,284,566 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol006-chekhov-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol006-chekhov-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "개를 데리고 다니는 여인",
+     "original_title": "The Lady with the Dog",
+     "page": 6
+    },
+    {
+     "no": 2,
+     "title_kr": "내기",
+     "original_title": "The Bet",
+     "page": 32
+    },
+    {
+     "no": 3,
+     "title_kr": "귀여운 여인",
+     "original_title": "The Darling",
+     "page": 44
+    },
+    {
+     "no": 4,
+     "title_kr": "구스베리",
+     "original_title": "Gooseberries",
+     "page": 57
+    },
+    {
+     "no": 5,
+     "title_kr": "슬픔",
+     "original_title": "Misery",
+     "page": 67
+    },
+    {
+     "no": 6,
+     "title_kr": "반카",
+     "original_title": "Vanka",
+     "page": 76
+    },
+    {
+     "no": 7,
+     "title_kr": "카멜레온",
+     "original_title": "A Chameleon",
+     "page": 84
+    },
+    {
+     "no": 8,
+     "title_kr": "관리의 죽음",
+     "original_title": "The Death of a Government Clerk",
+     "page": 91
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "작품 해설",
+     "original_title": "Commentary",
+     "page": 97
+    },
+    {
+     "title_kr": "안톤 체호프 생애와 연보",
+     "original_title": "Biography & Chronology",
+     "page": 100
+    },
+    {
+     "title_kr": "번역·출처 및 저작권 안내",
+     "original_title": "Sources & Copyright",
+     "page": 102
+    },
+    {
+     "title_kr": "판권 정보",
+     "original_title": "Colophon",
+     "page": 104
+    }
+   ],
+   "listing": {
+    "headline_ko": "19세기 러시아 단편의 거장 안톤 체호프의 대표 명작 8편을 현대적 한국어 문체로 새롭게 옮긴 104쪽 A5 에디션",
+    "blurb_ko": "일상의 고요한 균열 속에서 인간의 사랑과 고독, 위선과 연민을 가장 절제된 언어로 길어 올린 안톤 체호프. 《안톤 체호프 베스트 단편선》은 ‘고전 명작 단편선’ 시리즈의 여섯 번째 권으로, 초기의 날카로운 사회 풍자극부터 중기의 철학적 질문, 만년의 서정적 걸작까지 체호프 문학의 정수 8편을 한 권에 담았습니다.\n\n〈개를 데리고 다니는 여인〉, 〈내기〉, 〈귀여운 여인〉, 〈구스베리〉, 〈슬픔〉, 〈반카〉, 〈카멜레온〉, 〈관리의 죽음〉 — 8편 전편을 검증된 영문 퍼블릭 도메인 원전에서 새롭게 번역했습니다.",
+    "highlights_ko": [
+     "대표 단편 8편 전편 완역 — 개를 데리고 다니는 여인 · 내기 · 귀여운 여인 · 구스베리 · 슬픔 · 반카 · 카멜레온 · 관리의 죽음",
+     "신규 번역본 — 기존 번역본을 참조하지 않고 검증된 영문 PD 원전에서 새로 번역·윤문",
+     "편안한 A5 조판(104쪽) — Noto Serif CJK KR 10.6pt, 어절 단위 줄바꿈",
+     "부록 — 8편 전작 해설, 안톤 체호프 생애 연보(1860–1904), 원전 출처 및 저작권 안내"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 104 pages, 8 complete stories in Korean. Anton Chekhov's best-loved short stories, freshly translated from verified public-domain English sources (Project Gutenberg, Wikisource). No existing Korean translation was consulted.\n\nContents: The Lady with the Dog, The Bet, The Darling, Gooseberries, Misery, Vanka, A Chameleon and The Death of a Government Clerk — with commentary, an author chronology and a source list.",
+    "highlights_en": [
+     "8 complete, unabridged stories — The Lady with the Dog, The Bet, The Darling, Gooseberries, Misery, Vanka, A Chameleon, The Death of a Government Clerk",
+     "Fresh translation from verified public-domain English sources",
+     "A5 layout (104 pages) with clean Korean typography",
+     "Appendices: story commentary, author chronology (1860–1904), sources & copyright note"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "개를 데리고 다니는 여인",
+      "original_title": "The Lady with the Dog",
+      "page": 6
+     },
+     {
+      "no": 2,
+      "title_kr": "내기",
+      "original_title": "The Bet",
+      "page": 32
+     },
+     {
+      "no": 3,
+      "title_kr": "귀여운 여인",
+      "original_title": "The Darling",
+      "page": 44
+     },
+     {
+      "no": 4,
+      "title_kr": "구스베리",
+      "original_title": "Gooseberries",
+      "page": 57
+     },
+     {
+      "no": 5,
+      "title_kr": "슬픔",
+      "original_title": "Misery",
+      "page": 67
+     },
+     {
+      "no": 6,
+      "title_kr": "반카",
+      "original_title": "Vanka",
+      "page": 76
+     },
+     {
+      "no": 7,
+      "title_kr": "카멜레온",
+      "original_title": "A Chameleon",
+      "page": 84
+     },
+     {
+      "no": 8,
+      "title_kr": "관리의 죽음",
+      "original_title": "The Death of a Government Clerk",
+      "page": 91
+     }
+    ],
+    "keywords_ko": [
+     "안톤 체호프",
+     "체호프 단편선",
+     "개를 데리고 다니는 여인",
+     "내기",
+     "귀여운 여인",
+     "구스베리",
+     "슬픔",
+     "반카",
+     "카멜레온",
+     "관리의 죽음",
+     "러시아문학",
+     "세계명작",
+     "고전 명작 단편선",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Anton Chekhov",
+     "The Lady with the Dog",
+     "The Bet",
+     "The Darling",
+     "Gooseberries",
+     "Vanka",
+     "A Chameleon",
+     "Russian literature",
+     "short stories",
+     "Korean edition",
+     "public domain",
+     "translated classics",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 세계고전 / 러시아문학 / 단편집",
+    "category_en": "Fiction > Classics / Russian Literature / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol006, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol007-wilde",
+   "series": "고전 명작 단편선",
+   "series_no": 7,
+   "vol_no": "vol007",
+   "batch": "고전 명작 단편선 시리즈 vol007 (제미나이 제작)",
+   "genre_group": "세계 문학",
+   "title_kr": "오스카 와일드 단편선",
+   "title_en": "Selected Tales of Oscar Wilde (Korean Edition)",
+   "original_title": "Selected Tales of Oscar Wilde",
+   "author_kr": "오스카 와일드",
+   "author_en": "Oscar Wilde",
+   "death_year": 1900,
+   "is_pd": true,
+   "pd_basis": "오스카 와일드(Oscar Wilde, 1854–1900) 1900년 별세 — 대한민국 사후 70년 기준 PD. 수록 7편 초판 1887~1888년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원전(Wikisource 1887·1888 초판, Project Gutenberg #14522)만 기초로 신규 완역.",
+   "pd_notes": "KR: 사후 70년 만료(1971년). US: 전 수록작 초판 1887~1888년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 124,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "본 도서의 초벌 번역·교정 및 조판 공정에는 생성형 AI 도구가 보조적으로 활용되었으며, 원문 대조 및 문체·고유명사 통일, 한국어 가독성 검수를 거쳐 발행되었습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원저작자 오스카 와일드(Oscar Wilde, 1854–1900)는 1900년 별세하여 사후 70년 이상이 경과한 퍼블릭 도메인(Public Domain) 작가입니다. 검증된 영문 PD 원전만을 직접 참조하여 새롭게 완역했으며 기존 한국어 번역본은 일체 참조·복제하지 않았습니다.",
+   "pd_statement_en": "Public Domain: Oscar Wilde (1854–1900) died in 1900; all seven tales were first published in 1887–1888 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on verified public-domain English sources (Wikisource, Project Gutenberg #14522).",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 124쪽 · 1,839,393 B · sha256 3070290bfc853485… · 추출 89,206자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(7편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 124,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "124쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
+     "workspace_path": "deliverables/classics-100/vol007-wilde/extracted/고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
+     "bytes": 1839393,
+     "sha256": "3070290bfc8534859b6c429da89d52de6e74ad98939e913bab05ecd49220b652",
+     "available": true,
+     "public_path": null,
+     "pages": 124,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol007_wilde.png",
+     "workspace_path": "deliverables/classics-100/vol007-wilde/extracted/cover_vol007_wilde.png",
+     "bytes": 432726,
+     "sha256": "49c1e779d7d7c2d9f1968d0fec535b245b8bacc4b6e7c783c18e4b3d43952705",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol007-wilde/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 7188,
+     "sha256": "b5e76d3c6bb4527a56c9583a3beb741188118966c289fc72d12fc5942f605b3b",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
+   "cover": "cover_vol007_wilde.png",
+   "editions": [
+    {
+     "edition_id": "vol007-wilde-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
+      "cover_vol007_wilde.png"
+     ],
+     "note": "국문 PDF 124쪽(1,839,393 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol007-wilde-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol007-wilde-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "행복한 왕자",
+     "original_title": "The Happy Prince",
+     "page": 8
+    },
+    {
+     "no": 2,
+     "title_kr": "나이팅게일과 장미",
+     "original_title": "The Nightingale and the Rose",
+     "page": 22
+    },
+    {
+     "no": 3,
+     "title_kr": "이기적인 거인",
+     "original_title": "The Selfish Giant",
+     "page": 32
+    },
+    {
+     "no": 4,
+     "title_kr": "헌신적인 친구",
+     "original_title": "The Devoted Friend",
+     "page": 39
+    },
+    {
+     "no": 5,
+     "title_kr": "놀라운 로켓",
+     "original_title": "The Remarkable Rocket",
+     "page": 56
+    },
+    {
+     "no": 6,
+     "title_kr": "캔터빌의 유령",
+     "original_title": "The Canterville Ghost",
+     "page": 74
+    },
+    {
+     "no": 7,
+     "title_kr": "모범적인 백만장자",
+     "original_title": "The Model Millionaire",
+     "page": 111
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "작가 소개 및 작품 해설",
+     "original_title": "Author & Commentary",
+     "page": 121
+    },
+    {
+     "title_kr": "원문 출처 및 번역·편집 안내",
+     "original_title": "Sources & Translation Note",
+     "page": 123
+    },
+    {
+     "title_kr": "판권지",
+     "original_title": "Colophon",
+     "page": 124
+    }
+   ],
+   "listing": {
+    "headline_ko": "아름다움과 연민, 그리고 날카로운 풍자의 세계 — 오스카 와일드 대표 단편·동화 7편을 원전 완역으로 만나는 프리미엄 A5 에디션",
+    "blurb_ko": "화려한 기지와 역설로 빅토리아 시대를 매료시킨 오스카 와일드(1854–1900)의 가장 사랑받는 단편과 동화 7편을 한 권에 담았습니다.\n\n제1부 〈행복한 왕자와 동화들〉(1888)에는 〈행복한 왕자〉, 〈나이팅게일과 장미〉, 〈이기적인 거인〉, 〈헌신적인 친구〉, 〈놀라운 로켓〉이, 제2부 〈유령과 세태의 아이러니〉에는 전 7장의 중편급 대표작 〈캔터빌의 유령〉과 유쾌한 반전 단편 〈모범적인 백만장자〉가 실려 있습니다. 어린이의 눈으로 읽으면 서정적인 동화이고, 어른의 눈으로 다시 읽으면 위선과 허영을 해부하는 날카로운 우화입니다.",
+    "highlights_ko": [
+     "대표 단편·동화 7편 전편 완역 — 행복한 왕자 · 나이팅게일과 장미 · 이기적인 거인 · 헌신적인 친구 · 놀라운 로켓 · 캔터빌의 유령(전 7장) · 모범적인 백만장자",
+     "퍼블릭 도메인 영문 원전(1887·1888) 기반 신규 완역 — 기존 번역본 문장 미참조",
+     "출판급 A5 조판(124쪽) — Noto Serif CJK KR 10.6pt, 행간 1.84, 2-pass 검증 목차",
+     "부록 — 작가 소개 및 작품 해설, 원문 출처 및 번역·편집 안내, 판권지"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 124 pages, 7 complete tales in Korean. Oscar Wilde's best-loved fairy tales and short stories, freshly translated from verified public-domain English sources (Wikisource, Project Gutenberg #14522). No existing Korean translation was consulted.\n\nPart 1: The Happy Prince, The Nightingale and the Rose, The Selfish Giant, The Devoted Friend, The Remarkable Rocket. Part 2: The Canterville Ghost (7 chapters) and The Model Millionaire — with commentary, an author note and a source list.",
+    "highlights_en": [
+     "7 complete, unabridged tales — The Happy Prince, The Nightingale and the Rose, The Selfish Giant, The Devoted Friend, The Remarkable Rocket, The Canterville Ghost, The Model Millionaire",
+     "Fresh translation from the 1887–1888 English public-domain texts",
+     "A5 layout (124 pages) with generous leading and verified table of contents",
+     "Appendices: author note, commentary, translation note, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "행복한 왕자",
+      "original_title": "The Happy Prince",
+      "page": 8
+     },
+     {
+      "no": 2,
+      "title_kr": "나이팅게일과 장미",
+      "original_title": "The Nightingale and the Rose",
+      "page": 22
+     },
+     {
+      "no": 3,
+      "title_kr": "이기적인 거인",
+      "original_title": "The Selfish Giant",
+      "page": 32
+     },
+     {
+      "no": 4,
+      "title_kr": "헌신적인 친구",
+      "original_title": "The Devoted Friend",
+      "page": 39
+     },
+     {
+      "no": 5,
+      "title_kr": "놀라운 로켓",
+      "original_title": "The Remarkable Rocket",
+      "page": 56
+     },
+     {
+      "no": 6,
+      "title_kr": "캔터빌의 유령",
+      "original_title": "The Canterville Ghost",
+      "page": 74
+     },
+     {
+      "no": 7,
+      "title_kr": "모범적인 백만장자",
+      "original_title": "The Model Millionaire",
+      "page": 111
+     }
+    ],
+    "keywords_ko": [
+     "오스카 와일드",
+     "행복한 왕자",
+     "나이팅게일과 장미",
+     "이기적인 거인",
+     "캔터빌의 유령",
+     "모범적인 백만장자",
+     "세계문학",
+     "영미소설",
+     "고전 명작 단편선",
+     "완역본",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Oscar Wilde",
+     "The Happy Prince",
+     "The Nightingale and the Rose",
+     "The Selfish Giant",
+     "The Canterville Ghost",
+     "The Model Millionaire",
+     "fairy tales",
+     "classic short stories",
+     "Korean edition",
+     "public domain",
+     "translated classics",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 세계고전 / 영미문학 / 단편선",
+    "category_en": "Fiction > Classics / British Literature / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol007, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol008-jack-london",
+   "series": "고전 명작 단편선",
+   "series_no": 8,
+   "vol_no": "vol008",
+   "batch": "고전 명작 단편선 시리즈 vol008 (제미나이 제작)",
+   "genre_group": "세계 문학",
+   "title_kr": "잭 런던 베스트 단편선",
+   "title_en": "Best Short Stories of Jack London (Korean Edition)",
+   "original_title": "Best Short Stories of Jack London",
+   "author_kr": "잭 런던",
+   "author_en": "Jack London",
+   "death_year": 1916,
+   "is_pd": true,
+   "pd_basis": "잭 런던(Jack London, 1876–1916) 1916년 별세 — 대한민국 사후 70년 기준 PD. 수록 4편 초판 1901~1909년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원전(Wikisource)만 기초로 신규 완역.",
+   "pd_notes": "KR: 사후 70년 만료(1987년). US: 전 수록작 초판 1901~1909년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 106,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "본 도서의 한국어 완역본은 검증된 영문 퍼블릭 도메인 원문을 바탕으로 인공지능(AI) 번역·편집 보조 도구를 활용하여 새롭게 작성·윤문한 창작 편집물입니다. 국내외 기존 한국어 번역본의 문장을 인용·참고·복제하지 않았습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "원작자 잭 런던(Jack London, 1876–1916)은 1916년 별세하여 사후 110년이 지났으므로, 대한민국 저작권법(사후 70년) 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 검증된 영문 PD 원전만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+   "pd_statement_en": "Public Domain: Jack London (1876–1916) died in 1916; all four stories were first published between 1901 and 1909 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (Wikisource).",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 106쪽 · 1,475,504 B · sha256 99de569655412187… · 추출 79,479자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(4편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 106,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "106쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic-vol008-jack-london-kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol008-jack-london/extracted/classic-vol008-jack-london-kr.pdf",
+     "bytes": 1475504,
+     "sha256": "99de569655412187a86defad0377f2a6a37769c4ba2cee061ca78045f64673bb",
+     "available": true,
+     "public_path": null,
+     "pages": 106,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol008_jack_london.png",
+     "workspace_path": "deliverables/classics-100/vol008-jack-london/extracted/cover_vol008_jack_london.png",
+     "bytes": 319111,
+     "sha256": "dce9486911dfd98e3a87783073eb484f01c5598ed144a175d4ae6eb46c8352c6",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol008-jack-london/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 6378,
+     "sha256": "439099266aa7d27ab4dcaedf0ec995185abd6cc79c9f0d8894978111ae5eb494",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic-vol008-jack-london-kr.pdf",
+   "cover": "cover_vol008_jack_london.png",
+   "editions": [
+    {
+     "edition_id": "vol008-jack-london-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic-vol008-jack-london-kr.pdf",
+      "cover_vol008_jack_london.png"
+     ],
+     "note": "국문 PDF 106쪽(1,475,504 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol008-jack-london-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol008-jack-london-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "불을 피우다",
+     "original_title": "To Build a Fire",
+     "page": 7
+    },
+    {
+     "no": 2,
+     "title_kr": "삶에의 애착",
+     "original_title": "Love of Life",
+     "page": 32
+    },
+    {
+     "no": 3,
+     "title_kr": "삶의 법칙",
+     "original_title": "The Law of Life",
+     "page": 62
+    },
+    {
+     "no": 4,
+     "title_kr": "스테이크 한 조각",
+     "original_title": "A Piece of Steak",
+     "page": 73
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "작품 해설",
+     "original_title": "Commentary",
+     "page": 100
+    },
+    {
+     "title_kr": "잭 런던 연보",
+     "original_title": "Jack London Chronology (1876–1916)",
+     "page": 102
+    },
+    {
+     "title_kr": "원전 출처 및 번역 고지",
+     "original_title": "Public Domain & AI-Assisted Translation",
+     "page": 104
+    },
+    {
+     "title_kr": "판권지",
+     "original_title": "Colophon",
+     "page": 106
+    }
+   ],
+   "listing": {
+    "headline_ko": "혹한의 유콘과 사각 링을 가로지르는 잭 런던의 생생한 자연주의 걸작 4편 완역판 — “혼자 여행하는 자가 가장 빨리 간다…… 서리가 영하 50도 아래로 떨어진 뒤에는 결코 그렇지 않다.”",
+    "blurb_ko": "미국 자연주의·모험 문학의 거장 잭 런던(1876–1916)의 대표 단편 네 편을 검증된 영문 퍼블릭 도메인 원전에서 문단 누락 없이 새롭게 옮긴 A5 단행본 규격(106쪽) 완역판입니다.\n\n혹한의 유콘 황야에서 인간과 자연이 맞닥뜨리는 냉혹한 순간(〈불을 피우다〉), 굶주린 황무지에서 병든 인간과 병든 늑대가 벌이는 생존의 사투(〈삶에의 애착〉), 눈먼 노족장의 담담한 최후(〈삶의 법칙〉), 사각 링 위에서 청춘과 노쇠가 교차하는 11라운드의 밤(〈스테이크 한 조각〉)까지 — 잭 런던 특유의 강렬한 문장을 차분한 명조체 조판으로 담았습니다.",
+    "highlights_ko": [
+     "대표 단편 4편 전편 완역 — 불을 피우다 · 삶에의 애착 · 삶의 법칙 · 스테이크 한 조각",
+     "100% 영문 원전 신규 완역 — 기존 한국어 번역본 미참조",
+     "가독성 중심 A5 조판(106쪽) — Noto Serif CJK KR 10.6pt, 행간 1.84, 어절 단위 줄바꿈",
+     "부록 — 작품 해설, 잭 런던 연보, 원전 출처 및 번역 고지, 판권지"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 106 pages, 4 complete stories in Korean. Jack London's finest stories of the frozen North and the boxing ring, freshly translated from verified public-domain English sources (Wikisource). No existing Korean translation was consulted.\n\nContents: To Build a Fire, Love of Life, The Law of Life and A Piece of Steak — with commentary, a chronology of Jack London and a full source list.",
+    "highlights_en": [
+     "4 complete, unabridged stories — To Build a Fire, Love of Life, The Law of Life, A Piece of Steak",
+     "Fresh translation from verified public-domain English sources",
+     "Readable A5 layout (106 pages) with clean Korean typography",
+     "Appendices: commentary, Jack London chronology, source & AI disclosure note, colophon"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "불을 피우다",
+      "original_title": "To Build a Fire",
+      "page": 7
+     },
+     {
+      "no": 2,
+      "title_kr": "삶에의 애착",
+      "original_title": "Love of Life",
+      "page": 32
+     },
+     {
+      "no": 3,
+      "title_kr": "삶의 법칙",
+      "original_title": "The Law of Life",
+      "page": 62
+     },
+     {
+      "no": 4,
+      "title_kr": "스테이크 한 조각",
+      "original_title": "A Piece of Steak",
+      "page": 73
+     }
+    ],
+    "keywords_ko": [
+     "잭 런던",
+     "불을 피우다",
+     "삶에의 애착",
+     "삶의 법칙",
+     "스테이크 한 조각",
+     "자연주의",
+     "세계문학",
+     "영미소설",
+     "고전 명작 단편선",
+     "완역본",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Jack London",
+     "To Build a Fire",
+     "Love of Life",
+     "The Law of Life",
+     "A Piece of Steak",
+     "American literature",
+     "naturalism",
+     "short stories",
+     "Korean edition",
+     "public domain",
+     "translated classics",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 영미소설 > 고전/세계문학",
+    "category_en": "Fiction > Classics / American Literature / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol008, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol009-tolstoy",
+   "series": "고전 명작 단편선",
+   "series_no": 9,
+   "vol_no": "vol009",
+   "batch": "고전 명작 단편선 시리즈 vol009 (제미나이 제작)",
+   "genre_group": "세계 문학",
+   "title_kr": "톨스토이 사람은 무엇으로 사는가 외 단편선",
+   "title_en": "What Men Live By and Other Stories — Leo Tolstoy (Korean Edition)",
+   "original_title": "What Men Live By and Other Stories",
+   "author_kr": "레프 톨스토이",
+   "author_en": "Leo Tolstoy",
+   "death_year": 1910,
+   "is_pd": true,
+   "pd_basis": "레프 톨스토이(Leo Tolstoy, 1828–1910) 1910년 별세 — 대한민국 사후 70년 기준 PD. 수록 8편 초판 1872~1903년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 검증된 영문 PD 저본(Wikisource: Twenty-three Tales 1906, Tolstoi for the Young 1916, Tales from Tolstoi 1901)만 기초로 신규 번역.",
+   "pd_notes": "KR: 사후 70년 만료(1981년). US: 전 수록작 초판 1872~1903년(≤1930) → PD 안전.",
+   "language": "ko",
+   "pages": 133,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 책은 검증된 퍼블릭 도메인 영문 원전을 바탕으로 AI 번역 보조 도구를 활용해 새롭게 번역하고 웹툴마켓 편집부가 문체 교열·각주·해설·조판을 진행하여 완성한 신번역·편집본입니다. 기존 한국어 번역본의 문장을 복사하거나 차용하지 않았습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "저자 레프 톨스토이(Leo Tolstoy, 1828–1910)는 1910년 별세하여 저작재산권 보호기간(사후 70년)이 만료되었으며, 대한민국 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 기존 한국어 번역본을 참조하지 않고 검증된 영문 PD 원본만을 바탕으로 새롭게 번역·교열했습니다.",
+   "pd_statement_en": "Public Domain: Leo Tolstoy (1828–1910) died in 1910; all eight stories were first published between 1872 and 1903 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on verified public-domain English sources (Wikisource: Twenty-three Tales, 1906; Tolstoi for the Young, 1916; Tales from Tolstoi, 1901).",
+   "review_status": "passed",
+   "review_issues": [],
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 133쪽 · 1,764,870 B · sha256 6514afc92d384ffa… · 추출 94,767자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "page_count_verified": 133,
+   "price": {
+    "tier": "standard",
+    "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+    "krw": 4900,
+    "usd": 3.99,
+    "bundle_krw": 6900,
+    "bundle_usd": 5.99,
+    "basis": "133쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic-vol009-tolstoy-kr.pdf",
+     "workspace_path": "deliverables/classics-100/vol009-tolstoy/extracted/classic-vol009-tolstoy-kr.pdf",
+     "bytes": 1764870,
+     "sha256": "6514afc92d384ffab08068aa0398286b35ed09b2f7edacf7a0c0fc7c48c2473b",
+     "available": true,
+     "public_path": null,
+     "pages": 133,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol009_tolstoy.png",
+     "workspace_path": "deliverables/classics-100/vol009-tolstoy/extracted/cover_vol009_tolstoy.png",
+     "bytes": 642065,
+     "sha256": "b963a0c25877a996fb620277d40c41b93308da71e29a8aa89e7a82f3b53123fb",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol009-tolstoy/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 5752,
+     "sha256": "c521170c1c5b4fa092a2b674b557b3f93b19ddcff459af6a51633b5ea3fd0815",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+    }
+   ],
+   "primary_pdf": "classic-vol009-tolstoy-kr.pdf",
+   "cover": "cover_vol009_tolstoy.png",
+   "editions": [
+    {
+     "edition_id": "vol009-tolstoy-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "ready",
+     "files": [
+      "classic-vol009-tolstoy-kr.pdf",
+      "cover_vol009_tolstoy.png"
+     ],
+     "note": "국문 PDF 133쪽(1,764,870 B) + 표지 PNG. 실측 재검수 PASS."
+    },
+    {
+     "edition_id": "vol009-tolstoy-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol009-tolstoy-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "사람은 무엇으로 사는가",
+     "original_title": "What Men Live By",
+     "page": 8
+    },
+    {
+     "no": 2,
+     "title_kr": "사람에게는 얼마나 많은 땅이 필요한가",
+     "original_title": "How Much Land Does a Man Need?",
+     "page": 38
+    },
+    {
+     "no": 3,
+     "title_kr": "세 가지 질문",
+     "original_title": "Three Questions",
+     "page": 57
+    },
+    {
+     "no": 4,
+     "title_kr": "사랑이 있는 곳에 신이 있다",
+     "original_title": "Where Love Is, God Is",
+     "page": 63
+    },
+    {
+     "no": 5,
+     "title_kr": "두 노인",
+     "original_title": "Two Old Men",
+     "page": 78
+    },
+    {
+     "no": 6,
+     "title_kr": "바보 이반의 이야기",
+     "original_title": "The Story of Iván the Fool",
+     "page": 96
+    },
+    {
+     "no": 7,
+     "title_kr": "신은 진실을 알지만 기다린다",
+     "original_title": "God Sees the Truth, but Waits",
+     "page": 106
+    },
+    {
+     "no": 8,
+     "title_kr": "주인과 하인",
+     "original_title": "Master and Man",
+     "page": 118
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "작품 해설 및 독서 질문",
+     "original_title": "Commentary & Reading Questions",
+     "page": 129
+    },
+    {
+     "title_kr": "판권지",
+     "original_title": "Colophon",
+     "page": 133
+    }
+   ],
+   "listing": {
+    "headline_ko": "“사람은 자기 자신을 돌보는 마음으로 사는 줄 알지만, 실상은 오직 사랑만으로 살아갑니다.” — 톨스토이 사상의 정수를 담은 8편의 신번역 A5 단행본",
+    "blurb_ko": "《톨스토이 사람은 무엇으로 사는가 외 단편선》은 러시아 대문호 레프 톨스토이가 인간 삶의 본질, 탐욕, 용서, 노동, 사랑이라는 영원한 주제를 간결하고 힘 있는 서사로 담아낸 대표 중단편 8편을 새롭게 번역하여 한 권에 엮었습니다.\n\n기존 한국어 번역본을 일절 참조하지 않고, 위키소스(Wikisource)에 공개된 퍼블릭 도메인 영역본만을 직접 저본으로 삼아 현대 독자가 술술 읽을 수 있는 단정하고 따뜻한 문체로 옮겼습니다. 각 작품 뒤에는 집필 연도와 이해를 돕는 각주를 수록했고, 권말에는 작품별 해설과 함께 생각해 볼 독서 질문을 더했습니다.",
+    "highlights_ko": [
+     "대표 중단편 8편 전편 완역 — 사람은 무엇으로 사는가 · 사람에게는 얼마나 많은 땅이 필요한가 · 세 가지 질문 · 사랑이 있는 곳에 신이 있다 · 두 노인 · 바보 이반의 이야기 · 신은 진실을 알지만 기다린다 · 주인과 하인",
+     "퍼블릭 도메인 영문 저본(Wikisource 1901~1916) 기반 신규 번역 — 기존 한국어 번역본 미참조",
+     "A5 조판(133쪽) — 일러두기 · 작가 생애와 작품 세계 · 작품 해설 및 독서 질문 수록",
+     "독서 모임·교양 독서용 해설과 토론 질문 포함"
+    ],
+    "blurb_en": "Korean Edition — A5 PDF, 133 pages, 8 complete stories in Korean. Leo Tolstoy's parables and tales of love, greed and forgiveness, freshly translated from verified public-domain English sources (Wikisource: Twenty-three Tales, Tolstoi for the Young, Tales from Tolstoi). No existing Korean translation was consulted.\n\nContents: What Men Live By, How Much Land Does a Man Need?, Three Questions, Where Love Is God Is, Two Old Men, The Story of Iván the Fool, God Sees the Truth but Waits, Master and Man — with commentary and reading questions.",
+    "highlights_en": [
+     "8 complete, unabridged stories — What Men Live By, How Much Land Does a Man Need?, Three Questions, Where Love Is God Is, Two Old Men, The Story of Iván the Fool, God Sees the Truth but Waits, Master and Man",
+     "Fresh translation from verified public-domain English sources (1901–1916)",
+     "A5 layout (133 pages) with introduction, author biography and reading questions",
+     "Commentary and discussion questions for reading groups"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "사람은 무엇으로 사는가",
+      "original_title": "What Men Live By",
+      "page": 8
+     },
+     {
+      "no": 2,
+      "title_kr": "사람에게는 얼마나 많은 땅이 필요한가",
+      "original_title": "How Much Land Does a Man Need?",
+      "page": 38
+     },
+     {
+      "no": 3,
+      "title_kr": "세 가지 질문",
+      "original_title": "Three Questions",
+      "page": 57
+     },
+     {
+      "no": 4,
+      "title_kr": "사랑이 있는 곳에 신이 있다",
+      "original_title": "Where Love Is, God Is",
+      "page": 63
+     },
+     {
+      "no": 5,
+      "title_kr": "두 노인",
+      "original_title": "Two Old Men",
+      "page": 78
+     },
+     {
+      "no": 6,
+      "title_kr": "바보 이반의 이야기",
+      "original_title": "The Story of Iván the Fool",
+      "page": 96
+     },
+     {
+      "no": 7,
+      "title_kr": "신은 진실을 알지만 기다린다",
+      "original_title": "God Sees the Truth, but Waits",
+      "page": 106
+     },
+     {
+      "no": 8,
+      "title_kr": "주인과 하인",
+      "original_title": "Master and Man",
+      "page": 118
+     }
+    ],
+    "keywords_ko": [
+     "톨스토이",
+     "사람은 무엇으로 사는가",
+     "사람에게는 얼마나 많은 땅이 필요한가",
+     "세 가지 질문",
+     "두 노인",
+     "바보 이반",
+     "주인과 하인",
+     "러시아문학",
+     "세계고전",
+     "고전 명작 단편선",
+     "완역본",
+     "Studio Haebom"
+    ],
+    "keywords_en": [
+     "Leo Tolstoy",
+     "What Men Live By",
+     "How Much Land Does a Man Need?",
+     "Three Questions",
+     "Master and Man",
+     "Russian literature",
+     "classic short stories",
+     "Korean edition",
+     "public domain",
+     "translated classics",
+     "Studio Haebom"
+    ],
+    "category_ko": "소설 > 세계고전 / 러시아문학 / 단편선",
+    "category_en": "Fiction > Classics / Russian Literature / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol009, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null,
+   "review_passed_at": "2026-12-29"
+  },
+  {
+   "book_id": "vol010-kim-yujeong",
+   "series": "고전 명작 단편선",
+   "series_no": 10,
+   "vol_no": "vol010",
+   "batch": "고전 명작 단편선 시리즈 vol010 (제미나이 제작)",
+   "genre_group": "한국 근대/동양 고전",
+   "title_kr": "김유정 동백꽃·봄봄 외 단편선",
+   "title_en": "Kim Yujeong — Dongbaekkkot, Bomm and Other Stories (Korean Edition)",
+   "original_title": "김유정 단편선 (동백꽃 · 봄봄 외)",
+   "author_kr": "김유정",
+   "author_en": "Kim Yujeong",
+   "death_year": 1937,
+   "is_pd": true,
+   "pd_basis": "김유정(金裕貞, 1908~1937) 1937년 별세 — 대한민국 저작권법 사후 70년 보호기간 만료(2008년부터 PD). 단, 수록작 초판은 1933~1937년으로 미국 95년 룰상 미국 PD는 2029~2033년에야 도래 — 미국 향 판매(글로벌 스토어) 금지·보류.",
+   "pd_notes": "KR: PD (사후 70년 만료, 2008년~). US: 수록 8편 초판 1933~1937년 → 95년 룰상 2029~2033년에야 PD. 미국 판매(Gumroad 등 글로벌 스토어) 금지 — 국내 판매처 한정만 가능.",
+   "language": "ko",
+   "pages": 14,
+   "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+   "publisher_brand": "Studio Haebom",
+   "ai_assisted": true,
+   "ai_disclosure_ko": "이 책은 한국어 위키문헌(ko.wikisource.org)의 퍼블릭 도메인 원문을 저본으로 하며, 일부 띄어쓰기·문장부호·장면 전환 기호만 최소한으로 정비했습니다. 생성형 AI 보조 번역·제작 고지: 표지·조판·해설·연보 작성에 AI 도구를 보조적으로 활용했습니다.",
+   "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+   "pd_statement_ko": "저자 김유정(1908~1937)은 1937년 별세하여 대한민국 저작권법상 사후 70년 보호기간이 만료된 퍼블릭 도메인 저작물입니다. 모든 수록작의 저본은 한국어 위키문헌(ko.wikisource.org)에 등재된 퍼블릭 도메인 원문입니다. 타 출판사의 현대적 해설·주석·편집 저작물은 일절 복제하거나 차용하지 않았습니다.",
+   "pd_statement_en": "Public Domain (Korea only): Kim Yujeong (1908–1937) died in 1937 and his works are in the Korean public domain. However, the stories were first published in 1933–1937, so under the US 95-year rule they do not enter the US public domain until 2029–2033. Do not sell to US-facing stores.",
+   "review_status": "fix_needed",
+   "review_issues": [
+    {
+     "page": 4,
+     "issue": "차례 페이지 번호가 전부 ‘—’로 미확정 — 본문 미삽입 상태",
+     "severity": "must_fix"
+    },
+    {
+     "page": 5,
+     "issue": "p.5~12 8편 본문이 모두 ‘원문 삽입 위치 (story-0X)’ 플레이스홀더로 비어 있음",
+     "severity": "must_fix"
+    },
+    {
+     "page": 14,
+     "issue": "제출 PDF가 14쪽 layout_preview뿐 — README 목표 ‘100쪽 이상 완성본’ 아님 (HTML도 21KB 껍데기)",
+     "severity": "must_fix"
+    },
+    {
+     "page": 1,
+     "issue": "미국 95년 룰: 수록작 초판 1933~1937년 → 미국 PD는 2029~2033년 (KR만 PD) — 글로벌 스토어 판매 금지",
+     "severity": "note"
+    }
+   ],
+   "review_note": "2026-12-29 피클 실측 검수 fix_needed: 제출 PDF는 14쪽 layout_preview(3,118자) — 8편 본문이 ‘원문 삽입 위치’ 플레이스홀더, 차례 페이지 ‘—’, HTML 21KB 껍데기. 업로드 금지 · needs_review_fix. 추가로 미국 95년 룰(초판 1933~1937 → 2029~2033 US PD) 주의.",
+   "page_count_verified": 14,
+   "price": {
+    "tier": "light",
+    "tier_label": "경량 (30~99쪽 · 기본 편집)",
+    "krw": 2900,
+    "usd": 2.99,
+    "bundle_krw": 4900,
+    "bundle_usd": 4.99,
+    "basis": "14쪽 = 경량 (30~99쪽 · 기본 편집) → 자동 산정"
+   },
+   "files": [
+    {
+     "kind": "pdf",
+     "name": "classic-vol010-kim-yujeong-kr_layout_preview.pdf",
+     "workspace_path": "deliverables/classics-100/vol010-kim-yujeong/extracted/classic-vol010-kim-yujeong-kr_layout_preview.pdf",
+     "bytes": 1135317,
+     "sha256": "12159e6bef3d44cf11bf49ebbf24b2ee2282e0cd800d6995b73925edfd757043",
+     "available": true,
+     "public_path": null,
+     "pages": 14,
+     "trim_size": "A5 (148×210mm)",
+     "mime": "application/pdf"
+    },
+    {
+     "kind": "cover",
+     "name": "cover_vol010_kim_yujeong.png",
+     "workspace_path": "deliverables/classics-100/vol010-kim-yujeong/extracted/cover_vol010_kim_yujeong.png",
+     "bytes": 253397,
+     "sha256": "0fc478db0206dad029250783ba6053e18755cde8436efa3ff577e6e63d1b00a3",
+     "available": true,
+     "public_path": null,
+     "mime": "image/png"
+    },
+    {
+     "kind": "manuscript_md",
+     "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+     "workspace_path": "deliverables/classics-100/vol010-kim-yujeong/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+     "bytes": 4721,
+     "sha256": "fac942e92b163d4f33fa9fb84aaa14c23703eb4e4553ee9a2b2054b999a01d09",
+     "available": true,
+     "public_path": null,
+     "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성 · ⚠ 미리보기 제출본(fix_needed)"
+    }
+   ],
+   "primary_pdf": "classic-vol010-kim-yujeong-kr_layout_preview.pdf",
+   "cover": "cover_vol010_kim_yujeong.png",
+   "editions": [
+    {
+     "edition_id": "vol010-kim-yujeong-ko",
+     "language": "ko",
+     "format": "ebook",
+     "status": "fix_needed",
+     "files": [
+      "classic-vol010-kim-yujeong-kr_layout_preview.pdf",
+      "cover_vol010_kim_yujeong.png"
+     ],
+     "note": "⚠ 14쪽 layout_preview — 8편 본문 미삽입(fix_needed). 완성본 재제출 후 ready."
+    },
+    {
+     "edition_id": "vol010-kim-yujeong-en",
+     "language": "en",
+     "format": "ebook",
+     "status": "planned",
+     "files": [],
+     "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+    },
+    {
+     "edition_id": "vol010-kim-yujeong-audio",
+     "language": "ko",
+     "format": "audiobook",
+     "status": "planned",
+     "files": [],
+     "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+    }
+   ],
+   "overlaps_catalog_vols": [],
+   "toc": [
+    {
+     "no": 1,
+     "title_kr": "동백꽃",
+     "original_title": "Dongbaekkkot (1936)",
+     "page": "—"
+    },
+    {
+     "no": 2,
+     "title_kr": "봄봄",
+     "original_title": "Bomm (1935)",
+     "page": "—"
+    },
+    {
+     "no": 3,
+     "title_kr": "소낙비",
+     "original_title": "Sonakbi (1935)",
+     "page": "—"
+    },
+    {
+     "no": 4,
+     "title_kr": "금 따는 콩밭",
+     "original_title": "Geum Ttaneun Kongbat (1935)",
+     "page": "—"
+    },
+    {
+     "no": 5,
+     "title_kr": "만무방",
+     "original_title": "Manmubang (1935)",
+     "page": "—"
+    },
+    {
+     "no": 6,
+     "title_kr": "땡볕",
+     "original_title": "Ttaengbyeot (1937)",
+     "page": "—"
+    },
+    {
+     "no": 7,
+     "title_kr": "따라지",
+     "original_title": "Ttaraji (1937)",
+     "page": "—"
+    },
+    {
+     "no": 8,
+     "title_kr": "산골 나그네",
+     "original_title": "Sangol Nageune (1933)",
+     "page": "—"
+    }
+   ],
+   "appendix": [
+    {
+     "title_kr": "일러두기",
+     "original_title": "Editorial Note",
+     "page": 3
+    },
+    {
+     "title_kr": "김유정 생애와 작품 연보",
+     "original_title": "Chronology (1908–1937)",
+     "page": 13
+    },
+    {
+     "title_kr": "판권지",
+     "original_title": "Colophon",
+     "page": 14
+    }
+   ],
+   "listing": {
+    "headline_ko": "해학과 토속어의 보석, 김유정 대표 단편 8편 — ⚠ 미리보기 조판(14쪽, 본문 미삽입)으로 검수 보류",
+    "blurb_ko": "⚠ 이 제출본은 14쪽 분량의 레이아웃 미리보기(layout_preview)로, 수록 예정 8편의 본문이 ‘원문 삽입 위치(story-0X)’ 플레이스홀더 상태입니다. 완성본이 아닌 미리보기 전용이므로 판매·업로드하지 않습니다. (수록 예정: 동백꽃 · 봄봄 · 소낙비 · 금 따는 콩밭 · 만무방 · 땡볕 · 따라지 · 산골 나그네)",
+    "highlights_ko": [
+     "⚠ 검수 보류(fix_needed) — 14쪽 layout_preview, 8편 본문 미삽입",
+     "⚠ 차례 페이지 번호 미확정(‘—’)",
+     "⚠ 미국 95년 룰(초판 1933~1937) — 미국 향 판매 불가"
+    ],
+    "blurb_en": "Korean Edition — PREVIEW ONLY (14 pages). This submission is a layout preview; the bodies of the eight stories are placeholders ('원문 삽입 위치'). Not for sale. Also note: US public domain does not begin until 2029–2033 (first published 1933–1937).",
+    "highlights_en": [
+     "PREVIEW ONLY (14 pages, story bodies missing)",
+     "TOC page numbers unresolved",
+     "US public domain not until 2029–2033"
+    ],
+    "toc": [
+     {
+      "no": 1,
+      "title_kr": "동백꽃",
+      "original_title": "Dongbaekkkot (1936)",
+      "page": "—"
+     },
+     {
+      "no": 2,
+      "title_kr": "봄봄",
+      "original_title": "Bomm (1935)",
+      "page": "—"
+     },
+     {
+      "no": 3,
+      "title_kr": "소낙비",
+      "original_title": "Sonakbi (1935)",
+      "page": "—"
+     },
+     {
+      "no": 4,
+      "title_kr": "금 따는 콩밭",
+      "original_title": "Geum Ttaneun Kongbat (1935)",
+      "page": "—"
+     },
+     {
+      "no": 5,
+      "title_kr": "만무방",
+      "original_title": "Manmubang (1935)",
+      "page": "—"
+     },
+     {
+      "no": 6,
+      "title_kr": "땡볕",
+      "original_title": "Ttaengbyeot (1937)",
+      "page": "—"
+     },
+     {
+      "no": 7,
+      "title_kr": "따라지",
+      "original_title": "Ttaraji (1937)",
+      "page": "—"
+     },
+     {
+      "no": 8,
+      "title_kr": "산골 나그네",
+      "original_title": "Sangol Nageune (1933)",
+      "page": "—"
+     }
+    ],
+    "keywords_ko": [
+     "김유정",
+     "동백꽃",
+     "봄봄",
+     "소낙비",
+     "금 따는 콩밭",
+     "만무방",
+     "땡볕",
+     "따라지",
+     "산골 나그네",
+     "한국 근대문학",
+     "고전 명작 단편선"
+    ],
+    "keywords_en": [
+     "Kim Yujeong",
+     "Dongbaekkkot",
+     "Bomm",
+     "Korean modern literature",
+     "Korean edition",
+     "public domain"
+    ],
+    "category_ko": "국내소설 > 한국고전/근대문학 > 단편소설집",
+    "category_en": "Fiction > Korean Modern Classics / Short Stories",
+    "reading_age": "전 연령",
+    "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+    "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+   },
+   "acquired_at": "2026-12-29",
+   "source_delivery": {
+    "from": "Gemini 제작본 (classics-100 / vol010, Drive 폴더 전달)",
+    "received": "2026-12-29",
+    "verified_by": "피클 실측 검수 (2026-12-29)"
+   },
+   "upload_status": "not_uploaded",
+   "live_urls": {},
+   "platform_product_ids": {},
+   "last_attempt_at": null
   }
  ]
 }

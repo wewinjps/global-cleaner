@@ -1,0 +1,291 @@
+{
+ "book_id": "vol006-chekhov",
+ "series": "고전 명작 단편선",
+ "series_no": 6,
+ "vol_no": "vol006",
+ "batch": "고전 명작 단편선 시리즈 vol006 (제미나이 제작)",
+ "genre_group": "세계 문학",
+ "title_kr": "안톤 체호프 베스트 단편선",
+ "title_en": "Best Short Stories of Anton Chekhov (Korean Edition)",
+ "original_title": "Best Short Stories of Anton Chekhov",
+ "author_kr": "안톤 체호프",
+ "author_en": "Anton Chekhov",
+ "death_year": 1904,
+ "is_pd": true,
+ "pd_basis": "안톤 체호프(Anton Chekhov, 1860–1904) 1904년 별세 — 대한민국 사후 70년 기준 PD. 수록 8편 초판 1883~1899년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원전(Project Gutenberg·Wikisource)만 기초로 신규 완역.",
+ "pd_notes": "KR: 사후 70년 만료(1974년). US: 전 수록작 초판 1883~1899년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 104,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 한국어 본문은 퍼블릭 도메인 영문 원전을 바탕으로 AI 보조를 활용하여 새롭게 번역·윤문한 작업물입니다. 국내 기존 번역본의 문장, 각주, 해설은 일절 사용하지 않았습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+ "pd_statement_ko": "원작자 안톤 파블로비치 체호프(Anton Pavlovich Chekhov, 1860–1904)는 1904년 별세하여 사후 120년 이상 경과한 퍼블릭 도메인(Public Domain) 저작물입니다. 검증된 영문 PD 원전만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: Anton Chekhov (1860–1904) died in 1904; all eight stories were first published between 1883 and 1899 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on verified public-domain English sources (Project Gutenberg, Wikisource).",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 104쪽 · 3,284,566 B · sha256 3de722c0d7f770f4… · 추출 62,403자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "page_count_verified": 104,
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "104쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "고전명작_006권_안톤체호프_베스트단편선.pdf",
+   "workspace_path": "deliverables/classics-100/vol006-chekhov/extracted/고전명작_006권_안톤체호프_베스트단편선.pdf",
+   "bytes": 3284566,
+   "sha256": "3de722c0d7f770f4bc7f2cefd67249403ff2ebda8dc36e10b306ece8366d479c",
+   "available": true,
+   "public_path": null,
+   "pages": 104,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol006_chekhov.png",
+   "workspace_path": "deliverables/classics-100/vol006-chekhov/extracted/cover_vol006_chekhov.png",
+   "bytes": 1882585,
+   "sha256": "8ff30375f58a307a8f0eac6919cd309f80d027d5c375017626354928c457349b",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol006-chekhov/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 5703,
+   "sha256": "fe588be905f49df909de35e2981e51ee7ef56562ea25cc64dffc7ee6a6c48ae7",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "고전명작_006권_안톤체호프_베스트단편선.pdf",
+ "cover": "cover_vol006_chekhov.png",
+ "editions": [
+  {
+   "edition_id": "vol006-chekhov-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "고전명작_006권_안톤체호프_베스트단편선.pdf",
+    "cover_vol006_chekhov.png"
+   ],
+   "note": "국문 PDF 104쪽(3,284,566 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol006-chekhov-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol006-chekhov-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "개를 데리고 다니는 여인",
+   "original_title": "The Lady with the Dog",
+   "page": 6
+  },
+  {
+   "no": 2,
+   "title_kr": "내기",
+   "original_title": "The Bet",
+   "page": 32
+  },
+  {
+   "no": 3,
+   "title_kr": "귀여운 여인",
+   "original_title": "The Darling",
+   "page": 44
+  },
+  {
+   "no": 4,
+   "title_kr": "구스베리",
+   "original_title": "Gooseberries",
+   "page": 57
+  },
+  {
+   "no": 5,
+   "title_kr": "슬픔",
+   "original_title": "Misery",
+   "page": 67
+  },
+  {
+   "no": 6,
+   "title_kr": "반카",
+   "original_title": "Vanka",
+   "page": 76
+  },
+  {
+   "no": 7,
+   "title_kr": "카멜레온",
+   "original_title": "A Chameleon",
+   "page": 84
+  },
+  {
+   "no": 8,
+   "title_kr": "관리의 죽음",
+   "original_title": "The Death of a Government Clerk",
+   "page": 91
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "작품 해설",
+   "original_title": "Commentary",
+   "page": 97
+  },
+  {
+   "title_kr": "안톤 체호프 생애와 연보",
+   "original_title": "Biography & Chronology",
+   "page": 100
+  },
+  {
+   "title_kr": "번역·출처 및 저작권 안내",
+   "original_title": "Sources & Copyright",
+   "page": 102
+  },
+  {
+   "title_kr": "판권 정보",
+   "original_title": "Colophon",
+   "page": 104
+  }
+ ],
+ "listing": {
+  "headline_ko": "19세기 러시아 단편의 거장 안톤 체호프의 대표 명작 8편을 현대적 한국어 문체로 새롭게 옮긴 104쪽 A5 에디션",
+  "blurb_ko": "일상의 고요한 균열 속에서 인간의 사랑과 고독, 위선과 연민을 가장 절제된 언어로 길어 올린 안톤 체호프. 《안톤 체호프 베스트 단편선》은 ‘고전 명작 단편선’ 시리즈의 여섯 번째 권으로, 초기의 날카로운 사회 풍자극부터 중기의 철학적 질문, 만년의 서정적 걸작까지 체호프 문학의 정수 8편을 한 권에 담았습니다.\n\n〈개를 데리고 다니는 여인〉, 〈내기〉, 〈귀여운 여인〉, 〈구스베리〉, 〈슬픔〉, 〈반카〉, 〈카멜레온〉, 〈관리의 죽음〉 — 8편 전편을 검증된 영문 퍼블릭 도메인 원전에서 새롭게 번역했습니다.",
+  "highlights_ko": [
+   "대표 단편 8편 전편 완역 — 개를 데리고 다니는 여인 · 내기 · 귀여운 여인 · 구스베리 · 슬픔 · 반카 · 카멜레온 · 관리의 죽음",
+   "신규 번역본 — 기존 번역본을 참조하지 않고 검증된 영문 PD 원전에서 새로 번역·윤문",
+   "편안한 A5 조판(104쪽) — Noto Serif CJK KR 10.6pt, 어절 단위 줄바꿈",
+   "부록 — 8편 전작 해설, 안톤 체호프 생애 연보(1860–1904), 원전 출처 및 저작권 안내"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 104 pages, 8 complete stories in Korean. Anton Chekhov's best-loved short stories, freshly translated from verified public-domain English sources (Project Gutenberg, Wikisource). No existing Korean translation was consulted.\n\nContents: The Lady with the Dog, The Bet, The Darling, Gooseberries, Misery, Vanka, A Chameleon and The Death of a Government Clerk — with commentary, an author chronology and a source list.",
+  "highlights_en": [
+   "8 complete, unabridged stories — The Lady with the Dog, The Bet, The Darling, Gooseberries, Misery, Vanka, A Chameleon, The Death of a Government Clerk",
+   "Fresh translation from verified public-domain English sources",
+   "A5 layout (104 pages) with clean Korean typography",
+   "Appendices: story commentary, author chronology (1860–1904), sources & copyright note"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "개를 데리고 다니는 여인",
+    "original_title": "The Lady with the Dog",
+    "page": 6
+   },
+   {
+    "no": 2,
+    "title_kr": "내기",
+    "original_title": "The Bet",
+    "page": 32
+   },
+   {
+    "no": 3,
+    "title_kr": "귀여운 여인",
+    "original_title": "The Darling",
+    "page": 44
+   },
+   {
+    "no": 4,
+    "title_kr": "구스베리",
+    "original_title": "Gooseberries",
+    "page": 57
+   },
+   {
+    "no": 5,
+    "title_kr": "슬픔",
+    "original_title": "Misery",
+    "page": 67
+   },
+   {
+    "no": 6,
+    "title_kr": "반카",
+    "original_title": "Vanka",
+    "page": 76
+   },
+   {
+    "no": 7,
+    "title_kr": "카멜레온",
+    "original_title": "A Chameleon",
+    "page": 84
+   },
+   {
+    "no": 8,
+    "title_kr": "관리의 죽음",
+    "original_title": "The Death of a Government Clerk",
+    "page": 91
+   }
+  ],
+  "keywords_ko": [
+   "안톤 체호프",
+   "체호프 단편선",
+   "개를 데리고 다니는 여인",
+   "내기",
+   "귀여운 여인",
+   "구스베리",
+   "슬픔",
+   "반카",
+   "카멜레온",
+   "관리의 죽음",
+   "러시아문학",
+   "세계명작",
+   "고전 명작 단편선",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "Anton Chekhov",
+   "The Lady with the Dog",
+   "The Bet",
+   "The Darling",
+   "Gooseberries",
+   "Vanka",
+   "A Chameleon",
+   "Russian literature",
+   "short stories",
+   "Korean edition",
+   "public domain",
+   "translated classics",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > 세계고전 / 러시아문학 / 단편집",
+  "category_en": "Fiction > Classics / Russian Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol006, Drive 폴더 전달)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수 (2026-12-29)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-29"
+}

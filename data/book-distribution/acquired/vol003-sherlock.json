@@ -1,0 +1,246 @@
+{
+ "book_id": "vol003-sherlock",
+ "series": "고전 명작 단편선",
+ "series_no": 3,
+ "vol_no": "vol003",
+ "batch": "고전 명작 단편선 시리즈 vol003 (제미나이 제작)",
+ "genre_group": "미스터리/추리",
+ "title_kr": "셜록 홈즈 베스트 단편선",
+ "title_en": "Selected Short Stories of Sherlock Holmes (Korean Edition)",
+ "original_title": "Selected Short Stories of Sherlock Holmes",
+ "author_kr": "아서 코난 도일",
+ "author_en": "Arthur Conan Doyle",
+ "death_year": 1930,
+ "is_pd": true,
+ "pd_basis": "아서 코난 도일(Arthur Conan Doyle, 1859–1930) 1930년 별세 — 대한민국 사후 70년 기준 PD(2001년 만료). 수록 5편 초판 1891~1892년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 영문 PD 원문(Wikisource 1892 Harper & Brothers 판·The Strand Magazine)만 기초로 신규 완역.",
+ "pd_notes": "KR: 사후 70년 만료(2001년). US: 전 수록작 초판 1891~1892년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 176,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 원문 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 제작되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+ "pd_statement_ko": "원작자 아서 코난 도일(Arthur Conan Doyle, 1859–1930)은 1930년 별세하여 사후 70년 이상 경과하였으며, 수록된 모든 원작 텍스트는 대한민국 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 검증된 1892년 영문 PD 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: Arthur Conan Doyle (1859–1930) died in 1930; all five stories were first published in 1891–1892 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (1892 Harper & Brothers edition, The Strand Magazine via Wikisource).",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 176쪽 · 1,689,259 B · sha256 3955691b666706c5… · 추출 124,243자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(5편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "page_count_verified": 176,
+ "price": {
+  "tier": "featured",
+  "tier_label": "장편·고급 (160~239쪽 · 심화 주석·삽화·부록)",
+  "krw": 6900,
+  "usd": 4.99,
+  "bundle_krw": 8900,
+  "bundle_usd": 6.99,
+  "basis": "176쪽 = 장편·고급 (160~239쪽 · 심화 주석·삽화·부록) → 자동 산정"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic_vol003_sherlock_kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol003-sherlock/extracted/classic_vol003_sherlock_kr.pdf",
+   "bytes": 1689259,
+   "sha256": "3955691b666706c57c150f2a8ed3f02205f61f5e35a6d6d12d244a2ec98cb597",
+   "available": true,
+   "public_path": null,
+   "pages": 176,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol003_sherlock.png",
+   "workspace_path": "deliverables/classics-100/vol003-sherlock/extracted/cover_vol003_sherlock.png",
+   "bytes": 267698,
+   "sha256": "2e4541c461d73d91117f15fc1dac05cc25b23de6c94a5c46c1d1d34a816ee910",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol003-sherlock/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 8603,
+   "sha256": "4157aef68945ebff7e30711e9f3f79b9ce2d919fddc18b4f19d635577e36a9e8",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic_vol003_sherlock_kr.pdf",
+ "cover": "cover_vol003_sherlock.png",
+ "editions": [
+  {
+   "edition_id": "vol003-sherlock-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic_vol003_sherlock_kr.pdf",
+    "cover_vol003_sherlock.png"
+   ],
+   "note": "국문 PDF 176쪽(1,689,259 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol003-sherlock-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol003-sherlock-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "보헤미아의 스캔들",
+   "original_title": "A Scandal in Bohemia",
+   "page": 6
+  },
+  {
+   "no": 2,
+   "title_kr": "붉은 머리 연맹",
+   "original_title": "The Red-Headed League",
+   "page": 43
+  },
+  {
+   "no": 3,
+   "title_kr": "다섯 개의 오렌지 씨앗",
+   "original_title": "The Five Orange Pips",
+   "page": 78
+  },
+  {
+   "no": 4,
+   "title_kr": "푸른 카벙클의 모험",
+   "original_title": "The Adventure of the Blue Carbuncle",
+   "page": 106
+  },
+  {
+   "no": 5,
+   "title_kr": "얼룩 끈의 모험",
+   "original_title": "The Adventure of the Speckled Band",
+   "page": 137
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "작가 소개 및 연보",
+   "original_title": "Arthur Conan Doyle (1859–1930)",
+   "page": 174
+  },
+  {
+   "title_kr": "원문 출처 및 퍼블릭 도메인 목록",
+   "original_title": "Public Domain Sources & Citations",
+   "page": 175
+  },
+  {
+   "title_kr": "판권 정보",
+   "original_title": "Colophon",
+   "page": 176
+  }
+ ],
+ "listing": {
+  "headline_ko": "안개 낀 런던 베이커가 221B에서 시작되는 가장 매혹적인 추리 고전 — 1892년 오리지널 영문 원문으로 새롭게 완역한 셜록 홈즈 대표 단편 5편",
+  "blurb_ko": "아서 코난 도일이 1892년 《셜록 홈즈의 모험(The Adventures of Sherlock Holmes)》에 발표한 초기 대표작 가운데 추리 문학사에서 가장 사랑받는 다섯 편을 엄선해, 19세기 영문 오리지널 텍스트를 바탕으로 처음부터 새롭게 완역했습니다.\n\n〈보헤미아의 스캔들〉의 아이린 애들러, 〈붉은 머리 연맹〉의 기묘한 구인 광고, 〈다섯 개의 오렌지 씨앗〉의 연쇄 죽음, 〈푸른 카벙클의 모험〉의 크리스마스 거위, 그리고 도일 스스로 최고작으로 꼽은 〈얼룩 끈의 모험〉까지 — 불필요한 축약 없이 원작의 치밀한 논리 전개와 빅토리아 시대 런던의 분위기를 온전히 살렸습니다.",
+  "highlights_ko": [
+   "대표 단편 5편 전편 완역 — 보헤미아의 스캔들 · 붉은 머리 연맹 · 다섯 개의 오렌지 씨앗 · 푸른 카벙클의 모험 · 얼룩 끈의 모험",
+   "100% 원문 기반 신규 완역 — 1892년 영문 초판 계열 원문(Wikisource) 직접 번역",
+   "깔끔한 한글 A5 조판(176쪽) — 어절 단위 줄바꿈, 2-pass 검증 목차, 1.84 행간",
+   "부록 — 작가 소개 및 연보, 수록작 원문 출처 및 퍼블릭 도메인 안내, 판권 정보"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 176 pages, 5 complete stories in Korean. Five landmark Sherlock Holmes tales from The Adventures of Sherlock Holmes (1892), freshly translated from verified public-domain English sources (Wikisource). No existing Korean translation was consulted.\n\nContents: A Scandal in Bohemia, The Red-Headed League, The Five Orange Pips, The Adventure of the Blue Carbuncle and The Adventure of the Speckled Band — with an author chronology, a full list of public-domain sources and a colophon.",
+  "highlights_en": [
+   "5 complete, unabridged stories — A Scandal in Bohemia, The Red-Headed League, The Five Orange Pips, The Adventure of the Blue Carbuncle, The Adventure of the Speckled Band",
+   "Fresh translation from the 1892 English public-domain text",
+   "Clean A5 layout (176 pages) with generous leading and verified table of contents",
+   "Appendices: author chronology, public-domain source list, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "보헤미아의 스캔들",
+    "original_title": "A Scandal in Bohemia",
+    "page": 6
+   },
+   {
+    "no": 2,
+    "title_kr": "붉은 머리 연맹",
+    "original_title": "The Red-Headed League",
+    "page": 43
+   },
+   {
+    "no": 3,
+    "title_kr": "다섯 개의 오렌지 씨앗",
+    "original_title": "The Five Orange Pips",
+    "page": 78
+   },
+   {
+    "no": 4,
+    "title_kr": "푸른 카벙클의 모험",
+    "original_title": "The Adventure of the Blue Carbuncle",
+    "page": 106
+   },
+   {
+    "no": 5,
+    "title_kr": "얼룩 끈의 모험",
+    "original_title": "The Adventure of the Speckled Band",
+    "page": 137
+   }
+  ],
+  "keywords_ko": [
+   "셜록 홈즈",
+   "아서 코난 도일",
+   "보헤미아의 스캔들",
+   "붉은 머리 연맹",
+   "다섯 개의 오렌지 씨앗",
+   "푸른 카벙클의 모험",
+   "얼룩 끈의 모험",
+   "추리소설",
+   "고전 명작 단편선",
+   "완역본",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "Sherlock Holmes",
+   "Arthur Conan Doyle",
+   "A Scandal in Bohemia",
+   "The Red-Headed League",
+   "The Five Orange Pips",
+   "The Blue Carbuncle",
+   "The Speckled Band",
+   "classic detective fiction",
+   "Korean edition",
+   "public domain",
+   "translated classics",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > 추리/미스터리 > 영미소설 / 고전명작",
+  "category_en": "Fiction > Mystery & Detective / Classics",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol003, Drive 폴더 전달)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수 (2026-12-29)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-29"
+}

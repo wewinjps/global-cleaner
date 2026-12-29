@@ -42,6 +42,7 @@ QUEUE_FILE = bd.QUEUE_FILE
 REPORT_FILE = os.path.join(DIST, "upload-report.json")
 KST = bd.KST
 GUMROAD_API = "https://api.gumroad.com/v2"
+GUMROAD_CATEGORY = "fiction-books"  # Gumroad API v2 카테고리 taxonomy (fiction-books)
 upload_mode_for = bd.upload_mode_for
 
 
@@ -207,6 +208,7 @@ def build_gumroad_payload(item, book, listing_channel, description_md=None):
     cents = int(round(price_usd * 100))
     files = [f for f in book.get("files", []) if f.get("kind") in ("pdf", "epub") and f.get("available")]
     primary = files[0] if files else None
+    cover = next((f for f in book.get("files", []) if f.get("kind") == "cover" and f.get("available")), None)
     permalink = slugify(f"{book.get('title_en', book['book_id'])}-{book.get('language', 'ko')}")
     return {
         "api": "Gumroad API v2",
@@ -220,6 +222,7 @@ def build_gumroad_payload(item, book, listing_channel, description_md=None):
             "price_currency_type": "usd",
             "native_type": "ebook",
             "custom_permalink": permalink,
+            "category": listing_channel.get("gumroad_category") or GUMROAD_CATEGORY,
             "tags": listing_channel.get("tags", []),
             "files[][url]": "<files/complete 응답의 file_url>",
             "published": True,
@@ -227,17 +230,21 @@ def build_gumroad_payload(item, book, listing_channel, description_md=None):
         "file_upload_steps": [
             "1) POST /v2/files/presign {filename, file_size} → upload_id·key·file_url·parts[]",
             "2) PUT 각 presigned_url 로 파일 바이트 업로드 (100MB 단위 part) → ETag 헤더 캡처",
-            "3) POST /v2/files/complete {upload_id, key, parts[][part_number], parts[][etag]} → file_url",
-            "4) POST /v2/products 에 files[][url]=file_url 로 상품 생성",
+            "3) POST /v2/files/complete [access_token, upload_id, key, parts[][part_number], parts[][etag]] → file_url",
+            "4) POST /v2/products [access_token, name, description, price, native_type, category, tags[], files[][url]] 로 상품 생성",
+            "5) POST /v2/direct_uploads → PUT 커버 PNG → POST /v2/products/{product_id}/covers {signed_blob_id}",
         ],
         "upload_file": {"name": primary["name"] if primary else None, "filename": primary["name"] if primary else None, "bytes": primary["bytes"] if primary else None,
                         "sha256": primary["sha256"] if primary else None},
+        "cover_upload": {"name": cover["name"] if cover else None, "bytes": cover["bytes"] if cover else None,
+                        "sha256": cover["sha256"] if cover else None, "endpoint": f"{GUMROAD_API}/products/<product_id>/covers"},
         "price_check": {"usd": price_usd, "gate_net_krw": (item.get("net") or {}).get("gate_net_krw"),
                         "min_net_krw": bd.MIN_NET_KRW},
     }
 
 
 def _http_post_form(url, fields, timeout=60):
+    """fields: dict 또는 [(key, value), ...] — 후자는 같은 key 반복(tags[], parts[][]) 인코딩용."""
     data = urllib.parse.urlencode(fields, doseq=True).encode("utf-8")
     req = urllib.request.Request(url, data=data, method="POST",
                                  headers={"Content-Type": "application/x-www-form-urlencoded"})
@@ -245,10 +252,32 @@ def _http_post_form(url, fields, timeout=60):
         return json.loads(r.read().decode("utf-8"))
 
 
-def _http_put_bytes(url, blob, timeout=120):
-    req = urllib.request.Request(url, data=blob, method="PUT")
+def _http_put_bytes(url, blob, timeout=120, headers=None):
+    req = urllib.request.Request(url, data=blob, method="PUT", headers=headers or {})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.headers.get("ETag")
+
+
+def _upload_cover_gumroad(token, cover_path):
+    """커버 PNG → POST /v2/direct_uploads → presigned PUT → signed_id 반환."""
+    import base64
+    import hashlib
+    import mimetypes
+    blob = open(cover_path, "rb").read()
+    name = os.path.basename(cover_path)
+    mime = mimetypes.guess_type(name)[0] or "image/png"
+    checksum = base64.b64encode(hashlib.md5(blob).digest()).decode()
+    res = _http_post_form(f"{GUMROAD_API}/direct_uploads", [
+        ("access_token", token), ("blob[filename]", name), ("blob[byte_size]", str(len(blob))),
+        ("blob[checksum]", checksum), ("blob[content_type]", mime)])
+    du = res.get("direct_upload") if isinstance(res.get("direct_upload"), dict) else None
+    sid = res.get("signed_id")
+    if not (sid and du and du.get("url")):
+        raise RuntimeError("direct_uploads 실패: " + json.dumps(res, ensure_ascii=False)[:250])
+    headers = {str(k): str(v) for k, v in (du.get("headers") or {}).items()}
+    headers.setdefault("Content-Type", mime)
+    _http_put_bytes(du["url"], blob, headers=headers)
+    return sid
 
 
 def execute_gumroad(item, book, listing_channel, token, ws_root, description_md=None):
@@ -274,29 +303,31 @@ def execute_gumroad(item, book, listing_channel, token, ws_root, description_md=
         chunk = blob[(pn - 1) * chunk_size: pn * chunk_size]
         etag = _http_put_bytes(p["presigned_url"], chunk)
         etags.append({"part_number": pn, "etag": etag or ""})
-    comp_fields = {"access_token": token, "upload_id": upload_id, "key": key}
-    for i, e in enumerate(etags):
-        comp_fields[f"parts[{i}][part_number]"] = e["part_number"]
-        comp_fields[f"parts[{i}][etag]"] = e["etag"]
+    # Gumroad /files/complete 는 parts[][part_number] / parts[][etag] 반복 키만 받는다 (parts[0]… 형식은 400 거부 — vol001 실측)
+    comp_fields = [("access_token", token), ("upload_id", upload_id), ("key", key)]
+    for e in etags:
+        comp_fields.append(("parts[][part_number]", str(e["part_number"])))
+        comp_fields.append(("parts[][etag]", e["etag"]))
     comp = _http_post_form(f"{GUMROAD_API}/files/complete", comp_fields)
     if not comp.get("success"):
         raise RuntimeError("files/complete 실패: " + json.dumps(comp, ensure_ascii=False)[:300])
     file_url = comp["file_url"]
-    # 2) product create
+    # 2) product create — tags[] 반복 키, category 포함 (dict 키 tags[0] 형식은 Gumroad 가 무시 — vol001 실측)
     form = payload["form"]
-    fields = {
-        "access_token": token,
-        "name": form["name"],
-        "description": form["description"],
-        "price": form["price"],
-        "price_currency_type": form["price_currency_type"],
-        "native_type": form["native_type"],
-        "custom_permalink": form["custom_permalink"],
-        "published": "true",
-        "files[][url]": file_url,
-    }
-    for i, t in enumerate(form.get("tags", [])):
-        fields[f"tags[{i}]"] = t
+    fields = [
+        ("access_token", token),
+        ("name", form["name"]),
+        ("description", form["description"]),
+        ("price", str(form["price"])),
+        ("price_currency_type", form["price_currency_type"]),
+        ("native_type", form["native_type"]),
+        ("custom_permalink", form["custom_permalink"]),
+        ("category", form["category"]),
+        ("published", "true"),
+        ("files[][url]", file_url),
+    ]
+    for t in form.get("tags", []):
+        fields.append(("tags[]", t))
     created = _http_post_form(f"{GUMROAD_API}/products", fields)
     if not created.get("success"):
         raise RuntimeError("products 생성 실패: " + json.dumps(created, ensure_ascii=False)[:300])
@@ -307,7 +338,24 @@ def execute_gumroad(item, book, listing_channel, token, ws_root, description_md=
         live_url = "https://gumroad.com/l/" + str(product["custom_permalink"])
     if not pid or not live_url:
         raise RuntimeError("응답에 product id/live_url 이 없습니다: " + json.dumps(product, ensure_ascii=False)[:300])
-    return {"platform_product_id": pid, "live_url": live_url, "file_url": file_url}
+    # 3) 커버 PNG 첨부 — 상품은 이미 생성됐으므로 커버 실패는 치명 오류로 올리지 않고 결과에 기록
+    cover_attached, cover_error = False, None
+    cover = next((f for f in book.get("files", []) if f.get("kind") == "cover" and f.get("available")), None)
+    if cover and cover.get("workspace_path"):
+        cpath = os.path.join(ws_root, cover["workspace_path"])
+        if os.path.exists(cpath):
+            try:
+                sid = _upload_cover_gumroad(token, cpath)
+                att = _http_post_form(f"{GUMROAD_API}/products/{urllib.parse.quote(str(pid), safe='')}/covers",
+                                      [("access_token", token), ("signed_blob_id", sid)])
+                if att.get("success"):
+                    cover_attached = True
+                else:
+                    cover_error = ("covers 첨부 실패: " + json.dumps(att, ensure_ascii=False)[:200])
+            except Exception as ce:
+                cover_error = str(ce)[:200]
+    return {"platform_product_id": pid, "live_url": live_url, "file_url": file_url,
+            "cover_attached": cover_attached, "cover_error": cover_error}
 
 
 # ── 실행 ────────────────────────────────────────────────────────────────────
@@ -394,12 +442,19 @@ def run(args):
                     row["action"] = "uploaded_api"
                     row["live_url"] = res["live_url"]
                     row["platform_product_id"] = res["platform_product_id"]
+                    row["cover_attached"] = res.get("cover_attached")
+                    row["cover_error"] = res.get("cover_error")
                 except Exception as e:  # 실패도 정직하게 기록
                     record_attempt(ledger, queue, catalog, it, s["id"], False, error=str(e), now=now)
                     row["action"] = "failed_api"
                     row["error"] = str(e)[:300]
+            elif ev["allowed"]:
+                row["action"] = "dry_run_payload"
+            elif it.get("queue_state") == "ready_for_next_day" and set(ev["reasons"]) <= {"daily_cap_reached", "cooldown_active"}:
+                # 오늘 일일 상한·쿨다운 도달 → 내일(multi-day) 대기열. 차단이 아니라 순번 대기다.
+                row["action"] = "ready_for_next_day"
             else:
-                row["action"] = "dry_run_payload" if ev["allowed"] else "blocked_by_guard"
+                row["action"] = "blocked_by_guard"
         elif mode == "browser_queue":
             row["browser_task"] = {
                 "target_url": (ch or {}).get("target_url"),
@@ -425,6 +480,7 @@ def run(args):
         "network_calls": 0 if not execute_mode else sum(1 for r in results if r["action"] in ("uploaded_api", "failed_api")),
         "queue_total": len(queue.get("items", [])), "evaluated": len(results),
         "would_upload": sum(1 for r in results if r["action"] == "dry_run_payload" or r["action"] == "uploaded_api"),
+        "ready_for_next_day": sum(1 for r in results if r["action"] == "ready_for_next_day"),
         "browser_queue": sum(1 for r in results if r["action"] == "browser_queue_checklist"),
         "needs_1time_auth": sum(1 for r in results if r["action"] == "needs_1time_auth"),
         "blocked_by_guard": sum(1 for r in results if r["action"] == "blocked_by_guard"),
@@ -453,7 +509,7 @@ def run(args):
               f"1회 인증 필요 {sum(1 for r in results if r['upload_mode'] == 'needs_1time_auth')} · "
               f"차단 {report['blocked_by_guard']}")
         for r in results:
-            icon = {"dry_run_payload": "🟡 API-DRY", "blocked_by_guard": "⛔", "browser_queue_checklist": "🖐 브라우저",
+            icon = {"dry_run_payload": "🟡 API-DRY", "ready_for_next_day": "🕒 내일대기", "blocked_by_guard": "⛔", "browser_queue_checklist": "🖐 브라우저",
                     "needs_1time_auth": "🔑 1회인증", "uploaded_api": "✅ 업로드", "failed_api": "❌ 실패"}.get(r["action"], r["action"])
             print(f"  {icon:12s} {r['queue_id']:40s} {r['upload_mode']:16s} {r['queue_state']:18s} "
                   f"reasons={','.join(r['blocked_reasons']) or '-'}")

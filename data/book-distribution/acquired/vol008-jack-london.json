@@ -1,0 +1,239 @@
+{
+ "book_id": "vol008-jack-london",
+ "series": "고전 명작 단편선",
+ "series_no": 8,
+ "vol_no": "vol008",
+ "batch": "고전 명작 단편선 시리즈 vol008 (제미나이 제작)",
+ "genre_group": "세계 문학",
+ "title_kr": "잭 런던 베스트 단편선",
+ "title_en": "Best Short Stories of Jack London (Korean Edition)",
+ "original_title": "Best Short Stories of Jack London",
+ "author_kr": "잭 런던",
+ "author_en": "Jack London",
+ "death_year": 1916,
+ "is_pd": true,
+ "pd_basis": "잭 런던(Jack London, 1876–1916) 1916년 별세 — 대한민국 사후 70년 기준 PD. 수록 4편 초판 1901~1909년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원전(Wikisource)만 기초로 신규 완역.",
+ "pd_notes": "KR: 사후 70년 만료(1987년). US: 전 수록작 초판 1901~1909년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 106,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "본 도서의 한국어 완역본은 검증된 영문 퍼블릭 도메인 원문을 바탕으로 인공지능(AI) 번역·편집 보조 도구를 활용하여 새롭게 작성·윤문한 창작 편집물입니다. 국내외 기존 한국어 번역본의 문장을 인용·참고·복제하지 않았습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+ "pd_statement_ko": "원작자 잭 런던(Jack London, 1876–1916)은 1916년 별세하여 사후 110년이 지났으므로, 대한민국 저작권법(사후 70년) 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 검증된 영문 PD 원전만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: Jack London (1876–1916) died in 1916; all four stories were first published between 1901 and 1909 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (Wikisource).",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 106쪽 · 1,475,504 B · sha256 99de569655412187… · 추출 79,479자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(4편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "page_count_verified": 106,
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "106쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic-vol008-jack-london-kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol008-jack-london/extracted/classic-vol008-jack-london-kr.pdf",
+   "bytes": 1475504,
+   "sha256": "99de569655412187a86defad0377f2a6a37769c4ba2cee061ca78045f64673bb",
+   "available": true,
+   "public_path": null,
+   "pages": 106,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol008_jack_london.png",
+   "workspace_path": "deliverables/classics-100/vol008-jack-london/extracted/cover_vol008_jack_london.png",
+   "bytes": 319111,
+   "sha256": "dce9486911dfd98e3a87783073eb484f01c5598ed144a175d4ae6eb46c8352c6",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol008-jack-london/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 6378,
+   "sha256": "439099266aa7d27ab4dcaedf0ec995185abd6cc79c9f0d8894978111ae5eb494",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic-vol008-jack-london-kr.pdf",
+ "cover": "cover_vol008_jack_london.png",
+ "editions": [
+  {
+   "edition_id": "vol008-jack-london-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic-vol008-jack-london-kr.pdf",
+    "cover_vol008_jack_london.png"
+   ],
+   "note": "국문 PDF 106쪽(1,475,504 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol008-jack-london-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol008-jack-london-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "불을 피우다",
+   "original_title": "To Build a Fire",
+   "page": 7
+  },
+  {
+   "no": 2,
+   "title_kr": "삶에의 애착",
+   "original_title": "Love of Life",
+   "page": 32
+  },
+  {
+   "no": 3,
+   "title_kr": "삶의 법칙",
+   "original_title": "The Law of Life",
+   "page": 62
+  },
+  {
+   "no": 4,
+   "title_kr": "스테이크 한 조각",
+   "original_title": "A Piece of Steak",
+   "page": 73
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "작품 해설",
+   "original_title": "Commentary",
+   "page": 100
+  },
+  {
+   "title_kr": "잭 런던 연보",
+   "original_title": "Jack London Chronology (1876–1916)",
+   "page": 102
+  },
+  {
+   "title_kr": "원전 출처 및 번역 고지",
+   "original_title": "Public Domain & AI-Assisted Translation",
+   "page": 104
+  },
+  {
+   "title_kr": "판권지",
+   "original_title": "Colophon",
+   "page": 106
+  }
+ ],
+ "listing": {
+  "headline_ko": "혹한의 유콘과 사각 링을 가로지르는 잭 런던의 생생한 자연주의 걸작 4편 완역판 — “혼자 여행하는 자가 가장 빨리 간다…… 서리가 영하 50도 아래로 떨어진 뒤에는 결코 그렇지 않다.”",
+  "blurb_ko": "미국 자연주의·모험 문학의 거장 잭 런던(1876–1916)의 대표 단편 네 편을 검증된 영문 퍼블릭 도메인 원전에서 문단 누락 없이 새롭게 옮긴 A5 단행본 규격(106쪽) 완역판입니다.\n\n혹한의 유콘 황야에서 인간과 자연이 맞닥뜨리는 냉혹한 순간(〈불을 피우다〉), 굶주린 황무지에서 병든 인간과 병든 늑대가 벌이는 생존의 사투(〈삶에의 애착〉), 눈먼 노족장의 담담한 최후(〈삶의 법칙〉), 사각 링 위에서 청춘과 노쇠가 교차하는 11라운드의 밤(〈스테이크 한 조각〉)까지 — 잭 런던 특유의 강렬한 문장을 차분한 명조체 조판으로 담았습니다.",
+  "highlights_ko": [
+   "대표 단편 4편 전편 완역 — 불을 피우다 · 삶에의 애착 · 삶의 법칙 · 스테이크 한 조각",
+   "100% 영문 원전 신규 완역 — 기존 한국어 번역본 미참조",
+   "가독성 중심 A5 조판(106쪽) — Noto Serif CJK KR 10.6pt, 행간 1.84, 어절 단위 줄바꿈",
+   "부록 — 작품 해설, 잭 런던 연보, 원전 출처 및 번역 고지, 판권지"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 106 pages, 4 complete stories in Korean. Jack London's finest stories of the frozen North and the boxing ring, freshly translated from verified public-domain English sources (Wikisource). No existing Korean translation was consulted.\n\nContents: To Build a Fire, Love of Life, The Law of Life and A Piece of Steak — with commentary, a chronology of Jack London and a full source list.",
+  "highlights_en": [
+   "4 complete, unabridged stories — To Build a Fire, Love of Life, The Law of Life, A Piece of Steak",
+   "Fresh translation from verified public-domain English sources",
+   "Readable A5 layout (106 pages) with clean Korean typography",
+   "Appendices: commentary, Jack London chronology, source & AI disclosure note, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "불을 피우다",
+    "original_title": "To Build a Fire",
+    "page": 7
+   },
+   {
+    "no": 2,
+    "title_kr": "삶에의 애착",
+    "original_title": "Love of Life",
+    "page": 32
+   },
+   {
+    "no": 3,
+    "title_kr": "삶의 법칙",
+    "original_title": "The Law of Life",
+    "page": 62
+   },
+   {
+    "no": 4,
+    "title_kr": "스테이크 한 조각",
+    "original_title": "A Piece of Steak",
+    "page": 73
+   }
+  ],
+  "keywords_ko": [
+   "잭 런던",
+   "불을 피우다",
+   "삶에의 애착",
+   "삶의 법칙",
+   "스테이크 한 조각",
+   "자연주의",
+   "세계문학",
+   "영미소설",
+   "고전 명작 단편선",
+   "완역본",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "Jack London",
+   "To Build a Fire",
+   "Love of Life",
+   "The Law of Life",
+   "A Piece of Steak",
+   "American literature",
+   "naturalism",
+   "short stories",
+   "Korean edition",
+   "public domain",
+   "translated classics",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > 영미소설 > 고전/세계문학",
+  "category_en": "Fiction > Classics / American Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol008, Drive 폴더 전달)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수 (2026-12-29)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-29"
+}

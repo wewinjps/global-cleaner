@@ -11,6 +11,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import urllib.parse
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(HERE, "scripts"))
@@ -303,9 +304,9 @@ class QueueTest(unittest.TestCase):
         stores, cat, queue, _ = load_all()
         by = {s["id"]: s for s in stores["stores"]}
         items = queue["items"]
-        self.assertEqual(len(items), 11)
+        self.assertEqual(len(items), 110)
         self.assertEqual(queue["counts"]["by_upload_mode"],
-                         {"api_ready": 1, "browser_queue": 5, "needs_1time_auth": 5, "blocked": 0})
+                         {"api_ready": 10, "browser_queue": 50, "needs_1time_auth": 50, "blocked": 0})
         self.assertEqual(queue["counts"]["uploaded"], 1)
         for it in items:
             s = by[it["store_id"]]
@@ -318,7 +319,7 @@ class QueueTest(unittest.TestCase):
             self.assertIn(it["queue_state"], bd.QUEUE_STATES)
             for k in ("last_attempt_at", "live_url", "platform_product_id"):
                 self.assertIn(k, it)
-            if it["store_id"] == "gumroad":
+            if it["id"] == "vol001-o-henry-ko__gumroad":
                 # 실제 LIVE 발행 완료(Gumroad API v2) — live_url·product_id 둘 다 있을 때만 uploaded
                 self.assertEqual(it["queue_state"], "uploaded")
                 self.assertTrue(it["live_url"])
@@ -327,7 +328,7 @@ class QueueTest(unittest.TestCase):
             else:
                 for k in ("last_attempt_at", "live_url", "platform_product_id"):
                     self.assertIsNone(it[k], f"{it['id']} {k} 는 실제 업로드 전까지 null")
-                self.assertNotIn("uploaded", it["queue_state"])
+                self.assertNotEqual(it["queue_state"], "uploaded")
             self.assertIsNotNone(it["net"]["gate_net_krw"])
             self.assertGreaterEqual(it["net"]["gate_net_krw"], 1000, it["id"])
             self.assertTrue(it["listing_ref"])
@@ -337,10 +338,35 @@ class QueueTest(unittest.TestCase):
         self.assertIn("lulu", ids)                     # 직판 전용 실측 편입
         self.assertEqual(sorted(i for i in ids if by[i]["status"] == "live_ready"),
                          ["bookk", "ctee", "gumroad", "jakkawa", "kofi", "payhip"])
-        # v2 검수 PASS + Gumroad LIVE: 업로드 1 · 브라우저 대기 5 · 1회 인증 3 · 파일 확보 대기 2
+        # vol001 LIVE 업로드 1 · vol002~009 통과분 Gumroad 는 ready_for_next_day 8 · vol010 미리보기는 needs_review_fix 9
         self.assertEqual(queue["counts"]["by_queue_state"], {
-            "ready_for_api": 0, "queued_browser": 5, "needs_1time_auth": 3, "waiting_asset": 2,
-            "needs_review_fix": 0, "uploaded": 1, "failed": 0, "blocked": 0})
+            "ready_for_api": 0, "ready_for_next_day": 8, "queued_browser": 45, "needs_1time_auth": 27,
+            "waiting_asset": 20, "needs_review_fix": 9, "uploaded": 1, "failed": 0, "blocked": 0})
+
+    def test_ready_for_next_day_schedule(self):
+        """2026-12-29 Gumroad 상한(1건/일)+쿨다운 1440분 도달 → 통과 8권은 내일 대기열로 정렬."""
+        _, _, queue, _ = load_all()
+        nd = [it for it in queue["items"] if it["queue_state"] == "ready_for_next_day"]
+        self.assertEqual(len(nd), 8)
+        self.assertEqual([it["book_id"] for it in nd],
+                         ["vol002-poe", "vol003-sherlock", "vol004-maupassant", "vol005-kafka",
+                          "vol006-chekhov", "vol007-wilde", "vol008-jack-london", "vol009-tolstoy"])
+        self.assertEqual([it["next_day_order"] for it in nd], [1, 2, 3, 4, 5, 6, 7, 8])
+        self.assertTrue(all(it["store_id"] == "gumroad" and it["upload_mode"] == "api_ready" for it in nd))
+        self.assertTrue(all(it["next_available_at"] == "2026-12-30T14:43:33+09:00" for it in nd))
+        self.assertEqual([it["scheduled_for"] for it in nd],
+                         ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02",
+                          "2027-01-03", "2027-01-04", "2027-01-05", "2027-01-06"])
+        for it in nd:
+            self.assertIn("daily_cap_reached", it["blockers"])
+            self.assertIn("cooldown_active", it["blockers"])
+            self.assertIsNone(it["live_url"])
+            self.assertIsNone(it["platform_product_id"])
+        # 미리보기(fix_needed) vol010 은 어떤 판매처에도 업로드 가능 상태로 없어야 한다
+        v10 = [it for it in queue["items"] if it["book_id"] == "vol010-kim-yujeong"]
+        self.assertEqual(len(v10), 11)
+        self.assertTrue(all(it["queue_state"] in ("needs_review_fix", "waiting_asset") for it in v10))
+        self.assertEqual(sum(1 for it in v10 if it["queue_state"] == "needs_review_fix"), 9)
 
     def test_edition_levels(self):
         _, _, queue, _ = load_all()
@@ -369,11 +395,11 @@ class ListingsTest(unittest.TestCase):
     def test_listings_shape_and_terms(self):
         stores, _, queue, _ = load_all()
         idx = bd.load_json(os.path.join(bd.LISTINGS_DIR, "index.json"))
-        self.assertEqual(len(idx["books"]), 1)
+        self.assertEqual(len(idx["books"]), 10)
         doc = bd.load_json(os.path.join(bd.LISTINGS_DIR, "vol001-o-henry.json"))
         self.assertIn("ko", doc["descriptions"])
         self.assertIn("en", doc["descriptions"])
-        self.assertEqual(set(doc["channels"].keys()), {it["store_id"] for it in queue["items"]})
+        self.assertEqual(set(doc["channels"].keys()), {it["store_id"] for it in queue["items"] if it["book_id"] == "vol001-o-henry"})
         for sid, ch in doc["channels"].items():
             self.assertTrue(ch["listing_card_md"], sid)
             self.assertTrue(ch["checklist"], sid)
@@ -392,6 +418,23 @@ class ListingsTest(unittest.TestCase):
         self.assertEqual(bd.scan_forbidden_terms(blob, "listing"), [])
         # Lulu 리스팅은 직판 전용 경고 포함
         self.assertIn("Retail Distribution", doc["channels"]["lulu"]["listing_card_md"])
+        # 신규 9권(vol002~vol010)도 리스팅·PII·금지 브랜드 0건
+        for b in idx["books"]:
+            rel = b["file"].replace("data/book-distribution/", "")
+            d = bd.load_json(os.path.join(bd.DIST, rel))
+            self.assertIn("ko", d["descriptions"], b["book_id"])
+            self.assertIn("en", d["descriptions"], b["book_id"])
+            bblob = json.dumps(d, ensure_ascii=False)
+            self.assertEqual(bd.scan_pii(bblob, b["book_id"]), [])
+            self.assertEqual(bd.scan_forbidden_terms(bblob, b["book_id"]), [])
+            for sid, ch in d["channels"].items():
+                self.assertTrue(ch["ai_disclosure"] and ch["pd_statement"] and ch["checklist"], f"{b['book_id']}.{sid}")
+        # vol002~009 통과분 리스팅은 gumroad 큐 상태가 ready_for_next_day 로 반영
+        for bid in ("vol002-poe", "vol003-sherlock", "vol009-tolstoy"):
+            d = bd.load_json(os.path.join(bd.LISTINGS_DIR, f"{bid}.json"))
+            self.assertEqual(d["review_status"], "passed")
+            self.assertEqual(d["channels"]["gumroad"]["queue_state"], "ready_for_next_day")
+            self.assertEqual(d["channels"]["gumroad"]["price"]["currency"], "USD")
 
 
 class PriceTest(unittest.TestCase):
@@ -444,7 +487,8 @@ class VerifyTest(unittest.TestCase):
         self.assertEqual(res["errors"], [])
         self.assertEqual(res["checked"]["stores"], 175)
         self.assertEqual(res["checked"]["catalog_books"], 100)
-        self.assertEqual(res["checked"]["queue_items"], 11)
+        self.assertEqual(res["checked"]["acquired_books"], 10)
+        self.assertEqual(res["checked"]["queue_items"], 110)
 
     def test_verify_detects_forbidden_store_in_queue(self):
         with temp_dist() as dst:
@@ -494,10 +538,11 @@ class IngestAddStoreTest(unittest.TestCase):
     def test_ingest_example_in_temp(self):
         with temp_dist() as dst:
             ex = os.path.join(dst, "ingest-example.json")
+            n0 = len(bd.load_json(bd.CATALOG_FILE)["acquired_books"])
             rc = bd.cmd_ingest(argparse_ns(ingest=ex))
             self.assertEqual(rc, 0)
             cat = bd.load_json(bd.CATALOG_FILE)
-            self.assertEqual(len(cat["acquired_books"]), 2)
+            self.assertEqual(len(cat["acquired_books"]), n0 + 1)
             self.assertTrue(os.path.exists(os.path.join(bd.ACQUIRED_DIR, "example-002-short-stories.json")))
             self.assertTrue(os.path.exists(os.path.join(bd.LISTINGS_DIR, "example-002-short-stories.json")))
             q = bd.load_json(bd.QUEUE_FILE)
@@ -518,10 +563,11 @@ class IngestAddStoreTest(unittest.TestCase):
             b["listing"]["blurb_ko"] = "장평세가 만든 책 — Barnes & Noble 같은 곳"
             b["ai_disclosure_ko"] = "장평세 연락 010-9101-3262"
             bd.write_json(os.path.join(dst, "bad.json"), b)
+            n0 = len(bd.load_json(bd.CATALOG_FILE)["acquired_books"])
             rc = bd.cmd_ingest(argparse_ns(ingest=os.path.join(dst, "bad.json")))
             self.assertEqual(rc, 1)
             cat = bd.load_json(bd.CATALOG_FILE)
-            self.assertEqual(len(cat["acquired_books"]), 1)
+            self.assertEqual(len(cat["acquired_books"]), n0)
 
     def test_ingest_rejects_non_pd_or_late_author(self):
         with temp_dist() as dst:
@@ -689,9 +735,72 @@ class DispatcherTest(unittest.TestCase):
         self.assertEqual(p["form"]["price_currency_type"], "usd")
         self.assertEqual(p["form"]["native_type"], "ebook")
         self.assertIn("<p>", p["form"]["description"])
+        self.assertEqual(p["form"]["category"], "fiction-books")
         self.assertEqual(p["upload_file"]["name"], "classic_vol001_o_henry_kr.pdf")
+        self.assertEqual(p["cover_upload"]["name"], "cover_vol001_o_henry.png")
         self.assertNotIn("access_token=", json.dumps(p["form"], ensure_ascii=False))
         self.assertEqual(p["price_check"]["min_net_krw"], 1000)
+
+    def test_execute_gumroad_parts_and_tags_encoding_and_cover(self):
+        """vol001 실측 버그 2건 수정 검증: parts[][part_number] 반복키 · tags[] 반복키 + category + 커버 첨부."""
+        from unittest import mock
+        calls = []
+
+        def fake_post(url, fields, timeout=60):
+            calls.append((url, fields))
+            if url.endswith("/files/presign"):
+                return {"success": True, "upload_id": "u1", "key": "k1",
+                        "parts": [{"part_number": 1, "presigned_url": "https://s3.example/part1"}]}
+            if url.endswith("/files/complete"):
+                return {"success": True, "file_url": "https://s3.example/file.pdf"}
+            if url.endswith("/products"):
+                return {"success": True, "product": {"id": "pid==", "short_url": "https://moneyarchivelab.gumroad.com/l/test-kr"}}
+            if url.endswith("/direct_uploads"):
+                return {"signed_id": "signed-1", "direct_upload": {"url": "https://s3.example/cover", "headers": {"X-Sig": "a"}}}
+            if url.endswith("/covers"):
+                return {"success": True, "covers": [{"id": "c1"}]}
+            raise AssertionError("unexpected url " + url)
+
+        with mock.patch.object(ud, "_http_post_form", side_effect=fake_post), \
+                mock.patch.object(ud, "_http_put_bytes", return_value="etag-1") as put:
+            res = ud.execute_gumroad(self.item, self.book, self.listing, "tok", os.path.dirname(os.path.dirname(HERE)), self.desc)
+        self.assertEqual(res["platform_product_id"], "pid==")
+        self.assertTrue(res["live_url"].startswith("https://"))
+        self.assertTrue(res["cover_attached"])
+        # /files/complete — parts[][part_number] / parts[][etag] 반복 키 (parts[0]… 형식 금지)
+        comp_url, comp_fields = next((u, f) for u, f in calls if u.endswith("/files/complete"))
+        self.assertIsInstance(comp_fields, list)
+        self.assertIn(("parts[][part_number]", "1"), comp_fields)
+        self.assertIn(("parts[][etag]", "etag-1"), comp_fields)
+        self.assertFalse(any(str(k).startswith("parts[") and not str(k).startswith("parts[][") for k, _ in comp_fields))
+        enc = urllib.parse.urlencode(comp_fields, doseq=True)
+        self.assertIn("parts%5B%5D%5Bpart_number%5D=1", enc)
+        # /products — tags[] 반복 키 + category
+        _, prod_fields = next((u, f) for u, f in calls if u.endswith("/products"))
+        self.assertIsInstance(prod_fields, list)
+        self.assertIn(("category", "fiction-books"), prod_fields)
+        self.assertGreaterEqual(sum(1 for k, _ in prod_fields if k == "tags[]"), 5)
+        self.assertFalse(any("tags[" in str(k) and k != "tags[]" for k, _ in prod_fields))
+        enc_p = urllib.parse.urlencode(prod_fields, doseq=True)
+        self.assertIn("tags%5B%5D=", enc_p)
+        self.assertIn("category=fiction-books", enc_p)
+        # 커버: direct_uploads → PUT → /products/{id}/covers
+        self.assertEqual(put.call_count, 2)  # PDF part PUT + 커버 PUT
+        cover_call = next((u, f) for u, f in calls if u.endswith("/covers"))
+        self.assertTrue(cover_call[0].endswith("/products/pid%3D%3D/covers"))
+        self.assertIn(("signed_blob_id", "signed-1"), cover_call[1])
+
+    def test_apply_next_day_schedule_with_empty_ledger_keeps_ready_for_api(self):
+        items = [copy.deepcopy(it) for it in self.queue["items"] if it["id"] == "vol002-poe-ko__gumroad"]
+        for it in items:
+            it["queue_state"] = "ready_for_api"
+            for k in ("next_available_at", "next_day_order", "scheduled_for"):
+                it.pop(k, None)
+            it["blockers"] = []
+        out = bd.apply_next_day_schedule(items, self.stores["stores"], ledger={"days": {}, "store_last_attempt_at": {}},
+                                         now=dt.datetime(2026, 12, 29, 15, 0, tzinfo=KST))
+        self.assertEqual(out[0]["queue_state"], "ready_for_api")
+        self.assertNotIn("next_available_at", out[0])
 
     def test_upload_mode_mapping(self):
         self.assertEqual(ud.upload_mode_for(self.by["gumroad"]), "api_ready")

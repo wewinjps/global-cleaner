@@ -1,0 +1,270 @@
+{
+ "book_id": "vol007-wilde",
+ "series": "고전 명작 단편선",
+ "series_no": 7,
+ "vol_no": "vol007",
+ "batch": "고전 명작 단편선 시리즈 vol007 (제미나이 제작)",
+ "genre_group": "세계 문학",
+ "title_kr": "오스카 와일드 단편선",
+ "title_en": "Selected Tales of Oscar Wilde (Korean Edition)",
+ "original_title": "Selected Tales of Oscar Wilde",
+ "author_kr": "오스카 와일드",
+ "author_en": "Oscar Wilde",
+ "death_year": 1900,
+ "is_pd": true,
+ "pd_basis": "오스카 와일드(Oscar Wilde, 1854–1900) 1900년 별세 — 대한민국 사후 70년 기준 PD. 수록 7편 초판 1887~1888년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원전(Wikisource 1887·1888 초판, Project Gutenberg #14522)만 기초로 신규 완역.",
+ "pd_notes": "KR: 사후 70년 만료(1971년). US: 전 수록작 초판 1887~1888년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 124,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "본 도서의 초벌 번역·교정 및 조판 공정에는 생성형 AI 도구가 보조적으로 활용되었으며, 원문 대조 및 문체·고유명사 통일, 한국어 가독성 검수를 거쳐 발행되었습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+ "pd_statement_ko": "원저작자 오스카 와일드(Oscar Wilde, 1854–1900)는 1900년 별세하여 사후 70년 이상이 경과한 퍼블릭 도메인(Public Domain) 작가입니다. 검증된 영문 PD 원전만을 직접 참조하여 새롭게 완역했으며 기존 한국어 번역본은 일체 참조·복제하지 않았습니다.",
+ "pd_statement_en": "Public Domain: Oscar Wilde (1854–1900) died in 1900; all seven tales were first published in 1887–1888 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on verified public-domain English sources (Wikisource, Project Gutenberg #14522).",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 124쪽 · 1,839,393 B · sha256 3070290bfc853485… · 추출 89,206자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(7편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "page_count_verified": 124,
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "124쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
+   "workspace_path": "deliverables/classics-100/vol007-wilde/extracted/고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
+   "bytes": 1839393,
+   "sha256": "3070290bfc8534859b6c429da89d52de6e74ad98939e913bab05ecd49220b652",
+   "available": true,
+   "public_path": null,
+   "pages": 124,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol007_wilde.png",
+   "workspace_path": "deliverables/classics-100/vol007-wilde/extracted/cover_vol007_wilde.png",
+   "bytes": 432726,
+   "sha256": "49c1e779d7d7c2d9f1968d0fec535b245b8bacc4b6e7c783c18e4b3d43952705",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol007-wilde/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 7188,
+   "sha256": "b5e76d3c6bb4527a56c9583a3beb741188118966c289fc72d12fc5942f605b3b",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
+ "cover": "cover_vol007_wilde.png",
+ "editions": [
+  {
+   "edition_id": "vol007-wilde-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
+    "cover_vol007_wilde.png"
+   ],
+   "note": "국문 PDF 124쪽(1,839,393 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol007-wilde-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol007-wilde-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "행복한 왕자",
+   "original_title": "The Happy Prince",
+   "page": 8
+  },
+  {
+   "no": 2,
+   "title_kr": "나이팅게일과 장미",
+   "original_title": "The Nightingale and the Rose",
+   "page": 22
+  },
+  {
+   "no": 3,
+   "title_kr": "이기적인 거인",
+   "original_title": "The Selfish Giant",
+   "page": 32
+  },
+  {
+   "no": 4,
+   "title_kr": "헌신적인 친구",
+   "original_title": "The Devoted Friend",
+   "page": 39
+  },
+  {
+   "no": 5,
+   "title_kr": "놀라운 로켓",
+   "original_title": "The Remarkable Rocket",
+   "page": 56
+  },
+  {
+   "no": 6,
+   "title_kr": "캔터빌의 유령",
+   "original_title": "The Canterville Ghost",
+   "page": 74
+  },
+  {
+   "no": 7,
+   "title_kr": "모범적인 백만장자",
+   "original_title": "The Model Millionaire",
+   "page": 111
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "작가 소개 및 작품 해설",
+   "original_title": "Author & Commentary",
+   "page": 121
+  },
+  {
+   "title_kr": "원문 출처 및 번역·편집 안내",
+   "original_title": "Sources & Translation Note",
+   "page": 123
+  },
+  {
+   "title_kr": "판권지",
+   "original_title": "Colophon",
+   "page": 124
+  }
+ ],
+ "listing": {
+  "headline_ko": "아름다움과 연민, 그리고 날카로운 풍자의 세계 — 오스카 와일드 대표 단편·동화 7편을 원전 완역으로 만나는 프리미엄 A5 에디션",
+  "blurb_ko": "화려한 기지와 역설로 빅토리아 시대를 매료시킨 오스카 와일드(1854–1900)의 가장 사랑받는 단편과 동화 7편을 한 권에 담았습니다.\n\n제1부 〈행복한 왕자와 동화들〉(1888)에는 〈행복한 왕자〉, 〈나이팅게일과 장미〉, 〈이기적인 거인〉, 〈헌신적인 친구〉, 〈놀라운 로켓〉이, 제2부 〈유령과 세태의 아이러니〉에는 전 7장의 중편급 대표작 〈캔터빌의 유령〉과 유쾌한 반전 단편 〈모범적인 백만장자〉가 실려 있습니다. 어린이의 눈으로 읽으면 서정적인 동화이고, 어른의 눈으로 다시 읽으면 위선과 허영을 해부하는 날카로운 우화입니다.",
+  "highlights_ko": [
+   "대표 단편·동화 7편 전편 완역 — 행복한 왕자 · 나이팅게일과 장미 · 이기적인 거인 · 헌신적인 친구 · 놀라운 로켓 · 캔터빌의 유령(전 7장) · 모범적인 백만장자",
+   "퍼블릭 도메인 영문 원전(1887·1888) 기반 신규 완역 — 기존 번역본 문장 미참조",
+   "출판급 A5 조판(124쪽) — Noto Serif CJK KR 10.6pt, 행간 1.84, 2-pass 검증 목차",
+   "부록 — 작가 소개 및 작품 해설, 원문 출처 및 번역·편집 안내, 판권지"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 124 pages, 7 complete tales in Korean. Oscar Wilde's best-loved fairy tales and short stories, freshly translated from verified public-domain English sources (Wikisource, Project Gutenberg #14522). No existing Korean translation was consulted.\n\nPart 1: The Happy Prince, The Nightingale and the Rose, The Selfish Giant, The Devoted Friend, The Remarkable Rocket. Part 2: The Canterville Ghost (7 chapters) and The Model Millionaire — with commentary, an author note and a source list.",
+  "highlights_en": [
+   "7 complete, unabridged tales — The Happy Prince, The Nightingale and the Rose, The Selfish Giant, The Devoted Friend, The Remarkable Rocket, The Canterville Ghost, The Model Millionaire",
+   "Fresh translation from the 1887–1888 English public-domain texts",
+   "A5 layout (124 pages) with generous leading and verified table of contents",
+   "Appendices: author note, commentary, translation note, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "행복한 왕자",
+    "original_title": "The Happy Prince",
+    "page": 8
+   },
+   {
+    "no": 2,
+    "title_kr": "나이팅게일과 장미",
+    "original_title": "The Nightingale and the Rose",
+    "page": 22
+   },
+   {
+    "no": 3,
+    "title_kr": "이기적인 거인",
+    "original_title": "The Selfish Giant",
+    "page": 32
+   },
+   {
+    "no": 4,
+    "title_kr": "헌신적인 친구",
+    "original_title": "The Devoted Friend",
+    "page": 39
+   },
+   {
+    "no": 5,
+    "title_kr": "놀라운 로켓",
+    "original_title": "The Remarkable Rocket",
+    "page": 56
+   },
+   {
+    "no": 6,
+    "title_kr": "캔터빌의 유령",
+    "original_title": "The Canterville Ghost",
+    "page": 74
+   },
+   {
+    "no": 7,
+    "title_kr": "모범적인 백만장자",
+    "original_title": "The Model Millionaire",
+    "page": 111
+   }
+  ],
+  "keywords_ko": [
+   "오스카 와일드",
+   "행복한 왕자",
+   "나이팅게일과 장미",
+   "이기적인 거인",
+   "캔터빌의 유령",
+   "모범적인 백만장자",
+   "세계문학",
+   "영미소설",
+   "고전 명작 단편선",
+   "완역본",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "Oscar Wilde",
+   "The Happy Prince",
+   "The Nightingale and the Rose",
+   "The Selfish Giant",
+   "The Canterville Ghost",
+   "The Model Millionaire",
+   "fairy tales",
+   "classic short stories",
+   "Korean edition",
+   "public domain",
+   "translated classics",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > 세계고전 / 영미문학 / 단편선",
+  "category_en": "Fiction > Classics / British Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol007, Drive 폴더 전달)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수 (2026-12-29)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-29"
+}

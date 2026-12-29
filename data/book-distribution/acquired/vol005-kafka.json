@@ -1,0 +1,259 @@
+{
+ "book_id": "vol005-kafka",
+ "series": "고전 명작 단편선",
+ "series_no": 5,
+ "vol_no": "vol005",
+ "batch": "고전 명작 단편선 시리즈 vol005 (제미나이 제작)",
+ "genre_group": "심리/환상/SF",
+ "title_kr": "프란츠 카프카 변신 외 단편선",
+ "title_en": "The Metamorphosis and Other Stories — Franz Kafka (Korean Edition)",
+ "original_title": "Die Verwandlung und andere Erzählungen",
+ "author_kr": "프란츠 카프카",
+ "author_en": "Franz Kafka",
+ "death_year": 1924,
+ "is_pd": true,
+ "pd_basis": "프란츠 카프카(Franz Kafka, 1883–1924) 1924년 별세 — 대한민국 사후 70년 기준 PD(1995년 만료). 수록 6편 초판 1913~1922년(모두 1930년 이전, 생전 발표작) → 미국 95년 룰에서도 PD. 독일어 원전(de.wikisource.org 초판 교열본)만 기초로 신규 완역.",
+ "pd_notes": "KR: 사후 70년 만료(1995년). US: 전 수록작 초판 1913~1922년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 118,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "본 판본은 기존 한국어 번역본을 일절 참조하지 않고, 독일어 위키문헌(Wikisource)의 검증된 초판 교열 원문을 바탕으로 AI 번역 보조를 활용하여 새롭게 완역한 뒤 문체·용어·호흡과 조판을 정비하여 제작했습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+ "pd_statement_ko": "수록된 모든 작품은 프란츠 카프카(Franz Kafka, 1883–1924)가 1913년부터 1922년 사이에 독일어로 발표한 원저작물로, 저작자 사후 70년이 경과하여 대한민국 및 주요국 기준 저작권 보호기간이 만료된 공공저작물(Public Domain)입니다. 기존 한국어 번역본은 일절 참조하지 않았습니다.",
+ "pd_statement_en": "Public Domain: Franz Kafka (1883–1924) died in 1924; all six works were first published between 1913 and 1922 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on the German original texts (de.wikisource.org); no existing Korean translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 118쪽 · 2,136,364 B · sha256 657457bcd0e22a27… · 추출 88,861자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(6편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "page_count_verified": 118,
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "118쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic_vol005_kafka_kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol005-kafka/extracted/classic_vol005_kafka_kr.pdf",
+   "bytes": 2136364,
+   "sha256": "657457bcd0e22a2736cf8cf99836887f2e49cd8a3e1b9d03c11aa712520330f8",
+   "available": true,
+   "public_path": null,
+   "pages": 118,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol005_kafka.png",
+   "workspace_path": "deliverables/classics-100/vol005-kafka/extracted/cover_vol005_kafka.png",
+   "bytes": 143955,
+   "sha256": "8b60c65320a7ef92c32f796def15ce7d639dbe54e87bf87804e8c0adc76264f9",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol005-kafka/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 5470,
+   "sha256": "8f6d2126fbf00e74333880718c3f4caaf155efc7d1621ba246c9c1ee4eaad1fb",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic_vol005_kafka_kr.pdf",
+ "cover": "cover_vol005_kafka.png",
+ "editions": [
+  {
+   "edition_id": "vol005-kafka-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic_vol005_kafka_kr.pdf",
+    "cover_vol005_kafka.png"
+   ],
+   "note": "국문 PDF 118쪽(2,136,364 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol005-kafka-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol005-kafka-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "변신",
+   "original_title": "Die Verwandlung",
+   "page": 5
+  },
+  {
+   "no": 2,
+   "title_kr": "선고",
+   "original_title": "Das Urteil",
+   "page": 68
+  },
+  {
+   "no": 3,
+   "title_kr": "법 앞에서",
+   "original_title": "Vor dem Gesetz",
+   "page": 84
+  },
+  {
+   "no": 4,
+   "title_kr": "시골 의사",
+   "original_title": "Ein Landarzt",
+   "page": 88
+  },
+  {
+   "no": 5,
+   "title_kr": "황제의 전갈",
+   "original_title": "Eine kaiserliche Botschaft",
+   "page": 97
+  },
+  {
+   "no": 6,
+   "title_kr": "단식 광대",
+   "original_title": "Ein Hungerkünstler",
+   "page": 100
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "작품 해설",
+   "original_title": "Afterword — Kafka's Short Fiction",
+   "page": 113
+  },
+  {
+   "title_kr": "프란츠 카프카 연보",
+   "original_title": "Chronology (1883–1924)",
+   "page": 115
+  },
+  {
+   "title_kr": "원전 출처 및 판권",
+   "original_title": "Sources & Colophon",
+   "page": 117
+  }
+ ],
+ "listing": {
+  "headline_ko": "어느 날 아침 거대한 해충으로 변한 사내의 첫 걱정은 지각이었다 — 독일어 원전 신규 완역으로 만나는 카프카의 문턱과 침묵",
+  "blurb_ko": "프란츠 카프카의 문장은 언제나 가장 평범한 아침에서 문을 엽니다. 그레고르 잠자가 거대한 해충으로 변한 순간조차 그의 첫 걱정은 자신의 기괴한 몸이 아니라 다섯 시 기차를 놓친 일과 상사의 눈초리입니다.\n\n《프란츠 카프카 변신 외 단편선》은 카프카가 생전에 발표한 대표 중·단편 6편 — 「변신」 전문, 「선고」, 「법 앞에서」, 「시골 의사」, 「황제의 전갈」, 「단식 광대」 — 를 독일어 초판 교열 원문에서 새롭게 완역해 한 권에 담았습니다.",
+  "highlights_ko": [
+   "대표 중·단편 6편 전편 완역 — 변신(Ⅰ·Ⅱ·Ⅲ장) · 선고 · 법 앞에서 · 시골 의사 · 황제의 전갈 · 단식 광대",
+   "독일어 원전(de.wikisource.org) 기반 신규 완역 — 기존 한국어 번역본 일절 미참조",
+   "A5 독서 친화 조판(118쪽) — 엮은이의 말 · 작품 해설 · 카프카 연보 수록",
+   "2-pass 검증 목차 — 모든 장·작품 페이지 번호 실측 대조"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 118 pages, 6 complete stories in Korean. Franz Kafka's essential shorter works, freshly translated from the German public-domain texts (de.wikisource.org). No existing Korean translation was consulted.\n\nContents: The Metamorphosis (parts I–III), The Judgment, Before the Law, A Country Doctor, An Imperial Message and A Hunger Artist — with an editor's preface, an afterword and a Kafka chronology.",
+  "highlights_en": [
+   "6 complete, unabridged works — The Metamorphosis (I–III), The Judgment, Before the Law, A Country Doctor, An Imperial Message, A Hunger Artist",
+   "Fresh translation from the German original text (de.wikisource.org)",
+   "A5 layout (118 pages) with preface, afterword and chronology",
+   "Verified table of contents with measured page numbers"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "변신",
+    "original_title": "Die Verwandlung",
+    "page": 5
+   },
+   {
+    "no": 2,
+    "title_kr": "선고",
+    "original_title": "Das Urteil",
+    "page": 68
+   },
+   {
+    "no": 3,
+    "title_kr": "법 앞에서",
+    "original_title": "Vor dem Gesetz",
+    "page": 84
+   },
+   {
+    "no": 4,
+    "title_kr": "시골 의사",
+    "original_title": "Ein Landarzt",
+    "page": 88
+   },
+   {
+    "no": 5,
+    "title_kr": "황제의 전갈",
+    "original_title": "Eine kaiserliche Botschaft",
+    "page": 97
+   },
+   {
+    "no": 6,
+    "title_kr": "단식 광대",
+    "original_title": "Ein Hungerkünstler",
+    "page": 100
+   }
+  ],
+  "keywords_ko": [
+   "프란츠 카프카",
+   "변신",
+   "선고",
+   "법 앞에서",
+   "시골 의사",
+   "황제의 전갈",
+   "단식 광대",
+   "세계문학",
+   "독문학",
+   "고전 명작 단편선",
+   "완역",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "Franz Kafka",
+   "The Metamorphosis",
+   "The Judgment",
+   "Before the Law",
+   "A Country Doctor",
+   "A Hunger Artist",
+   "German literature",
+   "classic short stories",
+   "Korean edition",
+   "public domain",
+   "translated classics",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > 고전소설 / 세계문학 > 독일문학 / 단편소설",
+  "category_en": "Fiction > Classics / German Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol005, Drive 폴더 전달)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수 (2026-12-29)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-29"
+}

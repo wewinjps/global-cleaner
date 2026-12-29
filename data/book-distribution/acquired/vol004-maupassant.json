@@ -1,0 +1,271 @@
+{
+ "book_id": "vol004-maupassant",
+ "series": "고전 명작 단편선",
+ "series_no": 4,
+ "vol_no": "vol004",
+ "batch": "고전 명작 단편선 시리즈 vol004 (제미나이 제작)",
+ "genre_group": "세계 문학",
+ "title_kr": "모파상 베스트 단편선",
+ "title_en": "Selected Short Stories of Guy de Maupassant (Korean Edition)",
+ "original_title": "Selected Short Stories of Guy de Maupassant",
+ "author_kr": "기 드 모파상",
+ "author_en": "Guy de Maupassant",
+ "death_year": 1893,
+ "is_pd": true,
+ "pd_basis": "기 드 모파상(Guy de Maupassant, 1850–1893) 1893년 별세 — 대한민국 사후 70년 기준 PD. 수록 7편 초판 1879~1887년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원문(Wikisource·Project Gutenberg)만 기초로 신규 완역.",
+ "pd_notes": "KR: 사후 70년 만료(1964년). US: 전 수록작 초판 1879~1887년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 163,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "본 도서는 검증된 퍼블릭 도메인 영문 원문을 바탕으로 인공지능(AI) 보조 번역 기술을 활용하여 초역을 작성한 뒤, 문맥·어조·고유명사·한국어 어문 규범을 면밀히 검토하고 다듬어 편집한 웹툴마켓 오리지널 한국어 완역본입니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+ "pd_statement_ko": "원작자 기 드 모파상(Guy de Maupassant, 1850–1893)은 1893년 타계하여 대한민국 저작권법(사후 70년) 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 검증된 영문 PD 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: Guy de Maupassant (1850–1893) died in 1893; all seven stories were first published between 1879 and 1887 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (Wikisource, Project Gutenberg).",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 163쪽 · 3,522,456 B · sha256 cc000488bf6a1f4b… · 추출 111,798자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(7편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "page_count_verified": 163,
+ "price": {
+  "tier": "featured",
+  "tier_label": "장편·고급 (160~239쪽 · 심화 주석·삽화·부록)",
+  "krw": 6900,
+  "usd": 4.99,
+  "bundle_krw": 8900,
+  "bundle_usd": 6.99,
+  "basis": "163쪽 = 장편·고급 (160~239쪽 · 심화 주석·삽화·부록) → 자동 산정"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic_vol004_maupassant_kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol004-maupassant/extracted/classic_vol004_maupassant_kr.pdf",
+   "bytes": 3522456,
+   "sha256": "cc000488bf6a1f4b3d62bfd6a7f0e19144f2fec13abd74b637ca6b1dd25b2f47",
+   "available": true,
+   "public_path": null,
+   "pages": 163,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol004_maupassant.png",
+   "workspace_path": "deliverables/classics-100/vol004-maupassant/extracted/cover_vol004_maupassant.png",
+   "bytes": 580020,
+   "sha256": "ed7a877698b7f3e5dfddf857882f79cf068ec2b0e44328dc67ae4ff9d18ad737",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol004-maupassant/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 7491,
+   "sha256": "10cdf496a90db65ad569ee21dcc0fd4b92df02e3d68f8055a710805e4ab3f037",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic_vol004_maupassant_kr.pdf",
+ "cover": "cover_vol004_maupassant.png",
+ "editions": [
+  {
+   "edition_id": "vol004-maupassant-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic_vol004_maupassant_kr.pdf",
+    "cover_vol004_maupassant.png"
+   ],
+   "note": "국문 PDF 163쪽(3,522,456 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol004-maupassant-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol004-maupassant-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "목걸이",
+   "original_title": "The Necklace (La Parure)",
+   "page": 6
+  },
+  {
+   "no": 2,
+   "title_kr": "노끈 한 토막",
+   "original_title": "A Piece of String (La Ficelle)",
+   "page": 21
+  },
+  {
+   "no": 3,
+   "title_kr": "두 친구",
+   "original_title": "Two Friends (Deux Amis)",
+   "page": 33
+  },
+  {
+   "no": 4,
+   "title_kr": "달빛",
+   "original_title": "In the Moonlight (Clair de Lune)",
+   "page": 44
+  },
+  {
+   "no": 5,
+   "title_kr": "시몽의 아빠",
+   "original_title": "Simon's Papa (Le Papa de Simon)",
+   "page": 52
+  },
+  {
+   "no": 6,
+   "title_kr": "오를라",
+   "original_title": "The Horla (Le Horla)",
+   "page": 67
+  },
+  {
+   "no": 7,
+   "title_kr": "비계 덩어리",
+   "original_title": "Boule de Suif",
+   "page": 102
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "작가 소개 및 연보",
+   "original_title": "Guy de Maupassant (1850–1893)",
+   "page": 160
+  },
+  {
+   "title_kr": "원문 출처 및 퍼블릭 도메인 목록",
+   "original_title": "Sources & Public Domain",
+   "page": 161
+  },
+  {
+   "title_kr": "판권지",
+   "original_title": "Colophon",
+   "page": 163
+  }
+ ],
+ "listing": {
+  "headline_ko": "단 하나의 목걸이, 한 토막의 노끈, 그리고 전쟁의 밤 — 인간 본성의 민낯을 꿰뚫는 모파상 불멸의 단편 7선 신규 완역",
+  "blurb_ko": "단편소설의 역사에서 기 드 모파상(1850–1893)만큼 날카로운 시선과 절제된 문장으로 인간 본성의 이면을 파헤친 작가는 드뭅니다. 스승 귀스타브 플로베르에게서 ‘정확한 단 하나의 단어(le mot juste)’를 찾아내는 혹독한 훈련을 받은 그는, 불과 10여 년의 전성기 동안 300편에 가까운 단편을 쏟아내며 19세기 프랑스 사실주의 문학의 정점에 섰습니다.\n\n《모파상 베스트 단편선》은 〈목걸이〉, 〈노끈 한 토막〉, 〈두 친구〉, 〈달빛〉, 〈시몽의 아빠〉, 〈오를라〉와 함께 사실주의 중편 데뷔작 〈비계 덩어리〉까지 7편을 한 권에 모았습니다. 각 작품 끝에는 작품 해설과 어휘 메모를 덧붙였습니다.",
+  "highlights_ko": [
+   "대표 단편 7편 전편 완역 — 〈목걸이〉에서 〈비계 덩어리〉까지",
+   "작품별 해설 & 어휘 메모 — 시대 배경과 문학적 의의, 낯선 고유명사 풀이",
+   "종이책 감성의 A5 조판(163쪽) — Noto Serif CJK KR 10.6pt, 행간 1.84, 어절 단위 줄바꿈",
+   "부록 — 작가 소개 및 연보, 원문 출처 및 퍼블릭 도메인 목록, 판권지"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 163 pages, 7 complete stories in Korean. Guy de Maupassant's finest short fiction, freshly translated from verified public-domain English sources (Wikisource, Project Gutenberg). No existing Korean translation was consulted.\n\nContents: The Necklace, A Piece of String, Two Friends, In the Moonlight, Simon's Papa, The Horla and Boule de Suif — each with commentary and vocabulary notes, plus an author chronology and a public-domain source list.",
+  "highlights_en": [
+   "7 complete, unabridged stories — The Necklace, A Piece of String, Two Friends, In the Moonlight, Simon's Papa, The Horla, Boule de Suif",
+   "Commentary and vocabulary notes for each story",
+   "A5 layout (163 pages) with generous leading and clean Korean typography",
+   "Appendices: author chronology, public-domain source list, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "목걸이",
+    "original_title": "The Necklace (La Parure)",
+    "page": 6
+   },
+   {
+    "no": 2,
+    "title_kr": "노끈 한 토막",
+    "original_title": "A Piece of String (La Ficelle)",
+    "page": 21
+   },
+   {
+    "no": 3,
+    "title_kr": "두 친구",
+    "original_title": "Two Friends (Deux Amis)",
+    "page": 33
+   },
+   {
+    "no": 4,
+    "title_kr": "달빛",
+    "original_title": "In the Moonlight (Clair de Lune)",
+    "page": 44
+   },
+   {
+    "no": 5,
+    "title_kr": "시몽의 아빠",
+    "original_title": "Simon's Papa (Le Papa de Simon)",
+    "page": 52
+   },
+   {
+    "no": 6,
+    "title_kr": "오를라",
+    "original_title": "The Horla (Le Horla)",
+    "page": 67
+   },
+   {
+    "no": 7,
+    "title_kr": "비계 덩어리",
+    "original_title": "Boule de Suif",
+    "page": 102
+   }
+  ],
+  "keywords_ko": [
+   "모파상",
+   "목걸이",
+   "노끈 한 토막",
+   "두 친구",
+   "오를라",
+   "비계 덩어리",
+   "프랑스소설",
+   "고전단편",
+   "세계문학",
+   "고전 명작 단편선",
+   "완역본",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "Guy de Maupassant",
+   "The Necklace",
+   "A Piece of String",
+   "The Horla",
+   "Boule de Suif",
+   "French literature",
+   "short stories",
+   "classic literature",
+   "Korean edition",
+   "public domain",
+   "translated classics",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > 세계명작 / 프랑스문학 / 고전단편소설",
+  "category_en": "Fiction > World Literature / French Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol004, Drive 폴더 전달)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수 (2026-12-29)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-29"
+}

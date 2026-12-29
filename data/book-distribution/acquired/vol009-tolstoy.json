@@ -1,0 +1,277 @@
+{
+ "book_id": "vol009-tolstoy",
+ "series": "고전 명작 단편선",
+ "series_no": 9,
+ "vol_no": "vol009",
+ "batch": "고전 명작 단편선 시리즈 vol009 (제미나이 제작)",
+ "genre_group": "세계 문학",
+ "title_kr": "톨스토이 사람은 무엇으로 사는가 외 단편선",
+ "title_en": "What Men Live By and Other Stories — Leo Tolstoy (Korean Edition)",
+ "original_title": "What Men Live By and Other Stories",
+ "author_kr": "레프 톨스토이",
+ "author_en": "Leo Tolstoy",
+ "death_year": 1910,
+ "is_pd": true,
+ "pd_basis": "레프 톨스토이(Leo Tolstoy, 1828–1910) 1910년 별세 — 대한민국 사후 70년 기준 PD. 수록 8편 초판 1872~1903년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 검증된 영문 PD 저본(Wikisource: Twenty-three Tales 1906, Tolstoi for the Young 1916, Tales from Tolstoi 1901)만 기초로 신규 번역.",
+ "pd_notes": "KR: 사후 70년 만료(1981년). US: 전 수록작 초판 1872~1903년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 133,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 책은 검증된 퍼블릭 도메인 영문 원전을 바탕으로 AI 번역 보조 도구를 활용해 새롭게 번역하고 웹툴마켓 편집부가 문체 교열·각주·해설·조판을 진행하여 완성한 신번역·편집본입니다. 기존 한국어 번역본의 문장을 복사하거나 차용하지 않았습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+ "pd_statement_ko": "저자 레프 톨스토이(Leo Tolstoy, 1828–1910)는 1910년 별세하여 저작재산권 보호기간(사후 70년)이 만료되었으며, 대한민국 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 기존 한국어 번역본을 참조하지 않고 검증된 영문 PD 원본만을 바탕으로 새롭게 번역·교열했습니다.",
+ "pd_statement_en": "Public Domain: Leo Tolstoy (1828–1910) died in 1910; all eight stories were first published between 1872 and 1903 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on verified public-domain English sources (Wikisource: Twenty-three Tales, 1906; Tolstoi for the Young, 1916; Tales from Tolstoi, 1901).",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 133쪽 · 1,764,870 B · sha256 6514afc92d384ffa… · 추출 94,767자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "page_count_verified": 133,
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "133쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic-vol009-tolstoy-kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol009-tolstoy/extracted/classic-vol009-tolstoy-kr.pdf",
+   "bytes": 1764870,
+   "sha256": "6514afc92d384ffab08068aa0398286b35ed09b2f7edacf7a0c0fc7c48c2473b",
+   "available": true,
+   "public_path": null,
+   "pages": 133,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol009_tolstoy.png",
+   "workspace_path": "deliverables/classics-100/vol009-tolstoy/extracted/cover_vol009_tolstoy.png",
+   "bytes": 642065,
+   "sha256": "b963a0c25877a996fb620277d40c41b93308da71e29a8aa89e7a82f3b53123fb",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol009-tolstoy/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 5752,
+   "sha256": "c521170c1c5b4fa092a2b674b557b3f93b19ddcff459af6a51633b5ea3fd0815",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic-vol009-tolstoy-kr.pdf",
+ "cover": "cover_vol009_tolstoy.png",
+ "editions": [
+  {
+   "edition_id": "vol009-tolstoy-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic-vol009-tolstoy-kr.pdf",
+    "cover_vol009_tolstoy.png"
+   ],
+   "note": "국문 PDF 133쪽(1,764,870 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol009-tolstoy-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol009-tolstoy-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "사람은 무엇으로 사는가",
+   "original_title": "What Men Live By",
+   "page": 8
+  },
+  {
+   "no": 2,
+   "title_kr": "사람에게는 얼마나 많은 땅이 필요한가",
+   "original_title": "How Much Land Does a Man Need?",
+   "page": 38
+  },
+  {
+   "no": 3,
+   "title_kr": "세 가지 질문",
+   "original_title": "Three Questions",
+   "page": 57
+  },
+  {
+   "no": 4,
+   "title_kr": "사랑이 있는 곳에 신이 있다",
+   "original_title": "Where Love Is, God Is",
+   "page": 63
+  },
+  {
+   "no": 5,
+   "title_kr": "두 노인",
+   "original_title": "Two Old Men",
+   "page": 78
+  },
+  {
+   "no": 6,
+   "title_kr": "바보 이반의 이야기",
+   "original_title": "The Story of Iván the Fool",
+   "page": 96
+  },
+  {
+   "no": 7,
+   "title_kr": "신은 진실을 알지만 기다린다",
+   "original_title": "God Sees the Truth, but Waits",
+   "page": 106
+  },
+  {
+   "no": 8,
+   "title_kr": "주인과 하인",
+   "original_title": "Master and Man",
+   "page": 118
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "작품 해설 및 독서 질문",
+   "original_title": "Commentary & Reading Questions",
+   "page": 129
+  },
+  {
+   "title_kr": "판권지",
+   "original_title": "Colophon",
+   "page": 133
+  }
+ ],
+ "listing": {
+  "headline_ko": "“사람은 자기 자신을 돌보는 마음으로 사는 줄 알지만, 실상은 오직 사랑만으로 살아갑니다.” — 톨스토이 사상의 정수를 담은 8편의 신번역 A5 단행본",
+  "blurb_ko": "《톨스토이 사람은 무엇으로 사는가 외 단편선》은 러시아 대문호 레프 톨스토이가 인간 삶의 본질, 탐욕, 용서, 노동, 사랑이라는 영원한 주제를 간결하고 힘 있는 서사로 담아낸 대표 중단편 8편을 새롭게 번역하여 한 권에 엮었습니다.\n\n기존 한국어 번역본을 일절 참조하지 않고, 위키소스(Wikisource)에 공개된 퍼블릭 도메인 영역본만을 직접 저본으로 삼아 현대 독자가 술술 읽을 수 있는 단정하고 따뜻한 문체로 옮겼습니다. 각 작품 뒤에는 집필 연도와 이해를 돕는 각주를 수록했고, 권말에는 작품별 해설과 함께 생각해 볼 독서 질문을 더했습니다.",
+  "highlights_ko": [
+   "대표 중단편 8편 전편 완역 — 사람은 무엇으로 사는가 · 사람에게는 얼마나 많은 땅이 필요한가 · 세 가지 질문 · 사랑이 있는 곳에 신이 있다 · 두 노인 · 바보 이반의 이야기 · 신은 진실을 알지만 기다린다 · 주인과 하인",
+   "퍼블릭 도메인 영문 저본(Wikisource 1901~1916) 기반 신규 번역 — 기존 한국어 번역본 미참조",
+   "A5 조판(133쪽) — 일러두기 · 작가 생애와 작품 세계 · 작품 해설 및 독서 질문 수록",
+   "독서 모임·교양 독서용 해설과 토론 질문 포함"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 133 pages, 8 complete stories in Korean. Leo Tolstoy's parables and tales of love, greed and forgiveness, freshly translated from verified public-domain English sources (Wikisource: Twenty-three Tales, Tolstoi for the Young, Tales from Tolstoi). No existing Korean translation was consulted.\n\nContents: What Men Live By, How Much Land Does a Man Need?, Three Questions, Where Love Is God Is, Two Old Men, The Story of Iván the Fool, God Sees the Truth but Waits, Master and Man — with commentary and reading questions.",
+  "highlights_en": [
+   "8 complete, unabridged stories — What Men Live By, How Much Land Does a Man Need?, Three Questions, Where Love Is God Is, Two Old Men, The Story of Iván the Fool, God Sees the Truth but Waits, Master and Man",
+   "Fresh translation from verified public-domain English sources (1901–1916)",
+   "A5 layout (133 pages) with introduction, author biography and reading questions",
+   "Commentary and discussion questions for reading groups"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "사람은 무엇으로 사는가",
+    "original_title": "What Men Live By",
+    "page": 8
+   },
+   {
+    "no": 2,
+    "title_kr": "사람에게는 얼마나 많은 땅이 필요한가",
+    "original_title": "How Much Land Does a Man Need?",
+    "page": 38
+   },
+   {
+    "no": 3,
+    "title_kr": "세 가지 질문",
+    "original_title": "Three Questions",
+    "page": 57
+   },
+   {
+    "no": 4,
+    "title_kr": "사랑이 있는 곳에 신이 있다",
+    "original_title": "Where Love Is, God Is",
+    "page": 63
+   },
+   {
+    "no": 5,
+    "title_kr": "두 노인",
+    "original_title": "Two Old Men",
+    "page": 78
+   },
+   {
+    "no": 6,
+    "title_kr": "바보 이반의 이야기",
+    "original_title": "The Story of Iván the Fool",
+    "page": 96
+   },
+   {
+    "no": 7,
+    "title_kr": "신은 진실을 알지만 기다린다",
+    "original_title": "God Sees the Truth, but Waits",
+    "page": 106
+   },
+   {
+    "no": 8,
+    "title_kr": "주인과 하인",
+    "original_title": "Master and Man",
+    "page": 118
+   }
+  ],
+  "keywords_ko": [
+   "톨스토이",
+   "사람은 무엇으로 사는가",
+   "사람에게는 얼마나 많은 땅이 필요한가",
+   "세 가지 질문",
+   "두 노인",
+   "바보 이반",
+   "주인과 하인",
+   "러시아문학",
+   "세계고전",
+   "고전 명작 단편선",
+   "완역본",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "Leo Tolstoy",
+   "What Men Live By",
+   "How Much Land Does a Man Need?",
+   "Three Questions",
+   "Master and Man",
+   "Russian literature",
+   "classic short stories",
+   "Korean edition",
+   "public domain",
+   "translated classics",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > 세계고전 / 러시아문학 / 단편선",
+  "category_en": "Fiction > Classics / Russian Literature / Short Stories",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol009, Drive 폴더 전달)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수 (2026-12-29)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-29"
+}

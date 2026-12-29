@@ -24,11 +24,13 @@
   - `BLOCKED_OR_PAID` **33곳**: Google Play Books(비승인) · Kobo Writing Life 계열(PD 금지) · Draft2Digital · PublishDrive(2026-12 무료 플랜 폐지, $16.99/월~) · Soundwise($47/월~) · Substack(한국 Stripe 정산 불가) · Shopify·WooCommerce·Etsy·Podia·Sellfy·Stan Store·Kajabi·Teachable(유료) · 네이버 오디오클립(2025-12-31 종료) 등
   - `VIA_AGGREGATOR` **75곳** · `NOT_STARTED` **16곳**
   - **API 구분(`api_kind`)**: `ebook_upload_api` 2곳(Gumroad·Fourthwall) · `pod_order_api` 6곳(Mixam·Gelato·Printify·BookVault·Peecho·Lulu Direct) · `no_public_product_api` 167곳
-- **카탈로그**: 고전 명작 100권 마스터(`#001~#100`, Batch_01~10) + **실제 확보 책 1권** `vol001-o-henry` (132쪽 PDF · `review_status: fix_needed` — p.5 차례 점선 CSS / p.132 판권지 줄바꿈)
+- **카탈로그**: 고전 명작 100권 마스터(`#001~#100`, Batch_01~10) + **실제 확보 책 10권** `vol001-o-henry` ~ `vol010-kim-yujeong`
+  - `passed` 9권: vol001(오 헨리) · vol002(포) · vol003(셜록 홈즈) · vol004(모파상) · vol005(카프카) · vol006(체호프) · vol007(와일드) · vol008(잭 런던) · vol009(톨스토이)
+  - `fix_needed` 1권: **vol010(김유정)** — 제출 PDF가 14쪽 `layout_preview`(8편 본문 ‘원문 삽입 위치’ 플레이스홀더·차례 ‘—’)라 업로드 보류. 미국 95년 룰(초판 1933~1937 → 2029~2033 US PD) 주의 메모 `pd_notes` 포함
   - 플래그: US 95년 룰 확인 `#062 · #091 · #092` / 오 헨리 중복 정리 `#021~#025`
-- **업로드 대기열 11건**: `api_ready` 1 (Gumroad) · `browser_queue` 5 (Payhip·Ko-fi·작가와·부크크·크티) · `needs_1time_auth` 5 (유페이퍼·Apple Books·Lulu·Amazon KDP·Author's Republic) · `blocked` 0
-  - 현재 `queue_state`: `needs_review_fix` 9 · `waiting_asset` 2 (영문판 KDP · 오디오북 Author's Republic) · **`uploaded` 0** (실제 업로드 0건 — 허위 실적 0)
-- **가격**: vol001 = 표준(100~159쪽) **국내 4,900원 / 해외 $3.99**. 전 채널 실수령 1,000원 이상 검산 PASS (`price-check.json`).
+- **업로드 대기열 110건** (10권 × 11판매처): `api_ready` 10 (Gumroad 10) · `browser_queue` 50 (책당 Payhip·Ko-fi·작가와·부크크·크티) · `needs_1time_auth` 50 (책당 유페이퍼·Apple Books·Lulu·Amazon KDP(en)·Author's Republic(audio)) · `blocked` 0
+  - 현재 `queue_state`: `uploaded` 1(vol001 Gumroad, 2026-12-29) · **`ready_for_next_day` 8**(vol002~009 Gumroad — 오늘 상한·쿨다운 도달로 2026-12-30 14:43 KST부터 하루 1건 순번 `next_day_order` 1~8 · `scheduled_for` 2026-12-30~2027-01-06) · `queued_browser` 45 · `needs_1time_auth` 27 · `waiting_asset` 20 · `needs_review_fix` 9(vol010 국문판)
+- **가격(장수×퀄리티 차등)**: 표준(100~159쪽) 4,900원/$3.99 = vol002·vol005·vol006·vol007·vol008·vol009·vol001 · 장편(160~239쪽) 6,900원/$4.99 = vol003·vol004 · 경량(30~99쪽) 2,900원/$2.99 = vol010(미리보기 임시, 완성본 재산정). 전 채널 실수령 1,000원 이상 검산 PASS(`price-check.json`).
 
 ## 파일 지도
 
@@ -38,8 +40,8 @@
 | `merge-192-audit.json` | 192곳 통합 DB 병합 감사 — 기존 매칭 84 · 내부 중복 18 · 신규 90 · 제미나이 오표기 정정 · 원문 검증 근거 |
 | `catalog.json` | 고전 100권 마스터 + 확보 책 레코드(현재 100권 ≈ 100KB) |
 | `catalog/index.json` + `catalog/batch_01..10.json` | **샤딩**: 배치별 10권 샤드(≈8~9KB). `books.html` 은 선택 배치 1개만 지연 로드 |
-| `acquired/vol001-o-henry.json` | 실제 확보 책 파일 레코드(SHA-256·검수 이슈·가격·에디션·리스팅 원문). 상품 파일 PDF 는 **저장소에 넣지 않음**(공개 다운로드 방지, `public_path: null`) |
-| `upload-queue.json` | 실제 확보 책 기준 **컴팩트 큐** (책×판매처, 11행 ≈ 22KB) + 샤딩 규칙 |
+| `acquired/vol001..vol010.json` | 실제 확보 책 10권 파일 레코드(SHA-256·검수 이슈·pd_notes·가격·에디션·리스팅 원문). 상품 파일 PDF 는 **저장소에 넣지 않음**(공개 다운로드 방지, `public_path: null`) |
+| `upload-queue.json` | 실제 확보 책 기준 **컴팩트 큐** (책×판매처, 110행) + 샤딩 규칙 + `ready_for_next_day` 순번(`next_available_at`·`scheduled_for`·`next_day_order`) |
 | `listings/index.json` + `listings/{book_id}.json` | 책별 복붙 리스팅 초안 (언어별 도서 소개 1회 + 채널별 등록 카드) |
 | `price-check.json` | 장수×퀄리티 차등가 + 플랫폼별 실수령 검산 (1,000원 미달 시 자동 상향) |
 | `storefront-discovery-log.json` | 기존 DB 밖 발굴 후보·검증 편입(Lulu)·제외·7항목 체크리스트·`--add-store` 접수 로그 |
@@ -97,6 +99,8 @@ python3 -m unittest discover -s tests -p "test_book_distribution.py" -v
 - `bulk_risk`: `low | medium | high | forbidden` — `high`/`forbidden` 은 dispatcher 가 차단
 - `product_limit`: 공식 상품 수 상한 — Payhip `unlimited` · Ko-fi `600`(Free, 25GB) · Gumroad 미기재 · Lulu `unlimited`
 - **일일 상한 도달 시 → 업로드 중단, 다음 날(KST 00:00) 자동 이월**. 쿨다운 미경과 → 대기. 실제 시도만 `upload-ledger.json` 에 기록(dry-run 0건).
+- **`ready_for_next_day`**: 오늘 상한·쿨다운에 걸린 API 대기 항목은 차단이 아니라 내일 대기열로 정렬(`next_available_at` = 다음 날 00:00과 마지막 시도+쿨다운 중 늦은 시각 · `scheduled_for` · `next_day_order`). 하루 상한이 1건이면 순번마다 `scheduled_for` 를 하루씩 배정.
+- **Gumroad API v2 페이로드(2026-12-29 vol001 실측 수정)**: `/files/complete` 는 `parts[][part_number]`·`parts[][etag]` 반복 키( `parts[0]` 형식 400 거부) · `/products` 는 `tags[]` 반복 키 + `category`(`fiction-books`) · 커버 PNG는 `/direct_uploads` → PUT → `/products/{id}/covers` 로 첨부.
 - **Lulu Bookstore** 는 직판 전용 — 외부 `Retail Distribution`($4.99 유료·PD 금지) 절대 금지 플래그가 stores.json 에 박혀 있습니다.
 
 ## 10,000권+ 확장 — 샤딩 규칙과 예상 용량

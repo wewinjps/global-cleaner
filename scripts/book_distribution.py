@@ -63,8 +63,29 @@ API_KINDS = ("ebook_upload_api", "pod_order_api", "no_public_product_api")
 API_SPECIAL_STORES = {"gumroad": "ebook_upload_api", "fourthwall": "ebook_upload_api", "lulu": "pod_order_api"}
 POD_ORDER_API_STORES = ("mixam-pod", "gelato", "printify", "bookvault", "peecho", "lulu")
 UPLOAD_MODES = ("api_ready", "browser_queue", "needs_1time_auth", "blocked")
-QUEUE_STATES = ("ready_for_api", "queued_browser", "needs_1time_auth", "waiting_asset",
+QUEUE_STATES = ("ready_for_api", "ready_for_next_day", "queued_browser", "needs_1time_auth", "waiting_asset",
                 "needs_review_fix", "uploaded", "failed", "blocked")
+# 2026-12-29 제미나이 제출 9권 실측 검수 고정값 (vol002~vol010)
+NEW_ACQUIRED_20261229 = {
+    "vol002-poe": {"pages": 136, "review_status": "passed", "krw": 4900, "usd": 3.99,
+                   "pdf_bytes": 1876493, "pdf_sha256": "7ce3887bd1b514f9d95b199f7223f5ae7865dfbbef4766f4656daeb2d037c774"},
+    "vol003-sherlock": {"pages": 176, "review_status": "passed", "krw": 6900, "usd": 4.99,
+                        "pdf_bytes": 1689259, "pdf_sha256": "3955691b666706c57c150f2a8ed3f02205f61f5e35a6d6d12d244a2ec98cb597"},
+    "vol004-maupassant": {"pages": 163, "review_status": "passed", "krw": 6900, "usd": 4.99,
+                          "pdf_bytes": 3522456, "pdf_sha256": "cc000488bf6a1f4b3d62bfd6a7f0e19144f2fec13abd74b637ca6b1dd25b2f47"},
+    "vol005-kafka": {"pages": 118, "review_status": "passed", "krw": 4900, "usd": 3.99,
+                     "pdf_bytes": 2136364, "pdf_sha256": "657457bcd0e22a2736cf8cf99836887f2e49cd8a3e1b9d03c11aa712520330f8"},
+    "vol006-chekhov": {"pages": 104, "review_status": "passed", "krw": 4900, "usd": 3.99,
+                       "pdf_bytes": 3284566, "pdf_sha256": "3de722c0d7f770f4bc7f2cefd67249403ff2ebda8dc36e10b306ece8366d479c"},
+    "vol007-wilde": {"pages": 124, "review_status": "passed", "krw": 4900, "usd": 3.99,
+                     "pdf_bytes": 1839393, "pdf_sha256": "3070290bfc8534859b6c429da89d52de6e74ad98939e913bab05ecd49220b652"},
+    "vol008-jack-london": {"pages": 106, "review_status": "passed", "krw": 4900, "usd": 3.99,
+                           "pdf_bytes": 1475504, "pdf_sha256": "99de569655412187a86defad0377f2a6a37769c4ba2cee061ca78045f64673bb"},
+    "vol009-tolstoy": {"pages": 133, "review_status": "passed", "krw": 4900, "usd": 3.99,
+                       "pdf_bytes": 1764870, "pdf_sha256": "6514afc92d384ffab08068aa0398286b35ed09b2f7edacf7a0c0fc7c48c2473b"},
+    "vol010-kim-yujeong": {"pages": 14, "review_status": "fix_needed", "krw": 2900, "usd": 2.99,
+                            "pdf_bytes": 1135317, "pdf_sha256": "12159e6bef3d44cf11bf49ebbf24b2ee2282e0cd800d6995b73925edfd757043"},
+}
 BULK_RISKS = ("low", "medium", "high", "forbidden")
 CHECKLIST_KEYS = ("cost_zero", "pd_allowed", "ai_allowed", "lang_kr_or_en", "payout_kr",
                   "tax_w8ben", "account_ban_risk")
@@ -308,6 +329,92 @@ def effective_daily_cap(store):
     return None
 
 
+def _load_upload_ledger():
+    p = os.path.join(DIST, "upload-ledger.json")
+    if os.path.exists(p):
+        try:
+            return load_json(p)
+        except Exception:
+            pass
+    return {"days": {}, "store_last_attempt_at": {}}
+
+
+def _parse_iso_dt(s):
+    if not s:
+        return None
+    try:
+        d = dt.datetime.fromisoformat(s)
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=KST)
+        return d
+    except Exception:
+        return None
+
+
+def next_upload_slot(store, ledger, now=None):
+    """API 판매처의 다음 업로드 가능 시각(보수 하드가드) — 오늘 여유가 있으면 (None, []).
+    · 일일 상한: 오늘(KST) attempts >= effective cap → 다음 날 KST 00:00
+    · 쿨다운: store_last_attempt_at + upload_cooldown_minutes
+    두 조건을 모두 만족하는 가장 이른 시각과 막는 사유를 돌려준다.
+    """
+    now = now or now_kst()
+    eff = store.get("daily_upload_cap_effective")
+    if eff is None:
+        eff = effective_daily_cap(store)
+    if not eff or eff <= 0:
+        return None, []
+    day = now.strftime("%Y-%m-%d")
+    used = int(ledger.get("days", {}).get(day, {}).get(store["id"], {}).get("attempts", 0))
+    reasons, cands = [], []
+    if used >= eff:
+        reasons.append("daily_cap_reached")
+        nxt = (now + dt.timedelta(days=1)).date()
+        cands.append(dt.datetime(nxt.year, nxt.month, nxt.day, tzinfo=KST))
+    last_at = _parse_iso_dt(ledger.get("store_last_attempt_at", {}).get(store["id"]))
+    cd = store.get("upload_cooldown_minutes")
+    if last_at and cd:
+        cd_at = last_at + dt.timedelta(minutes=int(cd))
+        if now < cd_at:
+            reasons.append("cooldown_active")
+            cands.append(cd_at)
+    if not cands:
+        return None, []
+    return max(cands).isoformat(timespec="seconds"), reasons
+
+
+def apply_next_day_schedule(items, store_list, ledger=None, now=None):
+    """오늘 상한·쿨다운으로 못 올리는 API 대기(ready_for_api) 항목을 ready_for_next_day 로 정렬.
+    하루 1건 안전선이면 순번별 scheduled_for 날짜를 하루씩 배정한다.
+    """
+    ledger = ledger if ledger is not None else _load_upload_ledger()
+    now = now or now_kst()
+    store_by_id = {s["id"]: s for s in store_list}
+    api_items = [it for it in items if it.get("upload_mode") == "api_ready"
+                 and it.get("queue_state") == "ready_for_api"]
+    api_items.sort(key=lambda x: (x.get("book_id", ""), x.get("edition_id", "")))
+    by_store = {}
+    for it in api_items:
+        by_store.setdefault(it["store_id"], []).append(it)
+    for sid, its in by_store.items():
+        s = store_by_id.get(sid)
+        if not s:
+            continue
+        nxt, reasons = next_upload_slot(s, ledger, now=now)
+        if not nxt:
+            continue
+        next_dt = dt.datetime.fromisoformat(nxt)
+        eff = s.get("daily_upload_cap_effective") or effective_daily_cap(s) or 1
+        for i, it in enumerate(its):
+            it["queue_state"] = "ready_for_next_day"
+            it["next_available_at"] = nxt
+            it["next_day_order"] = i + 1
+            it["scheduled_for"] = (next_dt.date() + dt.timedelta(days=i if eff == 1 else 0)).isoformat()
+            it["blockers"] = sorted(set(it.get("blockers", [])) | set(reasons))
+            it["notes"] = (f"오늘({now.strftime('%Y-%m-%d')}) 일일 상한·쿨다운 도달 → "
+                           f"{nxt[:16].replace('T', ' ')} KST 이후 가능 · 하루 {eff}건 안전선 · 순번 {i + 1}")
+    return items
+
+
 def apply_guard_fields(store):
     """신규 거래처에도 상한·쿨다운 하드가드 필드를 자동으로 채운다."""
     eff = effective_daily_cap(store)
@@ -537,6 +644,9 @@ def build_queue_doc(stores, catalog):
                 it["queue_state"] = "failed"
                 it["last_error"] = old.get("last_error")
 
+    # API 판매처 오늘 상한·쿨다운 도달분 → ready_for_next_day 정렬(다음 날 1건/일 안전선)
+    apply_next_day_schedule(items, store_list)
+
     by_mode = Counter(it["upload_mode"] for it in items)
     by_state = Counter(it["queue_state"] for it in items)
     uploaded = sum(1 for it in items if it["queue_state"] == "uploaded")
@@ -558,6 +668,7 @@ def build_queue_doc(stores, catalog):
                 "계정 정지 리스크 0건 최우선 — daily_upload_cap·bulk_risk·쿨다운을 upload_dispatcher.py 가 하드가드로 강제",
                 "미확인 상한은 null + '검증 필요' · 하드가드 기본 1건/일 (권고 1~2건/일)",
                 "업로드 완료는 live_url + platform_product_id 둘 다 있을 때만 uploaded 로 인정",
+                "API 판매처 일일 상한·쿨다운 도달분은 ready_for_next_day(next_available_at·scheduled_for·next_day_order)로 정렬 — 하루 1건 안전선",
             ],
         },
         "counts": {
@@ -1060,6 +1171,52 @@ def verify_all(strict_html=True):
             if f.get("public_path"):
                 err(f"acquired[vol001]: 상품 파일이 public_path 로 노출됨 {f.get('name')}")
 
+    # 2026-12-29 제미나이 제출 vol002~vol010 — 실측 검수 결과 고정
+    acq_by_id = {b.get("book_id"): b for b in acqs}
+    ws_root_chk = os.path.dirname(os.path.dirname(HERE))
+    for bid, ex in NEW_ACQUIRED_20261229.items():
+        b = acq_by_id.get(bid)
+        if not b:
+            err(f"acquired: {bid} 없음")
+            continue
+        if b.get("pages") != ex["pages"]:
+            err(f"acquired[{bid}]: pages {b.get('pages')} != {ex['pages']}")
+        pr = b.get("price", {})
+        if abs(pr.get("krw", 0) - ex["krw"]) > 0 or abs(pr.get("usd", 0) - ex["usd"]) > 1e-6:
+            err(f"acquired[{bid}]: 가격 {pr.get('krw')}원/${pr.get('usd')} != {ex['krw']}원/${ex['usd']}")
+        if b.get("review_status") != ex["review_status"]:
+            err(f"acquired[{bid}]: review_status {b.get('review_status')} != {ex['review_status']}")
+        pdf = next((f for f in b.get("files", []) if f.get("kind") == "pdf"), None)
+        if not pdf:
+            err(f"acquired[{bid}]: PDF 레코드 없음")
+        else:
+            if pdf.get("bytes") != ex["pdf_bytes"] or pdf.get("sha256") != ex["pdf_sha256"]:
+                err(f"acquired[{bid}]: PDF bytes/sha256 실측 불일치")
+            fp = os.path.join(ws_root_chk, str(pdf.get("workspace_path", "")))
+            if not os.path.exists(fp):
+                err(f"acquired[{bid}]: PDF 파일 없음 {fp}")
+            elif os.path.getsize(fp) != ex["pdf_bytes"]:
+                err(f"acquired[{bid}]: PDF 실제 크기 불일치")
+        if ex["review_status"] == "passed":
+            if b.get("review_issues"):
+                err(f"acquired[{bid}]: passed 인데 review_issues 존재")
+            ko_ed = next((e for e in b.get("editions", []) if e.get("edition_id") == f"{bid}-ko"), None)
+            if not ko_ed or ko_ed.get("status") != "ready":
+                err(f"acquired[{bid}]: 국문판 edition status 는 ready 여야 함")
+        else:
+            if not b.get("review_issues"):
+                err(f"acquired[{bid}]: fix_needed 인데 review_issues 비어 있음")
+            ko_ed = next((e for e in b.get("editions", []) if e.get("edition_id") == f"{bid}-ko"), None)
+            if not ko_ed or ko_ed.get("status") != "fix_needed":
+                err(f"acquired[{bid}]: 국문판 edition status 는 fix_needed 여야 함")
+        if not b.get("pd_notes"):
+            err(f"acquired[{bid}]: pd_notes(KR/US 판권 메모) 누락")
+        for f in b.get("files", []):
+            if not re.fullmatch(r"[0-9a-f]{64}", f.get("sha256", "")):
+                err(f"acquired[{bid}]: sha256 형식 오류 {f.get('name')}")
+            if f.get("public_path"):
+                err(f"acquired[{bid}]: 상품 파일이 public_path 로 노출됨 {f.get('name')}")
+
     # shards
     idx_path = os.path.join(CATALOG_DIR, "index.json")
     if not os.path.exists(idx_path):
@@ -1152,6 +1309,17 @@ def verify_all(strict_html=True):
         err("queue: by_upload_mode 불일치")
     if q_counts.get("uploaded") != sum(1 for it in items if it.get("queue_state") == "uploaded"):
         err("queue: counts.uploaded 불일치")
+    # ready_for_next_day 항목은 다음 가능 시각·순번·예약 날짜가 있어야 하고, 미통과 도서는 절대 올라가면 안 된다
+    for it in items:
+        if it.get("queue_state") == "ready_for_next_day":
+            if not it.get("next_available_at") or not it.get("scheduled_for") or not it.get("next_day_order"):
+                err(f"queue[{it.get('id')}]: ready_for_next_day 인데 next_available_at/scheduled_for/next_day_order 누락")
+            if it.get("upload_mode") != "api_ready":
+                err(f"queue[{it.get('id')}]: ready_for_next_day 는 api_ready 항목만")
+        if it.get("queue_state") in ("uploaded", "ready_for_api", "ready_for_next_day", "queued_browser"):
+            bk = {b.get("book_id"): b for b in acqs}.get(it.get("book_id"))
+            if bk and bk.get("review_status") != "passed":
+                err(f"queue[{it.get('id')}]: 검수 미통과 도서가 업로드 가능 상태({it.get('queue_state')})로 큐에 있음")
 
     # listings
     lindex_path = os.path.join(LISTINGS_DIR, "index.json")

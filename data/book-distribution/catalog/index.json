@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T13:57:42+09:00",
+ "generated_at": "2026-12-29T15:56:41+09:00",
  "total": 100,
  "shard_size": 10,
  "shards": [
@@ -79,13 +79,112 @@
   {
    "book_id": "vol001-o-henry",
    "title_kr": "오 헨리 베스트 단편선",
-   "review_status": "fix_needed",
+   "review_status": "passed",
    "pages": 132,
    "price": {
     "krw": 4900,
     "usd": 3.99
    },
    "file": "data/book-distribution/acquired/vol001-o-henry.json"
+  },
+  {
+   "book_id": "vol002-poe",
+   "title_kr": "에드거 앨런 포 미스터리·공포 단편선",
+   "review_status": "passed",
+   "pages": 136,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol002-poe.json"
+  },
+  {
+   "book_id": "vol003-sherlock",
+   "title_kr": "셜록 홈즈 베스트 단편선",
+   "review_status": "passed",
+   "pages": 176,
+   "price": {
+    "krw": 6900,
+    "usd": 4.99
+   },
+   "file": "data/book-distribution/acquired/vol003-sherlock.json"
+  },
+  {
+   "book_id": "vol004-maupassant",
+   "title_kr": "모파상 베스트 단편선",
+   "review_status": "passed",
+   "pages": 163,
+   "price": {
+    "krw": 6900,
+    "usd": 4.99
+   },
+   "file": "data/book-distribution/acquired/vol004-maupassant.json"
+  },
+  {
+   "book_id": "vol005-kafka",
+   "title_kr": "프란츠 카프카 변신 외 단편선",
+   "review_status": "passed",
+   "pages": 118,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol005-kafka.json"
+  },
+  {
+   "book_id": "vol006-chekhov",
+   "title_kr": "안톤 체호프 베스트 단편선",
+   "review_status": "passed",
+   "pages": 104,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol006-chekhov.json"
+  },
+  {
+   "book_id": "vol007-wilde",
+   "title_kr": "오스카 와일드 단편선",
+   "review_status": "passed",
+   "pages": 124,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol007-wilde.json"
+  },
+  {
+   "book_id": "vol008-jack-london",
+   "title_kr": "잭 런던 베스트 단편선",
+   "review_status": "passed",
+   "pages": 106,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol008-jack-london.json"
+  },
+  {
+   "book_id": "vol009-tolstoy",
+   "title_kr": "톨스토이 사람은 무엇으로 사는가 외 단편선",
+   "review_status": "passed",
+   "pages": 133,
+   "price": {
+    "krw": 4900,
+    "usd": 3.99
+   },
+   "file": "data/book-distribution/acquired/vol009-tolstoy.json"
+  },
+  {
+   "book_id": "vol010-kim-yujeong",
+   "title_kr": "김유정 동백꽃·봄봄 외 단편선",
+   "review_status": "fix_needed",
+   "pages": 14,
+   "price": {
+    "krw": 2900,
+    "usd": 2.99
+   },
+   "file": "data/book-distribution/acquired/vol010-kim-yujeong.json"
   }
  ],
  "scale_rule": {

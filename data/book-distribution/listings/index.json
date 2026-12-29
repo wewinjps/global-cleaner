@@ -1,11 +1,182 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T13:57:42+09:00",
+ "generated_at": "2026-12-29T15:56:33+09:00",
  "books": [
   {
    "book_id": "vol001-o-henry",
    "title_kr": "오 헨리 베스트 단편선",
    "file": "data/book-distribution/listings/vol001-o-henry.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol002-poe",
+   "title_kr": "에드거 앨런 포 미스터리·공포 단편선",
+   "file": "data/book-distribution/listings/vol002-poe.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol003-sherlock",
+   "title_kr": "셜록 홈즈 베스트 단편선",
+   "file": "data/book-distribution/listings/vol003-sherlock.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol004-maupassant",
+   "title_kr": "모파상 베스트 단편선",
+   "file": "data/book-distribution/listings/vol004-maupassant.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol005-kafka",
+   "title_kr": "프란츠 카프카 변신 외 단편선",
+   "file": "data/book-distribution/listings/vol005-kafka.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol006-chekhov",
+   "title_kr": "안톤 체호프 베스트 단편선",
+   "file": "data/book-distribution/listings/vol006-chekhov.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol007-wilde",
+   "title_kr": "오스카 와일드 단편선",
+   "file": "data/book-distribution/listings/vol007-wilde.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol008-jack-london",
+   "title_kr": "잭 런던 베스트 단편선",
+   "file": "data/book-distribution/listings/vol008-jack-london.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol009-tolstoy",
+   "title_kr": "톨스토이 사람은 무엇으로 사는가 외 단편선",
+   "file": "data/book-distribution/listings/vol009-tolstoy.json",
+   "stores": [
+    "amazon-kdp",
+    "apple-books",
+    "authors-republic",
+    "bookk",
+    "ctee",
+    "gumroad",
+    "jakkawa",
+    "kofi",
+    "lulu",
+    "payhip",
+    "upaper"
+   ],
+   "count": 11
+  },
+  {
+   "book_id": "vol010-kim-yujeong",
+   "title_kr": "김유정 동백꽃·봄봄 외 단편선",
+   "file": "data/book-distribution/listings/vol010-kim-yujeong.json",
    "stores": [
     "amazon-kdp",
     "apple-books",

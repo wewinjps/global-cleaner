@@ -1,0 +1,287 @@
+{
+ "book_id": "vol002-poe",
+ "series": "고전 명작 단편선",
+ "series_no": 2,
+ "vol_no": "vol002",
+ "batch": "고전 명작 단편선 시리즈 vol002 (제미나이 제작)",
+ "genre_group": "미스터리/추리",
+ "title_kr": "에드거 앨런 포 미스터리·공포 단편선",
+ "title_en": "Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)",
+ "original_title": "Tales of Mystery & Terror",
+ "author_kr": "에드거 앨런 포",
+ "author_en": "Edgar Allan Poe",
+ "death_year": 1849,
+ "is_pd": true,
+ "pd_basis": "에드거 앨런 포(Edgar Allan Poe, 1809–1849) 1849년 별세 — 대한민국 사후 70년 기준 PD. 수록 8편 초판 1839~1846년(모두 1930년 이전) → 미국 95년 룰에서도 PD. 검증된 영문 PD 원문(Wikisource)만 기초로 신규 완역.",
+ "pd_notes": "KR: 사후 70년 만료(1970년 이전). US: 전 수록작 초판 1839~1846년(≤1930) → PD 안전.",
+ "language": "ko",
+ "pages": 136,
+ "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
+ "publisher_brand": "Studio Haebom",
+ "ai_assisted": true,
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 영문 퍼블릭 도메인 원문과의 철저한 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 웹툴마켓에서 제작했습니다.",
+ "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
+ "pd_statement_ko": "원작자 에드거 앨런 포(Edgar Allan Poe, 1809–1849)는 1849년 별세하여 대한민국 저작권법 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 검증된 영문 PD 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
+ "pd_statement_en": "Public Domain: Edgar Allan Poe (1809–1849) died in 1849; all eight stories were first published between 1839 and 1846 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (Wikisource); no existing Korean translation was consulted.",
+ "review_status": "passed",
+ "review_issues": [],
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 136쪽 · 1,876,493 B · sha256 7ce3887bd1b514f9… · 추출 86,067자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "page_count_verified": 136,
+ "price": {
+  "tier": "standard",
+  "tier_label": "표준 (100~159쪽 · 주석·해설 완비)",
+  "krw": 4900,
+  "usd": 3.99,
+  "bundle_krw": 6900,
+  "bundle_usd": 5.99,
+  "basis": "136쪽 = 표준 (100~159쪽 · 주석·해설 완비) → 자동 산정"
+ },
+ "files": [
+  {
+   "kind": "pdf",
+   "name": "classic_vol002_poe_kr.pdf",
+   "workspace_path": "deliverables/classics-100/vol002-poe/extracted/classic_vol002_poe_kr.pdf",
+   "bytes": 1876493,
+   "sha256": "7ce3887bd1b514f9d95b199f7223f5ae7865dfbbef4766f4656daeb2d037c774",
+   "available": true,
+   "public_path": null,
+   "pages": 136,
+   "trim_size": "A5 (148×210mm)",
+   "mime": "application/pdf"
+  },
+  {
+   "kind": "cover",
+   "name": "cover_vol002_poe.png",
+   "workspace_path": "deliverables/classics-100/vol002-poe/extracted/cover_vol002_poe.png",
+   "bytes": 404293,
+   "sha256": "f46c568edef9691f73aed17e3fdb9fe337f1c70a52ef82f5834a6b7650c6f471",
+   "available": true,
+   "public_path": null,
+   "mime": "image/png"
+  },
+  {
+   "kind": "manuscript_md",
+   "name": "01_부크크_유페이퍼_크몽_등록원고.md",
+   "workspace_path": "deliverables/classics-100/vol002-poe/extracted/01_부크크_유페이퍼_크몽_등록원고.md",
+   "bytes": 6191,
+   "sha256": "b65a60ec6e2bff11f2e5c0aba5b311db909bfaf2e6220531d0225950bec38919",
+   "available": true,
+   "public_path": null,
+   "note": "등록 원고(내부 초안) — 공개 리스팅은 Studio Haebom 규칙으로 재작성"
+  }
+ ],
+ "primary_pdf": "classic_vol002_poe_kr.pdf",
+ "cover": "cover_vol002_poe.png",
+ "editions": [
+  {
+   "edition_id": "vol002-poe-ko",
+   "language": "ko",
+   "format": "ebook",
+   "status": "ready",
+   "files": [
+    "classic_vol002_poe_kr.pdf",
+    "cover_vol002_poe.png"
+   ],
+   "note": "국문 PDF 136쪽(1,876,493 B) + 표지 PNG. 실측 재검수 PASS."
+  },
+  {
+   "edition_id": "vol002-poe-en",
+   "language": "en",
+   "format": "ebook",
+   "status": "planned",
+   "files": [],
+   "note": "영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드."
+  },
+  {
+   "edition_id": "vol002-poe-audio",
+   "language": "ko",
+   "format": "audiobook",
+   "status": "planned",
+   "files": [],
+   "note": "오디오북 MP3 미제작 — 준비 후 Author's Republic 경유."
+  }
+ ],
+ "overlaps_catalog_vols": [],
+ "toc": [
+  {
+   "no": 1,
+   "title_kr": "검은 고양이",
+   "original_title": "The Black Cat",
+   "page": 6
+  },
+  {
+   "no": 2,
+   "title_kr": "고자질하는 심장",
+   "original_title": "The Tell-Tale Heart",
+   "page": 21
+  },
+  {
+   "no": 3,
+   "title_kr": "어셔 가의 몰락",
+   "original_title": "The Fall of the House of Usher",
+   "page": 31
+  },
+  {
+   "no": 4,
+   "title_kr": "붉은 죽음의 가면",
+   "original_title": "The Masque of the Red Death",
+   "page": 57
+  },
+  {
+   "no": 5,
+   "title_kr": "아몬틸라도의 술통",
+   "original_title": "The Cask of Amontillado",
+   "page": 67
+  },
+  {
+   "no": 6,
+   "title_kr": "구덩이와 진자",
+   "original_title": "The Pit and the Pendulum",
+   "page": 80
+  },
+  {
+   "no": 7,
+   "title_kr": "도둑맞은 편지",
+   "original_title": "The Purloined Letter",
+   "page": 102
+  },
+  {
+   "no": 8,
+   "title_kr": "타원형 초상화",
+   "original_title": "The Oval Portrait",
+   "page": 128
+  }
+ ],
+ "appendix": [
+  {
+   "title_kr": "작가 소개 및 연보",
+   "original_title": "Edgar Allan Poe (1809–1849)",
+   "page": 134
+  },
+  {
+   "title_kr": "원문 출처 및 퍼블릭 도메인 목록",
+   "original_title": "Sources & Public Domain",
+   "page": 135
+  },
+  {
+   "title_kr": "판권지",
+   "original_title": "Colophon",
+   "page": 136
+  }
+ ],
+ "listing": {
+  "headline_ko": "어둠의 심연과 치밀한 추리의 탄생 — 에드거 앨런 포 대표 단편 8선 신규 완역본",
+  "blurb_ko": "에드거 앨런 포의 단편은 단순한 괴담이나 공포물이 아닙니다. 그가 19세기 중엽의 어두운 잉크로 그려 낸 것은 유령의 성이나 피 묻은 칼날 너머, 인간 이성이 가장 취약해지는 내면의 심연입니다.\n\n《에드거 앨런 포 미스터리·공포 단편선》은 고딕 공포의 정수로 꼽히는 〈검은 고양이〉, 〈고자질하는 심장〉, 〈어셔 가의 몰락〉, 〈붉은 죽음의 가면〉, 〈아몬틸라도의 술통〉, 〈구덩이와 진자〉, 〈타원형 초상화〉와 더불어 현대 추리문학의 원형인 〈도둑맞은 편지〉까지 여덟 편의 대표작을 생략 없는 완역본으로 묶었습니다. 기존 한국어 번역본을 일체 참조하지 않고 검증된 영문 퍼블릭 도메인 원문만을 바탕으로 새롭게 번역했습니다.",
+  "highlights_ko": [
+   "대표 단편 8편 전편 완역 — 〈어셔 가의 몰락〉 속 시와 액자 소설까지 누락 없이 번역",
+   "작품별 해설 & 어휘·배경 메모 — 고딕 문학의 상징과 시대적 맥락 풀이",
+   "편안한 종이책급 A5 조판(136쪽) — Noto Serif CJK KR 10.6pt, 행간 1.84, 어절 단위 줄바꿈",
+   "부록 — 작가 소개 및 연보(1809–1849), 원문 출처 및 퍼블릭 도메인 목록, 판권지"
+  ],
+  "blurb_en": "Korean Edition — A5 PDF, 136 pages, 8 complete stories in Korean. Edgar Allan Poe's essential tales of mystery and terror, freshly translated from verified public-domain English sources (Wikisource). No existing Korean translation was consulted.\n\nThe book pairs gothic horror landmarks with the origin of modern detective fiction: The Black Cat, The Tell-Tale Heart, The Fall of the House of Usher, The Masque of the Red Death, The Cask of Amontillado, The Pit and the Pendulum, The Purloined Letter and The Oval Portrait — each with an editorial note, a vocabulary memo, an author chronology and a full list of public-domain sources.",
+  "highlights_en": [
+   "8 complete, unabridged stories — The Black Cat, The Tell-Tale Heart, The Fall of the House of Usher, The Masque of the Red Death, The Cask of Amontillado, The Pit and the Pendulum, The Purloined Letter, The Oval Portrait",
+   "Story-by-story commentary and vocabulary notes on gothic symbols and setting",
+   "Readable A5 layout (136 pages) with generous leading and clean Korean typography",
+   "Appendices: author chronology, verified public-domain source list, colophon"
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title_kr": "검은 고양이",
+    "original_title": "The Black Cat",
+    "page": 6
+   },
+   {
+    "no": 2,
+    "title_kr": "고자질하는 심장",
+    "original_title": "The Tell-Tale Heart",
+    "page": 21
+   },
+   {
+    "no": 3,
+    "title_kr": "어셔 가의 몰락",
+    "original_title": "The Fall of the House of Usher",
+    "page": 31
+   },
+   {
+    "no": 4,
+    "title_kr": "붉은 죽음의 가면",
+    "original_title": "The Masque of the Red Death",
+    "page": 57
+   },
+   {
+    "no": 5,
+    "title_kr": "아몬틸라도의 술통",
+    "original_title": "The Cask of Amontillado",
+    "page": 67
+   },
+   {
+    "no": 6,
+    "title_kr": "구덩이와 진자",
+    "original_title": "The Pit and the Pendulum",
+    "page": 80
+   },
+   {
+    "no": 7,
+    "title_kr": "도둑맞은 편지",
+    "original_title": "The Purloined Letter",
+    "page": 102
+   },
+   {
+    "no": 8,
+    "title_kr": "타원형 초상화",
+    "original_title": "The Oval Portrait",
+    "page": 128
+   }
+  ],
+  "keywords_ko": [
+   "에드거 앨런 포",
+   "검은 고양이",
+   "고자질하는 심장",
+   "어셔 가의 몰락",
+   "붉은 죽음의 가면",
+   "아몬틸라도의 술통",
+   "구덩이와 진자",
+   "도둑맞은 편지",
+   "타원형 초상화",
+   "고딕 공포",
+   "추리소설 고전",
+   "고전 명작 단편선",
+   "Studio Haebom"
+  ],
+  "keywords_en": [
+   "Edgar Allan Poe",
+   "The Black Cat",
+   "The Tell-Tale Heart",
+   "The Fall of the House of Usher",
+   "The Masque of the Red Death",
+   "The Cask of Amontillado",
+   "The Pit and the Pendulum",
+   "The Purloined Letter",
+   "The Oval Portrait",
+   "gothic horror",
+   "classic mystery",
+   "Korean edition",
+   "public domain",
+   "translated classics",
+   "Studio Haebom"
+  ],
+  "category_ko": "소설 > 영미소설 > 추리/미스터리/공포 / 세계문학 고전",
+  "category_en": "Fiction > Mystery & Detective / Horror / Classics",
+  "reading_age": "전 연령",
+  "refund_note_ko": "디지털 다운로드 상품 — 파일 전송 후에는 환불이 제한되며, 파일 오류·미작동 시 즉시 재전송 또는 환불합니다.",
+  "refund_note_en": "Digital download — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately."
+ },
+ "acquired_at": "2026-12-29",
+ "source_delivery": {
+  "from": "Gemini 제작본 (classics-100 / vol002, Drive 폴더 전달)",
+  "received": "2026-12-29",
+  "verified_by": "피클 실측 검수 (2026-12-29)"
+ },
+ "upload_status": "not_uploaded",
+ "live_urls": {},
+ "platform_product_ids": {},
+ "last_attempt_at": null,
+ "review_passed_at": "2026-12-29"
+}
