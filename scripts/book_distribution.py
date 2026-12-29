@@ -135,6 +135,22 @@ def write_json(path, obj):
         f.write("\n")
 
 
+def write_json_stable(path, obj, volatile=("generated_at",)):
+    """generated_at 같은 시각 필드만 다르면 파일을 다시 쓰지 않는다 (불필요한 일일 커밋 방지)."""
+    if os.path.exists(path):
+        try:
+            old = load_json(path)
+            if isinstance(old, dict) and isinstance(obj, dict):
+                a = {k: v for k, v in old.items() if k not in volatile}
+                b = {k: v for k, v in obj.items() if k not in volatile}
+                if a == b:
+                    return False
+        except Exception:
+            pass
+    write_json(path, obj)
+    return True
+
+
 def sha256_file(path):
     h = hashlib.sha256()
     with open(path, "rb") as f:
@@ -815,7 +831,7 @@ def build_listings_docs(stores, catalog, queue):
             "copy_note": "복붙 블록 = channel.listing_card_md + descriptions[channel.description_ref] (books.html 가 자동 결합, upload_dispatcher.py 는 md_to_html 로 변환).",
             "channels": channels,
         }
-        write_json(os.path.join(LISTINGS_DIR, f"{book['book_id']}.json"), doc)
+        write_json_stable(os.path.join(LISTINGS_DIR, f"{book['book_id']}.json"), doc)
         index["books"].append({
             "book_id": book["book_id"], "title_kr": book["title_kr"],
             "file": f"data/book-distribution/listings/{book['book_id']}.json",
@@ -825,7 +841,7 @@ def build_listings_docs(stores, catalog, queue):
     for fn in os.listdir(LISTINGS_DIR):
         if fn.endswith(".json") and fn != "index.json" and fn[:-5] not in valid:
             os.remove(os.path.join(LISTINGS_DIR, fn))
-    write_json(os.path.join(LISTINGS_DIR, "index.json"), index)
+    write_json_stable(os.path.join(LISTINGS_DIR, "index.json"), index)
     return index
 
 
@@ -843,7 +859,7 @@ def build_shards_doc(catalog):
         fn = f"batch_{chunk[0]['batch_no']:02d}.json"
         path = os.path.join(CATALOG_DIR, fn)
         doc = {"schema": 1, "generated_at": now_iso(), "batch": batch, "count": len(chunk), "books": chunk}
-        write_json(path, doc)
+        write_json_stable(path, doc)
         shards.append({
             "batch": batch, "file": f"data/book-distribution/catalog/{fn}", "count": len(chunk),
             "vols": f"{chunk[0]['vol_no']}~{chunk[-1]['vol_no']}", "bytes": os.path.getsize(path),
@@ -861,7 +877,7 @@ def build_shards_doc(catalog):
             "rule": "catalog.json 이 카탈로그 인덱스(요약)로 전환되면 books 대신 shards[] 를 읽는다. load_catalog_books() 가 두 형태 모두 지원.",
         },
     }
-    write_json(os.path.join(CATALOG_DIR, "index.json"), index)
+    write_json_stable(os.path.join(CATALOG_DIR, "index.json"), index)
     return index
 
 
@@ -1391,7 +1407,7 @@ def cmd_price_check(args):
     catalog = load_json(CATALOG_FILE)
     queue = load_json(QUEUE_FILE)
     doc = build_price_check_doc(stores, catalog, queue)
-    write_json(PRICE_CHECK_FILE, doc)
+    write_json_stable(PRICE_CHECK_FILE, doc)
     print(json.dumps({"all_pass": doc["all_pass"], "books": [
         {"book_id": b["book_id"], "tier": b["tier"], "price": b["price"], "channels": [
             {"store": c["store_id"], "list": f"{c['list_price']} {c['currency']}", "gate_net_krw": c["gate_net_krw"],
@@ -1403,10 +1419,8 @@ def cmd_build_queue(args):
     stores = load_json(STORES_FILE)
     catalog = load_json(CATALOG_FILE)
     doc = build_queue_doc(stores, catalog)
-    write_json(QUEUE_FILE, doc)
-    build_price_check_doc(stores, catalog, doc)  # 가격 검산 최신화
-    # price-check.json 도 갱신
-    write_json(PRICE_CHECK_FILE, build_price_check_doc(stores, catalog, doc))
+    write_json_stable(QUEUE_FILE, doc)
+    write_json_stable(PRICE_CHECK_FILE, build_price_check_doc(stores, catalog, doc))
     print(json.dumps(doc["counts"], ensure_ascii=False, indent=1))
     return 0
 
@@ -1585,8 +1599,8 @@ def cmd_ingest(args):
     write_json(CATALOG_FILE, catalog)
     stores = load_json(STORES_FILE)
     queue = build_queue_doc(stores, catalog)
-    write_json(QUEUE_FILE, queue)
-    write_json(PRICE_CHECK_FILE, build_price_check_doc(stores, catalog, queue))
+    write_json_stable(QUEUE_FILE, queue)
+    write_json_stable(PRICE_CHECK_FILE, build_price_check_doc(stores, catalog, queue))
     build_listings_docs(stores, catalog, queue)
     discovery = load_json(DISCOVERY_FILE)
     summary = build_summary(stores, catalog, queue, discovery)
@@ -1713,8 +1727,8 @@ def cmd_add_store(args):
 
     catalog = load_json(CATALOG_FILE)
     queue = build_queue_doc(stores, catalog)
-    write_json(QUEUE_FILE, queue)
-    write_json(PRICE_CHECK_FILE, build_price_check_doc(stores, catalog, queue))
+    write_json_stable(QUEUE_FILE, queue)
+    write_json_stable(PRICE_CHECK_FILE, build_price_check_doc(stores, catalog, queue))
     build_listings_docs(stores, catalog, queue)
     discovery = load_json(DISCOVERY_FILE)
     summary = build_summary(stores, catalog, queue, discovery)
