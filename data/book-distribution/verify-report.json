@@ -3,12 +3,12 @@
  "errors": [],
  "warnings": [],
  "checked": {
-  "stores": 85,
+  "stores": 175,
   "catalog_books": 100,
   "acquired_books": 1,
   "queue_items": 11,
   "listings_channels": 11,
-  "public_files_scanned": 23
+  "public_files_scanned": 24
  },
- "at": "2026-12-29T13:57:59+09:00"
+ "at": "2026-12-29T14:13:59+09:00"
 }

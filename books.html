@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>세계 K2 · 도서 판매처·입점 전담 (책 배포 공장)</title>
-<meta name="description" content="세계 K2 — 도서 판매처·입점 전담 파이프. 제미나이 책 제작 → 피클 전 세계 판매처 연결·개통·신규 발굴 → 세계 K2 앱 각 사이트 업로드 실행·큐 관리·결과 추적. 85곳 입점 DB · 고전 100권 카탈로그 · 하드게이트 ON.">
+<meta name="description" content="세계 K2 — 도서 판매처·입점 전담 파이프. 제미나이 책 제작 → 피클 전 세계 판매처 연결·개통·신규 발굴 → 세계 K2 앱 각 사이트 업로드 실행·큐 관리·결과 추적. 175곳 입점 DB(192곳 통합 DB 병합) · 고전 100권 카탈로그 · 하드게이트 ON.">
 <meta name="theme-color" content="#070d1a">
 <link rel="manifest" href="./manifest.json">
 <link rel="apple-touch-icon" href="./icons/icon-180.png">
@@ -131,6 +131,7 @@
   .badge{display:inline-block;font-size:10.5px;font-weight:800;border-radius:999px;padding:3px 8px;border:1px solid var(--line2);white-space:nowrap}
   .b-live{color:var(--mint);border-color:rgba(124,232,176,.45);background:rgba(124,232,176,.08)}
   .b-needs{color:var(--sky);border-color:rgba(108,182,255,.45);background:rgba(108,182,255,.08)}
+  .b-verify{color:var(--gold);border-color:rgba(233,201,118,.5);background:rgba(233,201,118,.1)}
   .b-orig{color:var(--violet);border-color:rgba(181,156,255,.45);background:rgba(181,156,255,.08)}
   .b-blocked{color:var(--amber);border-color:rgba(255,196,107,.45);background:rgba(255,196,107,.08)}
   .b-forbidden{color:var(--red);border-color:rgba(255,122,122,.5);background:rgba(255,122,122,.1)}
@@ -205,8 +206,8 @@
 
   <section class="hero">
     <div class="eyebrow">PICKLE × 세계 K2 · BOOK DISTRIBUTION</div>
-    <h2>피클 × 세계(K2) 도서 전담 파이프 — <em>제미나이 제작 → 검수 → 84+ 판매처 확장·업로드</em></h2>
-    <p class="lead">제미나이가 만들어 보내는 책(PDF·표지·오디오북)을 받아 <b>85곳 글로벌 판매처</b>를 꾸준히 늘리고, 입점·업로드·실적을 끝까지 추적하는 전담 파이프입니다.</p>
+    <h2>피클 × 세계(K2) 도서 전담 파이프 — <em>제미나이 제작 → 검수 → <span id="heroStoreCount">175</span>곳 판매처 확장·업로드</em></h2>
+    <p class="lead">제미나이가 만들어 보내는 책(PDF·표지·오디오북)을 받아 <b><span id="leadStoreCount">175</span>곳 글로벌 판매처</b>를 꾸준히 늘리고, 입점·업로드·실적을 끝까지 추적하는 전담 파이프입니다.</p>
     <div class="chips">
       <span class="chip on">하드게이트 ON · AI·저작권·실수령 1,000원+</span>
       <span class="chip on">daily_upload_cap · 쿨다운 · bulk_risk 하드가드</span>
@@ -223,7 +224,7 @@
       <div class="div-card">
         <div class="who">② 피클</div>
         <div class="role">전 세계 판매처 계속 연결·개통·신규 발굴</div>
-        <div class="desc">85곳 DB 갱신 · W-8BEN 등 1회 인증 안내 · 84곳 밖 신규 0원 판매처 발굴 → 7항목 검증 후 편입</div>
+        <div class="desc"><span id="divStoreCount">175</span>곳 DB 갱신(192곳 통합 DB 병합) · W-8BEN 등 1회 인증 안내 · 기존 DB 밖 신규 0원 판매처 발굴 → 7항목 검증 후 편입</div>
       </div>
       <div class="div-card">
         <div class="who">③ 세계 K2 앱</div>
@@ -236,7 +237,7 @@
   <div class="stats" id="kpis"></div>
 
   <nav class="tabs" role="tablist">
-    <button class="tab" role="tab" data-tab="stores" aria-selected="true">① 입점 판매처 (85곳)</button>
+    <button class="tab" role="tab" data-tab="stores" aria-selected="true">① 입점 판매처 (<span id="tabStoreCount">175</span>곳)</button>
     <button class="tab" role="tab" data-tab="catalog" aria-selected="false">② 책 카탈로그 (100권+)</button>
     <button class="tab" role="tab" data-tab="queue" aria-selected="false">③ 업로드 대기열</button>
     <button class="tab" role="tab" data-tab="discover" aria-selected="false">④ 신규 판매처 확장</button>
@@ -308,7 +309,7 @@
   <!-- ④ 신규 판매처 확장 -->
   <section class="space" id="sp-discover" role="tabpanel">
     <div class="card">
-      <h2>④ 신규 판매처 확장 <span class="hint">84곳 밖 후보 발굴 → 피클 7항목 검증 → 자동 편입/차단</span></h2>
+      <h2>④ 신규 판매처 확장 <span class="hint">192곳 통합 DB 병합 후보 포함 → 피클 7항목 검증 → 자동 편입/차단</span></h2>
       <div id="discoverSummary"></div>
       <h3>최근 검증 편입 (공식 도움말 원문)</h3>
       <div id="verifiedIntake"></div>
@@ -337,7 +338,7 @@
 
   <footer>
     세계 K2 도서 판매처·입점 전담 파이프 · <a href="./index.html">세계 AI 앱</a> · <a href="./dashboard.html">현황판</a> · <a href="./home.html">홈피</a><br>
-    데이터: data/book-distribution/summary.json · stores.json · catalog.json · upload-queue.json · storefront-discovery-log.json<br>
+    데이터: data/book-distribution/summary.json · stores.json · catalog.json · upload-queue.json · storefront-discovery-log.json · merge-192-audit.json<br>
     <span id="footNote">불러오는 중…</span>
   </footer>
 </div>
@@ -349,15 +350,18 @@ const S = { summary:null, stores:null, queue:null, disc:null, price:null, verify
 
 const STATUS_LABEL = {
   live_ready:"LIVE_READY", needs_1time_action:"NEEDS_1TIME_ACTION", original_only:"ORIGINAL_ONLY",
-  blocked_or_paid:"BLOCKED_OR_PAID", forbidden:"FORBIDDEN", via_aggregator:"VIA_AGGREGATOR", not_started:"NOT_STARTED"
+  blocked_or_paid:"BLOCKED_OR_PAID", forbidden:"FORBIDDEN", via_aggregator:"VIA_AGGREGATOR", not_started:"NOT_STARTED",
+  needs_verification:"NEEDS_VERIFICATION"
 };
 const STATUS_CLASS = {
   live_ready:"b-live", needs_1time_action:"b-needs", original_only:"b-orig",
-  blocked_or_paid:"b-blocked", forbidden:"b-forbidden", via_aggregator:"b-via", not_started:"b-new"
+  blocked_or_paid:"b-blocked", forbidden:"b-forbidden", via_aggregator:"b-via", not_started:"b-new",
+  needs_verification:"b-verify"
 };
 const STATUS_KO = {
   live_ready:"LIVE — 즉시 업로드 가능", needs_1time_action:"1회 인증 대기", original_only:"오리지널 전용(PD 금지)",
-  blocked_or_paid:"차단·유료 경로", forbidden:"절대 금지 · 하드차단", via_aggregator:"대행사 경유 전용", not_started:"미개통 · 검증 필요"
+  blocked_or_paid:"차단·유료 경로", forbidden:"절대 금지 · 하드차단", via_aggregator:"대행사 경유 전용", not_started:"미개통 · 검증 필요",
+  needs_verification:"신규 후보 · 검증 필요(업로드 대상 아님)"
 };
 const MODE_LABEL = { api_ready:"자동 API 가능", browser_queue:"브라우저 업로드 대기", needs_1time_auth:"1회 인증 필요", blocked:"차단" };
 const MODE_CLASS = { api_ready:"b-live", browser_queue:"b-needs", needs_1time_auth:"b-orig", blocked:"b-forbidden" };
@@ -365,7 +369,7 @@ const STATE_LABEL = {
   ready_for_api:"API 업로드 대기", queued_browser:"브라우저 업로드 대기", needs_1time_auth:"1회 인증 후 업로드",
   waiting_asset:"파일 확보 대기", needs_review_fix:"검수 수정 대기", uploaded:"업로드 완료", failed:"시도 실패", blocked:"차단"
 };
-const REGION_KO = { KR:"한국", JP:"일본", CN_TW:"중화권", NA:"북미", UK_AU_NZ:"영국·호주·뉴질랜드", EU:"유럽", NORDICS_EE:"북유럽·동유럽", LATAM_ME_IN_SEA:"중남미·중동·인도·동남아", LIBRARY:"도서관·구독망" };
+const REGION_KO = { KR:"한국", JP:"일본", CN_TW:"중화권", NA:"북미", UK_AU_NZ:"영국·호주·뉴질랜드", EU:"유럽", NORDICS_EE:"북유럽·동유럽", LATAM_ME_IN_SEA:"중남미·중동·인도·동남아", LIBRARY:"도서관·구독망", GLOBAL:"글로벌 직판·POD·오디오" };
 const BLOCKER_KO = {
   review_fix_needed:"검수 수정 필요", asset_missing:"파일 미확보", english_edition_missing:"영문판 미제작",
   audiobook_missing:"오디오북 미제작", one_time_auth_needed:"1회 인증 필요"
@@ -392,13 +396,16 @@ function renderKpis(){
   const m = q.by_upload_mode || {};
   const items = [
     {cls:"g", v:k.acquired_books, label:"확보 완료 책", sub:"검수 완료·수정 대기 포함"},
-    {cls:"s", v:k.catalog_master, label:"카탈로그 (100권)", sub:"고전 명작 마스터 #001~#100"},
-    {cls:"m", v:k.live_storefronts, label:"LIVE 판매처 (6곳)", sub:"Gumroad·Payhip·Ko-fi·작가와·부크크·크티"},
+    {cls:"s", v:k.catalog_master, label:`카탈로그 (${k.catalog_master}권)`, sub:"고전 명작 마스터 #001~#100"},
+    {cls:"m", v:k.live_storefronts, label:`LIVE 판매처 (${k.live_storefronts}곳)`, sub:"Gumroad·Payhip·Ko-fi·작가와·부크크·크티"},
     {cls:"a", v:k.needs_1time_action_accounts, label:"1회 인증 대기", sub:`계정 ${k.needs_1time_action_accounts}개 · 판매처 ${k.needs_1time_action_storefronts}행 (W-8BEN·계정·PayPal)`},
+    {cls:"s", v:k.needs_verification, label:"신규 후보 (검증 필요)", sub:`192곳 병합 ${k.merged_from_192}곳 중 공식 실측 전 · 업로드 0`},
     {cls:"v", v:k.upload_queue_total, label:"업로드 대기 큐", sub:`API ${m.api_ready||0} · 브라우저 ${m.browser_queue||0} · 1회인증 ${m.needs_1time_auth||0} · 업로드완료 ${k.upload_queue_uploaded}`},
     {cls:"r", v:k.forbidden_hard_blocked, label:"절대 금지 (하드차단)", sub:`+ 유료·차단 ${k.blocked_or_paid} · 오리지널전용 ${k.original_only}`}
   ];
   $("kpis").innerHTML = items.map(x=>`<div class="stat ${x.cls}"><b>${fmt(x.v)}</b><span>${esc(x.label)}</span><small>${esc(x.sub)}</small></div>`).join("");
+  const total = k.storefronts_total || S.stores.stores.length;
+  ["heroStoreCount","leadStoreCount","divStoreCount","tabStoreCount"].forEach(id=>{ const el = $(id); if(el) el.textContent = fmt(total); });
   $("footNote").textContent = "데이터 갱신: " + (S.summary.updated_at_kst || S.summary.generated_at) + " · 하드게이트 " + (S.summary.hard_gate && S.summary.hard_gate.status || "ON");
 }
 
@@ -429,7 +436,8 @@ function renderStores(){
     }
     return true;
   });
-  $("storeCountLine").textContent = `표시 ${out.length}곳 / 전체 ${list.length}곳 (84곳 팩 + 작가와 보완 · Lulu Bookstore 직판 전용 실측 승격)`;
+  const mr = (S.stores.source && S.stores.source.merge_192) || {};
+  $("storeCountLine").textContent = `표시 ${out.length}곳 / 전체 ${list.length}곳 (기존 85곳 + 2026-12-29 192곳 통합 DB 병합 ${mr.new_unique_added||0}곳 · 내부 중복 ${mr.deduped_internal_rows||0}행 정리 · Lulu Bookstore 직판 전용 실측 승격)`;
   $("storeCount").textContent = `${list.length}곳`;
   $("storeList").innerHTML = out.map(s=>{
     const isQ = s.status==="live_ready" || s.status==="needs_1time_action";
@@ -450,6 +458,8 @@ function renderStores(){
       <div class="tags">
         ${pdTag}${aiTag}
         ${s.direct_sale_only?`<span class="tag bad">직판 전용 · Retail Distribution 금지</span>`:""}
+        ${s.api_kind==="ebook_upload_api"?`<span class="tag sky">API: 전자책 업로드 가능</span>`:s.api_kind==="pod_order_api"?`<span class="tag">API: POD 주문 전용</span>`:""}
+        ${s.source==="mega_192_merge_20261229"?`<span class="tag">192곳 병합 ${esc(s.gemini_platform_id||"")}</span>`:""}
         ${s.via?`<span class="tag">경유: ${esc(s.via)}${s.route_verified?"":" (경로 미확인)"}</span>`:""}
         ${s.one_time_action?`<span class="tag warn">1회 조치: ${esc(s.one_time_action).slice(0,70)}${s.one_time_action.length>70?"…":""}</span>`:""}
         <span class="tag">검증 ${esc(s.last_verified_at)}</span>
@@ -642,7 +652,9 @@ const EXAMPLE_INTAKE = {
 };
 function renderDiscover(){
   const d = S.disc;
-  $("discoverSummary").innerHTML = `<p class="small muted">발굴 후보 <b>${d.candidates.length}</b>곳(검증 전) · 검증 편입 <b>${(d.verified_intake||[]).length}</b>곳 · 제외 <b>${d.excluded.length}</b>곳 · ${esc(d.method)}</p>`;
+  const mr = (S.summary && S.summary.merge_192) || {};
+  $("discoverSummary").innerHTML = `<p class="small muted">발굴 후보 <b>${d.candidates.length}</b>곳(검증 전) · 검증 편입 <b>${(d.verified_intake||[]).length}</b>곳 · 제외 <b>${d.excluded.length}</b>곳 · ${esc(d.method)}</p>`
+    + (mr.platforms_processed ? `<p class="small muted">192곳 통합 DB 병합(2026-12-29): 플랫폼 <b>${mr.platforms_processed}</b>행 → 기존 매칭 <b>${mr.matched_existing_rows}</b> · 내부 중복 정리 <b>${mr.deduped_internal_rows}</b>행 · 신규 편입 <b>${mr.new_unique_added}</b>곳(검증 필요 <b>${(S.summary.kpi||{}).needs_verification||0}</b>곳) · 총 <b>${mr.total_after}</b>곳 · 감사 리포트 <span class="kbd">merge-192-audit.json</span></p>` : "");
   $("verifiedIntake").innerHTML = (d.verified_intake||[]).map(v=>`<div class="qcard">
     <div class="qtop"><span class="name">${esc(v.name)}</span> ${badge("편입 완료","b-live")} ${badge("needs_1time_action","b-needs")}</div>
     <div class="qmeta"><span><b>0원</b> ${esc(v.zero_cost)}</span><span><b>로열티</b> ${esc(v.royalty)}</span><span><b>상품 수</b> ${esc(v.product_limit)}</span></div>

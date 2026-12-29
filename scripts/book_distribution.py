@@ -43,6 +43,7 @@ DISCOVERY_FILE = os.path.join(DIST, "storefront-discovery-log.json")
 SUMMARY_FILE = os.path.join(DIST, "summary.json")
 PRICE_CHECK_FILE = os.path.join(DIST, "price-check.json")
 VERIFY_FILE = os.path.join(DIST, "verify-report.json")
+AUDIT_FILE = os.path.join(DIST, "merge-192-audit.json")
 LISTINGS_DIR = os.path.join(DIST, "listings")
 CATALOG_DIR = os.path.join(DIST, "catalog")
 ACQUIRED_DIR = os.path.join(DIST, "acquired")
@@ -56,7 +57,11 @@ KBASE = "https://wewinjps.github.io/global-cleaner/"
 
 # ── 상태·모드 열거 ─────────────────────────────────────────────────────────
 STORE_STATUSES = ("live_ready", "needs_1time_action", "original_only", "blocked_or_paid",
-                  "forbidden", "via_aggregator", "not_started")
+                  "forbidden", "via_aggregator", "not_started", "needs_verification")
+# 공개 상품 업로드 API 구분 — 제미나이 api_or_csv_batch 라벨 대신 실측 기준 (2026-12-29)
+API_KINDS = ("ebook_upload_api", "pod_order_api", "no_public_product_api")
+API_SPECIAL_STORES = {"gumroad": "ebook_upload_api", "fourthwall": "ebook_upload_api", "lulu": "pod_order_api"}
+POD_ORDER_API_STORES = ("mixam-pod", "gelato", "printify", "bookvault", "peecho", "lulu")
 UPLOAD_MODES = ("api_ready", "browser_queue", "needs_1time_auth", "blocked")
 QUEUE_STATES = ("ready_for_api", "queued_browser", "needs_1time_auth", "waiting_asset",
                 "needs_review_fix", "uploaded", "failed", "blocked")
@@ -66,7 +71,8 @@ CHECKLIST_KEYS = ("cost_zero", "pd_allowed", "ai_allowed", "lang_kr_or_en", "pay
 ALLOWED_BRANDS = ("MoneyArchiveLab", "Studio Haebom", "Haebom Studio", "꿀팁노트")
 
 EXPECTED_LIVE = {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee"}
-EXPECTED_FORBIDDEN = {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it"}
+EXPECTED_FORBIDDEN = {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it",
+                      "lemon-squeezy", "okadabooks"}
 EXPECTED_ORIGINAL_ONLY = {"voices-by-inaudio"}
 EXPECTED_NEEDS_ACCOUNTS = {"upaper", "amazon-kdp", "apple-books", "authors-republic", "spotify-for-authors", "lulu"}
 API_CAPABLE_STORES = {"gumroad"}
@@ -911,8 +917,8 @@ def verify_all(strict_html=True):
     slist = stores.get("stores", [])
     if stores.get("schema") != 1:
         err("stores: schema != 1")
-    if len(slist) < 85:
-        err(f"stores: 기대 85곳 이상, 실제 {len(slist)}")
+    if len(slist) < 175:
+        err(f"stores: 기대 175곳 이상(기존 85 + 192곳 병합 90), 실제 {len(slist)}")
     if stores.get("source", {}).get("pack_rows") != 84:
         err("stores: pack_rows != 84")
     ids = [s.get("id") for s in slist]
@@ -930,6 +936,14 @@ def verify_all(strict_html=True):
             err(f"stores[{s.get('id')}]: bulk_risk {s.get('bulk_risk')}")
         if s.get("pd_policy") not in ("allowed", "conditional", "allowed_direct_only", "unverified", "prohibited", "suspended"):
             err(f"stores[{s.get('id')}]: pd_policy {s.get('pd_policy')}")
+        if s.get("api_kind") not in API_KINDS:
+            err(f"stores[{s.get('id')}]: api_kind {s.get('api_kind')}")
+        exp_kind = ("pod_order_api" if s.get("id") in POD_ORDER_API_STORES
+                    else API_SPECIAL_STORES.get(s.get("id")))
+        if exp_kind and s.get("api_kind") != exp_kind:
+            err(f"stores[{s.get('id')}]: api_kind 기대 {exp_kind}, 실제 {s.get('api_kind')}")
+        if s.get("status") == "needs_verification" and s.get("daily_upload_cap") not in (None, 0):
+            err(f"stores[{s.get('id')}]: needs_verification 인데 업로드 상한 설정")
         if s.get("id") == "lulu":
             if not s.get("direct_sale_only") or "Retail Distribution" not in " ".join(s.get("blocked_features", [])):
                 err("stores[lulu]: 직판 전용·Retail Distribution 금지 플래그 누락")
@@ -959,7 +973,7 @@ def verify_all(strict_html=True):
         err(f"stores: live_ready 필수 6곳 누락 {sorted(EXPECTED_LIVE - live)}")
     forb = {s["id"] for s in slist if s.get("status") == "forbidden"}
     if EXPECTED_FORBIDDEN - forb:
-        err(f"stores: forbidden 필수 5곳 누락 {sorted(EXPECTED_FORBIDDEN - forb)}")
+        err(f"stores: forbidden 필수 7곳 누락 {sorted(EXPECTED_FORBIDDEN - forb)}")
     orig = {s["id"] for s in slist if s.get("status") == "original_only"}
     if EXPECTED_ORIGINAL_ONLY - orig:
         err(f"stores: original_only 필수 누락 {sorted(EXPECTED_ORIGINAL_ONLY - orig)}")
@@ -1174,6 +1188,48 @@ def verify_all(strict_html=True):
     except Exception as e:
         err(f"discovery 로드 실패: {e}")
 
+    # merge-192 audit (192곳 병합 감사 리포트)
+    if os.path.exists(AUDIT_FILE):
+        try:
+            au = load_json(AUDIT_FILE)
+            su = au.get("summary", {})
+            sids = {s["id"] for s in slist}
+            if su.get("platforms_processed") != 192:
+                err(f"audit: platforms_processed {su.get('platforms_processed')} != 192")
+            parts = (su.get("matched_existing_rows", 0) + su.get("deduped_internal_rows", 0)
+                     + su.get("new_unique_added", 0))
+            if parts != 192:
+                err(f"audit: matched+deduped+new = {parts} != 192")
+            if su.get("total_after_merge", 0) > len(slist):
+                err(f"audit: total_after_merge {su.get('total_after_merge')} > stores {len(slist)}")
+            if su.get("forbidden_after") != 7:
+                err(f"audit: forbidden_after {su.get('forbidden_after')} != 7")
+            if len(slist) == su.get("total_after_merge") and su.get("status_after_merge") != bc:
+                err("audit: status_after_merge 불일치")
+            pids = [x.get("platform_id") for k in ("matched_existing", "deduped_internal") for x in au.get(k, [])]
+            pids += [x.get("platform_id") for k in ("added_forbidden", "added_blocked_or_paid", "added_via_aggregator",
+                                                     "added_new_free_candidates", "added_market_variants") for x in au.get(k, [])]
+            if len(pids) != 192 or len(set(pids)) != 192:
+                err(f"audit: 플랫폼 192곳 배정이 중복/누락 (rows={len(pids)}, unique={len(set(pids))})")
+            for k in ("added_forbidden", "added_blocked_or_paid", "added_via_aggregator",
+                      "added_new_free_candidates", "added_market_variants"):
+                for x in au.get(k, []):
+                    if x.get("store_id") not in sids:
+                        err(f"audit: {k} store_id {x.get('store_id')} 가 stores.json에 없음")
+            for d in au.get("deduped_internal", []):
+                if d.get("duplicate_of") not in sids:
+                    err(f"audit: duplicate_of {d.get('duplicate_of')} 없음")
+            ic = au.get("integrity_checks", {})
+            for k, v in ic.items():
+                if v is not True:
+                    err(f"audit: integrity_check {k} != true")
+            if not au.get("corrections_vs_gemini"):
+                err("audit: corrections_vs_gemini 비어 있음")
+        except Exception as e:
+            err(f"audit 로드/검증 실패: {e}")
+    else:
+        err("merge-192-audit.json 없음")
+
     # price-check
     if not os.path.exists(PRICE_CHECK_FILE):
         err("price-check.json 없음")
@@ -1188,7 +1244,7 @@ def verify_all(strict_html=True):
 
     # PII / secret / forbidden term scan of public artifacts
     public_files = [STORES_FILE, CATALOG_FILE, QUEUE_FILE, DISCOVERY_FILE, SUMMARY_FILE,
-                    PRICE_CHECK_FILE, VERIFY_FILE, README_DIST]
+                    PRICE_CHECK_FILE, VERIFY_FILE, README_DIST, AUDIT_FILE]
     for root, _dirs, files in os.walk(CATALOG_DIR):
         public_files += [os.path.join(root, f) for f in files if f.endswith(".json")]
     for root, _dirs, files in os.walk(ACQUIRED_DIR):
@@ -1275,7 +1331,7 @@ def build_summary(stores, catalog, queue, discovery):
             {"who": "제미나이", "role": "책 제작",
              "desc": "원고·번역·PDF/EPUB·표지·오디오북 제작 → 인테이크 JSON으로 전달 (--ingest 1줄 등록)"},
             {"who": "피클", "role": "전 세계 판매처 계속 연결·개통·신규 발굴",
-             "desc": "84곳 DB 갱신, W-8BEN 등 1회 인증 안내, 84곳 밖 신규 0원 판매처 발굴 → 7항목 검증 후 --add-store 편입"},
+             "desc": f"{len(slist)}곳 DB 갱신(192곳 병합 포함), W-8BEN 등 1회 인증 안내, 신규 0원 판매처 발굴 → 7항목 검증 후 --add-store 편입"},
             {"who": "세계 K2 앱", "role": "각 사이트 업로드 실행·큐 관리·결과 추적",
              "desc": "scripts/upload_dispatcher.py + upload-queue.json + books.html — 상한·쿨다운 하드가드로 계정 정지 0건 유지"},
         ],
@@ -1301,7 +1357,12 @@ def build_summary(stores, catalog, queue, discovery):
             "original_only": by_status.get("original_only", 0),
             "via_aggregator": by_status.get("via_aggregator", 0),
             "not_started": by_status.get("not_started", 0),
+            "needs_verification": by_status.get("needs_verification", 0),
+            "merged_from_192": stores.get("counts", {}).get("merged_from_192", 0),
+            "ebook_upload_api_stores": sum(1 for s in slist if s.get("api_kind") == "ebook_upload_api"),
+            "pod_order_api_stores": sum(1 for s in slist if s.get("api_kind") == "pod_order_api"),
         },
+        "merge_192": stores.get("source", {}).get("merge_192"),
         "queue": {"by_upload_mode": {m: q_by_mode.get(m, 0) for m in UPLOAD_MODES},
                   "by_queue_state": {s: q_by_state.get(s, 0) for s in QUEUE_STATES}},
         "stores_by_status": by_status,
@@ -1329,12 +1390,12 @@ def build_summary(stores, catalog, queue, discovery):
             "target_books": 10000,
             "queueable_stores_per_book": 11,
             "math": {
-                "all_store_combos_10000x85": 850000,
-                "queueable_combos_10000x11": 110000,
+                "all_store_combos_10000x85": 10000 * len(slist),
+                "queueable_combos_10000x11": 10000 * max(1, len({s["id"] for s in slist if s["status"] in ("live_ready", "needs_1time_action") and not s.get("is_market_variant")})),
                 "catalog_shards_at_10000": "100 files × 100 books (≈80~100KB each) + index.json",
                 "queue_shards_at_10000": "55 files × 2,000 items (≈1.8MB each)",
                 "listings_at_10000": "10,000 files × ≈45~55KB ≈ 450MB — 활성 큐 책만 생성·지연 로드, 100권 단위 샤드로 묶으면 ≈100파일",
-                "stores_json": "85 → ≤300 rows (≈0.6MB max)",
+                "stores_json": f"{len(slist)} → ≤300 rows (≈0.6MB max)",
                 "page_initial_load": "summary.json + stores.json + upload-queue.json(현재 1샤드) — 카탈로그·리스팅은 지연 로드",
             },
             "shard_rule": "catalog/index.json + catalog/batch_XX.json / 큐 2,000행 샤드 / 완료분 queue/archive/YYYY-MM.jsonl",
@@ -1697,6 +1758,8 @@ def cmd_add_store(args):
         "daily_upload_cap": cand["daily_upload_cap"],
         "daily_upload_cap_note": cand.get("daily_upload_cap_note") or ("공식 상한 미확인 — 검증 필요" if cand["daily_upload_cap"] is None else None),
         "bulk_risk": cand["bulk_risk"], "verification_checklist": chk,
+        "api_kind": cand.get("api_kind") if cand.get("api_kind") in API_KINDS else "no_public_product_api",
+        "api_kind_note": cand.get("api_kind_note", "공개 상품 자동 업로드 API 없음 — 수동 웹/브라우저 업로드"),
     }
     if status == "forbidden":
         s["daily_upload_cap"] = 0

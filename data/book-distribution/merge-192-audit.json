@@ -1,0 +1,2173 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-29T14:10:29+09:00",
+ "title": "192곳 통합 DB → 기존 85곳 정본 병합 감사 리포트 (중복 0건·오표기 정정·원문 검증)",
+ "source": {
+  "mega_db": "deliverables/global-publishing-192/extracted/global-publishing-mega-db-150/global_book_sales_all_sites.json",
+  "mega_db_total_platforms": 192,
+  "mega_db_generated_date": "2026-12-29",
+  "base_stores": "data/book-distribution/stores.json (기존 85곳 정본, main 8537e65)",
+  "merge_date": "2026-12-29",
+  "method": "정규화 도메인 + 정규화 이름 대조 → 192곳 전수를 matched_existing / deduped_internal / added_* 중 정확히 1곳에 배정. 핵심 신규 후보는 공식 약관·도움말을 web_search/web_fetch로 직접 실측."
+ },
+ "summary": {
+  "platforms_processed": 192,
+  "matched_existing_rows": 84,
+  "matched_existing_unique_stores": 84,
+  "existing_stores_not_in_192": [
+   "jakkawa"
+  ],
+  "deduped_internal_rows": 18,
+  "new_unique_added": 90,
+  "total_after_merge": 175,
+  "added_forbidden": 2,
+  "added_blocked_or_paid": 12,
+  "added_via_aggregator": 48,
+  "added_new_free_candidates_needs_verification": 26,
+  "added_market_variants_needs_1time_action": 2,
+  "status_after_merge": {
+   "needs_1time_action": 11,
+   "live_ready": 6,
+   "not_started": 16,
+   "via_aggregator": 75,
+   "blocked_or_paid": 33,
+   "forbidden": 7,
+   "original_only": 1,
+   "needs_verification": 26
+  },
+  "forbidden_before": 5,
+  "forbidden_after": 7,
+  "api_kind_counts": {
+   "no_public_product_api": 167,
+   "pod_order_api": 6,
+   "ebook_upload_api": 2
+  },
+  "corrections_vs_gemini_count": 42
+ },
+ "matched_existing": [
+  {
+   "platform_id": "PF_001",
+   "platform_name": "유페이퍼 (uPaper)",
+   "official_url": "https://www.upaper.kr/",
+   "store_id": "upaper",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_002",
+   "platform_name": "부크크 (Bookk)",
+   "official_url": "https://bookk.co.kr/",
+   "store_id": "bookk",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_003",
+   "platform_name": "교보문고 바로출판 POD (PubPle)",
+   "official_url": "https://product.kyobobook.co.kr/",
+   "store_id": "kyobo-pubple",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_004",
+   "platform_name": "크몽 (Kmong)",
+   "official_url": "https://kmong.com/",
+   "store_id": "kmong",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_005",
+   "platform_name": "크티 (CTEE)",
+   "official_url": "https://ctee.kr/",
+   "store_id": "ctee",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_006",
+   "platform_name": "네이버 스마트스토어",
+   "official_url": "https://sell.smartstore.naver.com/",
+   "store_id": "naver-smartstore",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_007",
+   "platform_name": "밀리의서재 (Millie)",
+   "official_url": "https://www.millie.co.kr/",
+   "store_id": "millie",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_008",
+   "platform_name": "윌라 (Welaaa)",
+   "official_url": "https://www.welaaa.com/",
+   "store_id": "welaaa",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_009",
+   "platform_name": "리디 (RIDI)",
+   "official_url": "https://ridibooks.com/",
+   "store_id": "ridi",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_010",
+   "platform_name": "예스24 (YES24)",
+   "official_url": "https://www.yes24.com/",
+   "store_id": "yes24",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_011",
+   "platform_name": "알라딘 (Aladin)",
+   "official_url": "https://www.aladin.co.kr/",
+   "store_id": "aladin",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_012",
+   "platform_name": "영풍문고",
+   "official_url": "https://www.ypbooks.co.kr/",
+   "store_id": "youngpoong",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_013",
+   "platform_name": "Amazon Kindle JP (KDP JP)",
+   "official_url": "https://kdp.amazon.co.jp/",
+   "store_id": "amazon-kdp-jp",
+   "match_basis": "manual_existing"
+  },
+  {
+   "platform_id": "PF_014",
+   "platform_name": "楽天Kobo JP (Rakuten Kobo)",
+   "official_url": "https://www.kobo.com/jp/ja",
+   "store_id": "kobo-jp",
+   "match_basis": "manual_existing"
+  },
+  {
+   "platform_id": "PF_015",
+   "platform_name": "Apple Books JP",
+   "official_url": "https://authors.apple.com/",
+   "store_id": "apple-books-jp",
+   "match_basis": "manual_existing"
+  },
+  {
+   "platform_id": "PF_016",
+   "platform_name": "Google Play Books JP",
+   "official_url": "https://play.google.com/books/publish/",
+   "store_id": "google-play-books-jp",
+   "match_basis": "manual_existing"
+  },
+  {
+   "platform_id": "PF_017",
+   "platform_name": "BCCKS",
+   "official_url": "https://bccks.jp/",
+   "store_id": "bccks",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_018",
+   "platform_name": "note",
+   "official_url": "https://note.com/",
+   "store_id": "note",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_019",
+   "platform_name": "BOOTH",
+   "official_url": "https://booth.pm/",
+   "store_id": "booth",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_020",
+   "platform_name": "DLsite",
+   "official_url": "https://www.dlsite.com/",
+   "store_id": "dlsite",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_021",
+   "platform_name": "Audible JP",
+   "official_url": "https://www.audible.co.jp/",
+   "store_id": "audible-jp",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_022",
+   "platform_name": "audiobook.jp (신규 접수 중단)",
+   "official_url": "https://otobankhelp.zendesk.com/hc/ja/articles/360002070654-audiobook-jp%E3%81%A7%E9%9F%B3%E6%BA%90%E3%82%92%E9%85%8D%E4%BF%A1%E3%81%97%E3%81%9F%E3%81%84-%E9%9F%B3%E5%A3%B0%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E3%82%92%E3%81%8A%E6%8C%81%E3%81%A1%E3%81%AE%E6%96%B9",
+   "store_id": "audiobook-jp",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_023",
+   "platform_name": "Readmoo (讀墨)",
+   "official_url": "https://readmoo.com/",
+   "store_id": "readmoo",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_024",
+   "platform_name": "Pubu (飽讀電子書)",
+   "official_url": "https://www.pubu.com.tw/",
+   "store_id": "pubu",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_025",
+   "platform_name": "樂天Kobo Taiwan",
+   "official_url": "https://www.kobo.com/tw/zh",
+   "store_id": "kobo-taiwan",
+   "match_basis": "manual_existing"
+  },
+  {
+   "platform_id": "PF_026",
+   "platform_name": "JD.com (京东读书 via PublishDrive)",
+   "official_url": "https://help.publishdrive.com/distribution-in-china-special-terms",
+   "store_id": "jd-com",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_027",
+   "platform_name": "Dangdang (当当云阅读 via PublishDrive)",
+   "official_url": "https://help.publishdrive.com/distribution-in-china-special-terms",
+   "store_id": "dangdang",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_028",
+   "platform_name": "CNPeReading (via PublishDrive)",
+   "official_url": "https://help.publishdrive.com/distribution-in-china-special-terms",
+   "store_id": "cnpreading",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_029",
+   "platform_name": "Amazon KDP",
+   "official_url": "https://kdp.amazon.com/",
+   "store_id": "amazon-kdp",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_030",
+   "platform_name": "Barnes & Noble Press (PD 금지!)",
+   "official_url": "https://help-press.barnesandnoble.com/hc/en-us/articles/49131830830747-April-2026-Barnes-Noble-Press-Policy-Updates",
+   "store_id": "bn-press",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_031",
+   "platform_name": "Apple Books",
+   "official_url": "https://authors.apple.com/",
+   "store_id": "apple-books",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_032",
+   "platform_name": "Google Play Books",
+   "official_url": "https://play.google.com/books/publish/",
+   "store_id": "google-play-books",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_033",
+   "platform_name": "Kobo Writing Life",
+   "official_url": "https://www.kobo.com/ww/en/p/writinglife",
+   "store_id": "kobo-writing-life",
+   "match_basis": "manual_existing"
+  },
+  {
+   "platform_id": "PF_034",
+   "platform_name": "Draft2Digital (D2D)",
+   "official_url": "https://www.draft2digital.com/",
+   "store_id": "draft2digital",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_035",
+   "platform_name": "IngramSpark",
+   "official_url": "https://www.ingramspark.com/",
+   "store_id": "ingramspark",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_036",
+   "platform_name": "Lulu",
+   "official_url": "https://www.lulu.com/",
+   "store_id": "lulu",
+   "match_basis": "normalized_domain"
+  },
+  {
+   "platform_id": "PF_037",
+   "platform_name": "ACX / Audible",
+   "official_url": "https://www.acx.com/",
+   "store_id": "acx-audible",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_038",
+   "platform_name": "Voices by INaudio (구 Findaway Voices)",
+   "official_url": "https://www.voicesbyinaudio.com/",
+   "store_id": "voices-by-inaudio",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_039",
+   "platform_name": "Spotify for Authors",
+   "official_url": "https://authors.spotify.com/",
+   "store_id": "spotify-for-authors",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_040",
+   "platform_name": "Author's Republic",
+   "official_url": "https://www.authorsrepublic.com/",
+   "store_id": "authors-republic",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_041",
+   "platform_name": "Chirp",
+   "official_url": "https://www.chirpbooks.com/",
+   "store_id": "chirp",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_042",
+   "platform_name": "Libro.fm",
+   "official_url": "https://libro.fm/",
+   "store_id": "libro-fm",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_043",
+   "platform_name": "Gumroad",
+   "official_url": "https://gumroad.com/",
+   "store_id": "gumroad",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_044",
+   "platform_name": "Payhip",
+   "official_url": "https://payhip.com/",
+   "store_id": "payhip",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_045",
+   "platform_name": "Ko-fi",
+   "official_url": "https://ko-fi.com/",
+   "store_id": "kofi",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_046",
+   "platform_name": "Kobo UK/AU",
+   "official_url": "https://www.kobo.com/gb/en",
+   "store_id": "kobo-uk-au",
+   "match_basis": "manual_existing"
+  },
+  {
+   "platform_id": "PF_047",
+   "platform_name": "BorrowBox (Bolinda)",
+   "official_url": "https://www.bolinda.com/products/borrowbox/",
+   "store_id": "borrowbox",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_048",
+   "platform_name": "StreetLib (StreetLib One)",
+   "official_url": "https://www.streetlib.com/pricing",
+   "store_id": "streetlib-one",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_049",
+   "platform_name": "Gardners",
+   "official_url": "https://www.gardners.com/",
+   "store_id": "gardners",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_050",
+   "platform_name": "BookBaby / Ebook Partnership",
+   "official_url": "https://www.bookbaby.com/",
+   "store_id": "bookbaby",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_051",
+   "platform_name": "tolino media",
+   "official_url": "https://www.tolino-media.de/",
+   "store_id": "tolino-media",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_052",
+   "platform_name": "BoD (Books on Demand)",
+   "official_url": "https://www.bod.de/",
+   "store_id": "bod",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_053",
+   "platform_name": "XinXii",
+   "official_url": "https://www.xinxii.com/",
+   "store_id": "xinxii",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_054",
+   "platform_name": "Vivlio",
+   "official_url": "https://www.vivlio.com/",
+   "store_id": "vivlio",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_055",
+   "platform_name": "Fnac",
+   "official_url": "https://www.fnac.com/",
+   "store_id": "fnac",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_056",
+   "platform_name": "StreetLib IT",
+   "official_url": "https://www.streetlib.com/",
+   "store_id": "streetlib-it",
+   "match_basis": "manual_existing"
+  },
+  {
+   "platform_id": "PF_057",
+   "platform_name": "laFeltrinelli",
+   "official_url": "https://www.lafeltrinelli.it/",
+   "store_id": "lafeltrinelli",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_058",
+   "platform_name": "Casa del Libro",
+   "official_url": "https://www.casadellibro.com/",
+   "store_id": "casa-del-libro",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_059",
+   "platform_name": "Odilo",
+   "official_url": "https://www.odilo.us/",
+   "store_id": "odilo",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_060",
+   "platform_name": "24Symbols",
+   "official_url": "https://www.24symbols.com/",
+   "store_id": "24symbols",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_061",
+   "platform_name": "Izneo",
+   "official_url": "https://www.izneo.com/",
+   "store_id": "izneo",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_062",
+   "platform_name": "Bol.com (Kobo NL)",
+   "official_url": "https://www.bol.com/",
+   "store_id": "bol-com",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_063",
+   "platform_name": "Storytel",
+   "official_url": "https://www.storytel.com/",
+   "store_id": "storytel",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_064",
+   "platform_name": "BookBeat",
+   "official_url": "https://www.bookbeat.com/",
+   "store_id": "bookbeat",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_065",
+   "platform_name": "Nextory",
+   "official_url": "https://www.nextory.com/",
+   "store_id": "nextory",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_066",
+   "platform_name": "Audioteka",
+   "official_url": "https://audioteka.com/",
+   "store_id": "audioteka",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_067",
+   "platform_name": "Legimi",
+   "official_url": "https://www.legimi.pl/",
+   "store_id": "legimi",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_068",
+   "platform_name": "Empik Go",
+   "official_url": "https://www.empik.com/go",
+   "store_id": "empik-go",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_069",
+   "platform_name": "Bajalibros",
+   "official_url": "https://www.bajalibros.com/",
+   "store_id": "bajalibros",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_070",
+   "platform_name": "Ubook",
+   "official_url": "https://www.ubook.com/",
+   "store_id": "ubook",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_071",
+   "platform_name": "Abjjad",
+   "official_url": "https://www.abjjad.com/",
+   "store_id": "abjjad",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_072",
+   "platform_name": "Jarir Bookstore",
+   "official_url": "https://www.jarir.com/",
+   "store_id": "jarir",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_073",
+   "platform_name": "Notion Press",
+   "official_url": "https://notionpress.com/",
+   "store_id": "notion-press",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_074",
+   "platform_name": "Amazon KDP India",
+   "official_url": "https://kdp.amazon.in/",
+   "store_id": "amazon-kdp-in",
+   "match_basis": "manual_existing"
+  },
+  {
+   "platform_id": "PF_075",
+   "platform_name": "e-Sentral",
+   "official_url": "https://www.e-sentral.com/",
+   "store_id": "e-sentral",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_076",
+   "platform_name": "Ookbee / Meb",
+   "official_url": "https://www.mebmarket.com/",
+   "store_id": "ookbee-meb",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_077",
+   "platform_name": "OverDrive / Libby",
+   "official_url": "https://www.overdrive.com/",
+   "store_id": "overdrive-libby",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_078",
+   "platform_name": "Hoopla",
+   "official_url": "https://www.hoopladigital.com/",
+   "store_id": "hoopla",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_079",
+   "platform_name": "cloudLibrary",
+   "official_url": "https://www.yourcloudlibrary.com/",
+   "store_id": "cloudlibrary",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_080",
+   "platform_name": "Palace Marketplace",
+   "official_url": "https://thepalaceproject.org/",
+   "store_id": "palace-marketplace",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_081",
+   "platform_name": "Mackin",
+   "official_url": "https://www.mackin.com/",
+   "store_id": "mackin",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_082",
+   "platform_name": "EBSCOhost eBooks",
+   "official_url": "https://www.ebsco.com/",
+   "store_id": "ebscohost",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_083",
+   "platform_name": "Everand (구 Scribd)",
+   "official_url": "https://www.everand.com/",
+   "store_id": "everand",
+   "match_basis": "normalized_name"
+  },
+  {
+   "platform_id": "PF_084",
+   "platform_name": "Perlego",
+   "official_url": "https://www.perlego.com/",
+   "store_id": "perlego",
+   "match_basis": "normalized_name"
+  }
+ ],
+ "deduped_internal": [
+  {
+   "platform_id": "PF_085",
+   "platform_name": "퍼플 (PubPle 교보)",
+   "official_url": "https://pubple.kyobobook.co.kr/",
+   "duplicate_of": "kyobo-pubple",
+   "reason": "교보문고 바로출판 POD(PubPle)와 동일 플랫폼 — 퍼플=PubPle 브랜드명 (pubple.kyobobook.co.kr)",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_086",
+   "platform_name": "유페이퍼 오디오 (uPaper Audio)",
+   "official_url": "https://www.upaper.kr/",
+   "duplicate_of": "upaper",
+   "reason": "유페이퍼 오디오 — 같은 uaper.kr 계정·플랫폼의 오디오북 옵션",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_107",
+   "platform_name": "Smashwords (D2D 통합)",
+   "official_url": "https://www.smashwords.com/",
+   "duplicate_of": "draft2digital",
+   "reason": "Smashwords — 2022년 Draft2Digital에 인수·통합(D2D 배포망). 별도 가입 대상 아님. Gemini '$0 무료' 오표기",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_118",
+   "platform_name": "Google Play Books Audio",
+   "official_url": "https://play.google.com/books/publish/",
+   "duplicate_of": "google-play-books",
+   "reason": "Google Play Books Audio — 같은 Google Play Books 파트너 계정의 오디오북 포맷 변형",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_119",
+   "platform_name": "Apple Books Audio",
+   "official_url": "https://authors.apple.com/",
+   "duplicate_of": "apple-books",
+   "reason": "Apple Books Audio — 같은 Apple Books for Authors 계정의 오디오북 포맷 변형",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_120",
+   "platform_name": "Kobo Audiobooks",
+   "official_url": "https://www.kobo.com/ww/en/p/writinglife",
+   "duplicate_of": "kobo-writing-life",
+   "reason": "Kobo Audiobooks — Kobo Writing Life 계정에서 함께 배포되는 오디오북 변형",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_121",
+   "platform_name": "StreetLib Audio",
+   "official_url": "https://www.streetlib.com/",
+   "duplicate_of": "streetlib-one",
+   "reason": "StreetLib Audio — StreetLib One 계정의 오디오북 변형 (€299 유료 → 기존 FORBIDDEN 유지)",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_122",
+   "platform_name": "PublishDrive Audio",
+   "official_url": "https://publishdrive.com/",
+   "duplicate_of": "publishdrive",
+   "reason": "PublishDrive Audio — 같은 publishdrive.com 계정의 오디오북 포맷 변형 (PF_106에 합침)",
+   "parent_is_existing": false
+  },
+  {
+   "platform_id": "PF_124",
+   "platform_name": "Draft2Digital Print (D2D Print)",
+   "official_url": "https://www.draft2digital.com/",
+   "duplicate_of": "draft2digital",
+   "reason": "Draft2Digital Print — 같은 Draft2Digital 계정의 종이책 POD 변형",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_138",
+   "platform_name": "Kobo Plus (구독)",
+   "official_url": "https://www.kobo.com/ww/en/p/writinglife",
+   "duplicate_of": "kobo-writing-life",
+   "reason": "Kobo Plus (구독) — Kobo Writing Life 계정에서 참여하는 구독 프로그램 변형",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_144",
+   "platform_name": "Lulu Direct (API/Shopify)",
+   "official_url": "https://www.lulu.com/sell/sell-on-your-site",
+   "duplicate_of": "lulu",
+   "reason": "Lulu Direct (Lulu Print API) — Lulu 계정의 종이책 POD 주문 API. 전자책 자동 업로드 API 아님 → lulu 행 api_kind=pod_order_api로 흡수",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_153",
+   "platform_name": "Kobo NL (Bol.com 연동)",
+   "official_url": "https://www.kobo.com/nl/nl",
+   "duplicate_of": "kobo-writing-life",
+   "reason": "Kobo NL — Kobo Writing Life 계정의 네덜란드 스토어 변형 (기존 bol-com은 별개 도서몰)",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_174",
+   "platform_name": "Pinto (핀토/Ookbee 계열)",
+   "official_url": "https://www.mebmarket.com/",
+   "duplicate_of": "ookbee-meb",
+   "reason": "Pinto — mebmarket.com 동일 플랫폼(Ookbee/Meb 계열)",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_180",
+   "platform_name": "Leamos (via Bajalibros)",
+   "official_url": "https://www.bajalibros.com/",
+   "duplicate_of": "bajalibros",
+   "reason": "Leamos — bajalibros.com 동일 플랫폼의 스페인어 구독 변형",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_183",
+   "platform_name": "Storytel Arabia",
+   "official_url": "https://www.storytel.com/ae",
+   "duplicate_of": "storytel",
+   "reason": "Storytel Arabia — storytel.com 동일 계정의 지역 스토어",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_187",
+   "platform_name": "Ingram Content (Global Connect)",
+   "official_url": "https://www.ingramspark.com/",
+   "duplicate_of": "ingramspark",
+   "reason": "Ingram Content (Global Connect) — ingramspark.com 동일 IngramSpark 플랫폼 변형",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_188",
+   "platform_name": "Bibliotheca / cloudLibrary Audio",
+   "official_url": "https://www.yourcloudlibrary.com/",
+   "duplicate_of": "cloudlibrary",
+   "reason": "Bibliotheca / cloudLibrary Audio — yourcloudlibrary.com 동일 플랫폼의 오디오 변형",
+   "parent_is_existing": true
+  },
+  {
+   "platform_id": "PF_192",
+   "platform_name": "Storytel Direct / Unlimited",
+   "official_url": "https://www.storytel.com/",
+   "duplicate_of": "storytel",
+   "reason": "Storytel Direct / Unlimited — storytel.com 동일 플랫폼 변형",
+   "parent_is_existing": true
+  }
+ ],
+ "added_forbidden": [
+  {
+   "platform_id": "PF_125",
+   "store_id": "lemon-squeezy",
+   "name": "Lemon Squeezy",
+   "status": "forbidden",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "2026-11-16 신규 가입 중단",
+   "status_reason": "2026-11-16 신규 가입·스토어 개설 중단, 2027-03-31 결제 처리 전면 종료(공식 공지·연장 불가) — 하드차단.",
+   "verified_source": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy · https://docs.lemonsqueezy.com/migration — 2026-12-29 재확인"
+  },
+  {
+   "platform_id": "PF_181",
+   "store_id": "okadabooks",
+   "name": "OkadaBooks (서비스 종료)",
+   "status": "forbidden",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "종료됨",
+   "status_reason": "2023-11-30 서비스 종료(공식 성명·TechCabal/Brittle Paper 보도) — 하드차단.",
+   "verified_source": "https://techcabal.com/2023/11/20/okada-books-shutdown/ · https://brittlepaper.com/2023/11/nigerian-publisher-okada-books-is-closing-its-doors-forever-after-10-years/ — 2026-12-29 재확인"
+  }
+ ],
+ "added_blocked_or_paid": [
+  {
+   "platform_id": "PF_089",
+   "store_id": "naver-audioclip",
+   "name": "네이버 오디오클립 (AudioClip)",
+   "status": "blocked_or_paid",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "서비스 종료",
+   "status_reason": "서비스 종료 — 네이버 오디오클립 2025-12-31 종료(공식 고객센터 공지). 신규 입점·판매 불가.",
+   "verified_source": "https://help.naver.com/service/16935/contents/24810 (오디오클립 서비스 종료 안내) — 2026-12-29 확인"
+  },
+  {
+   "platform_id": "PF_106",
+   "store_id": "publishdrive",
+   "name": "PublishDrive",
+   "status": "blocked_or_paid",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "Starter $16.99/월~ (연결제 $13.99/월) — 2026-12 Free Plan 폐지",
+   "status_reason": "2026-12 공식 공지로 Free Plan 폐지 — 최저 Starter $16.99/월 유료 구독만 → 0원 원칙 제외(BLOCKED_OR_PAID).",
+   "verified_source": "https://publishdrive.com/free-publishing-plan.html · https://help.publishdrive.com/how-much-publishdrives-distribution-pricing-plans — 2026-12-29 실측"
+  },
+  {
+   "platform_id": "PF_116",
+   "store_id": "soundwise",
+   "name": "Soundwise",
+   "status": "blocked_or_paid",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "Plus $47/월~ (Pro $97/월·Platinum $367/월, 15일 $1 체험) — 무료 플랜 없음",
+   "status_reason": "유료 구독제만 존재(Plus $47/월·Pro $97/월·Platinum $367/월, 15일 $1 체험) → 0원 원칙 제외(BLOCKED_OR_PAID).",
+   "verified_source": "https://mysoundwise.com/pricing — 2026-12-29 실측"
+  },
+  {
+   "platform_id": "PF_126",
+   "store_id": "etsy",
+   "name": "Etsy Digital Downloads",
+   "status": "blocked_or_paid",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "리스팅당 $0.20 (10,000권 등록 시 $2,000) + 판매 수수료",
+   "status_reason": "리스팅당 $0.20 유료 — 10,000권이면 $2,000. 0원 원칙 제외(BLOCKED_OR_PAID).",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_130",
+   "store_id": "substack",
+   "name": "Substack",
+   "status": "blocked_or_paid",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "무료 발행 $0 · 유료 판매 시 수수료 10%",
+   "status_reason": "유료 판매는 Stripe 계정 필수 — Stripe 공식 지원국 목록에 한국 없음 → 국내 계정 정산 불가(BLOCKED). 무료 뉴스레터 발행만 가능.",
+   "verified_source": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost · https://stripe.com/global — 2026-12-29 실측"
+  },
+  {
+   "platform_id": "PF_131",
+   "store_id": "podia",
+   "name": "Podia",
+   "status": "blocked_or_paid",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "무료 체험 후 월 $33~ (연결제 할인)",
+   "status_reason": "유료 월 구독제(무료 체험 후 월 $33~) → 0원 원칙 제외(BLOCKED_OR_PAID).",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_132",
+   "store_id": "shopify",
+   "name": "Shopify Digital Downloads",
+   "status": "blocked_or_paid",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "월 $29~ (프로모션 변동)",
+   "status_reason": "유료 월 구독제(월 $29~) → 0원 원칙 제외(BLOCKED_OR_PAID).",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_133",
+   "store_id": "woocommerce",
+   "name": "WooCommerce",
+   "status": "blocked_or_paid",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 플러그인(오픈소스) + 호스팅·도메인 비용 필수",
+   "status_reason": "오픈소스 플러그인은 무료지만 호스팅·도메인 등 유지비 필수 → 0원 원칙 제외(BLOCKED_OR_PAID).",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_134",
+   "store_id": "stan-store",
+   "name": "Stan Store",
+   "status": "blocked_or_paid",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "월 $29 (Creator) / $99 (Pro)",
+   "status_reason": "유료 월 구독제(월 $29~) → 0원 원칙 제외(BLOCKED_OR_PAID).",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_135",
+   "store_id": "sellfy",
+   "name": "Sellfy",
+   "status": "blocked_or_paid",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "월 $29~ (연결제 기준)",
+   "status_reason": "유료 월 구독제(월 $29~) → 0원 원칙 제외(BLOCKED_OR_PAID).",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_190",
+   "store_id": "kajabi",
+   "name": "Kajabi",
+   "status": "blocked_or_paid",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "유료 월 구독제 (상위 티어)",
+   "status_reason": "유료 월 구독제만 존재 → 0원 원칙 제외(BLOCKED_OR_PAID).",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_191",
+   "store_id": "teachable",
+   "name": "Teachable",
+   "status": "blocked_or_paid",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "무료 체험 후 월 요금제",
+   "status_reason": "무료 체험 후 유료 월 요금제 → 0원 원칙 제외(BLOCKED_OR_PAID).",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  }
+ ],
+ "added_via_aggregator": [
+  {
+   "platform_id": "PF_090",
+   "store_id": "onestore-books",
+   "name": "원스토어 북스 (ONE store books)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유페이퍼 등 경유)",
+   "status_reason": "유통사(유페이퍼 등) 경유 유통 — 직접 입점 대상 아님.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_091",
+   "store_id": "kyobo-ebook",
+   "name": "교보eBook",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유페이퍼·부크크 경유)",
+   "status_reason": "유통사(유페이퍼·부크크 등) 경유 유통 — 직접 입점 대상 아님.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_094",
+   "store_id": "bookwalker",
+   "name": "BOOK WALKER (ブックウォーカー)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (대행사 경유)",
+   "status_reason": "KADOKAWA 그룹 운영 대형 전자책 스토어. 라이트노벨·교양·실용서 강점.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_095",
+   "store_id": "booklive",
+   "name": "BookLive! (ブックライブ)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (대행사 경유)",
+   "status_reason": "회원 1,500만+ 일본 종합 전자책 서점. D2D/PublishDrive/일본 유통사 경유 입점.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_098",
+   "store_id": "honto",
+   "name": "honto (ホント)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (대행사 경유)",
+   "status_reason": "대일본인쇄(DNP)·마루젠·준쿠도 연동 대형 하이브리드 서점.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_099",
+   "store_id": "ebookjapan",
+   "name": "eBookJapan",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (대행사 경유)",
+   "status_reason": "Yahoo! JAPAN/LINE 연동 일본 대형 전자책 플랫폼.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_100",
+   "store_id": "kinokuniya-kinoppy",
+   "name": "Kinokuniya Kinoppy (紀伊國屋)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (대행사 경유)",
+   "status_reason": "일본 기노쿠니야 서점 전자책 스토어. 교양·고전·학술서 선호층 두터움.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_101",
+   "store_id": "dmm-books",
+   "name": "DMMブックス (DMM Books)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (대행사 경유)",
+   "status_reason": "일본 대형 디지털 콘텐츠 스토어. 만화·소설·실용서 대량 유통.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_102",
+   "store_id": "hyread",
+   "name": "HyRead (凌網科技)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (대행사/출판사 경유)",
+   "status_reason": "대만 공공·대학 도서관 점유율 1위 전자책 플랫폼. 22만 권+ 보유, 도서관 대여 강점.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_103",
+   "store_id": "taaze",
+   "name": "TAAZE (讀冊生活)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (대행사 경유)",
+   "status_reason": "대만 주요 온라인 서점. 전자책·오디오북·전자잡지 동시 유통.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_104",
+   "store_id": "books-com-tw",
+   "name": "Books.com.tw (博客來)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (대행사 경유)",
+   "status_reason": "대만 최대 온라인 서점. Kobo·Readmoo와 함께 대만 번체자 핵심 유통망.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_105",
+   "store_id": "weread",
+   "name": "WeChat Reading (微信读书)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (PublishDrive 등 경유)",
+   "status_reason": "중국 대표 소셜 독서 플랫폼. 해외 창작자는 PublishDrive 등 글로벌 애그리게이터 경유 권장.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_108",
+   "store_id": "bookshop-org-ebooks",
+   "name": "Bookshop.org Ebooks",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (D2D/Ingram/출판사 경유)",
+   "status_reason": "미국·영국 독립 서점 수익을 지원하는 전자책 스토어. 2025~2026 본격 성장 중.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_114",
+   "store_id": "audiobooks-com",
+   "name": "Audiobooks.com",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (INaudio/Author's Republic 경유)",
+   "status_reason": "북미 대형 오디오북 구독·소매 스토어. Voices by INaudio 등으로 1회 업로드 배포.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_115",
+   "store_id": "downpour",
+   "name": "Downpour",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (INaudio/Author's Republic 경유)",
+   "status_reason": "Blackstone Publishing 운영 DRM-free 오디오북 스토어.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_117",
+   "store_id": "lantern-audio",
+   "name": "Lantern Audio",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "제작/유통 조건별 상이",
+   "status_reason": "오디오북 제작 및 Audible/OverDrive/Hoopla/Libro.fm 등 다채널 유통 파트너.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_123",
+   "store_id": "proquest-ebook-central",
+   "name": "ProQuest Ebook Central",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (애그리게이터 경유)",
+   "status_reason": "전 세계 대학·학술 도서관 핵심 전자책 공급망. 고전 주석서·학술서 배포에 적합.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_140",
+   "store_id": "waterstones",
+   "name": "Waterstones",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (IngramSpark/Gardners 경유)",
+   "status_reason": "영국 대표 서점 체인. IngramSpark/Gardners/Kobo 경유로 종이책·전자책 노출.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_141",
+   "store_id": "whsmith",
+   "name": "WHSmith",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유통사 경유)",
+   "status_reason": "영국 대형 서점 체인. Gardners·Kobo 제휴 유통.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_142",
+   "store_id": "blackwells",
+   "name": "Blackwell's",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (IngramSpark/Gardners 경유)",
+   "status_reason": "영국 옥스퍼드 기반 학술·문학 전문 서점. 고전 번역서 유통에 적합.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_143",
+   "store_id": "booktopia",
+   "name": "Booktopia",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유통사 경유)",
+   "status_reason": "호주·뉴질랜드 대표 온라인 서점. IngramSpark/Kobo 경유 배포.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_145",
+   "store_id": "thalia",
+   "name": "Thalia",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (tolino media 경유)",
+   "status_reason": "독일·오스트리아 최대 서점 체인. tolino media 1회 업로드로 자동 입점.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_146",
+   "store_id": "hugendubel",
+   "name": "Hugendubel",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (tolino media 경유)",
+   "status_reason": "독일 대표 서점 체인. tolino media 연동.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_147",
+   "store_id": "orell-fuessli",
+   "name": "Orell Füssli",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (tolino media 경유)",
+   "status_reason": "스위스 최대 서점 체인. tolino media 연동으로 자동 노출.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_150",
+   "store_id": "youscribe",
+   "name": "YouScribe",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유통사 경유)",
+   "status_reason": "프랑스 및 아프리카 11개국 활동 대형 전자책·오디오북 구독/도서관 플랫폼.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_152",
+   "store_id": "cultura",
+   "name": "Cultura",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (Vivlio/StreetLib 경유)",
+   "status_reason": "프랑스 대형 문화/도서 체인. Vivlio·StreetLib 경유 입점.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_154",
+   "store_id": "bruna-eci",
+   "name": "Bruna / ECI",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유통사 경유)",
+   "status_reason": "네덜란드 대형 서점 체인.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_155",
+   "store_id": "podimo",
+   "name": "Podimo",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (출판사/유통사 경유)",
+   "status_reason": "덴마크 발 유럽·중남미 팟캐스트·오디오북 구독 앱. 오디오북 10,000+ 보유.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_156",
+   "store_id": "saga-egmont",
+   "name": "Saga Egmont (유통 파트너)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (제휴/B2B)",
+   "status_reason": "유럽 최대 디지털 출판·오디오북 배포사 중 하나. 고전·번역 백리스트 유통 강점.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_157",
+   "store_id": "norli-ark",
+   "name": "Norli / Ark",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유통사 경유)",
+   "status_reason": "노르웨이 대표 대형 서점.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_158",
+   "store_id": "elisa-kirja",
+   "name": "Elisa Kirja",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유통사 경유)",
+   "status_reason": "핀란드 대표 전자책·오디오북 플랫폼.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_159",
+   "store_id": "wook",
+   "name": "WOOK",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (StreetLib/PublishDrive 경유)",
+   "status_reason": "포르투갈 최대 온라인 서점. 포르투갈어·영어·스페인어 도서 강점.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_160",
+   "store_id": "bertrand",
+   "name": "Bertrand Livreiros",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유통사 경유)",
+   "status_reason": "세계에서 가장 오래된 서점 체인(포르투갈). WOOK 계열과 연동.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_162",
+   "store_id": "tagus-elcorteingles",
+   "name": "Tagus / El Corte Inglés",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유통사 경유)",
+   "status_reason": "스페인 대형 백화점 온라인 서점.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_163",
+   "store_id": "ibs-it",
+   "name": "IBS.it (Internet Bookshop Italia)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (StreetLib 경유)",
+   "status_reason": "이탈리아 최대 온라인 서점 중 하나. Feltrinelli 그룹 연계.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_164",
+   "store_id": "mondadori-store",
+   "name": "Mondadori Store",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (StreetLib/Kobo 경유)",
+   "status_reason": "이탈리아 최대 출판·서점 체인. StreetLib IT로 1회 업로드 입점.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_165",
+   "store_id": "voxa",
+   "name": "Voxa",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (StreetLib/PublishDrive 경유)",
+   "status_reason": "루마니아 발 영어·루마니아어 10만+ 타이틀 오디오북·전자책 구독 앱.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_166",
+   "store_id": "palmknihy",
+   "name": "Palmknihy",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유통사 경유)",
+   "status_reason": "체코 대표 전자책·오디오북 서점(Alza 계열).",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_167",
+   "store_id": "libri-hu",
+   "name": "Libri.hu",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유통사 경유)",
+   "status_reason": "헝가리 최대 서점 체인.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_168",
+   "store_id": "virtualo",
+   "name": "Virtualo",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (PublishDrive/StreetLib 경유)",
+   "status_reason": "폴란드 대형 전자책·오디오북 서점 및 배포사.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_169",
+   "store_id": "bookmate",
+   "name": "Bookmate (MyBook)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (PublishDrive/StreetLib 경유)",
+   "status_reason": "구독형 소셜 리딩 플랫폼. 지역별 라이선스 및 정산 구조 사전 검증 필요.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_172",
+   "store_id": "gramedia-digital",
+   "name": "Gramedia Digital",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유통사 경유)",
+   "status_reason": "인도네시아 최대 서점 그룹 그라메디아의 공식 전자책·오디오북·잡지 플랫폼.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_173",
+   "store_id": "kinokuniya-singapore",
+   "name": "Kinokuniya Singapore/SEA",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (IngramSpark 경유)",
+   "status_reason": "싱가포르·동남아 대표 오프라인/온라인 대형 서점.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_175",
+   "store_id": "waka",
+   "name": "Waka (베트남 전자책)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (출판사/유통사 경유)",
+   "status_reason": "베트남 대표 전자책·오디오북 구독 앱.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_179",
+   "store_id": "skeelo",
+   "name": "Skeelo",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유통사 경유)",
+   "status_reason": "브라질·중남미 통신사 번들형 전자책·오디오북 대형 구독 앱.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_184",
+   "store_id": "kotobi",
+   "name": "Kotobi (코토비)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유통사 경유)",
+   "status_reason": "중동(Vodafone 등 제휴) 전자책 스토어.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_185",
+   "store_id": "snapplify",
+   "name": "Snapplify",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (유통사/출판사 경유)",
+   "status_reason": "남아프리카·아프리카 최대 교육/학교 전자책 공급망.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_189",
+   "store_id": "axis360-boundless",
+   "name": "Axis 360 / Boundless (Baker & Taylor)",
+   "status": "via_aggregator",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (D2D/INaudio 경유)",
+   "status_reason": "북미 공공·학교 도서관 대형 유통 채널.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  }
+ ],
+ "added_new_free_candidates": [
+  {
+   "platform_id": "PF_087",
+   "store_id": "pudufu",
+   "name": "프드프 (Pudufu)",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (입점 무료·심사제)",
+   "status_reason": "신규 후보 — 0원 입점(작가 심사제·약 3주). 수수료 10만 원 이하 0%/초과 10%(2차 출처), 정산 3만 원 초과·월 25일(공식 화면). PD·AI 정책·상품 수 미확인 → 검증 필요.",
+   "verified_source": "https://pudufu.co.kr/mini/mi_manage/3 (정산 안내) · 2022 네이버 블로그(수수료) — 2026-12-29 확인"
+  },
+  {
+   "platform_id": "PF_088",
+   "store_id": "podbbang",
+   "name": "팟빵 (Podbbang)",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 개설)",
+   "status_reason": "신규 후보 — 팟캐스트·오디오 플랫폼. 유료 에피소드는 구독자 100명 이상 조건, 수수료 30%, 출금 5만 원 이상(공식 공지·가이드). 오디오북 상품 적합성·PD 정책 미확인 → 검증 필요.",
+   "verified_source": "https://www.podbbang.com/mypage/support_pay_list (유료 결제 정산 공지) · 팟빵 크리에이터 가이드 — 2026-12-29 확인"
+  },
+  {
+   "platform_id": "PF_092",
+   "store_id": "class101",
+   "name": "클래스101 (CLASS101)",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 지원 주장·미검증)",
+   "status_reason": "신규 후보 — 강의·전자책 클래스 마켓. 무료 등록 주장(제미나이)은 공식 원문 미확인, 수수료 20%대(2차 출처 2022) → 공식 수수료·PD 정책·정산 확인 필요.",
+   "verified_source": "제미나이 DB + 2022 네이버 블로그(수수료 2차 출처) — 2026-12-29"
+  },
+  {
+   "platform_id": "PF_093",
+   "store_id": "taling",
+   "name": "탈잉 (Taling)",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 등록 주장·미검증)",
+   "status_reason": "신규 후보 — 재능·강의 마켓. 무료 등록 주장(제미나이) 공식 원문 미확인, 수수료 20%대(2차 출처 2022) → 공식 정책 확인 필요.",
+   "verified_source": "제미나이 DB + 2022 티스토리 블로그(수수료 2차 출처) — 2026-12-29"
+  },
+  {
+   "platform_id": "PF_096",
+   "store_id": "brain-market",
+   "name": "Brain (ブレイン)",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 개설 주장·미검증)",
+   "status_reason": "신규 후보 — 일본 무료 전자책·PDF 직판 마켓(제미나이). 0원 개설·일본 국내 정산·언어(일본어) 조건 공식 확인 필요.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_097",
+   "store_id": "tips-jp",
+   "name": "Tips (ティップス)",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 개설 주장·미검증)",
+   "status_reason": "신규 후보 — 일본 무료 전자책 직판 마켓(제미나이). 0원 개설·정산·언어 조건 공식 확인 필요.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_109",
+   "store_id": "blurb",
+   "name": "Blurb",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 제작/업로드 주장·미검증)",
+   "status_reason": "신규 후보 — POD·전자책 제작 플랫폼(제미나이). 무료 제작/업로드·수수료·한국 배송·정산 경로 공식 확인 필요.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_110",
+   "store_id": "mixam-pod",
+   "name": "Mixam POD",
+   "status": "needs_verification",
+   "api_kind": "pod_order_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (셋업 비용 없음 주장·미검증)",
+   "status_reason": "신규 후보 — 종이책 POD 인쇄 주문 API(pod_order_api). 전자책 자동 업로드 API 아님. 셋업 비용·한국 배송·정산 미확인.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_111",
+   "store_id": "gelato",
+   "name": "Gelato",
+   "status": "needs_verification",
+   "api_kind": "pod_order_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 플랜 주장·미검증)",
+   "status_reason": "신규 후보 — 종이책 POD 주문 API(pod_order_api). 전자책 자동 업로드 API 아님. 무료 플랜·한국 배송·정산 미확인.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_112",
+   "store_id": "printify",
+   "name": "Printify",
+   "status": "needs_verification",
+   "api_kind": "pod_order_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 플랜 주장·미검증)",
+   "status_reason": "신규 후보 — POD 주문 API(pod_order_api). 전자책 자동 업로드 API 아님. 무료 플랜·한국 배송·정산 미확인.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_113",
+   "store_id": "vervante",
+   "name": "Vervante",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (개별 인쇄/셋업비 검증 필요)",
+   "status_reason": "신규 후보 — POD·오디오북 제작·배송 업체(제미나이). 셋업 비용·주문 조건·정산 미확인.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_127",
+   "store_id": "fourthwall",
+   "name": "Fourthwall",
+   "status": "needs_verification",
+   "api_kind": "ebook_upload_api",
+   "fee_verified": true,
+   "upfront_cost": "$0 (Free 플랜 · 상품 50개) / Pro $19/월 (상품 500개·디지털 0%)",
+   "status_reason": "신규 후보 — 공식 문서 실측: Free $0·상품 50개·디지털 5%, 한국 Stripe Connect 정산 ✓(최소 $25), 공개 Platform API(POST /open-api/v1.0/products · type=digital)로 전자책 자동 업로드 가능. 세무(W-8BEN)·계정 실측 후 --add-store.",
+   "verified_source": "https://help.fourthwall.com/frequently-asked-questions/payments-and-pricing/payout-methods-by-country · /transaction-fees · /account-and-plans/fourthwall-free-faqs · https://docs.fourthwall.com/guides/create-digital-products — 2026-12-29 실측"
+  },
+  {
+   "platform_id": "PF_128",
+   "store_id": "patreon",
+   "name": "Patreon",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": true,
+   "upfront_cost": "$0 (개설 무료) · 표준 플랫폼 수수료 10%",
+   "status_reason": "신규 후보 — 개설 무료·표준 수수료 10%·한국 KRW 정산 경로 확인(PayPal/현지은행). 공개 상품 업로드 API 없음(멤버십 API). PD 정책·계정 실측 후 --add-store.",
+   "verified_source": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview · /39694936541965-Payouts-guide-for-creators-outside-of-the-US — 2026-12-29 실측"
+  },
+  {
+   "platform_id": "PF_129",
+   "store_id": "buymeacoffee",
+   "name": "Buy Me a Coffee",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": true,
+   "upfront_cost": "$0 (월정액 없음) · 거래 5%",
+   "status_reason": "신규 후보 — 0원 개설·거래 5%·디지털 상품 무제한·한국 Stripe Express 정산 지원(공식 도움말). PD 정책·계정 실측 후 --add-store.",
+   "verified_source": "https://help.buymeacoffee.com/en/articles/6258038-supported-countries-for-payouts-on-buy-me-a-coffee · /8105744-how-to-calculate-charges-on-your-payment — 2026-12-29 실측"
+  },
+  {
+   "platform_id": "PF_136",
+   "store_id": "beacons",
+   "name": "Beacons",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": true,
+   "upfront_cost": "$0 (Free 플랜) · 판매 수수료 9%",
+   "status_reason": "신규 후보 — Free $0·디지털 상품 무제한·판매 수수료 9%(공식 도움말). 한국 정산·PD 정책 미확인 → 검증 필요.",
+   "verified_source": "https://help.beacons.ai/en/articles/4695681 · /4700289 · https://beacons.ai/i/app-pages/store — 2026-12-29 실측"
+  },
+  {
+   "platform_id": "PF_137",
+   "store_id": "itch-io",
+   "name": "Itch.io (Books/Zines)",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료·오픈 레비뉴셰어 0~100%·기본 10%)",
+   "status_reason": "신규 후보 — 무료·오픈 레비뉴셰어(기본 10%)·PayPal/Stripe. 계정 프로젝트 한도(20개 published) 도달 → 한도 상향 ticket #434436 회신 대기(12-22 접수). 해제 전 추가 등록 불가.",
+   "verified_source": "https://itch.io/docs/creators/faq · /payments · 내부 ticket #434436(2026-12-22 접수, 회신 없음) — 2026-12-29"
+  },
+  {
+   "platform_id": "PF_139",
+   "store_id": "bookvault",
+   "name": "BookVault",
+   "status": "needs_verification",
+   "api_kind": "pod_order_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 등록 주장·미검증)",
+   "status_reason": "신규 후보 — 종이책 POD 주문 API(pod_order_api). 전자책 자동 업로드 API 아님. 무료 등록·배송·정산 미확인.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_148",
+   "store_id": "neobooks",
+   "name": "Neobooks (Droemer Knaur)",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 주장·미검증)",
+   "status_reason": "신규 후보 — 독일 자가출판 플랫폼(Droemer Knaur). 무료 등록 주장 미검증·정산·언어(독일어) 확인 필요.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_149",
+   "store_id": "epubli",
+   "name": "epubli (epublications)",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 등록 주장·미검증)",
+   "status_reason": "신규 후보 — 독일 POD·전자책 자가출판 플랫폼(제미나이). 무료 등록·수수료·정산·언어 확인 필요.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_151",
+   "store_id": "bookelis",
+   "name": "Bookelis",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 등록 주장·미검증)",
+   "status_reason": "신규 후보 — 프랑스 자가출판(POD·전자책) 플랫폼(제미나이). 무료 등록·정산·언어 확인 필요.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_161",
+   "store_id": "bubok",
+   "name": "Bubok",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 플랜 주장·미검증)",
+   "status_reason": "신규 후보 — 스페인·중남미 자가출판(POD·전자책) 플랫폼(제미나이). 무료 플랜·정산·언어 확인 필요.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_170",
+   "store_id": "pothi",
+   "name": "Pothi.com",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 시작 주장·미검증)",
+   "status_reason": "신규 후보 — 인도 자가출판(POD·전자책) 플랫폼(제미나이). 무료 시작·정산(인도 계좌)·언어 확인 필요.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_171",
+   "store_id": "pratilipi",
+   "name": "Pratilipi",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 주장·미검증)",
+   "status_reason": "신규 후보 — 인도 독자·작가 플랫폼(제미나이). 무료·정산·언어·PD 정책 확인 필요.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_176",
+   "store_id": "clube-de-autores",
+   "name": "Clube de Autores",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (무료 등록 주장·미검증)",
+   "status_reason": "신규 후보 — 브라질 자가출판(POD·전자책) 플랫폼(제미나이). 무료 등록·정산(브라질)·언어 확인 필요.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_182",
+   "store_id": "bambooks",
+   "name": "Bambooks",
+   "status": "needs_verification",
+   "api_kind": "no_public_product_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (입점 문의 주장·미검증)",
+   "status_reason": "신규 후보 — 나이지리아 전자책·오디오북 플랫폼(제미나이). 입점 문의 방식·정산·PD 정책 확인 필요.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_186",
+   "store_id": "peecho",
+   "name": "Peecho",
+   "status": "needs_verification",
+   "api_kind": "pod_order_api",
+   "fee_verified": false,
+   "upfront_cost": "$0 (셋업 무료 주장·미검증)",
+   "status_reason": "신규 후보 — 종이책 POD 인쇄 주문 API(pod_order_api). 전자책 자동 업로드 API 아님. 셋업·배송·정산 미확인.",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  }
+ ],
+ "added_market_variants": [
+  {
+   "platform_id": "PF_177",
+   "store_id": "amazon-kdp-br",
+   "name": "Amazon KDP Brazil",
+   "status": "needs_1time_action",
+   "api_kind": "no_public_product_api",
+   "fee_verified": true,
+   "upfront_cost": "$0 (무료)",
+   "status_reason": "Amazon KDP 계정에 통합 — W-8BEN 1회 서명 후 브라질 스토어 함께 열림. 한국어 미지원(영문 판본만).",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  },
+  {
+   "platform_id": "PF_178",
+   "store_id": "amazon-kdp-mx",
+   "name": "Amazon KDP Mexico",
+   "status": "needs_1time_action",
+   "api_kind": "no_public_product_api",
+   "fee_verified": true,
+   "upfront_cost": "$0 (무료)",
+   "status_reason": "Amazon KDP 계정에 통합 — W-8BEN 1회 서명 후 멕시코 스토어 함께 열림. 한국어 미지원(영문 판본만).",
+   "verified_source": "global-publishing-192 (2026-12-29 제미나이 DB) — 미실측 항목은 검증 필요"
+  }
+ ],
+ "corrections_vs_gemini": [
+  {
+   "platform_id": "PF_038",
+   "platform": "Voices by INaudio (구 Findaway Voices)",
+   "field": "public_domain_policy",
+   "gemini_label": "PD RESTRICTED_35%",
+   "corrected": "ORIGINAL_ONLY · PD 전면 금지 (pd_policy=prohibited, pd_allowed=false)",
+   "evidence": "2026-07 Content Policy §2 — PD 및 PD 파생물 전면 금지",
+   "note": "기존 85곳 실측을 유지 — 제미나이 라벨로 후퇴시키지 않음. ORIGINAL_ONLY 1곳 유지."
+  },
+  {
+   "platform_id": "PF_036",
+   "platform": "Lulu",
+   "field": "api_or_csv_batch / public_domain_policy / upfront_cost",
+   "gemini_label": "YES_API · PD RESTRICTED_35% · 글로벌 유통 심사비 $4.99",
+   "corrected": "Lulu Bookstore 직판 전용(90% 로열티·PD 직판 허용·allowed_direct_only) · api_kind=pod_order_api(Lulu Direct POD 인쇄 주문 API — 전자책 자동 업로드 API 아님) · 외부 Retail Distribution $4.99 유료·PD 금지 절대 사용 금지",
+   "evidence": "help.lulu.com 공식 도움말 (기존 85곳 2026 실측 유지)",
+   "note": "기존 lulu 행의 검증 완료 필드를 유지하고 api_kind만 보강."
+  },
+  {
+   "platform_id": "PF_144",
+   "platform": "Lulu Direct (API/Shopify)",
+   "field": "duplicate / api_kind",
+   "gemini_label": "별도 플랫폼 YES_API · PD OK · $0",
+   "corrected": "Lulu 행에 흡수(duplicate_of=lulu) · pod_order_api — 종이책 POD 주문 API이며 전자책 자동 업로드 API 아님",
+   "evidence": "https://www.lulu.com/sell/sell-on-your-site · 기존 lulu 실측",
+   "note": "중복 행 제거."
+  },
+  {
+   "platform_id": "PF_043",
+   "platform": "Gumroad",
+   "field": "api_or_csv_batch",
+   "gemini_label": "YES_API",
+   "corrected": "ebook_upload_api — 확인됨 (API v2 상품 생성·파일 업로드)",
+   "evidence": "scripts/upload_dispatcher.py · Gumroad API v2",
+   "note": "기존 LIVE_READY 유지."
+  },
+  {
+   "platform_id": "PF_044",
+   "platform": "Payhip",
+   "field": "api_or_csv_batch",
+   "gemini_label": "YES_API",
+   "corrected": "no_public_product_api — 공개 상품 생성 API 없음(브라우저 업로드 대기)",
+   "evidence": "기존 85곳 실측(API 없음 → browser_queue)",
+   "note": "기존 LIVE_READY 유지."
+  },
+  {
+   "platform_id": "PF_045",
+   "platform": "Ko-fi",
+   "field": "api_or_csv_batch",
+   "gemini_label": "YES_API",
+   "corrected": "no_public_product_api — 공개 상품 생성 API 없음(브라우저 업로드 대기)",
+   "evidence": "기존 85곳 실측",
+   "note": "기존 LIVE_READY 유지."
+  },
+  {
+   "platform_id": "PF_116",
+   "platform": "Soundwise",
+   "field": "upfront_cost",
+   "gemini_label": "$0 (무료 시작 가능, 요금제 차등)",
+   "corrected": "BLOCKED_OR_PAID — 공식 요금 페이지 Plus $47/월~ (Pro $97·Platinum $367, 15일 $1 체험), 무료 플랜 없음",
+   "evidence": "https://mysoundwise.com/pricing (2026-12-29 실측)",
+   "note": "0원 원칙 제외."
+  },
+  {
+   "platform_id": "PF_106",
+   "platform": "PublishDrive",
+   "field": "upfront_cost / api_or_csv_batch",
+   "gemini_label": "무료 플랜 또는 월 구독형($0 진입 가능 옵션 확인) · CSV_BATCH",
+   "corrected": "BLOCKED_OR_PAID — 2026-12 공식 공지로 Free Plan 폐지, 최저 Starter $16.99/월(연 $13.99/월). 공개 상품 업로드 API 없음(수동/피드)",
+   "evidence": "https://publishdrive.com/free-publishing-plan.html · https://help.publishdrive.com/how-much-publishdrives-distribution-pricing-plans (2026-12-29 실측)",
+   "note": "PublishDrive Audio(PF_122)·중국 3곳(PF_026~028)은 이 플랜 종속 → 동일하게 0원 불가."
+  },
+  {
+   "platform_id": "PF_122",
+   "platform": "PublishDrive Audio",
+   "field": "duplicate",
+   "gemini_label": "별도 플랫폼 · 플랜별 상이($0 체험 가능)",
+   "corrected": "PublishDrive(PF_106)에 흡수(duplicate_of=publishdrive) · BLOCKED_OR_PAID",
+   "evidence": "동일 publishdrive.com 계정",
+   "note": "중복 행 제거."
+  },
+  {
+   "platform_id": "PF_110",
+   "platform": "Mixam POD",
+   "field": "api_or_csv_batch",
+   "gemini_label": "YES_API",
+   "corrected": "pod_order_api — 종이책 POD 인쇄 주문 API(전자책 자동 업로드 아님)",
+   "evidence": "mixam.com 인쇄 주문 서비스 성격",
+   "note": "status=needs_verification."
+  },
+  {
+   "platform_id": "PF_111",
+   "platform": "Gelato",
+   "field": "api_or_csv_batch",
+   "gemini_label": "YES_API",
+   "corrected": "pod_order_api — POD 주문 API(전자책 자동 업로드 아님)",
+   "evidence": "gelato.com POD 주문 서비스",
+   "note": "status=needs_verification."
+  },
+  {
+   "platform_id": "PF_112",
+   "platform": "Printify",
+   "field": "api_or_csv_batch",
+   "gemini_label": "YES_API",
+   "corrected": "pod_order_api — POD 주문 API(전자책 자동 업로드 아님)",
+   "evidence": "printify.com POD 주문 서비스",
+   "note": "status=needs_verification."
+  },
+  {
+   "platform_id": "PF_139",
+   "platform": "BookVault",
+   "field": "api_or_csv_batch",
+   "gemini_label": "YES_API",
+   "corrected": "pod_order_api — POD 주문 API(전자책 자동 업로드 아님)",
+   "evidence": "bookvault.app POD 주문 서비스",
+   "note": "status=needs_verification."
+  },
+  {
+   "platform_id": "PF_186",
+   "platform": "Peecho",
+   "field": "api_or_csv_batch",
+   "gemini_label": "YES_API",
+   "corrected": "pod_order_api — POD 주문 API(전자책 자동 업로드 아님)",
+   "evidence": "peecho.com POD 주문 서비스",
+   "note": "status=needs_verification."
+  },
+  {
+   "platform_id": "PF_127",
+   "platform": "Fourthwall",
+   "field": "api_or_csv_batch / upfront_cost / public_domain_policy",
+   "gemini_label": "YES_API · $0 · PD OK",
+   "corrected": "실측 확인: ebook_upload_api(POST /open-api/v1.0/products type=digital + digital-files 업로드/확정) · Free $0 상품 50개·디지털 5% · 한국 Stripe Connect 정산 ✓(최소 $25, PayPal/bill.com 없음) · PD 정책 미확인 → needs_verification",
+   "evidence": "help.fourthwall.com payout-methods-by-country(South Korea ✓)·transaction-fees·fourthwall-free-faqs · docs.fourthwall.com/guides/create-digital-products (2026-12-29 실측)",
+   "note": "Gumroad 다음 2번째 ebook_upload_api 후보. 세무(W-8BEN)·계정 실측 전까지 LIVE 승격 보류."
+  },
+  {
+   "platform_id": "PF_128",
+   "platform": "Patreon",
+   "field": "api_or_csv_batch / upfront_cost",
+   "gemini_label": "YES_API · $0 무료 개설 · PD OK",
+   "corrected": "무료 개설은 맞으나 표준 플랫폼 수수료 10%(2025-08-04 이후 게시 페이지) + 결제 2.9%+$0.30(비US PayPal 3.9%) · 한국은 PayPal 또는 Payoneer USD→KRW 현지은행 정산 가능 · 공개 상품 업로드 API 없음(멤버십 API) · PD 미확인 → needs_verification",
+   "evidence": "support.patreon.com Creator fees overview · Payouts guide outside US (Korea, South—KRW)",
+   "note": "공개 상품 업로드 API 아님 — 자동 업로드 대상 아님."
+  },
+  {
+   "platform_id": "PF_129",
+   "platform": "Buy Me a Coffee",
+   "field": "upfront_cost / api_or_csv_batch / payout",
+   "gemini_label": "$0 무료 개설 · MANUAL_WEB",
+   "corrected": "확인: 월정액 0·거래 5%·디지털 상품 무제한·한국 Stripe Express 정산 지원(공식 국가 목록 South Korea) · 공개 상품 업로드 API 없음 → needs_verification",
+   "evidence": "help.buymeacoffee.com supported-countries-for-payouts(South Korea—Stripe Express)·how-to-calculate-charges(5%) (2026-12-29 실측)",
+   "note": "PD 정책 미확인."
+  },
+  {
+   "platform_id": "PF_136",
+   "platform": "Beacons",
+   "field": "upfront_cost / fee",
+   "gemini_label": "$0 무료 플랜 · PD OK",
+   "corrected": "확인: Free $0·디지털 상품 무제한·판매 수수료 9% + Stripe 2.9%+$0.30 · 한국 정산 경로 미확인 → needs_verification",
+   "evidence": "help.beacons.ai/en/articles/4695681 · /4700289 · beacons.ai/i/app-pages/store (2026-12-29)",
+   "note": "PD 정책 미확인."
+  },
+  {
+   "platform_id": "PF_130",
+   "platform": "Substack",
+   "field": "upfront_cost / payout",
+   "gemini_label": "$0 무료 개설 · PD OK",
+   "corrected": "BLOCKED_OR_PAID(payout_block) — 무료 발행만 $0, 유료 판매는 수수료 10% + Stripe 계정 필수. Stripe 공식 지원국 목록(2026-12-29)에 한국 없음 → 국내 계정 정산 불가",
+   "evidence": "support.substack.com/hc/en-us/articles/360037607131 · https://stripe.com/global (2026-12-29 확인)",
+   "note": "뉴스레터 플랫폼 — 전자책 판매 채널로 부적합."
+  },
+  {
+   "platform_id": "PF_137",
+   "platform": "Itch.io (Books/Zines)",
+   "field": "api_or_csv_batch / 제약",
+   "gemini_label": "YES_API · $0 · PD OK",
+   "corrected": "무료·오픈 레비뉴셰어(기본 10%)는 맞으나 계정 프로젝트 한도(20개 published) 도달 — 한도 상향 ticket #434436 회신 대기(12-22 접수). 해제 전 추가 등록 불가 → needs_verification(block_code=project_limit) · 공개 상품 업로드 API 없음(butler CLI는 한도로 사용 불가)",
+   "evidence": "https://itch.io/docs/creators/faq · /payments · 내부 ticket #434436",
+   "note": "기존 계정 MoneyArchiveLab 20개 published."
+  },
+  {
+   "platform_id": "PF_126",
+   "platform": "Etsy Digital Downloads",
+   "field": "upfront_cost",
+   "gemini_label": "리스팅당 $0.20",
+   "corrected": "BLOCKED_OR_PAID 확정 — 리스팅당 $0.20(10,000권 등록 시 $2,000)",
+   "evidence": "기존 discovery log excluded(12-24) · 제미나이 DB",
+   "note": "0원 원칙 제외."
+  },
+  {
+   "platform_id": "PF_132",
+   "platform": "Shopify Digital Downloads",
+   "field": "upfront_cost / api",
+   "gemini_label": "YES_API · 월 $29~",
+   "corrected": "BLOCKED_OR_PAID(paid) — 월 $29~ 유료 구독",
+   "evidence": "제미나이 DB 라벨",
+   "note": "0원 원칙 제외."
+  },
+  {
+   "platform_id": "PF_133",
+   "platform": "WooCommerce",
+   "field": "upfront_cost",
+   "gemini_label": "$0 (오픈소스, 호스팅비 별도)",
+   "corrected": "BLOCKED_OR_PAID(paid) — 플러그인만 무료, 호스팅·도메인 유지비 필수 → 0원 아님",
+   "evidence": "제미나이 DB 라벨",
+   "note": "0원 원칙 제외."
+  },
+  {
+   "platform_id": "PF_107",
+   "platform": "Smashwords (D2D 통합)",
+   "field": "upfront_cost / duplicate",
+   "gemini_label": "$0 (무료) · 별도 플랫폼",
+   "corrected": "Draft2Digital에 흡수(duplicate_of=draft2digital) — D2D는 신규 활성화 $20 + 연 $12 유지비 → BLOCKED_OR_PAID",
+   "evidence": "Smashwords는 2022년 Draft2Digital 인수·통합 · 기존 draft2digital 실측",
+   "note": "중복 행 제거."
+  },
+  {
+   "platform_id": "PF_048",
+   "platform": "StreetLib (StreetLib One) / PF_056 IT / PF_121 Audio",
+   "field": "upfront_cost / duplicate",
+   "gemini_label": "€299 일시불 · RESTRICTED_35%",
+   "corrected": "기존 FORBIDDEN 유지(streetlib-one·streetlib-it) — StreetLib Audio(PF_121)는 streetlib-one에 중복 흡수",
+   "evidence": "기존 85곳 실측",
+   "note": "€299 유료 — 0원 원칙 제외."
+  },
+  {
+   "platform_id": "PF_033",
+   "platform": "Kobo Writing Life / Kobo JP·TW·UK·NL·Plus·Audio",
+   "field": "public_domain_policy",
+   "gemini_label": "RESTRICTED_35% (모든 Kobo 변형)",
+   "corrected": "기존 KWL 계열 blocked_or_paid(PD 금지) 유지 · Kobo Audio/Kobo Plus/Kobo NL(PF_120·138·153)은 kobo-writing-life에 중복 흡수",
+   "evidence": "기존 85곳 실측(2026-03-26 PD 금지)",
+   "note": "기존 검증 유지."
+  },
+  {
+   "platform_id": "PF_029",
+   "platform": "Amazon KDP (US·JP·IN·BR·MX)",
+   "field": "api_or_csv_batch",
+   "gemini_label": "CSV_BATCH",
+   "corrected": "no_public_product_api — 공개 상품 업로드 API 없음(KDP 수동 웹 업로드). 단일 KDP 계정의 시장 변형 5행(US·JP·IN·BR·MX)으로 합침 — BR·MX 신규 편입, 시장 변형은 큐 제외",
+   "evidence": "기존 85곳 실측(수동 웹 업로드)",
+   "note": "W-8BEN 1회로 5개 스토어 동시 개통."
+  },
+  {
+   "platform_id": "PF_031",
+   "platform": "Apple Books / Apple Books Audio / Apple Books JP",
+   "field": "api_or_csv_batch",
+   "gemini_label": "CSV_BATCH",
+   "corrected": "no_public_product_api — Apple Books for Authors 수동 웹 업로드 · Apple Audio(PF_119)는 apple-books에 중복 흡수",
+   "evidence": "기존 85곳 실측",
+   "note": "기존 needs_1time_action 유지."
+  },
+  {
+   "platform_id": "PF_032",
+   "platform": "Google Play Books / JP / Audio",
+   "field": "api_or_csv_batch",
+   "gemini_label": "CSV_BATCH",
+   "corrected": "no_public_product_api — 파트너 센터 수동 업로드 · Audio(PF_118)는 google-play-books에 중복 흡수 · 기존 blocked_or_paid(비승인) 유지",
+   "evidence": "기존 85곳 실측",
+   "note": "기존 차단 유지."
+  },
+  {
+   "platform_id": "PF_034",
+   "platform": "Draft2Digital (D2D) / D2D Print",
+   "field": "upfront_cost / duplicate",
+   "gemini_label": "$20 활성화 · $12/년 · CSV_BATCH",
+   "corrected": "기존 BLOCKED_OR_PAID 유지 · D2D Print(PF_124) 중복 흡수 · api_kind=no_public_product_api",
+   "evidence": "기존 85곳 실측(2026-05 시행)",
+   "note": "기존 차단 유지."
+  },
+  {
+   "platform_id": "PF_089",
+   "platform": "네이버 오디오클립 (AudioClip)",
+   "field": "upfront_cost / status",
+   "gemini_label": "$0 (제휴/크리에이터 입점) · PD VERIFY",
+   "corrected": "BLOCKED_OR_PAID(service_ended) — 네이버 오디오클립 2025-12-31 서비스 종료(공식 고객센터 공지)",
+   "evidence": "https://help.naver.com/service/16935/contents/24810 (오디오클립 서비스 종료 안내)",
+   "note": "신규 판매·입점 불가. FORBIDDEN이 아닌 서비스 종료 차단."
+  },
+  {
+   "platform_id": "PF_085",
+   "platform": "퍼플 (PubPle 교보)",
+   "field": "duplicate",
+   "gemini_label": "별도 플랫폼 · pod · PD VERIFY",
+   "corrected": "kyobo-pubple(PF_003 교보문고 바로출판 POD)의 동일 플랫폼(퍼플=PubPle 브랜드) → duplicate_of=kyobo-pubple",
+   "evidence": "pubple.kyobobook.co.kr · 기존 kyobo-pubple 행",
+   "note": "중복 행 제거."
+  },
+  {
+   "platform_id": "PF_086",
+   "platform": "유페이퍼 오디오 (uPaper Audio)",
+   "field": "duplicate",
+   "gemini_label": "별도 플랫폼 · audiobook",
+   "corrected": "upaper(유페이퍼)와 같은 uaper.kr 계정·플랫폼 → duplicate_of=upaper",
+   "evidence": "동일 도메인 upaper.kr",
+   "note": "중복 행 제거."
+  },
+  {
+   "platform_id": "PF_174",
+   "platform": "Pinto (핀토/Ookbee 계열)",
+   "field": "duplicate",
+   "gemini_label": "별도 플랫폼",
+   "corrected": "ookbee-meb과 같은 mebmarket.com 계열 → duplicate_of=ookbee-meb",
+   "evidence": "동일 도메인 mebmarket.com",
+   "note": "중복 행 제거."
+  },
+  {
+   "platform_id": "PF_180",
+   "platform": "Leamos (via Bajalibros)",
+   "field": "duplicate",
+   "gemini_label": "별도 플랫폼",
+   "corrected": "bajalibros와 같은 bajalibros.com 계열 → duplicate_of=bajalibros",
+   "evidence": "동일 도메인 bajalibros.com",
+   "note": "중복 행 제거."
+  },
+  {
+   "platform_id": "PF_183",
+   "platform": "Storytel Arabia / Storytel Direct (PF_192)",
+   "field": "duplicate",
+   "gemini_label": "별도 플랫폼",
+   "corrected": "storytel과 같은 storytel.com 계열 → 모두 duplicate_of=storytel",
+   "evidence": "동일 도메인 storytel.com",
+   "note": "중복 행 제거."
+  },
+  {
+   "platform_id": "PF_187",
+   "platform": "Ingram Content (Global Connect)",
+   "field": "duplicate",
+   "gemini_label": "별도 플랫폼 · $0 프로모션",
+   "corrected": "ingramspark와 같은 ingramspark.com 플랫폼 → duplicate_of=ingramspark",
+   "evidence": "동일 도메인 ingramspark.com",
+   "note": "중복 행 제거."
+  },
+  {
+   "platform_id": "PF_188",
+   "platform": "Bibliotheca / cloudLibrary Audio",
+   "field": "duplicate",
+   "gemini_label": "별도 플랫폼",
+   "corrected": "cloudlibrary와 같은 yourcloudlibrary.com 플랫폼 → duplicate_of=cloudlibrary",
+   "evidence": "동일 도메인 yourcloudlibrary.com",
+   "note": "중복 행 제거."
+  },
+  {
+   "platform_id": "PF_125",
+   "platform": "Lemon Squeezy",
+   "field": "status",
+   "gemini_label": "2026-11-16 신규 가입 중단 · 2027 종료 예정 · PD BANNED",
+   "corrected": "FORBIDDEN 승격 — 2026-11-16 신규 가입·스토어 개설 중단, 2027-03-31 결제 처리 전면 종료(연장 불가)",
+   "evidence": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy · https://docs.lemonsqueezy.com/migration (2026-12-29 재확인)",
+   "note": "FORBIDDEN 5 → 7곳."
+  },
+  {
+   "platform_id": "PF_181",
+   "platform": "OkadaBooks",
+   "field": "status",
+   "gemini_label": "서비스 종료됨 · PD BANNED",
+   "corrected": "FORBIDDEN 승격 — 2023-11-30 서비스 종료",
+   "evidence": "https://techcabal.com/2023/11/20/okada-books-shutdown/ · https://brittlepaper.com/2023/11/nigerian-publisher-okada-books-is-closing-its-doors-forever-after-10-years/",
+   "note": "FORBIDDEN 5 → 7곳."
+  },
+  {
+   "platform_id": "PF_061",
+   "platform": "Izneo / 기타 via_aggregator 48곳",
+   "field": "distribution_type",
+   "gemini_label": "aggregator / library",
+   "corrected": "VIA_AGGREGATOR 48곳 신규 편입 — 직접 입점 대상 아님(유통사·출판사 경유 전용)",
+   "evidence": "제미나이 DB distribution_type=aggregator/library",
+   "note": "직접 업로드 0건."
+  },
+  {
+   "platform_id": "PF_087 외 25곳",
+   "platform": "신규 0원 후보 26곳 (프드프·팟빵·클래스101·탈잉·Brain·Tips·Blurb·Mixam·Gelato·Printify·Vervante·Fourthwall·Patreon·Buy Me a Coffee·Beacons·Itch.io·BookVault·Neobooks·epubli·Bookelis·Bubok·Pothi·Pratilipi·Clube de Autores·Bambooks·Peecho)",
+   "field": "status",
+   "gemini_label": "직접(direct_store) · PD OK · $0",
+   "corrected": "NEEDS_VERIFICATION 26곳 — 공식 약관·정산·계정 실측 전에는 LIVE 승격 금지(검증 못 한 값 null·fee_verified=false)",
+   "evidence": "각 행 verified_source 참조",
+   "note": "검증된 곳: Fourthwall·Buy Me a Coffee·Patreon·Beacons·Itch.io·Soundwise·PublishDrive."
+  }
+ ],
+ "integrity_checks": {
+  "no_duplicate_store_ids": true,
+  "no_duplicate_platform_ids": true,
+  "every_platform_assigned_once": true,
+  "every_dedup_target_exists": true,
+  "existing_85_preserved": true,
+  "existing_verified_fields_untouched": true,
+  "new_rows_have_source_tag": true,
+  "all_stores_have_api_kind": true
+ }
+}

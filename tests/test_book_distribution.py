@@ -57,15 +57,25 @@ class StoresTest(unittest.TestCase):
     def test_stores_shape_and_status_counts(self):
         stores, _, _, _ = load_all()
         slist = stores["stores"]
-        self.assertEqual(len(slist), 85)
+        self.assertEqual(len(slist), 175)
         self.assertEqual(stores["source"]["pack_rows"], 84)
-        self.assertEqual(len({s["id"] for s in slist}), 85)
+        self.assertEqual(len({s["id"] for s in slist}), 175)
         c = stores["counts"]
+        self.assertEqual(c["total"], 175)
+        self.assertEqual(c["merged_from_192"], 90)
         self.assertEqual(c["by_status"]["live_ready"], 6)
-        self.assertEqual(c["by_status"]["forbidden"], 5)
+        self.assertEqual(c["by_status"]["forbidden"], 7)
         self.assertEqual(c["by_status"]["original_only"], 1)
+        self.assertEqual(c["by_status"]["needs_1time_action"], 11)
+        self.assertEqual(c["by_status"]["blocked_or_paid"], 33)
+        self.assertEqual(c["by_status"]["via_aggregator"], 75)
+        self.assertEqual(c["by_status"]["not_started"], 16)
+        self.assertEqual(c["by_status"]["needs_verification"], 26)
+        self.assertEqual(sum(c["by_status"].values()), 175)
         self.assertEqual(c["needs_1time_action_accounts"], 6)
-        self.assertEqual(c["needs_1time_action_rows"], 9)
+        self.assertEqual(c["needs_1time_action_rows"], 11)
+        self.assertEqual(c["forbidden_rows"], 7)
+        self.assertIn("needs_verification", stores["statuses"])
 
     def test_expected_sets(self):
         stores, _, _, _ = load_all()
@@ -73,12 +83,39 @@ class StoresTest(unittest.TestCase):
         live = {i for i, s in by.items() if s["status"] == "live_ready"}
         self.assertEqual(live, {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee"})
         forb = {i for i, s in by.items() if s["status"] == "forbidden"}
-        self.assertEqual(forb, {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it"})
+        self.assertEqual(forb, {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it",
+                               "lemon-squeezy", "okadabooks"})
+        self.assertEqual(len(forb), 7)
         self.assertEqual(by["voices-by-inaudio"]["status"], "original_only")
         self.assertFalse(by["voices-by-inaudio"]["pd_allowed"])
         for sid in forb:
             self.assertEqual(by[sid]["bulk_risk"], "forbidden")
             self.assertEqual(by[sid]["daily_upload_cap"], 0)
+            self.assertEqual(by[sid]["daily_upload_cap_effective"], 0)
+        # 신규 금지 2곳 — 공식 근거
+        self.assertIn("2026-11-16", by["lemon-squeezy"]["status_reason"])
+        self.assertIn("2027-03-31", by["lemon-squeezy"]["status_reason"])
+        self.assertIn("2023-11-30", by["okadabooks"]["status_reason"])
+        # 신규 후보 26곳은 needs_verification 이고 업로드 대상이 아님
+        nv = {i for i, s in by.items() if s["status"] == "needs_verification"}
+        self.assertEqual(len(nv), 26)
+        self.assertTrue({"fourthwall", "patreon", "buymeacoffee", "beacons", "itch-io", "pudufu",
+                         "mixam-pod", "peecho", "class101"} <= nv)
+        for sid in nv:
+            self.assertEqual(ud.upload_mode_for(by[sid]), "blocked", sid)
+            self.assertFalse(by[sid]["pd_allowed"], sid)
+            self.assertEqual(by[sid]["source"], "mega_192_merge_20261229")
+        # 제미나이 오표기 정정 대표 사례
+        self.assertEqual(by["publishdrive"]["status"], "blocked_or_paid")
+        self.assertFalse(by["publishdrive"]["free_entry"])
+        self.assertEqual(by["soundwise"]["status"], "blocked_or_paid")
+        self.assertEqual(by["substack"]["block_code"], "payout_block")
+        self.assertEqual(by["naver-audioclip"]["block_code"], "service_ended")
+        self.assertEqual(by["itch-io"]["block_code"], "project_limit")
+        self.assertEqual(by["fourthwall"]["api_kind"], "ebook_upload_api")
+        self.assertTrue(by["fourthwall"]["fee_model"]["fee_verified"])
+        self.assertEqual(by["fourthwall"]["verification_checklist"]["payout_kr"], True)
+        self.assertIn("South Korea", by["fourthwall"]["payout_rail"])
 
     def test_upload_guard_fields(self):
         stores, _, _, _ = load_all()
@@ -127,7 +164,88 @@ class StoresTest(unittest.TestCase):
         self.assertEqual(lulu["fee_model"]["pct"], 0.90)
         self.assertIn("90%", lulu["royalty_summary"])
         self.assertEqual(lulu["language_support"], ["all"])
+        self.assertEqual(lulu["api_kind"], "pod_order_api")
+        self.assertIn("전자책 자동 업로드 API 아님", lulu["api_kind_note"])
         self.assertEqual(ud.upload_mode_for(lulu), "needs_1time_auth")
+
+    def test_api_kind_every_store_and_groups(self):
+        stores, _, _, _ = load_all()
+        slist = stores["stores"]
+        for s in slist:
+            self.assertIn(s["api_kind"], bd.API_KINDS, s["id"])
+            self.assertTrue(s.get("api_kind_note"), s["id"])
+        self.assertEqual({s["id"] for s in slist if s["api_kind"] == "ebook_upload_api"},
+                         {"gumroad", "fourthwall"})
+        self.assertEqual({s["id"] for s in slist if s["api_kind"] == "pod_order_api"},
+                         {"mixam-pod", "gelato", "printify", "bookvault", "peecho", "lulu"})
+        by = {s["id"]: s for s in slist}
+        for sid in ("payhip", "kofi", "amazon-kdp", "apple-books", "google-play-books", "draft2digital"):
+            self.assertEqual(by[sid]["api_kind"], "no_public_product_api", sid)
+        # pod_order_api 는 전자책 자동 업로드 API 로 오인하지 않는다
+        self.assertNotIn("lulu", bd.API_CAPABLE_STORES)
+        self.assertEqual(bd.API_CAPABLE_STORES, {"gumroad"})
+        self.assertIn("api_kind_definitions", stores)
+
+    def test_merge_192_audit_integrity_and_zero_dupes(self):
+        stores, _, _, _ = load_all()
+        audit = bd.load_json(bd.AUDIT_FILE)
+        slist = stores["stores"]
+        ids = [s["id"] for s in slist]
+        self.assertEqual(len(ids), len(set(ids)))
+        su = audit["summary"]
+        self.assertEqual(su["platforms_processed"], 192)
+        self.assertEqual(su["matched_existing_rows"] + su["deduped_internal_rows"] + su["new_unique_added"], 192)
+        self.assertEqual(su["matched_existing_rows"], 84)
+        self.assertEqual(su["deduped_internal_rows"], 18)
+        self.assertEqual(su["new_unique_added"], 90)
+        self.assertEqual(su["total_after_merge"], 175)
+        self.assertEqual(su["existing_stores_not_in_192"], ["jakkawa"])
+        self.assertEqual(su["forbidden_before"], 5)
+        self.assertEqual(su["forbidden_after"], 7)
+        self.assertEqual(su["added_forbidden"], 2)
+        self.assertEqual(su["added_blocked_or_paid"], 12)
+        self.assertEqual(su["added_via_aggregator"], 48)
+        self.assertEqual(su["added_new_free_candidates_needs_verification"], 26)
+        self.assertEqual(su["added_market_variants_needs_1time_action"], 2)
+        self.assertGreaterEqual(su["corrections_vs_gemini_count"], 20)
+        self.assertEqual(len(audit["corrections_vs_gemini"]), su["corrections_vs_gemini_count"])
+        pids = [x["platform_id"] for x in audit["matched_existing"] + audit["deduped_internal"]]
+        for k in ("added_forbidden", "added_blocked_or_paid", "added_via_aggregator",
+                  "added_new_free_candidates", "added_market_variants"):
+            pids += [x["platform_id"] for x in audit[k]]
+        self.assertEqual(len(pids), 192)
+        self.assertEqual(len(set(pids)), 192)
+        by = {s["id"]: s for s in slist}
+        for d in audit["deduped_internal"]:
+            self.assertIn(d["duplicate_of"], by, d)
+            self.assertTrue(d["reason"])
+        for k in ("added_forbidden", "added_blocked_or_paid", "added_via_aggregator",
+                  "added_new_free_candidates", "added_market_variants"):
+            for x in audit[k]:
+                s = by[x["store_id"]]
+                self.assertEqual(s["source"], "mega_192_merge_20261229")
+                self.assertEqual(s["status"], x["status"])
+                self.assertEqual(s["gemini_platform_id"], x["platform_id"])
+        self.assertTrue(all(audit["integrity_checks"].values()))
+        # 제미나이 오표기 3대 정정이 감사 리포트에 명시됨
+        blob = json.dumps(audit["corrections_vs_gemini"], ensure_ascii=False)
+        for term in ("Voices by INaudio", "PublishDrive", "Soundwise", "Substack", "Fourthwall", "Lemon Squeezy", "OkadaBooks"):
+            self.assertIn(term, blob)
+        # 기존 85곳의 검증 완료 상태는 후퇴하지 않음
+        self.assertEqual(by["gumroad"]["status"], "live_ready")
+        self.assertEqual(by["payhip"]["status"], "live_ready")
+        self.assertEqual(by["kofi"]["status"], "live_ready")
+        self.assertEqual(by["voices-by-inaudio"]["status"], "original_only")
+        self.assertEqual(by["google-play-books"]["status"], "blocked_or_paid")
+        self.assertEqual(by["amazon-kdp"]["status"], "needs_1time_action")
+        # 시장 변형 KDP 브라질·멕시코 — 같은 amazon-kdp 계정에 통합
+        for sid in ("amazon-kdp-br", "amazon-kdp-mx"):
+            self.assertEqual(by[sid]["status"], "needs_1time_action")
+            self.assertTrue(by[sid]["is_market_variant"])
+            self.assertEqual(by[sid]["account_group"], "amazon-kdp")
+            self.assertEqual(by[sid]["daily_upload_cap"], 3)
+            self.assertEqual(by[sid]["daily_upload_cap_effective"], 3)
+            self.assertEqual(by[sid]["upload_cooldown_minutes"], 480)
 
 
 class CatalogTest(unittest.TestCase):
@@ -217,7 +335,7 @@ class QueueTest(unittest.TestCase):
         kdp = by_id["vol001-o-henry-en__amazon-kdp"]
         self.assertEqual(kdp["queue_state"], "waiting_asset")
         self.assertIn("english_edition_missing", kdp["blockers"])
-        self.assertEqual(kdp["market_variants"], ["amazon-kdp-in", "amazon-kdp-jp"])
+        self.assertEqual(kdp["market_variants"], ["amazon-kdp-br", "amazon-kdp-in", "amazon-kdp-jp", "amazon-kdp-mx"])
         self.assertEqual(by_id["vol001-o-henry-audio__authors-republic"]["queue_state"], "waiting_asset")
         self.assertIn("audiobook_missing", by_id["vol001-o-henry-audio__authors-republic"]["blockers"])
 
@@ -306,7 +424,7 @@ class VerifyTest(unittest.TestCase):
         res = bd.verify_all()
         self.assertTrue(res["ok"], res["errors"][:10])
         self.assertEqual(res["errors"], [])
-        self.assertEqual(res["checked"]["stores"], 85)
+        self.assertEqual(res["checked"]["stores"], 175)
         self.assertEqual(res["checked"]["catalog_books"], 100)
         self.assertEqual(res["checked"]["queue_items"], 11)
 
@@ -567,8 +685,15 @@ class PublicArtifactsTest(unittest.TestCase):
         html = open(bd.BOOKS_HTML, encoding="utf-8").read()
         for marker in ("제미나이", "피클", "세계 K2", "하드게이트", "data/book-distribution/summary.json",
                        "입점 판매처", "책 카탈로그", "업로드 대기열", "신규 판매처 확장",
-                       "자동 API 가능", "브라우저 업로드 대기", "1회 인증 필요"):
+                       "자동 API 가능", "브라우저 업로드 대기", "1회 인증 필요",
+                       "needs_verification", "NEEDS_VERIFICATION", "merge-192-audit.json",
+                       "tabStoreCount", "heroStoreCount", "GLOBAL"):
             self.assertIn(marker, html)
+        # 하드코딩 85 제거 — 카운트는 데이터에서 동적으로 채운다
+        self.assertNotIn("① 입점 판매처 (85곳)", html)
+        self.assertNotIn("85곳 DB 갱신", html)
+        self.assertNotIn("85곳 글로벌 판매처", html)
+        self.assertNotIn("LIVE 판매처 (6곳)", html)
         self.assertEqual(bd.scan_pii(html, "books.html"), [])
 
     def test_public_files_pii_clean(self):

@@ -5,8 +5,9 @@
    · 데이터 JSON 은 network-first(최신 우선), 실패하면 캐시로 계속한다(자기복구 3차).
    · 2026-12-16 v1.1.0: 2창(일반 AI · AI 에이전트) 앱 껍데기로 교체 — 캐시 이름을 올려 새 화면이 바로 뜬다.
    · 2026-12-29 v1.3.0: 도서 판매처·입점 전담 화면(books.html) 추가 — K2 도서 배포 파이프.
+   · 2026-12-29 v1.4.0: 192곳 통합 DB 병합 반영(175곳 정본) — books.html 동적 카운트·NEEDS_VERIFICATION 상태·merge-192-audit.json.
    · 2026-12-18 v1.2.0: 3창(일반 AI · AI 에이전트 · AI 커맨드센터)으로 통일 — win-cmd-wld.js 포함. */
-const CACHE = "global-cleaner-1.3.0-u1229a";
+const CACHE = "global-cleaner-1.4.0-u1229b";
 const SHELL = [
   "./", "./index.html", "./js/admin-hdr.js", "./js/agent-exec.js", "./js/vault.js", "./js/admin-entry.js", "./dashboard.html", "./home.html", "./books.html", "./manifest.json", "./version.json",
   "./pwa-update.js", "./share.html",

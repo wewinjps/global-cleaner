@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T13:57:42+09:00",
+ "generated_at": "2026-12-29T14:11:03+09:00",
  "book_id": "vol001-o-henry",
  "title_kr": "오 헨리 베스트 단편선",
  "publisher_brand": "Studio Haebom",
@@ -855,8 +855,10 @@
    "pd_statement": "Public Domain: O. Henry (William Sydney Porter, 1862–1910) died in 1910 and his works are in the public domain. This Korean translation is fresh, based only on verified public-domain English sources; no existing Korean translation was consulted.",
    "store_rules": "영문 판본만(한국어 미지원). AI 생성 콘텐츠 의무 신고. PD 차별화 없으면 35% 상한·Select 불가. W-8BEN 1회 후. 1일 3권 공식 상한.",
    "market_variants": [
+    "amazon-kdp-br",
     "amazon-kdp-in",
-    "amazon-kdp-jp"
+    "amazon-kdp-jp",
+    "amazon-kdp-mx"
    ],
    "checklist": [
     "영문판 표지·원고 확보",

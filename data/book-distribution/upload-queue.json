@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T13:57:42+09:00",
+ "generated_at": "2026-12-29T14:11:03+09:00",
  "book": "세계 K2 — 도서 업로드 대기열 (실제 확보 책 기준 컴팩트 큐)",
  "division": {
   "제미나이": "책 제작 — 인테이크 JSON 전달",
@@ -54,13 +54,14 @@
    "pd_policy_not_allowed": "spotify-for-authors"
   },
   "by_store_status": {
-   "needs_1time_action": 9,
+   "needs_1time_action": 11,
    "live_ready": 6,
    "not_started": 16,
-   "via_aggregator": 27,
-   "blocked_or_paid": 21,
-   "forbidden": 5,
-   "original_only": 1
+   "via_aggregator": 75,
+   "blocked_or_paid": 33,
+   "forbidden": 7,
+   "original_only": 1,
+   "needs_verification": 26
   }
  },
  "sharding": {
@@ -652,8 +653,10 @@
    "store_name": "Amazon KDP",
    "account_group": "amazon-kdp",
    "market_variants": [
+    "amazon-kdp-br",
     "amazon-kdp-in",
-    "amazon-kdp-jp"
+    "amazon-kdp-jp",
+    "amazon-kdp-mx"
    ],
    "upload_mode": "needs_1time_auth",
    "queue_state": "waiting_asset",

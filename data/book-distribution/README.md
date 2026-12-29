@@ -8,19 +8,22 @@
 | 주체 | 맡은 일 | 어디에 있나 |
 |---|---|---|
 | **제미나이** | 책 제작 — 원고·번역·PDF/EPUB·표지·오디오북 → 인테이크 JSON 전달 | `acquired/{book_id}.json` 로 들어옴 (`--ingest`) |
-| **피클** | 전 세계 판매처 계속 연결·개통·신규 발굴 — 85곳 DB 갱신, W-8BEN 등 1회 인증 안내, 84곳 밖 신규 0원 판매처 7항목 검증 | `stores.json` · `storefront-discovery-log.json` (`--add-store`) |
+| **피클** | 전 세계 판매처 계속 연결·개통·신규 발굴 — 175곳 DB 갱신, W-8BEN 등 1회 인증 안내, 신규 0원 판매처 7항목 검증 | `stores.json` · `storefront-discovery-log.json` (`--add-store`) |
 | **세계 K2 앱** | 각 사이트 업로드 실행·큐 관리·결과 추적 — 상한·쿨다운 하드가드로 계정 정지 0건 | `upload-queue.json` · `listings/` · `scripts/upload_dispatcher.py` · `books.html` |
 
 ## 현재 실측 상태 (2026-12-29)
 
-- **판매처 85곳** = 84곳 팩(`global-publishing-84`, 2026-12-29) + **작가와** 보완 1곳.
+- **판매처 175곳** = 기존 85곳 정본(84곳 팩 + 작가와 보완 1곳) + **192곳 통합 DB 병합 90곳** (2026-12-29).
+  192행 중 기존 매칭 84 · 내부 중복 정리 18행 · 신규 편입 90곳 — 상세 감사는 `merge-192-audit.json`.
   그중 CSV 36번 Lulu 행은 2026 공식 도움말 실측(**Lulu Bookstore 직판 전용** — 90% 로열티·상품 수 무제한·PD 직판 허용·NEEDS_1TIME_ACTION)으로 승격했습니다.
   - `LIVE_READY` **6곳**: Gumroad · Payhip · Ko-fi · 작가와 · 부크크 · 크티
-  - `NEEDS_1TIME_ACTION` **9행 / 6계정**: 유페이퍼 · Amazon KDP(US·JP·IN 3행 통합) · Apple Books(US·JP 2행 통합) · Author's Republic · Spotify for Authors · **Lulu Bookstore(직판 전용)**
+  - `NEEDS_1TIME_ACTION` **11행 / 6계정**: 유페이퍼 · Amazon KDP(US·JP·IN·BR·MX 5행 통합) · Apple Books(US·JP 2행 통합) · Author's Republic · Spotify for Authors · **Lulu Bookstore(직판 전용)**
+  - `NEEDS_VERIFICATION` **26곳(신규 0원 후보·업로드 대상 아님)**: Fourthwall(한국 Stripe Connect ✓·공개 업로드 API → 2번째 ebook_upload_api 후보) · Buy Me a Coffee · Patreon · Beacons · Itch.io(프로젝트 한도 ticket #434436) · 프드프 · 팟빵 · Mixam·Gelato·Printify·BookVault·Peecho(pod_order_api) 등
   - `ORIGINAL_ONLY` **1곳**: Voices by INaudio (PD 전면 금지)
-  - `FORBIDDEN` **5곳(하드차단)**: Barnes & Noble Press · audiobook.jp · ACX/Audible 직접 · StreetLib One · StreetLib IT
-  - `BLOCKED_OR_PAID` **21곳**: Google Play Books(비승인) · Kobo Writing Life 계열(PD 금지) · Draft2Digital · tolino media(€500) · PublishDrive 중국 3곳 등
-  - `VIA_AGGREGATOR` **27곳** · `NOT_STARTED` **16곳**
+  - `FORBIDDEN` **7곳(하드차단)**: Barnes & Noble Press · audiobook.jp · ACX/Audible 직접 · StreetLib One · StreetLib IT · **Lemon Squeezy**(2027-03-31 종료) · **OkadaBooks**(2023-11-30 종료)
+  - `BLOCKED_OR_PAID` **33곳**: Google Play Books(비승인) · Kobo Writing Life 계열(PD 금지) · Draft2Digital · PublishDrive(2026-12 무료 플랜 폐지, $16.99/월~) · Soundwise($47/월~) · Substack(한국 Stripe 정산 불가) · Shopify·WooCommerce·Etsy·Podia·Sellfy·Stan Store·Kajabi·Teachable(유료) · 네이버 오디오클립(2025-12-31 종료) 등
+  - `VIA_AGGREGATOR` **75곳** · `NOT_STARTED` **16곳**
+  - **API 구분(`api_kind`)**: `ebook_upload_api` 2곳(Gumroad·Fourthwall) · `pod_order_api` 6곳(Mixam·Gelato·Printify·BookVault·Peecho·Lulu Direct) · `no_public_product_api` 167곳
 - **카탈로그**: 고전 명작 100권 마스터(`#001~#100`, Batch_01~10) + **실제 확보 책 1권** `vol001-o-henry` (132쪽 PDF · `review_status: fix_needed` — p.5 차례 점선 CSS / p.132 판권지 줄바꿈)
   - 플래그: US 95년 룰 확인 `#062 · #091 · #092` / 오 헨리 중복 정리 `#021~#025`
 - **업로드 대기열 11건**: `api_ready` 1 (Gumroad) · `browser_queue` 5 (Payhip·Ko-fi·작가와·부크크·크티) · `needs_1time_auth` 5 (유페이퍼·Apple Books·Lulu·Amazon KDP·Author's Republic) · `blocked` 0
@@ -31,14 +34,15 @@
 
 | 파일 | 내용 |
 |---|---|
-| `stores.json` | 85곳 정본 DB. 상태·수수료·PD 정책·AI 고지·정산·상한/쿨다운·7항목 체크리스트 |
+| `stores.json` | 175곳 정본 DB. 상태·수수료·PD 정책·AI 고지·정산·상한/쿨다운·7항목 체크리스트·`api_kind` |
+| `merge-192-audit.json` | 192곳 통합 DB 병합 감사 — 기존 매칭 84 · 내부 중복 18 · 신규 90 · 제미나이 오표기 정정 · 원문 검증 근거 |
 | `catalog.json` | 고전 100권 마스터 + 확보 책 레코드(현재 100권 ≈ 100KB) |
 | `catalog/index.json` + `catalog/batch_01..10.json` | **샤딩**: 배치별 10권 샤드(≈8~9KB). `books.html` 은 선택 배치 1개만 지연 로드 |
 | `acquired/vol001-o-henry.json` | 실제 확보 책 파일 레코드(SHA-256·검수 이슈·가격·에디션·리스팅 원문). 상품 파일 PDF 는 **저장소에 넣지 않음**(공개 다운로드 방지, `public_path: null`) |
 | `upload-queue.json` | 실제 확보 책 기준 **컴팩트 큐** (책×판매처, 11행 ≈ 22KB) + 샤딩 규칙 |
 | `listings/index.json` + `listings/{book_id}.json` | 책별 복붙 리스팅 초안 (언어별 도서 소개 1회 + 채널별 등록 카드) |
 | `price-check.json` | 장수×퀄리티 차등가 + 플랫폼별 실수령 검산 (1,000원 미달 시 자동 상향) |
-| `storefront-discovery-log.json` | 84곳 밖 발굴 후보·검증 편입(Lulu)·제외·7항목 체크리스트·`--add-store` 접수 로그 |
+| `storefront-discovery-log.json` | 기존 DB 밖 발굴 후보·검증 편입(Lulu)·제외·7항목 체크리스트·`--add-store` 접수 로그 |
 | `summary.json` | KPI·큐·카탈로그·확장 계획 요약 (화면 첫 로드용) |
 | `verify-report.json` · `upload-report.json` | 하드게이트 검증 결과 · upload_dispatcher dry-run 리포트 |
 | `ingest-example.json` | 제미나이 → 세계 K2 인테이크 JSON 예시 |
@@ -99,12 +103,12 @@ python3 -m unittest discover -s tests -p "test_book_distribution.py" -v
 
 | 대상 | 현재 (100권 카탈로그 · 실책 1권) | 10,000권일 때 | 규칙 |
 |---|---|---|---|
-| `stores.json` | 85곳 ≈ 186KB | ≤300곳 ≈ 0.6MB | 단일 파일 유지 |
+| `stores.json` | 175곳 ≈ 380KB | ≤300곳 ≈ 0.6MB | 단일 파일 유지 |
 | `catalog.json` | 100권 ≈ 100KB | 인덱스 전환(≈25KB) | 500권 초과 시 `catalog.json` 은 `shards[]` 인덱스만 남기고 `load_catalog_books()` 가 샤드를 합쳐 읽음 |
 | `catalog/batch_XX.json` | 10샤드 × 10권 ≈ 8.8KB | **100샤드 × 100권 ≈ 80~100KB** | `books.html` 은 선택 배치 1개만 지연 로드 |
-| `upload-queue.json` | 11행 ≈ 22KB | 활성 큐 최대 **2,000행 ≈ 1.8MB** · 10,000권 × 큐 대상 11판매처 = **110,000행 → 샤드 55개** (`queue/shard_NNN.json`) | 84곳 전체(840,000행)를 한 파일에 쌓지 않음. 완료분은 `queue/archive/YYYY-MM.jsonl` 로 이동 |
+| `upload-queue.json` | 11행 ≈ 22KB | 활성 큐 최대 **2,000행 ≈ 1.8MB** · 10,000권 × 큐 대상 11판매처 = **110,000행 → 샤드 55개** (`queue/shard_NNN.json`) | 175곳 전체(1,750,000행)를 한 파일에 쌓지 않음. 완료분은 `queue/archive/YYYY-MM.jsonl` 로 이동 |
 | `listings/{book_id}.json` | 1권 ≈ 53KB (11채널) | ≈ 44KB/권 → 활성 큐 책만 생성, 100권 단위 샤드로 묶거나 생성 시점에만 커밋 | 도서 소개는 언어별 1회 저장(채널 중복 0), 필요 시 지연 로드 |
-| `books.html` 첫 로드 | summary 6KB + stores 186KB + queue 22KB + catalog/index 2KB ≈ **220KB** | 동일 (≈250KB) | 카탈로그·리스팅은 탭/버튼 클릭 때만 요청 |
+| `books.html` 첫 로드 | summary 6KB + stores 380KB + queue 22KB + catalog/index 2KB ≈ **410KB** | 동일 (≈450KB) | 카탈로그·리스팅은 탭/버튼 클릭 때만 요청 |
 | GitHub Pages 무료 한도 | 문제 없음 | 카탈로그 샤드 ~9MB + 큐 ~100MB + 리스팅 활성분만 — 1GB 한도 내 | 상품 원본 PDF/MP3 는 저장소에 넣지 않음(정산·다운로드 서버가 따로 처리) |
 
 > 10,000권은 **미리 빈 더미를 만들지 않습니다**. 실제 확보 책(`acquired_books`)만 큐·리스팅이 생기며, 위 규칙으로 자동 분할됩니다.

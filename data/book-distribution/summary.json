@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T13:57:56+09:00",
- "updated_at_kst": "2026-12-29 13:57 KST",
+ "generated_at": "2026-12-29T14:13:58+09:00",
+ "updated_at_kst": "2026-12-29 14:13 KST",
  "app": "세계 (글로벌클리너) — K2 도서 판매처·입점 전담 파이프",
  "public_url": "https://wewinjps.github.io/global-cleaner/books.html",
  "division_of_labor": [
@@ -13,7 +13,7 @@
   {
    "who": "피클",
    "role": "전 세계 판매처 계속 연결·개통·신규 발굴",
-   "desc": "84곳 DB 갱신, W-8BEN 등 1회 인증 안내, 84곳 밖 신규 0원 판매처 발굴 → 7항목 검증 후 --add-store 편입"
+   "desc": "175곳 DB 갱신(192곳 병합 포함), W-8BEN 등 1회 인증 안내, 신규 0원 판매처 발굴 → 7항목 검증 후 --add-store 편입"
   },
   {
    "who": "세계 K2 앱",
@@ -35,18 +35,34 @@
  "kpi": {
   "acquired_books": 1,
   "catalog_master": 100,
-  "storefronts_total": 85,
+  "storefronts_total": 175,
   "live_storefronts": 6,
   "needs_1time_action_accounts": 6,
-  "needs_1time_action_storefronts": 9,
+  "needs_1time_action_storefronts": 11,
   "upload_queue_total": 11,
   "upload_queue_uploaded": 0,
   "upload_queue_not_uploaded": 11,
-  "forbidden_hard_blocked": 5,
-  "blocked_or_paid": 21,
+  "forbidden_hard_blocked": 7,
+  "blocked_or_paid": 33,
   "original_only": 1,
-  "via_aggregator": 27,
-  "not_started": 16
+  "via_aggregator": 75,
+  "not_started": 16,
+  "needs_verification": 26,
+  "merged_from_192": 90,
+  "ebook_upload_api_stores": 2,
+  "pod_order_api_stores": 6
+ },
+ "merge_192": {
+  "date": "2026-12-29",
+  "input": "deliverables/global-publishing-192/extracted/global-publishing-mega-db-150/global_book_sales_all_sites.json",
+  "platforms_processed": 192,
+  "matched_existing_rows": 84,
+  "matched_existing_unique": 84,
+  "deduped_internal_rows": 18,
+  "new_unique_added": 90,
+  "total_after": 175,
+  "audit": "data/book-distribution/merge-192-audit.json",
+  "rule": "제미나이 api_or_csv_batch·public_domain_policy·upfront_cost 라벨을 맹신하지 않고 핵심 신규 후보는 공식 약관·도움말을 직접 실측. 확인 못 한 값은 null·fee_verified=false·needs_verification."
  },
  "queue": {
   "by_upload_mode": {
@@ -67,24 +83,26 @@
   }
  },
  "stores_by_status": {
-  "needs_1time_action": 9,
+  "needs_1time_action": 11,
   "live_ready": 6,
   "not_started": 16,
-  "via_aggregator": 27,
-  "blocked_or_paid": 21,
-  "forbidden": 5,
-  "original_only": 1
+  "via_aggregator": 75,
+  "blocked_or_paid": 33,
+  "forbidden": 7,
+  "original_only": 1,
+  "needs_verification": 26
  },
  "stores_by_region": {
-  "KR": 13,
-  "JP": 10,
-  "CN_TW": 6,
-  "NA": 17,
-  "UK_AU_NZ": 5,
-  "EU": 12,
-  "NORDICS_EE": 6,
-  "LATAM_ME_IN_SEA": 8,
-  "LIBRARY": 8
+  "KR": 20,
+  "JP": 18,
+  "CN_TW": 10,
+  "NA": 29,
+  "UK_AU_NZ": 10,
+  "EU": 27,
+  "NORDICS_EE": 15,
+  "LATAM_ME_IN_SEA": 21,
+  "LIBRARY": 9,
+  "GLOBAL": 16
  },
  "store_status_labels": {
   "live_ready": "LIVE — 계정 개통·무료·PD 허용. 즉시 업로드 가능",
@@ -93,7 +111,8 @@
   "blocked_or_paid": "현재 차단 또는 유료 경로뿐 (0원 원칙 제외)",
   "forbidden": "절대 금지 — 하드차단",
   "via_aggregator": "대행사·유통사 경유 전용 (직접 업로드 대상 아님)",
-  "not_started": "미개통 · 검증 필요"
+  "not_started": "미개통 · 검증 필요",
+  "needs_verification": "신규 후보 — 공식 약관·정산·계정 실측 검증 필요 (업로드 대상 아님)"
  },
  "api_capable_stores": [
   "gumroad"
@@ -208,12 +227,12 @@
   "target_books": 10000,
   "queueable_stores_per_book": 11,
   "math": {
-   "all_store_combos_10000x85": 850000,
-   "queueable_combos_10000x11": 110000,
+   "all_store_combos_10000x85": 1750000,
+   "queueable_combos_10000x11": 120000,
    "catalog_shards_at_10000": "100 files × 100 books (≈80~100KB each) + index.json",
    "queue_shards_at_10000": "55 files × 2,000 items (≈1.8MB each)",
    "listings_at_10000": "10,000 files × ≈45~55KB ≈ 450MB — 활성 큐 책만 생성·지연 로드, 100권 단위 샤드로 묶으면 ≈100파일",
-   "stores_json": "85 → ≤300 rows (≈0.6MB max)",
+   "stores_json": "175 → ≤300 rows (≈0.6MB max)",
    "page_initial_load": "summary.json + stores.json + upload-queue.json(현재 1샤드) — 카탈로그·리스팅은 지연 로드"
   },
   "shard_rule": "catalog/index.json + catalog/batch_XX.json / 큐 2,000행 샤드 / 완료분 queue/archive/YYYY-MM.jsonl"
