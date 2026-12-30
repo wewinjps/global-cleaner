@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T06:09:50+09:00",
- "updated_at_kst": "2026-12-30 06:09 KST",
+ "generated_at": "2026-12-30T09:17:20+09:00",
+ "updated_at_kst": "2026-12-30 09:17 KST",
  "app": "세계 (글로벌클리너) — K2 도서 판매처·입점 전담 파이프",
  "public_url": "https://wewinjps.github.io/global-cleaner/books.html",
  "division_of_labor": [
@@ -40,8 +40,8 @@
   "needs_1time_action_accounts": 8,
   "needs_1time_action_storefronts": 13,
   "upload_queue_total": 620,
-  "upload_queue_uploaded": 1,
-  "upload_queue_not_uploaded": 619,
+  "upload_queue_uploaded": 4,
+  "upload_queue_not_uploaded": 616,
   "forbidden_hard_blocked": 7,
   "blocked_or_paid": 34,
   "original_only": 1,
@@ -74,11 +74,12 @@
   "by_queue_state": {
    "ready_for_api": 0,
    "ready_for_next_day": 43,
-   "queued_browser": 258,
+   "queued_browser": 253,
    "needs_1time_auth": 218,
    "waiting_asset": 88,
    "needs_review_fix": 12,
-   "uploaded": 1,
+   "uploaded": 4,
+   "submitted_review": 2,
    "failed": 0,
    "blocked": 0
   }

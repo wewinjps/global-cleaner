@@ -317,7 +317,9 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(len(items), 620)
         self.assertEqual(queue["counts"]["by_upload_mode"],
                          {"api_ready": 45, "browser_queue": 264, "needs_1time_auth": 311, "blocked": 0})
-        self.assertEqual(queue["counts"]["uploaded"], 1)
+        # 2026-12-30 BOOTH·Payhip·Ko-fi LIVE 3건 추가 → 4건 (gumroad + 3)
+        self.assertEqual(queue["counts"]["uploaded"], 4)
+        self.assertEqual(queue["counts"]["by_queue_state"].get("submitted_review"), 2)
         for it in items:
             s = by[it["store_id"]]
             self.assertIn(s["status"], ("live_ready", "needs_1time_action"), it["id"])
@@ -335,6 +337,19 @@ class QueueTest(unittest.TestCase):
                 self.assertTrue(it["live_url"])
                 self.assertTrue(it["platform_product_id"])
                 self.assertTrue(it["last_attempt_at"])
+            elif it["id"] in ("en004-maupassant-en__booth", "en004-maupassant-en__payhip", "en004-maupassant-en__kofi"):
+                # 2026-12-30 LIVE 발행 완료 (BOOTH 9567316 · Payhip qLrhR · Ko-fi fca2f62cdc)
+                self.assertEqual(it["queue_state"], "uploaded")
+                self.assertTrue(it["live_url"].startswith("https://"))
+                self.assertTrue(it["platform_product_id"])
+                self.assertTrue(it["last_attempt_at"])
+            elif it["id"] in ("vol001-o-henry-ko__bookk", "vol001-o-henry-ko__jakkawa"):
+                # 심사·검토 제출(submitted_review) — 공개 판매 아님(uploaded 아님), live_url/platform_product_id 없음
+                self.assertEqual(it["queue_state"], "submitted_review")
+                self.assertTrue(it["last_attempt_at"])
+                self.assertTrue(it.get("submission_ref"))
+                self.assertIsNone(it["live_url"])
+                self.assertIsNone(it["platform_product_id"])
             else:
                 for k in ("last_attempt_at", "live_url", "platform_product_id"):
                     self.assertIsNone(it[k], f"{it['id']} {k} 는 실제 업로드 전까지 null")
@@ -356,8 +371,8 @@ class QueueTest(unittest.TestCase):
         self.assertIn("건너뛰기", by_key["vol003-sherlock-ko__gumroad"]["notes"])
         # vol001 LIVE 업로드 1 · Gumroad ready_for_next_day 43(기존 18 + 신규 KR 23 + EN 2) · vol010 미리보기는 needs_review_fix 12(기존 9 + 신규 3)
         self.assertEqual(queue["counts"]["by_queue_state"], {
-            "ready_for_api": 0, "ready_for_next_day": 43, "queued_browser": 258, "needs_1time_auth": 218,
-            "waiting_asset": 88, "needs_review_fix": 12, "uploaded": 1, "failed": 0, "blocked": 0})
+            "ready_for_api": 0, "ready_for_next_day": 43, "queued_browser": 253, "needs_1time_auth": 218,
+            "waiting_asset": 88, "needs_review_fix": 12, "uploaded": 4, "submitted_review": 2, "failed": 0, "blocked": 0})
 
     def test_ready_for_next_day_schedule(self):
         """2026-12-29 Gumroad 상한(1건/일)+쿨다운 1440분 도달 → 통과 18권은 내일 대기열로 정렬(2026-12-30~2027-01-16)."""

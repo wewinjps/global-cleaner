@@ -305,7 +305,7 @@
  "platform_product_ids": {
   "gumroad": "802mcS8l_OcrKInVKS0vcw=="
  },
- "last_attempt_at": "2026-12-29T14:43:33+09:00",
+ "last_attempt_at": "2026-12-30T09:07:40+09:00",
  "review_passed_at": "2026-12-29",
  "muse_dedup": {
   "status": "partial_overlap",
@@ -319,5 +319,17 @@
   "flagged_at": "2026-12-30"
  },
  "translator_kr": "해봄",
- "translator_en": "Haebom"
+ "translator_en": "Haebom",
+ "submitted_reviews": {
+  "bookk": {
+   "submitted_at": "2026-12-30T08:54:50+09:00",
+   "ref": "762581",
+   "note": "부크크 심사요청 — 도서번호 762581"
+  },
+  "jakkawa": {
+   "submitted_at": "2026-12-30T09:07:40+09:00",
+   "ref": "0d6907b8-653f-40b4-a448-a7c26471e950",
+   "note": "작가와 무료 유통 출판 신청 — 접수번호"
+  }
+ }
 }

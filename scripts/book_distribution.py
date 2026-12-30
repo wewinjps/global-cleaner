@@ -64,7 +64,7 @@ API_SPECIAL_STORES = {"gumroad": "ebook_upload_api", "fourthwall": "ebook_upload
 POD_ORDER_API_STORES = ("mixam-pod", "gelato", "printify", "bookvault", "peecho", "lulu")
 UPLOAD_MODES = ("api_ready", "browser_queue", "needs_1time_auth", "blocked")
 QUEUE_STATES = ("ready_for_api", "ready_for_next_day", "queued_browser", "needs_1time_auth", "waiting_asset",
-                "needs_review_fix", "uploaded", "failed", "blocked")
+                "needs_review_fix", "uploaded", "submitted_review", "failed", "blocked")
 # 2026-12-29 제미나이 제출 9권 실측 검수 고정값 (vol002~vol010)
 NEW_ACQUIRED_20261229 = {
     "vol002-poe": {"pages": 136, "review_status": "passed", "krw": 4900, "usd": 3.99,
@@ -661,6 +661,12 @@ def build_queue_doc(stores, catalog):
                     it[k] = old[k]
             if old.get("live_url") and old.get("platform_product_id"):
                 it["queue_state"] = "uploaded"
+            elif old.get("queue_state") == "submitted_review" and old.get("last_attempt_at"):
+                # 심사·검토 제출 완료(공개 판매 아님) — live 가 아니므로 uploaded 로 세지 않는다
+                it["queue_state"] = "submitted_review"
+                for k in ("submitted_at", "submission_ref", "submission_note"):
+                    if old.get(k):
+                        it[k] = old[k]
             elif old.get("queue_state") == "failed" and old.get("last_attempt_at"):
                 it["queue_state"] = "failed"
                 it["last_error"] = old.get("last_error")
@@ -1306,6 +1312,11 @@ def verify_all(strict_html=True):
         if it.get("queue_state") == "uploaded":
             if not it.get("live_url") or not it.get("platform_product_id"):
                 err(f"queue[{iid}]: uploaded 인데 live_url/platform_product_id 없음 (허위 실적 금지)")
+        if it.get("queue_state") == "submitted_review":
+            if not it.get("last_attempt_at"):
+                err(f"queue[{iid}]: submitted_review 인데 last_attempt_at 없음 (심사 제출 시각 필수)")
+            if it.get("live_url") or it.get("platform_product_id"):
+                err(f"queue[{iid}]: submitted_review 인데 live_url/platform_product_id 있음 (공개 판매는 uploaded)")
         if it.get("live_url") and not it.get("platform_product_id"):
             err(f"queue[{iid}]: live_url 만 있고 product_id 없음")
         if it.get("platform_product_id") and not it.get("live_url"):
