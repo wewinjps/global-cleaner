@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 122쪽 · 1,413,627 B · sha256 c31649317c25fce7… · 추출 105,660자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 122쪽 · 1,867,195 B · sha256 56ff1aa624577622… · 추출 105,660자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 1,867,195 B · 표지 315,981 B (쪽수 동일).",
  "page_count_verified": 122,
  "files": [
   {
    "kind": "pdf",
    "name": "daudet_merimee_vol037.pdf",
    "workspace_path": "deliverables/classics-100/vol037-daudet-merimee/extracted/daudet_merimee_vol037.pdf",
-   "bytes": 1413627,
-   "sha256": "c31649317c25fce7f2ec4b107125e415cc517ccc11c99bbcf7a648acdd9e9634",
+   "bytes": 1867195,
+   "sha256": "56ff1aa6245776226d4e0fc073f2ba9ee22ab72c6a9b583fb2b5f58d6ddabca0",
    "available": true,
    "public_path": null,
    "pages": 122,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "cover_vol037_daudet_merimee.png",
    "workspace_path": "deliverables/classics-100/vol037-daudet-merimee/extracted/cover_vol037_daudet_merimee.png",
-   "bytes": 289172,
-   "sha256": "7dd00267de8d9ed5916f8ca5328da69e997293924949fbf37aa6761483a69049",
+   "bytes": 315981,
+   "sha256": "8a13e75128cb76b348746203c765e2ff195a3466c45b6f6c9b0209d0413ec72d",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "daudet_merimee_vol037.pdf",
     "cover_vol037_daudet_merimee.png"
    ],
-   "note": "국문 PDF 122쪽(1,413,627 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 122쪽(1,867,195 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol037-daudet-merimee-en",

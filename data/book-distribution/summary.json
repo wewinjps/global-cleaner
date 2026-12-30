@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T09:17:20+09:00",
- "updated_at_kst": "2026-12-30 09:17 KST",
+ "generated_at": "2026-12-30T11:11:05+09:00",
+ "updated_at_kst": "2026-12-30 11:11 KST",
  "app": "세계 (글로벌클리너) — K2 도서 판매처·입점 전담 파이프",
  "public_url": "https://wewinjps.github.io/global-cleaner/books.html",
  "division_of_labor": [
@@ -13,7 +13,7 @@
   {
    "who": "피클",
    "role": "전 세계 판매처 계속 연결·개통·신규 발굴",
-   "desc": "175곳 DB 갱신(192곳 병합 포함), W-8BEN 등 1회 인증 안내, 신규 0원 판매처 발굴 → 7항목 검증 후 --add-store 편입"
+   "desc": "185곳 DB 갱신(192곳 병합 포함), W-8BEN 등 1회 인증 안내, 신규 0원 판매처 발굴 → 7항목 검증 후 --add-store 편입"
   },
   {
    "who": "세계 K2 앱",
@@ -35,18 +35,18 @@
  "kpi": {
   "acquired_books": 45,
   "catalog_master": 100,
-  "storefronts_total": 175,
-  "live_storefronts": 7,
-  "needs_1time_action_accounts": 8,
-  "needs_1time_action_storefronts": 13,
-  "upload_queue_total": 620,
+  "storefronts_total": 185,
+  "live_storefronts": 12,
+  "needs_1time_action_accounts": 17,
+  "needs_1time_action_storefronts": 22,
+  "upload_queue_total": 1248,
   "upload_queue_uploaded": 4,
-  "upload_queue_not_uploaded": 616,
-  "forbidden_hard_blocked": 7,
-  "blocked_or_paid": 34,
+  "upload_queue_not_uploaded": 1244,
+  "forbidden_hard_blocked": 8,
+  "blocked_or_paid": 37,
   "original_only": 1,
   "via_aggregator": 75,
-  "not_started": 14,
+  "not_started": 6,
   "needs_verification": 24,
   "merged_from_192": 90,
   "ebook_upload_api_stores": 2,
@@ -67,17 +67,17 @@
  "queue": {
   "by_upload_mode": {
    "api_ready": 45,
-   "browser_queue": 264,
-   "needs_1time_auth": 311,
+   "browser_queue": 487,
+   "needs_1time_auth": 716,
    "blocked": 0
   },
   "by_queue_state": {
    "ready_for_api": 0,
    "ready_for_next_day": 43,
-   "queued_browser": 253,
-   "needs_1time_auth": 218,
-   "waiting_asset": 88,
-   "needs_review_fix": 12,
+   "queued_browser": 387,
+   "needs_1time_auth": 404,
+   "waiting_asset": 389,
+   "needs_review_fix": 19,
    "uploaded": 4,
    "submitted_review": 2,
    "failed": 0,
@@ -85,26 +85,26 @@
   }
  },
  "stores_by_status": {
-  "needs_1time_action": 13,
-  "live_ready": 7,
-  "not_started": 14,
+  "needs_1time_action": 22,
+  "live_ready": 12,
+  "not_started": 6,
   "via_aggregator": 75,
-  "blocked_or_paid": 34,
-  "forbidden": 7,
+  "blocked_or_paid": 37,
+  "forbidden": 8,
   "original_only": 1,
   "needs_verification": 24
  },
  "stores_by_region": {
-  "KR": 20,
-  "JP": 18,
-  "CN_TW": 10,
-  "NA": 29,
+  "KR": 21,
+  "JP": 19,
+  "CN_TW": 11,
+  "NA": 30,
   "UK_AU_NZ": 10,
-  "EU": 27,
+  "EU": 28,
   "NORDICS_EE": 15,
   "LATAM_ME_IN_SEA": 21,
   "LIBRARY": 9,
-  "GLOBAL": 16
+  "GLOBAL": 21
  },
  "store_status_labels": {
   "live_ready": "LIVE — 계정 개통·무료·PD 허용. 즉시 업로드 가능",
@@ -193,12 +193,12 @@
     {
      "name": "classic_vol001_o_henry_kr.pdf",
      "kind": "pdf",
-     "bytes": 1642180
+     "bytes": 2069346
     },
     {
      "name": "cover_vol001_o_henry.png",
      "kind": "cover",
-     "bytes": 287363
+     "bytes": 314345
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -223,12 +223,12 @@
     {
      "name": "classic_vol002_poe_kr.pdf",
      "kind": "pdf",
-     "bytes": 1876493
+     "bytes": 2480842
     },
     {
      "name": "cover_vol002_poe.png",
      "kind": "cover",
-     "bytes": 404293
+     "bytes": 432785
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -253,12 +253,12 @@
     {
      "name": "classic_vol003_sherlock_kr.pdf",
      "kind": "pdf",
-     "bytes": 1689259
+     "bytes": 2251340
     },
     {
      "name": "cover_vol003_sherlock.png",
      "kind": "cover",
-     "bytes": 267698
+     "bytes": 305192
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -283,12 +283,12 @@
     {
      "name": "classic_vol004_maupassant_kr.pdf",
      "kind": "pdf",
-     "bytes": 3522456
+     "bytes": 4371167
     },
     {
      "name": "cover_vol004_maupassant.png",
      "kind": "cover",
-     "bytes": 580020
+     "bytes": 661886
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -313,12 +313,12 @@
     {
      "name": "classic_vol005_kafka_kr.pdf",
      "kind": "pdf",
-     "bytes": 2136364
+     "bytes": 2248162
     },
     {
      "name": "cover_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 143955
+     "bytes": 156749
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -343,12 +343,12 @@
     {
      "name": "고전명작_006권_안톤체호프_베스트단편선.pdf",
      "kind": "pdf",
-     "bytes": 3284566
+     "bytes": 4843172
     },
     {
      "name": "cover_vol006_chekhov.png",
      "kind": "cover",
-     "bytes": 1882585
+     "bytes": 2082488
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -371,14 +371,14 @@
    },
    "files": [
     {
-     "name": "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
+     "name": "고전명작_007권_오스카와일드단편선_해봄.pdf",
      "kind": "pdf",
-     "bytes": 1839393
+     "bytes": 2473332
     },
     {
      "name": "cover_vol007_wilde.png",
      "kind": "cover",
-     "bytes": 432726
+     "bytes": 480836
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -403,12 +403,12 @@
     {
      "name": "classic-vol008-jack-london-kr.pdf",
      "kind": "pdf",
-     "bytes": 1475504
+     "bytes": 2028312
     },
     {
      "name": "cover_vol008_jack_london.png",
      "kind": "cover",
-     "bytes": 319111
+     "bytes": 327779
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -433,12 +433,12 @@
     {
      "name": "classic-vol009-tolstoy-kr.pdf",
      "kind": "pdf",
-     "bytes": 1764870
+     "bytes": 3059174
     },
     {
      "name": "cover_vol009_tolstoy.png",
      "kind": "cover",
-     "bytes": 642065
+     "bytes": 706974
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -514,12 +514,12 @@
     {
      "name": "classic_vol011_dostoevsky_kr.pdf",
      "kind": "pdf",
-     "bytes": 2001437
+     "bytes": 2906659
     },
     {
      "name": "cover_vol011_dostoevsky.png",
      "kind": "cover",
-     "bytes": 505052
+     "bytes": 550152
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -544,12 +544,12 @@
     {
      "name": "classic_vol012_hgwells_kr.pdf",
      "kind": "pdf",
-     "bytes": 2860940
+     "bytes": 3408305
     },
     {
      "name": "cover_vol012_hgwells.png",
      "kind": "cover",
-     "bytes": 551886
+     "bytes": 630772
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -574,12 +574,12 @@
     {
      "name": "classic_vol013_lovecraft_kr.pdf",
      "kind": "pdf",
-     "bytes": 2604179
+     "bytes": 2761949
     },
     {
      "name": "cover_vol013_lovecraft.png",
      "kind": "cover",
-     "bytes": 200132
+     "bytes": 217483
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -604,12 +604,12 @@
     {
      "name": "classic_vol014_stevenson_kr.pdf",
      "kind": "pdf",
-     "bytes": 1565018
+     "bytes": 2078400
     },
     {
      "name": "cover_vol014_stevenson.png",
      "kind": "cover",
-     "bytes": 288597
+     "bytes": 315918
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -634,12 +634,12 @@
     {
      "name": "classic_vol015_hawthorne_kr.pdf",
      "kind": "pdf",
-     "bytes": 1711957
+     "bytes": 2331408
     },
     {
      "name": "cover_vol015_hawthorne.png",
      "kind": "cover",
-     "bytes": 368035
+     "bytes": 428616
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -664,12 +664,12 @@
     {
      "name": "classic_vol016_verne_kr.pdf",
      "kind": "pdf",
-     "bytes": 1869584
+     "bytes": 2822376
     },
     {
      "name": "cover_vol016_verne.png",
      "kind": "cover",
-     "bytes": 745872
+     "bytes": 752977
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -694,12 +694,12 @@
     {
      "name": "classic_vol017_akutagawa_kr.pdf",
      "kind": "pdf",
-     "bytes": 4010709
+     "bytes": 4949817
     },
     {
      "name": "cover_vol017_akutagawa.png",
      "kind": "cover",
-     "bytes": 2953446
+     "bytes": 3051663
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -724,12 +724,12 @@
     {
      "name": "classic_vol018_gogol_kr.pdf",
      "kind": "pdf",
-     "bytes": 1331011
+     "bytes": 1645707
     },
     {
      "name": "cover_vol018_gogol.png",
      "kind": "cover",
-     "bytes": 136431
+     "bytes": 147570
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -754,12 +754,12 @@
     {
      "name": "classic_vol019_pushkin_turgenev_kr.pdf",
      "kind": "pdf",
-     "bytes": 3699294
+     "bytes": 6630295
     },
     {
      "name": "cover_vol019_pushkin_turgenev.png",
      "kind": "cover",
-     "bytes": 2182125
+     "bytes": 2368664
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -784,12 +784,12 @@
     {
      "name": "classic_vol020_saki_mansfield_kr.pdf",
      "kind": "pdf",
-     "bytes": 4261748
+     "bytes": 5782409
     },
     {
      "name": "cover_vol020_saki_mansfield.png",
      "kind": "cover",
-     "bytes": 1659672
+     "bytes": 1656100
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -814,12 +814,12 @@
     {
      "name": "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
      "kind": "pdf",
-     "bytes": 1277536
+     "bytes": 2009317
     },
     {
      "name": "cover_en_vol004_maupassant.png",
      "kind": "cover",
-     "bytes": 471495
+     "bytes": 472941
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -844,12 +844,12 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 1401411
+     "bytes": 2067753
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 515313
+     "bytes": 549722
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -874,12 +874,12 @@
     {
      "name": "classic-vol021-chesterton-kr.pdf",
      "kind": "pdf",
-     "bytes": 2347994
+     "bytes": 2488129
     },
     {
      "name": "classic-vol021-chesterton-kr-cover.png",
      "kind": "cover",
-     "bytes": 184394
+     "bytes": 190129
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -904,12 +904,12 @@
     {
      "name": "classic-vol022-leblanc-kr.pdf",
      "kind": "pdf",
-     "bytes": 1647964
+     "bytes": 2546998
     },
     {
      "name": "classic-vol022-leblanc-kr-cover.png",
      "kind": "cover",
-     "bytes": 468741
+     "bytes": 519488
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -934,12 +934,12 @@
     {
      "name": "classic-vol023-alcott-burnett-kr.pdf",
      "kind": "pdf",
-     "bytes": 1543173
+     "bytes": 2108203
     },
     {
      "name": "cover_vol023_alcott_burnett.png",
      "kind": "cover",
-     "bytes": 295286
+     "bytes": 320411
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -964,12 +964,12 @@
     {
      "name": "고전명작_024권_마크트웨인단편선.pdf",
      "kind": "pdf",
-     "bytes": 2428667
+     "bytes": 2595192
     },
     {
      "name": "cover_vol024_twain_300dpi.png",
      "kind": "cover",
-     "bytes": 253470
+     "bytes": 261130
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -994,12 +994,12 @@
     {
      "name": "classic-vol026-seton-kipling-kr.pdf",
      "kind": "pdf",
-     "bytes": 2177210
+     "bytes": 2927139
     },
     {
      "name": "classic-vol026-seton-kipling-kr-cover.png",
      "kind": "cover",
-     "bytes": 483560
+     "bytes": 503705
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1024,12 +1024,12 @@
     {
      "name": "classic-vol027-collins-lefanu-kr.pdf",
      "kind": "pdf",
-     "bytes": 1192856
+     "bytes": 2630338
     },
     {
      "name": "cover_vol027.png",
      "kind": "cover",
-     "bytes": 775045
+     "bytes": 836293
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1054,12 +1054,12 @@
     {
      "name": "고전명작_028권_헨리제임스_심리고스트단편선.pdf",
      "kind": "pdf",
-     "bytes": 2089397
+     "bytes": 2456167
     },
     {
      "name": "고전명작_028권_헨리제임스_표지.png",
      "kind": "cover",
-     "bytes": 152178
+     "bytes": 164914
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1084,12 +1084,12 @@
     {
      "name": "classic_vol029_kleist_hoffmann_kr.pdf",
      "kind": "pdf",
-     "bytes": 2006629
+     "bytes": 2985723
     },
     {
      "name": "cover_vol029_a5_300dpi.png",
      "kind": "cover",
-     "bytes": 714336
+     "bytes": 771157
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1114,12 +1114,12 @@
     {
      "name": "classic-vol030-james-blackwood-kr.pdf",
      "kind": "pdf",
-     "bytes": 1436213
+     "bytes": 3901629
     },
     {
      "name": "cover_vol030_james_blackwood_kr.png",
      "kind": "cover",
-     "bytes": 1226638
+     "bytes": 1361835
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1142,14 +1142,14 @@
    },
    "files": [
     {
-     "name": "grimm_vol032_webtoolmarket.pdf",
+     "name": "grimm_vol032_haebom.pdf",
      "kind": "pdf",
-     "bytes": 2309640
+     "bytes": 2613670
     },
     {
      "name": "cover_vol032_grimm_300dpi.png",
      "kind": "cover",
-     "bytes": 308297
+     "bytes": 350303
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1174,12 +1174,12 @@
     {
      "name": "classic-vol033-bierce-jacobs-kr.pdf",
      "kind": "pdf",
-     "bytes": 2376163
+     "bytes": 2536115
     },
     {
      "name": "classic-vol033-bierce-jacobs-kr-cover.png",
      "kind": "cover",
-     "bytes": 170366
+     "bytes": 181009
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1204,12 +1204,12 @@
     {
      "name": "daudet_merimee_vol037.pdf",
      "kind": "pdf",
-     "bytes": 1413627
+     "bytes": 1867195
     },
     {
      "name": "cover_vol037_daudet_merimee.png",
      "kind": "cover",
-     "bytes": 289172
+     "bytes": 315981
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1234,12 +1234,12 @@
     {
      "name": "고전명작_038권_어빙헤일_미국초기고전단편선.pdf",
      "kind": "pdf",
-     "bytes": 1172580
+     "bytes": 1498849
     },
     {
      "name": "cover_vol038_irving_hale.png",
      "kind": "cover",
-     "bytes": 164606
+     "bytes": 172298
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1264,12 +1264,12 @@
     {
      "name": "classic-vol039-wharton-chopin-kr.pdf",
      "kind": "pdf",
-     "bytes": 1769883
+     "bytes": 2236924
     },
     {
      "name": "cover-vol039-wharton-chopin-kr.png",
      "kind": "cover",
-     "bytes": 235824
+     "bytes": 265368
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1294,12 +1294,12 @@
     {
      "name": "classic-vol040-soseki-kr.pdf",
      "kind": "pdf",
-     "bytes": 1162437
+     "bytes": 2108358
     },
     {
      "name": "classic-vol040-soseki-kr-cover.png",
      "kind": "cover",
-     "bytes": 443328
+     "bytes": 459664
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1324,12 +1324,12 @@
     {
      "name": "classic-vol041-gilman-jewett-kr.pdf",
      "kind": "pdf",
-     "bytes": 2576984
+     "bytes": 3511960
     },
     {
      "name": "classic-vol041-gilman-jewett-kr-cover.png",
      "kind": "cover",
-     "bytes": 578669
+     "bytes": 588158
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1354,12 +1354,12 @@
     {
      "name": "classic_vol042_andreyev_gorky_kr.pdf",
      "kind": "pdf",
-     "bytes": 2440773
+     "bytes": 6251156
     },
     {
      "name": "cover_vol042_andreyev_gorky_a5_300dpi.png",
      "kind": "cover",
-     "bytes": 498763
+     "bytes": 581566
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1384,12 +1384,12 @@
     {
      "name": "고전명작043_타고르_인도서정단편선.pdf",
      "kind": "pdf",
-     "bytes": 1568475
+     "bytes": 2318355
     },
     {
      "name": "고전명작043_타고르_인도서정단편선_cover.png",
      "kind": "cover",
-     "bytes": 462309
+     "bytes": 522390
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1414,12 +1414,12 @@
     {
      "name": "이솝_우화_완역_해설_60선.pdf",
      "kind": "pdf",
-     "bytes": 2777292
+     "bytes": 3811793
     },
     {
      "name": "cover_vol044_aesop_kr.png",
      "kind": "cover",
-     "bytes": 548295
+     "bytes": 567599
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1444,12 +1444,12 @@
     {
      "name": "classic-vol046-balzac-zola-kr.pdf",
      "kind": "pdf",
-     "bytes": 2094717
+     "bytes": 3938221
     },
     {
      "name": "classic-vol046-cover.png",
      "kind": "cover",
-     "bytes": 850667
+     "bytes": 905308
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1474,12 +1474,12 @@
     {
      "name": "classic-vol047-bunin-kuprin-kr.pdf",
      "kind": "pdf",
-     "bytes": 1815595
+     "bytes": 2338057
     },
     {
      "name": "cover_vol047_bunin_kuprin.png",
      "kind": "cover",
-     "bytes": 350402
+     "bytes": 402638
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1504,12 +1504,12 @@
     {
      "name": "virginia_woolf_early_short_stories_vol048.pdf",
      "kind": "pdf",
-     "bytes": 1982273
+     "bytes": 1955056
     },
     {
      "name": "virginia_woolf_early_short_stories_vol048_cover_300dpi.png",
      "kind": "cover",
-     "bytes": 318910
+     "bytes": 324104
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1534,12 +1534,12 @@
     {
      "name": "classic-vol049-lawrence-hardy-kr.pdf",
      "kind": "pdf",
-     "bytes": 3146131
+     "bytes": 7078390
     },
     {
      "name": "classic-vol049-lawrence-hardy-kr-cover.png",
      "kind": "cover",
-     "bytes": 1607830
+     "bytes": 3345947
     },
     {
      "name": "01_부크크_유페이퍼_크몽_등록원고.md",
@@ -1557,14 +1557,14 @@
  },
  "scale_plan": {
   "target_books": 10000,
-  "queueable_stores_per_book": 14,
+  "queueable_stores_per_book": 28,
   "math": {
-   "all_store_combos_10000x85": 1750000,
-   "queueable_combos_10000x11": 140000,
+   "all_store_combos_10000x85": 1850000,
+   "queueable_combos_10000x11": 280000,
    "catalog_shards_at_10000": "100 files × 100 books (≈80~100KB each) + index.json",
-   "queue_shards_at_10000": "70 files × 2,000 items (≈1.8MB each)",
+   "queue_shards_at_10000": "140 files × 2,000 items (≈1.8MB each)",
    "listings_at_10000": "10,000 files × ≈45~55KB ≈ 450MB — 활성 큐 책만 생성·지연 로드, 100권 단위 샤드로 묶으면 ≈100파일",
-   "stores_json": "175 → ≤300 rows (≈0.6MB max)",
+   "stores_json": "185 → ≤300 rows (≈0.6MB max)",
    "page_initial_load": "summary.json + stores.json + upload-queue.json(현재 1샤드) — 카탈로그·리스팅은 지연 로드"
   },
   "shard_rule": "catalog/index.json + catalog/batch_XX.json / 큐 2,000행 샤드 / 완료분 queue/archive/YYYY-MM.jsonl"

@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 140쪽 · 2,576,984 B · sha256 6bb804e6ad7dd74a… · 추출 96,299자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 140쪽 · 3,511,960 B · sha256 9327c0e4fe201b8c… · 추출 96,299자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 3,511,960 B · 표지 588,158 B (쪽수 동일).",
  "page_count_verified": 140,
  "files": [
   {
    "kind": "pdf",
    "name": "classic-vol041-gilman-jewett-kr.pdf",
    "workspace_path": "deliverables/classics-100/vol041-gilman-jewett/extracted/classic-vol041-gilman-jewett-kr.pdf",
-   "bytes": 2576984,
-   "sha256": "6bb804e6ad7dd74a7813c9c7484a5f82a83e6d198c5f088877c51b4c0d7a511d",
+   "bytes": 3511960,
+   "sha256": "9327c0e4fe201b8cadcebad681e94ddaff3b21712066ac2f425899ba90c75fbb",
    "available": true,
    "public_path": null,
    "pages": 140,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "classic-vol041-gilman-jewett-kr-cover.png",
    "workspace_path": "deliverables/classics-100/vol041-gilman-jewett/extracted/classic-vol041-gilman-jewett-kr-cover.png",
-   "bytes": 578669,
-   "sha256": "f4b6fa98054cd2b021ce924b895dad8c379a677e30873d05e6ae5489d7cd18c9",
+   "bytes": 588158,
+   "sha256": "190ba097de91b3ddd4300e232bbf4d387d826a77750c4e7b159d49fa71eaa6dd",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "classic-vol041-gilman-jewett-kr.pdf",
     "classic-vol041-gilman-jewett-kr-cover.png"
    ],
-   "note": "국문 PDF 140쪽(2,576,984 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 140쪽(3,511,960 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol041-gilman-jewett-en",

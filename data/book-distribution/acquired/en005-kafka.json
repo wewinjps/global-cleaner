@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 120쪽 · 1,401,411 B · sha256 051785acbef81e40… · 추출 135,404자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 120쪽 · 2,067,753 B · sha256 6ed9624d422bb248… · 추출 135,404자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,067,753 B · 표지 549,722 B (쪽수 동일).",
  "page_count_verified": 120,
  "files": [
   {
    "kind": "pdf",
    "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
    "workspace_path": "deliverables/classics-100/en005-kafka/extracted/Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
-   "bytes": 1401411,
-   "sha256": "051785acbef81e40000da3a2973f14cb4936587d4b737b1ddde3c97c09771ffd",
+   "bytes": 2067753,
+   "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca",
    "available": true,
    "public_path": null,
    "pages": 120,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "cover_en_vol005_kafka.png",
    "workspace_path": "deliverables/classics-100/en005-kafka/extracted/cover_en_vol005_kafka.png",
-   "bytes": 515313,
-   "sha256": "89b5c566d086caab2d8782d901405cd662e27bf115c54f1f7e6f3a95fb49d2f2",
+   "bytes": 549722,
+   "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
     "cover_en_vol005_kafka.png"
    ],
-   "note": "영문 PDF 120쪽(1,401,411 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "영문 PDF 120쪽(2,067,753 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "en005-kafka-audio",

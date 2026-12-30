@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 139쪽 · 1,543,173 B · sha256 c7cd6a81ed0d1ff1… · 추출 132,689자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 139쪽 · 2,108,203 B · sha256 da7d806a344114c5… · 추출 132,689자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,108,203 B · 표지 320,411 B (쪽수 동일).",
  "page_count_verified": 139,
  "files": [
   {
    "kind": "pdf",
    "name": "classic-vol023-alcott-burnett-kr.pdf",
    "workspace_path": "deliverables/classics-100/vol023-alcott-burnett/extracted/classic-vol023-alcott-burnett-kr.pdf",
-   "bytes": 1543173,
-   "sha256": "c7cd6a81ed0d1ff1190744e68864db6c8a69ab716084512bdb4a7eb6f0819ade",
+   "bytes": 2108203,
+   "sha256": "da7d806a344114c5deac2c468f4e564f3463b8e695737513dba63283b932ec71",
    "available": true,
    "public_path": null,
    "pages": 139,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "cover_vol023_alcott_burnett.png",
    "workspace_path": "deliverables/classics-100/vol023-alcott-burnett/extracted/cover_vol023_alcott_burnett.png",
-   "bytes": 295286,
-   "sha256": "d256f346ba41063da75103e281d4d6b9dc35eba8ff48f7ba4b49ab920ede46d3",
+   "bytes": 320411,
+   "sha256": "91545c556ab3042e73219579f9aaa45189f53093c7fae254bad7ae089afd215d",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "classic-vol023-alcott-burnett-kr.pdf",
     "cover_vol023_alcott_burnett.png"
    ],
-   "note": "국문 PDF 139쪽(1,543,173 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 139쪽(2,108,203 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol023-alcott-burnett-en",

@@ -25,7 +25,7 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 124쪽 · 1,331,011 B · sha256 bd85df4ab9d158af… · 추출 92,830자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(12항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 124쪽 · 1,645,707 B · sha256 1db6a18fd55cf129… · 추출 92,830자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(12항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 1,645,707 B · 표지 147,570 B (쪽수 동일).",
  "page_count_verified": 124,
  "price": {
   "tier": "standard",
@@ -41,8 +41,8 @@
    "kind": "pdf",
    "name": "classic_vol018_gogol_kr.pdf",
    "workspace_path": "deliverables/classics-100/vol018-gogol/extracted/classic_vol018_gogol_kr.pdf",
-   "bytes": 1331011,
-   "sha256": "bd85df4ab9d158af9cb44733200362594b8ff5cafba81d970153a0fef8761e49",
+   "bytes": 1645707,
+   "sha256": "1db6a18fd55cf1297f62b64976c6c9ab4bc8708506093c407c21ec00e784ebd1",
    "available": true,
    "public_path": null,
    "pages": 124,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol018_gogol.png",
    "workspace_path": "deliverables/classics-100/vol018-gogol/extracted/cover_vol018_gogol.png",
-   "bytes": 136431,
-   "sha256": "736b8bb24cdc000c8e28bd24da289121cb91719da07d001b73ccfcbe7abe60ce",
+   "bytes": 147570,
+   "sha256": "01de22154f9025f9cb991c923f45c864fc106973763e043a5c1fe362ed0ab83f",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -82,7 +82,7 @@
     "classic_vol018_gogol_kr.pdf",
     "cover_vol018_gogol.png"
    ],
-   "note": "국문 PDF 124쪽(1,331,011 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 124쪽(1,645,707 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol018-gogol-en",

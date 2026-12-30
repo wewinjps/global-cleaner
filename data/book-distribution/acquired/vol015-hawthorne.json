@@ -25,7 +25,7 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 135쪽 · 1,711,957 B · sha256 147fbdc0ade50c2a… · 추출 115,923자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(9항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 135쪽 · 2,331,408 B · sha256 a2fefe040d68c0a1… · 추출 115,923자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(9항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,331,408 B · 표지 428,616 B (쪽수 동일).",
  "page_count_verified": 135,
  "price": {
   "tier": "standard",
@@ -41,8 +41,8 @@
    "kind": "pdf",
    "name": "classic_vol015_hawthorne_kr.pdf",
    "workspace_path": "deliverables/classics-100/vol015-hawthorne/extracted/classic_vol015_hawthorne_kr.pdf",
-   "bytes": 1711957,
-   "sha256": "147fbdc0ade50c2a9f0b62698a2f98ae1a27afce786b3f144df9b15a24442df2",
+   "bytes": 2331408,
+   "sha256": "a2fefe040d68c0a112ac7cb0707cb7eef4d3860ad2f828a1094f97a699b924cc",
    "available": true,
    "public_path": null,
    "pages": 135,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol015_hawthorne.png",
    "workspace_path": "deliverables/classics-100/vol015-hawthorne/extracted/cover_vol015_hawthorne.png",
-   "bytes": 368035,
-   "sha256": "707e15491aa3c8859afe3a40b35f734ef02695773d0ea0e6ccc4fd19f75f77b8",
+   "bytes": 428616,
+   "sha256": "b7eab9f7c3bc3b8a4db80e581a22d2171259a779a227b69627f4f880d61e3083",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -82,7 +82,7 @@
     "classic_vol015_hawthorne_kr.pdf",
     "cover_vol015_hawthorne.png"
    ],
-   "note": "국문 PDF 135쪽(1,711,957 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 135쪽(2,331,408 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol015-hawthorne-en",

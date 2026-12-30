@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 123쪽 · 1,436,213 B · sha256 6486a514e7106720… · 추출 57,056자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 123쪽 · 3,901,629 B · sha256 43816fd128c4777c… · 추출 57,056자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 3,901,629 B · 표지 1,361,835 B (쪽수 동일).",
  "page_count_verified": 123,
  "files": [
   {
    "kind": "pdf",
    "name": "classic-vol030-james-blackwood-kr.pdf",
    "workspace_path": "deliverables/classics-100/vol030-james-blackwood/extracted/classic-vol030-james-blackwood-kr.pdf",
-   "bytes": 1436213,
-   "sha256": "6486a514e710672078292b8948eb0309649c3d8a73af52bfad727ae8062ccd95",
+   "bytes": 3901629,
+   "sha256": "43816fd128c4777c2c0817e2850a1faa6f8fa754b3e7960534e07ba8d1d64525",
    "available": true,
    "public_path": null,
    "pages": 123,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "cover_vol030_james_blackwood_kr.png",
    "workspace_path": "deliverables/classics-100/vol030-james-blackwood/extracted/cover_vol030_james_blackwood_kr.png",
-   "bytes": 1226638,
-   "sha256": "4e80510fd04f530ceada86dfba26739453462deea8b32c9f1bc7948558e8db14",
+   "bytes": 1361835,
+   "sha256": "ab02909384e45ca3880ed91b67a3b7fcd4ecb649bfe14c5311d8e3fed96c41b8",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "classic-vol030-james-blackwood-kr.pdf",
     "cover_vol030_james_blackwood_kr.png"
    ],
-   "note": "국문 PDF 123쪽(1,436,213 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 123쪽(3,901,629 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol030-james-blackwood-en",

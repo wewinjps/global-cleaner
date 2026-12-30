@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T04:49:15+09:00",
+ "generated_at": "2026-12-30T11:05:19+09:00",
  "source": {
   "pack": "deliverables/classics-100/extracted/classics-100-master-catalog/classics_100_catalog.csv",
   "tracker": "deliverables/classics-100/TRACKER.md",
@@ -3439,7 +3439,7 @@
    "pd_statement_en": "Public Domain: O. Henry (William Sydney Porter, 1862–1910) died in 1910 and his works are in the public domain. This Korean translation is fresh, based only on verified public-domain English sources; no existing Korean translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "v2 수정본 실측 재검수 PASS(2026-12-29): p.5 차례 점선 CSS 정렬 정상 · p.132 판권지 word-break: keep-all 정상. PDF 132쪽 · 1,642,180 B · sha256 438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada · □/U+FFFD 0건 · PII 0건.",
+   "review_note": "v2 수정본 실측 재검수 PASS(2026-12-29): p.5 차례 점선 CSS 정렬 정상 · p.132 판권지 word-break: keep-all 정상. PDF 132쪽 · 2,069,346 B · sha256 5a9267070a00edf31f0882d901b5b6b67063b98e58dbf458a5802be145aae668 · □/U+FFFD 0건 · PII 0건. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,069,346 B · 표지 314,345 B (쪽수 동일).",
    "page_count_verified": 132,
    "price": {
     "tier": "standard",
@@ -3457,8 +3457,8 @@
      "kind": "pdf",
      "name": "classic_vol001_o_henry_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol001-o-henry/v2-fixed/extracted/classic_vol001_o_henry_kr.pdf",
-     "bytes": 1642180,
-     "sha256": "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada",
+     "bytes": 2069346,
+     "sha256": "5a9267070a00edf31f0882d901b5b6b67063b98e58dbf458a5802be145aae668",
      "available": true,
      "public_path": null,
      "pages": 132,
@@ -3469,8 +3469,8 @@
      "kind": "cover",
      "name": "cover_vol001_o_henry.png",
      "workspace_path": "deliverables/classics-100/vol001-o-henry/v2-fixed/extracted/cover_vol001_o_henry.png",
-     "bytes": 287363,
-     "sha256": "7e256f968ac83859893563bed4ba7bd7fa6bdff6ee37ea8edadfb8a6c74e8ab5",
+     "bytes": 314345,
+     "sha256": "af2352ad3d09ec1e7ddc99d25a6d5bf1f9a184d19e874b0795bd3de1a82b5f3b",
      "available": true,
      "public_path": null,
      "dimensions": "1481x2102",
@@ -3499,7 +3499,7 @@
       "classic_vol001_o_henry_kr.pdf",
       "cover_vol001_o_henry.png"
      ],
-     "note": "v2 수정본 확보: 국문 PDF 132쪽(1,642,180 B) + 표지 PNG. 검수 PASS(p.5 차례 점선·p.132 판권지 수정 확인)."
+     "note": "v2 수정본 확보: 국문 PDF 132쪽(2,069,346 B) + 표지 PNG. 검수 PASS(p.5 차례 점선·p.132 판권지 수정 확인)."
     },
     {
      "edition_id": "vol001-o-henry-en",
@@ -3769,13 +3769,13 @@
    "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
    "publisher_brand": "해봄",
    "ai_assisted": true,
-   "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 영문 퍼블릭 도메인 원문과의 철저한 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 웹툴마켓에서 제작했습니다.",
+   "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 영문 퍼블릭 도메인 원문과의 철저한 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 해봄에서 제작했습니다.",
    "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
    "pd_statement_ko": "원작자 에드거 앨런 포(Edgar Allan Poe, 1809–1849)는 1849년 별세하여 대한민국 저작권법 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 검증된 영문 PD 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
    "pd_statement_en": "Public Domain: Edgar Allan Poe (1809–1849) died in 1849; all eight stories were first published between 1839 and 1846 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (Wikisource); no existing Korean translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 136쪽 · 1,876,493 B · sha256 7ce3887bd1b514f9… · 추출 86,067자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 136쪽 · 2,480,842 B · sha256 320309556a80b5a0… · 추출 86,067자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,480,842 B · 표지 432,785 B (쪽수 동일).",
    "page_count_verified": 136,
    "price": {
     "tier": "standard",
@@ -3791,8 +3791,8 @@
      "kind": "pdf",
      "name": "classic_vol002_poe_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol002-poe/extracted/classic_vol002_poe_kr.pdf",
-     "bytes": 1876493,
-     "sha256": "7ce3887bd1b514f9d95b199f7223f5ae7865dfbbef4766f4656daeb2d037c774",
+     "bytes": 2480842,
+     "sha256": "320309556a80b5a01a208b0dc829f57a44e4b3a2bac23d2dcefb3d7a93d2f9e4",
      "available": true,
      "public_path": null,
      "pages": 136,
@@ -3803,8 +3803,8 @@
      "kind": "cover",
      "name": "cover_vol002_poe.png",
      "workspace_path": "deliverables/classics-100/vol002-poe/extracted/cover_vol002_poe.png",
-     "bytes": 404293,
-     "sha256": "f46c568edef9691f73aed17e3fdb9fe337f1c70a52ef82f5834a6b7650c6f471",
+     "bytes": 432785,
+     "sha256": "511c9aef23461a8b82e35ebea3fd0d4ddb5139ecd05dc44bc5de19067a0124f1",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -3832,7 +3832,7 @@
       "classic_vol002_poe_kr.pdf",
       "cover_vol002_poe.png"
      ],
-     "note": "국문 PDF 136쪽(1,876,493 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 136쪽(2,480,842 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol002-poe-en",
@@ -4076,7 +4076,7 @@
    "pd_statement_en": "Public Domain: Arthur Conan Doyle (1859–1930) died in 1930; all five stories were first published in 1891–1892 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (1892 Harper & Brothers edition, The Strand Magazine via Wikisource).",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 176쪽 · 1,689,259 B · sha256 3955691b666706c5… · 추출 124,243자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(5편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 176쪽 · 2,251,340 B · sha256 b659b8540fc3f28a… · 추출 124,243자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(5편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,251,340 B · 표지 305,192 B (쪽수 동일).",
    "page_count_verified": 176,
    "price": {
     "tier": "featured",
@@ -4092,8 +4092,8 @@
      "kind": "pdf",
      "name": "classic_vol003_sherlock_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol003-sherlock/extracted/classic_vol003_sherlock_kr.pdf",
-     "bytes": 1689259,
-     "sha256": "3955691b666706c57c150f2a8ed3f02205f61f5e35a6d6d12d244a2ec98cb597",
+     "bytes": 2251340,
+     "sha256": "b659b8540fc3f28aa073fb979a5e71babdacb8895802d6308f481e3be010a97d",
      "available": true,
      "public_path": null,
      "pages": 176,
@@ -4104,8 +4104,8 @@
      "kind": "cover",
      "name": "cover_vol003_sherlock.png",
      "workspace_path": "deliverables/classics-100/vol003-sherlock/extracted/cover_vol003_sherlock.png",
-     "bytes": 267698,
-     "sha256": "2e4541c461d73d91117f15fc1dac05cc25b23de6c94a5c46c1d1d34a816ee910",
+     "bytes": 305192,
+     "sha256": "ec4cb2507e57649d793983aef7e97fa446629655e2586f978cfee03c00054ef8",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -4133,7 +4133,7 @@
       "classic_vol003_sherlock_kr.pdf",
       "cover_vol003_sherlock.png"
      ],
-     "note": "국문 PDF 176쪽(1,689,259 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 176쪽(2,251,340 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol003-sherlock-en",
@@ -4329,13 +4329,13 @@
    "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
    "publisher_brand": "해봄",
    "ai_assisted": true,
-   "ai_disclosure_ko": "본 도서는 검증된 퍼블릭 도메인 영문 원문을 바탕으로 인공지능(AI) 보조 번역 기술을 활용하여 초역을 작성한 뒤, 문맥·어조·고유명사·한국어 어문 규범을 면밀히 검토하고 다듬어 편집한 웹툴마켓 오리지널 한국어 완역본입니다.",
+   "ai_disclosure_ko": "본 도서는 검증된 퍼블릭 도메인 영문 원문을 바탕으로 인공지능(AI) 보조 번역 기술을 활용하여 초역을 작성한 뒤, 문맥·어조·고유명사·한국어 어문 규범을 면밀히 검토하고 다듬어 편집한 해봄 오리지널 한국어 완역본입니다.",
    "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
    "pd_statement_ko": "원작자 기 드 모파상(Guy de Maupassant, 1850–1893)은 1893년 타계하여 대한민국 저작권법(사후 70년) 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 검증된 영문 PD 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
    "pd_statement_en": "Public Domain: Guy de Maupassant (1850–1893) died in 1893; all seven stories were first published between 1879 and 1887 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (Wikisource, Project Gutenberg).",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 163쪽 · 3,522,456 B · sha256 cc000488bf6a1f4b… · 추출 111,798자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(7편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 163쪽 · 4,371,167 B · sha256 a4ef194d0a2c2004… · 추출 111,798자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(7편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 4,371,167 B · 표지 661,886 B (쪽수 동일).",
    "page_count_verified": 163,
    "price": {
     "tier": "featured",
@@ -4351,8 +4351,8 @@
      "kind": "pdf",
      "name": "classic_vol004_maupassant_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol004-maupassant/extracted/classic_vol004_maupassant_kr.pdf",
-     "bytes": 3522456,
-     "sha256": "cc000488bf6a1f4b3d62bfd6a7f0e19144f2fec13abd74b637ca6b1dd25b2f47",
+     "bytes": 4371167,
+     "sha256": "a4ef194d0a2c20042d59cb91e87e833d575e7679bf8edb2096fcd65442f9c5e3",
      "available": true,
      "public_path": null,
      "pages": 163,
@@ -4363,8 +4363,8 @@
      "kind": "cover",
      "name": "cover_vol004_maupassant.png",
      "workspace_path": "deliverables/classics-100/vol004-maupassant/extracted/cover_vol004_maupassant.png",
-     "bytes": 580020,
-     "sha256": "ed7a877698b7f3e5dfddf857882f79cf068ec2b0e44328dc67ae4ff9d18ad737",
+     "bytes": 661886,
+     "sha256": "0fe4259b2cb719fa17efa61dac5e55e6a08bef82b02b11f092c226fefe069557",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -4392,7 +4392,7 @@
       "classic_vol004_maupassant_kr.pdf",
       "cover_vol004_maupassant.png"
      ],
-     "note": "국문 PDF 163쪽(3,522,456 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 163쪽(4,371,167 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol004-maupassant-en",
@@ -4617,7 +4617,7 @@
    "pd_statement_en": "Public Domain: Franz Kafka (1883–1924) died in 1924; all six works were first published between 1913 and 1922 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on the German original texts (de.wikisource.org); no existing Korean translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 118쪽 · 2,136,364 B · sha256 657457bcd0e22a27… · 추출 88,861자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(6편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 118쪽 · 2,248,162 B · sha256 8dbd6efddf921f72… · 추출 88,861자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(6편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,248,162 B · 표지 156,749 B (쪽수 동일).",
    "page_count_verified": 118,
    "price": {
     "tier": "standard",
@@ -4633,8 +4633,8 @@
      "kind": "pdf",
      "name": "classic_vol005_kafka_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol005-kafka/extracted/classic_vol005_kafka_kr.pdf",
-     "bytes": 2136364,
-     "sha256": "657457bcd0e22a2736cf8cf99836887f2e49cd8a3e1b9d03c11aa712520330f8",
+     "bytes": 2248162,
+     "sha256": "8dbd6efddf921f72657d6b230e8f110c37cfd065b8283b12596b2e5a667e6b47",
      "available": true,
      "public_path": null,
      "pages": 118,
@@ -4645,8 +4645,8 @@
      "kind": "cover",
      "name": "cover_vol005_kafka.png",
      "workspace_path": "deliverables/classics-100/vol005-kafka/extracted/cover_vol005_kafka.png",
-     "bytes": 143955,
-     "sha256": "8b60c65320a7ef92c32f796def15ce7d639dbe54e87bf87804e8c0adc76264f9",
+     "bytes": 156749,
+     "sha256": "0ccde9f43fef9b07c16cb9cf75b342be14fb4f286af2d5849496f0bac23ac544",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -4674,7 +4674,7 @@
       "classic_vol005_kafka_kr.pdf",
       "cover_vol005_kafka.png"
      ],
-     "note": "국문 PDF 118쪽(2,136,364 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 118쪽(2,248,162 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol005-kafka-en",
@@ -4887,7 +4887,7 @@
    "pd_statement_en": "Public Domain: Anton Chekhov (1860–1904) died in 1904; all eight stories were first published between 1883 and 1899 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on verified public-domain English sources (Project Gutenberg, Wikisource).",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 104쪽 · 3,284,566 B · sha256 3de722c0d7f770f4… · 추출 62,403자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 104쪽 · 4,843,172 B · sha256 24001cce2705f535… · 추출 62,403자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 4,843,172 B · 표지 2,082,488 B (쪽수 동일).",
    "page_count_verified": 104,
    "price": {
     "tier": "standard",
@@ -4903,8 +4903,8 @@
      "kind": "pdf",
      "name": "고전명작_006권_안톤체호프_베스트단편선.pdf",
      "workspace_path": "deliverables/classics-100/vol006-chekhov/extracted/고전명작_006권_안톤체호프_베스트단편선.pdf",
-     "bytes": 3284566,
-     "sha256": "3de722c0d7f770f4bc7f2cefd67249403ff2ebda8dc36e10b306ece8366d479c",
+     "bytes": 4843172,
+     "sha256": "24001cce2705f535f07a88276b84b97ba696ee8371c0b1a5692a0e543d025f5e",
      "available": true,
      "public_path": null,
      "pages": 104,
@@ -4915,8 +4915,8 @@
      "kind": "cover",
      "name": "cover_vol006_chekhov.png",
      "workspace_path": "deliverables/classics-100/vol006-chekhov/extracted/cover_vol006_chekhov.png",
-     "bytes": 1882585,
-     "sha256": "8ff30375f58a307a8f0eac6919cd309f80d027d5c375017626354928c457349b",
+     "bytes": 2082488,
+     "sha256": "494cde4ca7b2b98e2776a10a8af94a48fd2486d3d57152314e2cd403c2417993",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -4944,7 +4944,7 @@
       "고전명작_006권_안톤체호프_베스트단편선.pdf",
       "cover_vol006_chekhov.png"
      ],
-     "note": "국문 PDF 104쪽(3,284,566 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 104쪽(4,843,172 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol006-chekhov-en",
@@ -5190,7 +5190,7 @@
    "pd_statement_en": "Public Domain: Oscar Wilde (1854–1900) died in 1900; all seven tales were first published in 1887–1888 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on verified public-domain English sources (Wikisource, Project Gutenberg #14522).",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 124쪽 · 1,839,393 B · sha256 3070290bfc853485… · 추출 89,206자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(7편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 124쪽 · 2,473,332 B · sha256 e5120a16ec608875… · 추출 89,206자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(7편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,473,332 B · 표지 480,836 B (쪽수 동일).",
    "page_count_verified": 124,
    "price": {
     "tier": "standard",
@@ -5204,10 +5204,10 @@
    "files": [
     {
      "kind": "pdf",
-     "name": "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
-     "workspace_path": "deliverables/classics-100/vol007-wilde/extracted/고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
-     "bytes": 1839393,
-     "sha256": "3070290bfc8534859b6c429da89d52de6e74ad98939e913bab05ecd49220b652",
+     "name": "고전명작_007권_오스카와일드단편선_해봄.pdf",
+     "workspace_path": "deliverables/classics-100/vol007-wilde/extracted/고전명작_007권_오스카와일드단편선_해봄.pdf",
+     "bytes": 2473332,
+     "sha256": "e5120a16ec608875c29c3d4dfac3cceb2b641b90e91fdf4e0904f017f25afd85",
      "available": true,
      "public_path": null,
      "pages": 124,
@@ -5218,8 +5218,8 @@
      "kind": "cover",
      "name": "cover_vol007_wilde.png",
      "workspace_path": "deliverables/classics-100/vol007-wilde/extracted/cover_vol007_wilde.png",
-     "bytes": 432726,
-     "sha256": "49c1e779d7d7c2d9f1968d0fec535b245b8bacc4b6e7c783c18e4b3d43952705",
+     "bytes": 480836,
+     "sha256": "39473cbecb9b4ead6846ed6a7b479c4aaec20cd2c448bf68cf57753621607da9",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -5235,7 +5235,7 @@
      "note": "등록 원고(내부 초안) — 공개 리스팅은 해봄(Haebom) 규칙으로 재작성"
     }
    ],
-   "primary_pdf": "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
+   "primary_pdf": "고전명작_007권_오스카와일드단편선_해봄.pdf",
    "cover": "cover_vol007_wilde.png",
    "editions": [
     {
@@ -5244,10 +5244,10 @@
      "format": "ebook",
      "status": "ready",
      "files": [
-      "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
+      "고전명작_007권_오스카와일드단편선_해봄.pdf",
       "cover_vol007_wilde.png"
      ],
-     "note": "국문 PDF 124쪽(1,839,393 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 124쪽(2,473,332 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol007-wilde-en",
@@ -5471,7 +5471,7 @@
    "pd_statement_en": "Public Domain: Jack London (1876–1916) died in 1916; all four stories were first published between 1901 and 1909 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (Wikisource).",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 106쪽 · 1,475,504 B · sha256 99de569655412187… · 추출 79,479자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(4편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 106쪽 · 2,028,312 B · sha256 eb9bc9ac403b07df… · 추출 79,479자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(4편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,028,312 B · 표지 327,779 B (쪽수 동일).",
    "page_count_verified": 106,
    "price": {
     "tier": "standard",
@@ -5487,8 +5487,8 @@
      "kind": "pdf",
      "name": "classic-vol008-jack-london-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol008-jack-london/extracted/classic-vol008-jack-london-kr.pdf",
-     "bytes": 1475504,
-     "sha256": "99de569655412187a86defad0377f2a6a37769c4ba2cee061ca78045f64673bb",
+     "bytes": 2028312,
+     "sha256": "eb9bc9ac403b07df4afbff3614d59d7c0a708536fa26926e7286c80d82d2002a",
      "available": true,
      "public_path": null,
      "pages": 106,
@@ -5499,8 +5499,8 @@
      "kind": "cover",
      "name": "cover_vol008_jack_london.png",
      "workspace_path": "deliverables/classics-100/vol008-jack-london/extracted/cover_vol008_jack_london.png",
-     "bytes": 319111,
-     "sha256": "dce9486911dfd98e3a87783073eb484f01c5598ed144a175d4ae6eb46c8352c6",
+     "bytes": 327779,
+     "sha256": "30c6174a28174ab6b2bb42fa3f4844d70302dd2cbafc4f1131cf82a1ec7b1801",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -5528,7 +5528,7 @@
       "classic-vol008-jack-london-kr.pdf",
       "cover_vol008_jack_london.png"
      ],
-     "note": "국문 PDF 106쪽(1,475,504 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 106쪽(2,028,312 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol008-jack-london-en",
@@ -5713,13 +5713,13 @@
    "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
    "publisher_brand": "해봄",
    "ai_assisted": true,
-   "ai_disclosure_ko": "이 책은 검증된 퍼블릭 도메인 영문 원전을 바탕으로 AI 번역 보조 도구를 활용해 새롭게 번역하고 웹툴마켓 편집부가 문체 교열·각주·해설·조판을 진행하여 완성한 신번역·편집본입니다. 기존 한국어 번역본의 문장을 복사하거나 차용하지 않았습니다.",
+   "ai_disclosure_ko": "이 책은 검증된 퍼블릭 도메인 영문 원전을 바탕으로 AI 번역 보조 도구를 활용해 새롭게 번역하고 해봄 편집부가 문체 교열·각주·해설·조판을 진행하여 완성한 신번역·편집본입니다. 기존 한국어 번역본의 문장을 복사하거나 차용하지 않았습니다.",
    "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
    "pd_statement_ko": "저자 레프 톨스토이(Leo Tolstoy, 1828–1910)는 1910년 별세하여 저작재산권 보호기간(사후 70년)이 만료되었으며, 대한민국 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 기존 한국어 번역본을 참조하지 않고 검증된 영문 PD 원본만을 바탕으로 새롭게 번역·교열했습니다.",
    "pd_statement_en": "Public Domain: Leo Tolstoy (1828–1910) died in 1910; all eight stories were first published between 1872 and 1903 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on verified public-domain English sources (Wikisource: Twenty-three Tales, 1906; Tolstoi for the Young, 1916; Tales from Tolstoi, 1901).",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 133쪽 · 1,764,870 B · sha256 6514afc92d384ffa… · 추출 94,767자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 133쪽 · 3,059,174 B · sha256 41f02d0dd5e0bc31… · 추출 94,767자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 3,059,174 B · 표지 706,974 B (쪽수 동일).",
    "page_count_verified": 133,
    "price": {
     "tier": "standard",
@@ -5735,8 +5735,8 @@
      "kind": "pdf",
      "name": "classic-vol009-tolstoy-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol009-tolstoy/extracted/classic-vol009-tolstoy-kr.pdf",
-     "bytes": 1764870,
-     "sha256": "6514afc92d384ffab08068aa0398286b35ed09b2f7edacf7a0c0fc7c48c2473b",
+     "bytes": 3059174,
+     "sha256": "41f02d0dd5e0bc3165eca540ef4e51314419799fb413b860d083b095ff527f53",
      "available": true,
      "public_path": null,
      "pages": 133,
@@ -5747,8 +5747,8 @@
      "kind": "cover",
      "name": "cover_vol009_tolstoy.png",
      "workspace_path": "deliverables/classics-100/vol009-tolstoy/extracted/cover_vol009_tolstoy.png",
-     "bytes": 642065,
-     "sha256": "b963a0c25877a996fb620277d40c41b93308da71e29a8aa89e7a82f3b53123fb",
+     "bytes": 706974,
+     "sha256": "b37f5e94fc88a184f27a42f54cba698471790fae61897b3df5dc875b52f847ea",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -5776,7 +5776,7 @@
       "classic-vol009-tolstoy-kr.pdf",
       "cover_vol009_tolstoy.png"
      ],
-     "note": "국문 PDF 133쪽(1,764,870 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 133쪽(3,059,174 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol009-tolstoy-en",
@@ -6308,7 +6308,7 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 102쪽 · 2,001,437 B · sha256 a0b88a7ef1238d63… · 추출 55,270자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(29항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 102쪽 · 2,906,659 B · sha256 fddef3a3ef8e69de… · 추출 55,270자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(29항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,906,659 B · 표지 550,152 B (쪽수 동일).",
    "page_count_verified": 102,
    "price": {
     "tier": "standard",
@@ -6324,8 +6324,8 @@
      "kind": "pdf",
      "name": "classic_vol011_dostoevsky_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol011-dostoevsky/extracted/classic_vol011_dostoevsky_kr.pdf",
-     "bytes": 2001437,
-     "sha256": "a0b88a7ef1238d63a4b758dc4241da85abb57f7c0c84a95af1b341bd6cecf953",
+     "bytes": 2906659,
+     "sha256": "fddef3a3ef8e69de7089033ab75b78261be4e521a8592e7dc696316292a8ebb0",
      "available": true,
      "public_path": null,
      "pages": 102,
@@ -6336,8 +6336,8 @@
      "kind": "cover",
      "name": "cover_vol011_dostoevsky.png",
      "workspace_path": "deliverables/classics-100/vol011-dostoevsky/extracted/cover_vol011_dostoevsky.png",
-     "bytes": 505052,
-     "sha256": "8c9f587c15c2d6645ef4e0505a775ed6e8bb6e136687d2595d3bd80fe347bfd1",
+     "bytes": 550152,
+     "sha256": "5eaeb49f54aa5c7ce37481a282af3ad5f9bdaff5eb9ad26d5643dff08a2619d8",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -6365,7 +6365,7 @@
       "classic_vol011_dostoevsky_kr.pdf",
       "cover_vol011_dostoevsky.png"
      ],
-     "note": "국문 PDF 102쪽(2,001,437 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 102쪽(2,906,659 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol011-dostoevsky-en",
@@ -6857,7 +6857,7 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 118쪽 · 2,860,940 B · sha256 a6f6b16ec58aa83f… · 추출 105,042자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(16항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 118쪽 · 3,408,305 B · sha256 b4f1a6e29d56295f… · 추출 105,042자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(16항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 3,408,305 B · 표지 630,772 B (쪽수 동일).",
    "page_count_verified": 118,
    "price": {
     "tier": "standard",
@@ -6873,8 +6873,8 @@
      "kind": "pdf",
      "name": "classic_vol012_hgwells_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol012-wells/extracted/classic_vol012_hgwells_kr.pdf",
-     "bytes": 2860940,
-     "sha256": "a6f6b16ec58aa83f736bdc806cdd7fcda54a5fec221b168215303849646b2a5b",
+     "bytes": 3408305,
+     "sha256": "b4f1a6e29d56295f534f0a5f6f7e6c3a02cbde8eaf9f963e252092fa18693987",
      "available": true,
      "public_path": null,
      "pages": 118,
@@ -6885,8 +6885,8 @@
      "kind": "cover",
      "name": "cover_vol012_hgwells.png",
      "workspace_path": "deliverables/classics-100/vol012-wells/extracted/cover_vol012_hgwells.png",
-     "bytes": 551886,
-     "sha256": "12bc5f36ab2a01543ff14e9eb82adf87af6bb670084abe8b9cb44dd7ec0e5678",
+     "bytes": 630772,
+     "sha256": "b445aaa1e4777f6043ec51716d3b9bdf1e678c372d72c4d74691546828631da7",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -6914,7 +6914,7 @@
       "classic_vol012_hgwells_kr.pdf",
       "cover_vol012_hgwells.png"
      ],
-     "note": "국문 PDF 118쪽(2,860,940 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 118쪽(3,408,305 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol012-wells-en",
@@ -7245,7 +7245,7 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 114쪽 · 2,604,179 B · sha256 b748a09f2ec0a0ce… · 추출 107,644자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(10항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 114쪽 · 2,761,949 B · sha256 9199e0d9d310f703… · 추출 107,644자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(10항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,761,949 B · 표지 217,483 B (쪽수 동일).",
    "page_count_verified": 114,
    "price": {
     "tier": "standard",
@@ -7261,8 +7261,8 @@
      "kind": "pdf",
      "name": "classic_vol013_lovecraft_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol013-lovecraft/extracted/classic_vol013_lovecraft_kr.pdf",
-     "bytes": 2604179,
-     "sha256": "b748a09f2ec0a0ce7a6da17d1d951d83607a8f0e731f54ce4a67f4485b9b3148",
+     "bytes": 2761949,
+     "sha256": "9199e0d9d310f70346c4e01992ba039acea6c08fca29df7a9a9e29ff321e987e",
      "available": true,
      "public_path": null,
      "pages": 114,
@@ -7273,8 +7273,8 @@
      "kind": "cover",
      "name": "cover_vol013_lovecraft.png",
      "workspace_path": "deliverables/classics-100/vol013-lovecraft/extracted/cover_vol013_lovecraft.png",
-     "bytes": 200132,
-     "sha256": "e100dbf869f72d083c06f66038fbd44cce75ec5cbe1cadecb14bb1908dc2506f",
+     "bytes": 217483,
+     "sha256": "e7591128baf558fc75e1811a3f2407e66d8886f06b44a1501dd406ff44b750f7",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -7302,7 +7302,7 @@
       "classic_vol013_lovecraft_kr.pdf",
       "cover_vol013_lovecraft.png"
      ],
-     "note": "국문 PDF 114쪽(2,604,179 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 114쪽(2,761,949 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol013-lovecraft-en",
@@ -7559,7 +7559,7 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 126쪽 · 1,565,018 B · sha256 e48e39bd8f863a3a… · 추출 51,917자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(27항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 126쪽 · 2,078,400 B · sha256 85d9b65a18235bbe… · 추출 51,917자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(27항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,078,400 B · 표지 315,918 B (쪽수 동일).",
    "page_count_verified": 126,
    "price": {
     "tier": "standard",
@@ -7575,8 +7575,8 @@
      "kind": "pdf",
      "name": "classic_vol014_stevenson_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol014-stevenson/extracted/classic_vol014_stevenson_kr.pdf",
-     "bytes": 1565018,
-     "sha256": "e48e39bd8f863a3aac59656e7c423a596973d5c2abcf569aa4c2e0556fe9eb08",
+     "bytes": 2078400,
+     "sha256": "85d9b65a18235bbec2d896353e5dd21dc90b079c735cd48521a4c2d432d7f92d",
      "available": true,
      "public_path": null,
      "pages": 126,
@@ -7587,8 +7587,8 @@
      "kind": "cover",
      "name": "cover_vol014_stevenson.png",
      "workspace_path": "deliverables/classics-100/vol014-stevenson/extracted/cover_vol014_stevenson.png",
-     "bytes": 288597,
-     "sha256": "aea7c0ea34f1311bf6d8da196dcc7738c37068daa180dd42f8539bd0778fac6f",
+     "bytes": 315918,
+     "sha256": "cc3b6eb55dfedf72095051ccf414c8fc5e8016b772d419f826714e05a1201cdf",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -7616,7 +7616,7 @@
       "classic_vol014_stevenson_kr.pdf",
       "cover_vol014_stevenson.png"
      ],
-     "note": "국문 PDF 126쪽(1,565,018 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 126쪽(2,078,400 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol014-stevenson-en",
@@ -8077,7 +8077,7 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 135쪽 · 1,711,957 B · sha256 147fbdc0ade50c2a… · 추출 115,923자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(9항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 135쪽 · 2,331,408 B · sha256 a2fefe040d68c0a1… · 추출 115,923자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(9항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,331,408 B · 표지 428,616 B (쪽수 동일).",
    "page_count_verified": 135,
    "price": {
     "tier": "standard",
@@ -8093,8 +8093,8 @@
      "kind": "pdf",
      "name": "classic_vol015_hawthorne_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol015-hawthorne/extracted/classic_vol015_hawthorne_kr.pdf",
-     "bytes": 1711957,
-     "sha256": "147fbdc0ade50c2a9f0b62698a2f98ae1a27afce786b3f144df9b15a24442df2",
+     "bytes": 2331408,
+     "sha256": "a2fefe040d68c0a112ac7cb0707cb7eef4d3860ad2f828a1094f97a699b924cc",
      "available": true,
      "public_path": null,
      "pages": 135,
@@ -8105,8 +8105,8 @@
      "kind": "cover",
      "name": "cover_vol015_hawthorne.png",
      "workspace_path": "deliverables/classics-100/vol015-hawthorne/extracted/cover_vol015_hawthorne.png",
-     "bytes": 368035,
-     "sha256": "707e15491aa3c8859afe3a40b35f734ef02695773d0ea0e6ccc4fd19f75f77b8",
+     "bytes": 428616,
+     "sha256": "b7eab9f7c3bc3b8a4db80e581a22d2171259a779a227b69627f4f880d61e3083",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -8134,7 +8134,7 @@
       "classic_vol015_hawthorne_kr.pdf",
       "cover_vol015_hawthorne.png"
      ],
-     "note": "국문 PDF 135쪽(1,711,957 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 135쪽(2,331,408 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol015-hawthorne-en",
@@ -8374,7 +8374,7 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 112쪽 · 1,869,584 B · sha256 f29da35f2454b03a… · 추출 48,014자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(13항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 112쪽 · 2,822,376 B · sha256 982e21b8f6da6613… · 추출 48,014자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(13항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,822,376 B · 표지 752,977 B (쪽수 동일).",
    "page_count_verified": 112,
    "price": {
     "tier": "standard",
@@ -8390,8 +8390,8 @@
      "kind": "pdf",
      "name": "classic_vol016_verne_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol016-verne/extracted/classic_vol016_verne_kr.pdf",
-     "bytes": 1869584,
-     "sha256": "f29da35f2454b03aab04cd6377619d5dea838f1dff78c942bf57c4cf6ed501ea",
+     "bytes": 2822376,
+     "sha256": "982e21b8f6da66138b2be12ebfb66fd45ab2cd333e1d08ef20ca55c4f1cb15fd",
      "available": true,
      "public_path": null,
      "pages": 112,
@@ -8402,8 +8402,8 @@
      "kind": "cover",
      "name": "cover_vol016_verne.png",
      "workspace_path": "deliverables/classics-100/vol016-verne/extracted/cover_vol016_verne.png",
-     "bytes": 745872,
-     "sha256": "2923cd327287c7a4cf43eba3ca78c062a158bd9f8d2548ef234c3e5933427e19",
+     "bytes": 752977,
+     "sha256": "29089c26b4f555e1041c2b90091b27cc8159e12135528afea000c1de460d2cea",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -8431,7 +8431,7 @@
       "classic_vol016_verne_kr.pdf",
       "cover_vol016_verne.png"
      ],
-     "note": "국문 PDF 112쪽(1,869,584 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 112쪽(2,822,376 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol016-verne-en",
@@ -8718,7 +8718,7 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 117쪽 · 4,010,709 B · sha256 6273ce2a81c339f1… · 추출 84,368자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(17항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 117쪽 · 4,949,817 B · sha256 cb2358f2e5044a37… · 추출 84,368자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(17항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 4,949,817 B · 표지 3,051,663 B (쪽수 동일).",
    "page_count_verified": 117,
    "price": {
     "tier": "standard",
@@ -8734,8 +8734,8 @@
      "kind": "pdf",
      "name": "classic_vol017_akutagawa_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol017-akutagawa/extracted/classic_vol017_akutagawa_kr.pdf",
-     "bytes": 4010709,
-     "sha256": "6273ce2a81c339f1e1983cbb2519640ea92e4cab1d7acf080be6737caa969ace",
+     "bytes": 4949817,
+     "sha256": "cb2358f2e5044a378dd7aaa4cb318814cd2e6f26ae5517ef4e4a8c0300fff280",
      "available": true,
      "public_path": null,
      "pages": 117,
@@ -8746,8 +8746,8 @@
      "kind": "cover",
      "name": "cover_vol017_akutagawa.png",
      "workspace_path": "deliverables/classics-100/vol017-akutagawa/extracted/cover_vol017_akutagawa.png",
-     "bytes": 2953446,
-     "sha256": "588c61010523f07710abc6221160ef10c5efb4bb6f97e178ca7dad0a167402fd",
+     "bytes": 3051663,
+     "sha256": "ec1c15b22501b220164b99179948b9f3df5bafaa27b5f6362552b93b2936a17e",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -8775,7 +8775,7 @@
       "classic_vol017_akutagawa_kr.pdf",
       "cover_vol017_akutagawa.png"
      ],
-     "note": "국문 PDF 117쪽(4,010,709 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 117쪽(4,949,817 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol017-akutagawa-en",
@@ -9124,7 +9124,7 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 124쪽 · 1,331,011 B · sha256 bd85df4ab9d158af… · 추출 92,830자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(12항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 124쪽 · 1,645,707 B · sha256 1db6a18fd55cf129… · 추출 92,830자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(12항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 1,645,707 B · 표지 147,570 B (쪽수 동일).",
    "page_count_verified": 124,
    "price": {
     "tier": "standard",
@@ -9140,8 +9140,8 @@
      "kind": "pdf",
      "name": "classic_vol018_gogol_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol018-gogol/extracted/classic_vol018_gogol_kr.pdf",
-     "bytes": 1331011,
-     "sha256": "bd85df4ab9d158af9cb44733200362594b8ff5cafba81d970153a0fef8761e49",
+     "bytes": 1645707,
+     "sha256": "1db6a18fd55cf1297f62b64976c6c9ab4bc8708506093c407c21ec00e784ebd1",
      "available": true,
      "public_path": null,
      "pages": 124,
@@ -9152,8 +9152,8 @@
      "kind": "cover",
      "name": "cover_vol018_gogol.png",
      "workspace_path": "deliverables/classics-100/vol018-gogol/extracted/cover_vol018_gogol.png",
-     "bytes": 136431,
-     "sha256": "736b8bb24cdc000c8e28bd24da289121cb91719da07d001b73ccfcbe7abe60ce",
+     "bytes": 147570,
+     "sha256": "01de22154f9025f9cb991c923f45c864fc106973763e043a5c1fe362ed0ab83f",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -9181,7 +9181,7 @@
       "classic_vol018_gogol_kr.pdf",
       "cover_vol018_gogol.png"
      ],
-     "note": "국문 PDF 124쪽(1,331,011 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 124쪽(1,645,707 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol018-gogol-en",
@@ -9462,7 +9462,7 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 112쪽 · 3,699,294 B · sha256 fcef4e12c2464e9a… · 추출 46,848자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(19항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 112쪽 · 6,630,295 B · sha256 c4ee73e0f3a3b1c1… · 추출 46,848자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(19항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 6,630,295 B · 표지 2,368,664 B (쪽수 동일).",
    "page_count_verified": 112,
    "price": {
     "tier": "standard",
@@ -9478,8 +9478,8 @@
      "kind": "pdf",
      "name": "classic_vol019_pushkin_turgenev_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol019-pushkin-turgenev/extracted/classic_vol019_pushkin_turgenev_kr.pdf",
-     "bytes": 3699294,
-     "sha256": "fcef4e12c2464e9afcb0d78c204ce77ec3a291d88ef7ee6af850a38ff0da37e5",
+     "bytes": 6630295,
+     "sha256": "c4ee73e0f3a3b1c14316a5fe427ce2bf84400394ca2a30badb6451ab327d5832",
      "available": true,
      "public_path": null,
      "pages": 112,
@@ -9490,8 +9490,8 @@
      "kind": "cover",
      "name": "cover_vol019_pushkin_turgenev.png",
      "workspace_path": "deliverables/classics-100/vol019-pushkin-turgenev/extracted/cover_vol019_pushkin_turgenev.png",
-     "bytes": 2182125,
-     "sha256": "2c802ec6dcfcb7fae2081b28388a2406209f02c3ded39a826637258960225794",
+     "bytes": 2368664,
+     "sha256": "42520404a95c3f5fffcb3a6bdd2f8abc3b5fb7e130057823e826e1b602259139",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -9519,7 +9519,7 @@
       "classic_vol019_pushkin_turgenev_kr.pdf",
       "cover_vol019_pushkin_turgenev.png"
      ],
-     "note": "국문 PDF 112쪽(3,699,294 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 112쪽(6,630,295 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol019-pushkin-turgenev-en",
@@ -9885,7 +9885,7 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 138쪽 · 4,261,748 B · sha256 1d8ed3b3c2992acc… · 추출 93,872자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(17항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+   "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 138쪽 · 5,782,409 B · sha256 053a6d09572cafc4… · 추출 93,872자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(17항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 5,782,409 B · 표지 1,656,100 B (쪽수 동일).",
    "page_count_verified": 138,
    "price": {
     "tier": "standard",
@@ -9901,8 +9901,8 @@
      "kind": "pdf",
      "name": "classic_vol020_saki_mansfield_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol020-saki-mansfield/extracted/classic_vol020_saki_mansfield_kr.pdf",
-     "bytes": 4261748,
-     "sha256": "1d8ed3b3c2992accd05276b94db8ca7ea81bd5b1baaec3f8ec13b7a3d6dc99e7",
+     "bytes": 5782409,
+     "sha256": "053a6d09572cafc4584fcefde5ef6ffeead479cc5b3daf52371771787a5a2036",
      "available": true,
      "public_path": null,
      "pages": 138,
@@ -9913,8 +9913,8 @@
      "kind": "cover",
      "name": "cover_vol020_saki_mansfield.png",
      "workspace_path": "deliverables/classics-100/vol020-saki-mansfield/extracted/cover_vol020_saki_mansfield.png",
-     "bytes": 1659672,
-     "sha256": "ed180b5e506edd77d156b106715405f04e922eaa49b77c5d78b2bd79a2c9c69e",
+     "bytes": 1656100,
+     "sha256": "dbeec76096a958e40dbbf963254b541175d0cac5280fcaa399012cfd18c358b0",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -9942,7 +9942,7 @@
       "classic_vol020_saki_mansfield_kr.pdf",
       "cover_vol020_saki_mansfield.png"
      ],
-     "note": "국문 PDF 138쪽(4,261,748 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 138쪽(5,782,409 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol020-saki-mansfield-en",
@@ -10289,15 +10289,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 121쪽 · 1,277,536 B · sha256 99aefbb529ae90a5… · 추출 156,497자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 121쪽 · 2,009,317 B · sha256 8431aa5e7e2400c2… · 추출 156,497자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,009,317 B · 표지 472,941 B (쪽수 동일).",
    "page_count_verified": 121,
    "files": [
     {
      "kind": "pdf",
      "name": "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
      "workspace_path": "deliverables/classics-100/en004-maupassant/extracted/World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
-     "bytes": 1277536,
-     "sha256": "99aefbb529ae90a5c5e948ab437f2c2b47adb3dc259d8e592086f216bef6ba57",
+     "bytes": 2009317,
+     "sha256": "8431aa5e7e2400c24d578400ef13681ae89f849ceb838837bbeb3eaf8fd0b41f",
      "available": true,
      "public_path": null,
      "pages": 121,
@@ -10308,8 +10308,8 @@
      "kind": "cover",
      "name": "cover_en_vol004_maupassant.png",
      "workspace_path": "deliverables/classics-100/en004-maupassant/extracted/cover_en_vol004_maupassant.png",
-     "bytes": 471495,
-     "sha256": "7087a5484d4925f5566a887653b1a826ab19c1505fbd72cf91d3bf27c345224c",
+     "bytes": 472941,
+     "sha256": "7945d6e46ae2d1f22fd7a6c303c94ddf23535c27d17b3dd5a7c087cb5a10dea8",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -10337,7 +10337,7 @@
       "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
       "cover_en_vol004_maupassant.png"
      ],
-     "note": "영문 PDF 121쪽(1,277,536 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "영문 PDF 121쪽(2,009,317 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "en004-maupassant-audio",
@@ -10560,15 +10560,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 120쪽 · 1,401,411 B · sha256 051785acbef81e40… · 추출 135,404자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 120쪽 · 2,067,753 B · sha256 6ed9624d422bb248… · 추출 135,404자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,067,753 B · 표지 549,722 B (쪽수 동일).",
    "page_count_verified": 120,
    "files": [
     {
      "kind": "pdf",
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "workspace_path": "deliverables/classics-100/en005-kafka/extracted/Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
-     "bytes": 1401411,
-     "sha256": "051785acbef81e40000da3a2973f14cb4936587d4b737b1ddde3c97c09771ffd",
+     "bytes": 2067753,
+     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca",
      "available": true,
      "public_path": null,
      "pages": 120,
@@ -10579,8 +10579,8 @@
      "kind": "cover",
      "name": "cover_en_vol005_kafka.png",
      "workspace_path": "deliverables/classics-100/en005-kafka/extracted/cover_en_vol005_kafka.png",
-     "bytes": 515313,
-     "sha256": "89b5c566d086caab2d8782d901405cd662e27bf115c54f1f7e6f3a95fb49d2f2",
+     "bytes": 549722,
+     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -10608,7 +10608,7 @@
       "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
       "cover_en_vol005_kafka.png"
      ],
-     "note": "영문 PDF 120쪽(1,401,411 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "영문 PDF 120쪽(2,067,753 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "en005-kafka-audio",
@@ -10810,15 +10810,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 132쪽 · 2,347,994 B · sha256 3d6c0f4b45648c62… · 추출 117,014자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 132쪽 · 2,488,129 B · sha256 a8bb0d29abdd1152… · 추출 117,014자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,488,129 B · 표지 190,129 B (쪽수 동일).",
    "page_count_verified": 132,
    "files": [
     {
      "kind": "pdf",
      "name": "classic-vol021-chesterton-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol021-chesterton/extracted/classic-vol021-chesterton-kr.pdf",
-     "bytes": 2347994,
-     "sha256": "3d6c0f4b45648c6218b9f8ee81447d576752118d5669689795411720c546b079",
+     "bytes": 2488129,
+     "sha256": "a8bb0d29abdd1152e278396822038e677e9f64e603831f75bbf768dbae117956",
      "available": true,
      "public_path": null,
      "pages": 132,
@@ -10829,8 +10829,8 @@
      "kind": "cover",
      "name": "classic-vol021-chesterton-kr-cover.png",
      "workspace_path": "deliverables/classics-100/vol021-chesterton/extracted/classic-vol021-chesterton-kr-cover.png",
-     "bytes": 184394,
-     "sha256": "4493f49804463fb2fca68bf06603498a6edecd2868d5f7aab7a67d0ab7e4c9a4",
+     "bytes": 190129,
+     "sha256": "f7ab917ac66d1677e891100bae2b91542b23c1edbc049bb5286a547105c78b4d",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -10858,7 +10858,7 @@
       "classic-vol021-chesterton-kr.pdf",
       "classic-vol021-chesterton-kr-cover.png"
      ],
-     "note": "국문 PDF 132쪽(2,347,994 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 132쪽(2,488,129 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol021-chesterton-en",
@@ -11062,15 +11062,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 145쪽 · 1,647,964 B · sha256 709da1911cb0061c… · 추출 92,756자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 145쪽 · 2,546,998 B · sha256 d71d463cb667fd6f… · 추출 92,756자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,546,998 B · 표지 519,488 B (쪽수 동일).",
    "page_count_verified": 145,
    "files": [
     {
      "kind": "pdf",
      "name": "classic-vol022-leblanc-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol022-leblanc/extracted/classic-vol022-leblanc-kr.pdf",
-     "bytes": 1647964,
-     "sha256": "709da1911cb0061cbd39deabb4d6c90ff75d6a8b78d290986785ab59434fe5a3",
+     "bytes": 2546998,
+     "sha256": "d71d463cb667fd6fc136f300b56472709aaaa6d0a879c13086e259ee6feeecc0",
      "available": true,
      "public_path": null,
      "pages": 145,
@@ -11081,8 +11081,8 @@
      "kind": "cover",
      "name": "classic-vol022-leblanc-kr-cover.png",
      "workspace_path": "deliverables/classics-100/vol022-leblanc/extracted/classic-vol022-leblanc-kr-cover.png",
-     "bytes": 468741,
-     "sha256": "c71a971341d519758e2478bf3449428540e55e100677d73f348c914c783199b7",
+     "bytes": 519488,
+     "sha256": "3bb2a3bde608cc9175a27c29f35a6fd62351e148fe6aedcdb4cab5510c28e1df",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -11110,7 +11110,7 @@
       "classic-vol022-leblanc-kr.pdf",
       "classic-vol022-leblanc-kr-cover.png"
      ],
-     "note": "국문 PDF 145쪽(1,647,964 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 145쪽(2,546,998 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol022-leblanc-en",
@@ -11310,15 +11310,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 139쪽 · 1,543,173 B · sha256 c7cd6a81ed0d1ff1… · 추출 132,689자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 139쪽 · 2,108,203 B · sha256 da7d806a344114c5… · 추출 132,689자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,108,203 B · 표지 320,411 B (쪽수 동일).",
    "page_count_verified": 139,
    "files": [
     {
      "kind": "pdf",
      "name": "classic-vol023-alcott-burnett-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol023-alcott-burnett/extracted/classic-vol023-alcott-burnett-kr.pdf",
-     "bytes": 1543173,
-     "sha256": "c7cd6a81ed0d1ff1190744e68864db6c8a69ab716084512bdb4a7eb6f0819ade",
+     "bytes": 2108203,
+     "sha256": "da7d806a344114c5deac2c468f4e564f3463b8e695737513dba63283b932ec71",
      "available": true,
      "public_path": null,
      "pages": 139,
@@ -11329,8 +11329,8 @@
      "kind": "cover",
      "name": "cover_vol023_alcott_burnett.png",
      "workspace_path": "deliverables/classics-100/vol023-alcott-burnett/extracted/cover_vol023_alcott_burnett.png",
-     "bytes": 295286,
-     "sha256": "d256f346ba41063da75103e281d4d6b9dc35eba8ff48f7ba4b49ab920ede46d3",
+     "bytes": 320411,
+     "sha256": "91545c556ab3042e73219579f9aaa45189f53093c7fae254bad7ae089afd215d",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -11358,7 +11358,7 @@
       "classic-vol023-alcott-burnett-kr.pdf",
       "cover_vol023_alcott_burnett.png"
      ],
-     "note": "국문 PDF 139쪽(1,543,173 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 139쪽(2,108,203 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol023-alcott-burnett-en",
@@ -11564,15 +11564,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 111쪽 · 2,428,667 B · sha256 893e366b13b7a912… · 추출 63,660자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 111쪽 · 2,595,192 B · sha256 822e4023943b0490… · 추출 63,660자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,595,192 B · 표지 261,130 B (쪽수 동일).",
    "page_count_verified": 111,
    "files": [
     {
      "kind": "pdf",
      "name": "고전명작_024권_마크트웨인단편선.pdf",
      "workspace_path": "deliverables/classics-100/vol024-twain/extracted/고전명작_024권_마크트웨인단편선.pdf",
-     "bytes": 2428667,
-     "sha256": "893e366b13b7a912448a363ce3dd423790eef994e40970efb15a8d557e27bf86",
+     "bytes": 2595192,
+     "sha256": "822e4023943b0490f74151a01aca9f9f8b19e383d3a0314c06dd5c8a0101a56b",
      "available": true,
      "public_path": null,
      "pages": 111,
@@ -11583,8 +11583,8 @@
      "kind": "cover",
      "name": "cover_vol024_twain_300dpi.png",
      "workspace_path": "deliverables/classics-100/vol024-twain/extracted/cover_vol024_twain_300dpi.png",
-     "bytes": 253470,
-     "sha256": "d7546dbe65551e5f05e5b1efb5d13fde8e3e2638b31cee95061986eed23f2b6b",
+     "bytes": 261130,
+     "sha256": "753b776be9843386d2432aa465c4b6aa1943739f7e7885e1b78a3fc6a3312373",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -11612,7 +11612,7 @@
       "고전명작_024권_마크트웨인단편선.pdf",
       "cover_vol024_twain_300dpi.png"
      ],
-     "note": "국문 PDF 111쪽(2,428,667 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 111쪽(2,595,192 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol024-twain-en",
@@ -11809,15 +11809,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 109쪽 · 2,177,210 B · sha256 4d4166432f152867… · 추출 57,408자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 109쪽 · 2,927,139 B · sha256 8124789cbf129cca… · 추출 57,408자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,927,139 B · 표지 503,705 B (쪽수 동일).",
    "page_count_verified": 109,
    "files": [
     {
      "kind": "pdf",
      "name": "classic-vol026-seton-kipling-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol026-seton-kipling/extracted/classic-vol026-seton-kipling-kr.pdf",
-     "bytes": 2177210,
-     "sha256": "4d4166432f15286775e419a2516936ebdc5beae114bcbd6185d9d29c3c62b0ad",
+     "bytes": 2927139,
+     "sha256": "8124789cbf129cca0dec0748e5878b9cc83e24eb529eb5b288753cb7f5c2d4f4",
      "available": true,
      "public_path": null,
      "pages": 109,
@@ -11828,8 +11828,8 @@
      "kind": "cover",
      "name": "classic-vol026-seton-kipling-kr-cover.png",
      "workspace_path": "deliverables/classics-100/vol026-seton-kipling/extracted/classic-vol026-seton-kipling-kr-cover.png",
-     "bytes": 483560,
-     "sha256": "ed01cdc8e3344747664c709f9c98566e614c78561606774bd96f0126bce992b4",
+     "bytes": 503705,
+     "sha256": "0201ebe4244878191981cc879387bf0fc5c2cd3584fa832ef677ee662e5c232a",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -11857,7 +11857,7 @@
       "classic-vol026-seton-kipling-kr.pdf",
       "classic-vol026-seton-kipling-kr-cover.png"
      ],
-     "note": "국문 PDF 109쪽(2,177,210 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 109쪽(2,927,139 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol026-seton-kipling-en",
@@ -12074,15 +12074,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 120쪽 · 1,192,856 B · sha256 2c2a26156074bbac… · 추출 55,761자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 120쪽 · 2,630,338 B · sha256 a713883325e2c8d1… · 추출 55,761자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,630,338 B · 표지 836,293 B (쪽수 동일).",
    "page_count_verified": 120,
    "files": [
     {
      "kind": "pdf",
      "name": "classic-vol027-collins-lefanu-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol027-collins-lefanu/extracted/classic-vol027-collins-lefanu-kr.pdf",
-     "bytes": 1192856,
-     "sha256": "2c2a26156074bbac34f51db2056a24e0a80a05176708a3cb0e1fbf3977647269",
+     "bytes": 2630338,
+     "sha256": "a713883325e2c8d1f5209fd4be4b896a0512d594b590ff75fa2f7bc03b010ab0",
      "available": true,
      "public_path": null,
      "pages": 120,
@@ -12093,8 +12093,8 @@
      "kind": "cover",
      "name": "cover_vol027.png",
      "workspace_path": "deliverables/classics-100/vol027-collins-lefanu/extracted/cover_vol027.png",
-     "bytes": 775045,
-     "sha256": "f68cc9846a8ecaf860d76d0e5099bedc03a23a272a902492a863868015262cad",
+     "bytes": 836293,
+     "sha256": "e0750d5ae1122fbab43c81197f9438b14742e5d19e6b11e739fc3d22c422ede6",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -12122,7 +12122,7 @@
       "classic-vol027-collins-lefanu-kr.pdf",
       "cover_vol027.png"
      ],
-     "note": "국문 PDF 120쪽(1,192,856 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 120쪽(2,630,338 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol027-collins-lefanu-en",
@@ -12337,15 +12337,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 108쪽 · 2,089,397 B · sha256 5beb75f40211531e… · 추출 52,699자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 108쪽 · 2,456,167 B · sha256 fbfe9d9c022e676d… · 추출 52,699자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,456,167 B · 표지 164,914 B (쪽수 동일).",
    "page_count_verified": 108,
    "files": [
     {
      "kind": "pdf",
      "name": "고전명작_028권_헨리제임스_심리고스트단편선.pdf",
      "workspace_path": "deliverables/classics-100/vol028-henry-james/extracted/고전명작_028권_헨리제임스_심리고스트단편선.pdf",
-     "bytes": 2089397,
-     "sha256": "5beb75f40211531e7f2bf3bc09736b0872502fb43d6106c9740d09daf47fd097",
+     "bytes": 2456167,
+     "sha256": "fbfe9d9c022e676df57c513284c236a032dd121a5f33c1475c138424b6b7bec6",
      "available": true,
      "public_path": null,
      "pages": 108,
@@ -12356,8 +12356,8 @@
      "kind": "cover",
      "name": "고전명작_028권_헨리제임스_표지.png",
      "workspace_path": "deliverables/classics-100/vol028-henry-james/extracted/고전명작_028권_헨리제임스_표지.png",
-     "bytes": 152178,
-     "sha256": "f90afeecb070f36a43fcf4997cc2908b18819298c68f5a8adff5b4caa1c9888a",
+     "bytes": 164914,
+     "sha256": "48b4e02f59de4f2108e42a4765ffc3bb53c68957b1f779a0bb56fd0f4ee1ad02",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -12385,7 +12385,7 @@
       "고전명작_028권_헨리제임스_심리고스트단편선.pdf",
       "고전명작_028권_헨리제임스_표지.png"
      ],
-     "note": "국문 PDF 108쪽(2,089,397 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 108쪽(2,456,167 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol028-henry-james-en",
@@ -12559,15 +12559,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 111쪽 · 2,006,629 B · sha256 3077438aaad6be7e… · 추출 55,012자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 111쪽 · 2,985,723 B · sha256 0eff2ea1194ec941… · 추출 55,012자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,985,723 B · 표지 771,157 B (쪽수 동일).",
    "page_count_verified": 111,
    "files": [
     {
      "kind": "pdf",
      "name": "classic_vol029_kleist_hoffmann_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol029-kleist-hoffmann/extracted/classic_vol029_kleist_hoffmann_kr.pdf",
-     "bytes": 2006629,
-     "sha256": "3077438aaad6be7ec3288436c2023a71e3212636900d70cc1f96e4a1a2b3dd6c",
+     "bytes": 2985723,
+     "sha256": "0eff2ea1194ec9417e335f2be989ad0f53caabe7625a84a6891cbebb42f7767e",
      "available": true,
      "public_path": null,
      "pages": 111,
@@ -12578,8 +12578,8 @@
      "kind": "cover",
      "name": "cover_vol029_a5_300dpi.png",
      "workspace_path": "deliverables/classics-100/vol029-kleist-hoffmann/extracted/cover_vol029_a5_300dpi.png",
-     "bytes": 714336,
-     "sha256": "e3f84ad1236aee49f6bfcd51cf973b834be86d0b147273e083aa033e2e562079",
+     "bytes": 771157,
+     "sha256": "80c04f2892b6ed0afcfe99f6e685c6abf5e6f2e8868c0ac00ffd15d36e71b7b6",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -12607,7 +12607,7 @@
       "classic_vol029_kleist_hoffmann_kr.pdf",
       "cover_vol029_a5_300dpi.png"
      ],
-     "note": "국문 PDF 111쪽(2,006,629 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 111쪽(2,985,723 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol029-kleist-hoffmann-en",
@@ -12812,15 +12812,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 123쪽 · 1,436,213 B · sha256 6486a514e7106720… · 추출 57,056자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 123쪽 · 3,901,629 B · sha256 43816fd128c4777c… · 추출 57,056자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 3,901,629 B · 표지 1,361,835 B (쪽수 동일).",
    "page_count_verified": 123,
    "files": [
     {
      "kind": "pdf",
      "name": "classic-vol030-james-blackwood-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol030-james-blackwood/extracted/classic-vol030-james-blackwood-kr.pdf",
-     "bytes": 1436213,
-     "sha256": "6486a514e710672078292b8948eb0309649c3d8a73af52bfad727ae8062ccd95",
+     "bytes": 3901629,
+     "sha256": "43816fd128c4777c2c0817e2850a1faa6f8fa754b3e7960534e07ba8d1d64525",
      "available": true,
      "public_path": null,
      "pages": 123,
@@ -12831,8 +12831,8 @@
      "kind": "cover",
      "name": "cover_vol030_james_blackwood_kr.png",
      "workspace_path": "deliverables/classics-100/vol030-james-blackwood/extracted/cover_vol030_james_blackwood_kr.png",
-     "bytes": 1226638,
-     "sha256": "4e80510fd04f530ceada86dfba26739453462deea8b32c9f1bc7948558e8db14",
+     "bytes": 1361835,
+     "sha256": "ab02909384e45ca3880ed91b67a3b7fcd4ecb649bfe14c5311d8e3fed96c41b8",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -12860,7 +12860,7 @@
       "classic-vol030-james-blackwood-kr.pdf",
       "cover_vol030_james_blackwood_kr.png"
      ],
-     "note": "국문 PDF 123쪽(1,436,213 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 123쪽(3,901,629 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol030-james-blackwood-en",
@@ -13062,15 +13062,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 113쪽 · 2,309,640 B · sha256 446fd7969539942f… · 추출 48,842자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. [참고] p.5 차례는 이미지(래스터) 페이지로 텍스트 추출 0자 — 육안 확인 결과 8편 목차·쪽번호 정상, 본문 페이지 번호 1:1 일치(비차단 메모).",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 113쪽 · 2,613,670 B · sha256 78c9fa43dc93958a… · 추출 48,842자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. [참고] p.5 차례는 이미지(래스터) 페이지로 텍스트 추출 0자 — 육안 확인 결과 8편 목차·쪽번호 정상, 본문 페이지 번호 1:1 일치(비차단 메모). · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,613,670 B · 표지 350,303 B (쪽수 동일).",
    "page_count_verified": 113,
    "files": [
     {
      "kind": "pdf",
-     "name": "grimm_vol032_webtoolmarket.pdf",
-     "workspace_path": "deliverables/classics-100/vol032-grimm/extracted/grimm_vol032_webtoolmarket.pdf",
-     "bytes": 2309640,
-     "sha256": "446fd7969539942fb641d4216f0d1bb30c870af113ba77c60843384ca6e9a84e",
+     "name": "grimm_vol032_haebom.pdf",
+     "workspace_path": "deliverables/classics-100/vol032-grimm/extracted/grimm_vol032_haebom.pdf",
+     "bytes": 2613670,
+     "sha256": "78c9fa43dc93958a16845e7645f60c319c78217a8e541a64b04cf578ac33f455",
      "available": true,
      "public_path": null,
      "pages": 113,
@@ -13081,8 +13081,8 @@
      "kind": "cover",
      "name": "cover_vol032_grimm_300dpi.png",
      "workspace_path": "deliverables/classics-100/vol032-grimm/extracted/cover_vol032_grimm_300dpi.png",
-     "bytes": 308297,
-     "sha256": "aeaeb38c315ed0ec5fed6a60aab668c042ac8272db2390f36cbc99d789a368cd",
+     "bytes": 350303,
+     "sha256": "f81b802b77ebdafb4c7dfec18922ec63a9c01a62067a33bff820e8416adebf1a",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -13098,7 +13098,7 @@
      "note": "등록 원고·플랫폼 리스팅 초안(내부) — 공개 리스팅은 해봄 규칙으로 재작성"
     }
    ],
-   "primary_pdf": "grimm_vol032_webtoolmarket.pdf",
+   "primary_pdf": "grimm_vol032_haebom.pdf",
    "cover": "cover_vol032_grimm_300dpi.png",
    "editions": [
     {
@@ -13107,10 +13107,10 @@
      "format": "ebook",
      "status": "ready",
      "files": [
-      "grimm_vol032_webtoolmarket.pdf",
+      "grimm_vol032_haebom.pdf",
       "cover_vol032_grimm_300dpi.png"
      ],
-     "note": "국문 PDF 113쪽(2,309,640 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 113쪽(2,613,670 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol032-grimm-en",
@@ -13351,15 +13351,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 121쪽 · 2,376,163 B · sha256 ad3e193c76715d1c… · 추출 69,100자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 121쪽 · 2,536,115 B · sha256 e0e50ea4f5ae892a… · 추출 69,100자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,536,115 B · 표지 181,009 B (쪽수 동일).",
    "page_count_verified": 121,
    "files": [
     {
      "kind": "pdf",
      "name": "classic-vol033-bierce-jacobs-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol033-bierce-jacobs/extracted/classic-vol033-bierce-jacobs-kr.pdf",
-     "bytes": 2376163,
-     "sha256": "ad3e193c76715d1c1bdb5bdd528ea3a22a261c994a2622b6ff522b517d39d5ce",
+     "bytes": 2536115,
+     "sha256": "e0e50ea4f5ae892a100c38ebae9978b380f34a0a60075aed4fa4ecd288b67971",
      "available": true,
      "public_path": null,
      "pages": 121,
@@ -13370,8 +13370,8 @@
      "kind": "cover",
      "name": "classic-vol033-bierce-jacobs-kr-cover.png",
      "workspace_path": "deliverables/classics-100/vol033-bierce-jacobs/extracted/classic-vol033-bierce-jacobs-kr-cover.png",
-     "bytes": 170366,
-     "sha256": "500adcfaa8482987967842991a213c5acce11c9b65ad9bfdcfacdb693fc64be8",
+     "bytes": 181009,
+     "sha256": "a6ee93492fb0ccfe9e652dd8d7281e4e1f373ce608c1dd5a2d67f7d761ee016b",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -13399,7 +13399,7 @@
       "classic-vol033-bierce-jacobs-kr.pdf",
       "classic-vol033-bierce-jacobs-kr-cover.png"
      ],
-     "note": "국문 PDF 121쪽(2,376,163 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 121쪽(2,536,115 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol033-bierce-jacobs-en",
@@ -13621,15 +13621,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 122쪽 · 1,413,627 B · sha256 c31649317c25fce7… · 추출 105,660자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 122쪽 · 1,867,195 B · sha256 56ff1aa624577622… · 추출 105,660자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 1,867,195 B · 표지 315,981 B (쪽수 동일).",
    "page_count_verified": 122,
    "files": [
     {
      "kind": "pdf",
      "name": "daudet_merimee_vol037.pdf",
      "workspace_path": "deliverables/classics-100/vol037-daudet-merimee/extracted/daudet_merimee_vol037.pdf",
-     "bytes": 1413627,
-     "sha256": "c31649317c25fce7f2ec4b107125e415cc517ccc11c99bbcf7a648acdd9e9634",
+     "bytes": 1867195,
+     "sha256": "56ff1aa6245776226d4e0fc073f2ba9ee22ab72c6a9b583fb2b5f58d6ddabca0",
      "available": true,
      "public_path": null,
      "pages": 122,
@@ -13640,8 +13640,8 @@
      "kind": "cover",
      "name": "cover_vol037_daudet_merimee.png",
      "workspace_path": "deliverables/classics-100/vol037-daudet-merimee/extracted/cover_vol037_daudet_merimee.png",
-     "bytes": 289172,
-     "sha256": "7dd00267de8d9ed5916f8ca5328da69e997293924949fbf37aa6761483a69049",
+     "bytes": 315981,
+     "sha256": "8a13e75128cb76b348746203c765e2ff195a3466c45b6f6c9b0209d0413ec72d",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -13669,7 +13669,7 @@
       "daudet_merimee_vol037.pdf",
       "cover_vol037_daudet_merimee.png"
      ],
-     "note": "국문 PDF 122쪽(1,413,627 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 122쪽(1,867,195 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol037-daudet-merimee-en",
@@ -13877,15 +13877,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 104쪽 · 1,172,580 B · sha256 ddbf3f5a30eb5ee2… · 추출 49,507자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 104쪽 · 1,498,849 B · sha256 e4f8d711cfd6b6d7… · 추출 49,507자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 1,498,849 B · 표지 172,298 B (쪽수 동일).",
    "page_count_verified": 104,
    "files": [
     {
      "kind": "pdf",
      "name": "고전명작_038권_어빙헤일_미국초기고전단편선.pdf",
      "workspace_path": "deliverables/classics-100/vol038-irving-hale/extracted/고전명작_038권_어빙헤일_미국초기고전단편선.pdf",
-     "bytes": 1172580,
-     "sha256": "ddbf3f5a30eb5ee24a80b2ad4f91afd10ac73fe45e149bf3e3288e36ffbae283",
+     "bytes": 1498849,
+     "sha256": "e4f8d711cfd6b6d7ccbf34f7acd5865e26e9b40cff66dee6a22dacec7e74a001",
      "available": true,
      "public_path": null,
      "pages": 104,
@@ -13896,8 +13896,8 @@
      "kind": "cover",
      "name": "cover_vol038_irving_hale.png",
      "workspace_path": "deliverables/classics-100/vol038-irving-hale/extracted/cover_vol038_irving_hale.png",
-     "bytes": 164606,
-     "sha256": "61b455fa81ce6fc93fc67471403b5635b89f70ba028d9203d468ecd44adc835b",
+     "bytes": 172298,
+     "sha256": "6e08bf06f3f0b92303b757432fba787b9cf0b1819faa84f4b6f0d037c913cb2d",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -13925,7 +13925,7 @@
       "고전명작_038권_어빙헤일_미국초기고전단편선.pdf",
       "cover_vol038_irving_hale.png"
      ],
-     "note": "국문 PDF 104쪽(1,172,580 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 104쪽(1,498,849 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol038-irving-hale-en",
@@ -14114,15 +14114,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 142쪽 · 1,769,883 B · sha256 2e392b81db711557… · 추출 116,003자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 142쪽 · 2,236,924 B · sha256 ced34611726b7595… · 추출 116,003자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,236,924 B · 표지 265,368 B (쪽수 동일).",
    "page_count_verified": 142,
    "files": [
     {
      "kind": "pdf",
      "name": "classic-vol039-wharton-chopin-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol039-wharton-chopin/extracted/classic-vol039-wharton-chopin-kr.pdf",
-     "bytes": 1769883,
-     "sha256": "2e392b81db7115575b4c2fc7523fd4154237192b40c0b3de2ca9bf632465aec8",
+     "bytes": 2236924,
+     "sha256": "ced34611726b75959107d1ce26a67f9f27e1615aacccbebc9b69fb412e131502",
      "available": true,
      "public_path": null,
      "pages": 142,
@@ -14133,8 +14133,8 @@
      "kind": "cover",
      "name": "cover-vol039-wharton-chopin-kr.png",
      "workspace_path": "deliverables/classics-100/vol039-wharton-chopin/extracted/cover-vol039-wharton-chopin-kr.png",
-     "bytes": 235824,
-     "sha256": "a1bbd697727746b3f74edc89f6051d89e883c16f9b848c6e6e75727ea3cfbbca",
+     "bytes": 265368,
+     "sha256": "afa4fb98e02755b12809279dc6da640d83e095bfbc5d1ff15201c720e568a64e",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -14162,7 +14162,7 @@
       "classic-vol039-wharton-chopin-kr.pdf",
       "cover-vol039-wharton-chopin-kr.png"
      ],
-     "note": "국문 PDF 142쪽(1,769,883 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 142쪽(2,236,924 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol039-wharton-chopin-en",
@@ -14390,15 +14390,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 111쪽 · 1,162,437 B · sha256 42b3011757827bf3… · 추출 36,950자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 111쪽 · 2,108,358 B · sha256 f1be82deee1d69cc… · 추출 36,950자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,108,358 B · 표지 459,664 B (쪽수 동일).",
    "page_count_verified": 111,
    "files": [
     {
      "kind": "pdf",
      "name": "classic-vol040-soseki-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol040-soseki/extracted/classic-vol040-soseki-kr.pdf",
-     "bytes": 1162437,
-     "sha256": "42b3011757827bf393164913df9ae547a2b2e98ab5c81486801cbda989c59034",
+     "bytes": 2108358,
+     "sha256": "f1be82deee1d69cc88c636491f8533b611f5c08db14ba9b090f7a52d98323f7f",
      "available": true,
      "public_path": null,
      "pages": 111,
@@ -14409,8 +14409,8 @@
      "kind": "cover",
      "name": "classic-vol040-soseki-kr-cover.png",
      "workspace_path": "deliverables/classics-100/vol040-soseki/extracted/classic-vol040-soseki-kr-cover.png",
-     "bytes": 443328,
-     "sha256": "91b5ab1918b0ba70d2025c981ef509836554cf54e14840f7df6d2a42edfd346c",
+     "bytes": 459664,
+     "sha256": "8cff87fccdcc00d5fca1518b61109710fa6004e00e71c71ff9fe251f3ec250ab",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -14438,7 +14438,7 @@
       "classic-vol040-soseki-kr.pdf",
       "classic-vol040-soseki-kr-cover.png"
      ],
-     "note": "국문 PDF 111쪽(1,162,437 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 111쪽(2,108,358 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol040-soseki-en",
@@ -14632,15 +14632,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 140쪽 · 2,576,984 B · sha256 6bb804e6ad7dd74a… · 추출 96,299자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 140쪽 · 3,511,960 B · sha256 9327c0e4fe201b8c… · 추출 96,299자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 3,511,960 B · 표지 588,158 B (쪽수 동일).",
    "page_count_verified": 140,
    "files": [
     {
      "kind": "pdf",
      "name": "classic-vol041-gilman-jewett-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol041-gilman-jewett/extracted/classic-vol041-gilman-jewett-kr.pdf",
-     "bytes": 2576984,
-     "sha256": "6bb804e6ad7dd74a7813c9c7484a5f82a83e6d198c5f088877c51b4c0d7a511d",
+     "bytes": 3511960,
+     "sha256": "9327c0e4fe201b8cadcebad681e94ddaff3b21712066ac2f425899ba90c75fbb",
      "available": true,
      "public_path": null,
      "pages": 140,
@@ -14651,8 +14651,8 @@
      "kind": "cover",
      "name": "classic-vol041-gilman-jewett-kr-cover.png",
      "workspace_path": "deliverables/classics-100/vol041-gilman-jewett/extracted/classic-vol041-gilman-jewett-kr-cover.png",
-     "bytes": 578669,
-     "sha256": "f4b6fa98054cd2b021ce924b895dad8c379a677e30873d05e6ae5489d7cd18c9",
+     "bytes": 588158,
+     "sha256": "190ba097de91b3ddd4300e232bbf4d387d826a77750c4e7b159d49fa71eaa6dd",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -14680,7 +14680,7 @@
       "classic-vol041-gilman-jewett-kr.pdf",
       "classic-vol041-gilman-jewett-kr-cover.png"
      ],
-     "note": "국문 PDF 140쪽(2,576,984 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 140쪽(3,511,960 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol041-gilman-jewett-en",
@@ -14894,15 +14894,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 117쪽 · 2,440,773 B · sha256 a6968dcfe9a119b7… · 추출 61,952자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 117쪽 · 6,251,156 B · sha256 dde45e1b981050f9… · 추출 61,952자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 6,251,156 B · 표지 581,566 B (쪽수 동일).",
    "page_count_verified": 117,
    "files": [
     {
      "kind": "pdf",
      "name": "classic_vol042_andreyev_gorky_kr.pdf",
      "workspace_path": "deliverables/classics-100/vol042-andreyev-gorky/extracted/classic_vol042_andreyev_gorky_kr.pdf",
-     "bytes": 2440773,
-     "sha256": "a6968dcfe9a119b76ed82fc546939ff457b9417c995a971b41f5cc1a62d976ce",
+     "bytes": 6251156,
+     "sha256": "dde45e1b981050f97ce5ea9b93cf801b16c313217671142159cfb92f93326469",
      "available": true,
      "public_path": null,
      "pages": 117,
@@ -14913,8 +14913,8 @@
      "kind": "cover",
      "name": "cover_vol042_andreyev_gorky_a5_300dpi.png",
      "workspace_path": "deliverables/classics-100/vol042-andreyev-gorky/extracted/cover_vol042_andreyev_gorky_a5_300dpi.png",
-     "bytes": 498763,
-     "sha256": "31216747d96dde3f77435644e1bf12962a44039da439bc460ad8b1f42da02131",
+     "bytes": 581566,
+     "sha256": "7e64247d5d8e351c9491ec852e0d00634730e9ce9667af79944b8c07db8d3c61",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -14942,7 +14942,7 @@
       "classic_vol042_andreyev_gorky_kr.pdf",
       "cover_vol042_andreyev_gorky_a5_300dpi.png"
      ],
-     "note": "국문 PDF 117쪽(2,440,773 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 117쪽(6,251,156 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol042-andreyev-gorky-en",
@@ -15144,15 +15144,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 119쪽 · 1,568,475 B · sha256 a8328a446d34e265… · 추출 76,857자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 119쪽 · 2,318,355 B · sha256 17318fb38381e8a7… · 추출 76,857자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,318,355 B · 표지 522,390 B (쪽수 동일).",
    "page_count_verified": 119,
    "files": [
     {
      "kind": "pdf",
      "name": "고전명작043_타고르_인도서정단편선.pdf",
      "workspace_path": "deliverables/classics-100/vol043-tagore/extracted/고전명작043_타고르_인도서정단편선.pdf",
-     "bytes": 1568475,
-     "sha256": "a8328a446d34e265c6369eb0261d80b0fc7b982582261199c38eda452f1b5400",
+     "bytes": 2318355,
+     "sha256": "17318fb38381e8a773c2f19b15070185917fa1ac21a317bf95b02fe2aac903f1",
      "available": true,
      "public_path": null,
      "pages": 119,
@@ -15163,8 +15163,8 @@
      "kind": "cover",
      "name": "고전명작043_타고르_인도서정단편선_cover.png",
      "workspace_path": "deliverables/classics-100/vol043-tagore/extracted/고전명작043_타고르_인도서정단편선_cover.png",
-     "bytes": 462309,
-     "sha256": "dd00625bb9e60b94f90ec02c3923282bf83cab9050e964ba2c2caa9c56847697",
+     "bytes": 522390,
+     "sha256": "7aaa67c4af3c95d7199421996e154867e6dc04b121137cbea0e8e068c0fb9634",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -15192,7 +15192,7 @@
       "고전명작043_타고르_인도서정단편선.pdf",
       "고전명작043_타고르_인도서정단편선_cover.png"
      ],
-     "note": "국문 PDF 119쪽(1,568,475 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 119쪽(2,318,355 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol043-tagore-en",
@@ -15405,15 +15405,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 138쪽 · 2,777,292 B · sha256 1fba11243555c2e5… · 추출 71,219자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 138쪽 · 3,811,793 B · sha256 dae167ae540420e2… · 추출 71,219자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 3,811,793 B · 표지 567,599 B (쪽수 동일).",
    "page_count_verified": 138,
    "files": [
     {
      "kind": "pdf",
      "name": "이솝_우화_완역_해설_60선.pdf",
      "workspace_path": "deliverables/classics-100/vol044-aesop/extracted/이솝_우화_완역_해설_60선.pdf",
-     "bytes": 2777292,
-     "sha256": "1fba11243555c2e542ea1d54994accd24b36ed39c53afba49a10c548539c8efc",
+     "bytes": 3811793,
+     "sha256": "dae167ae540420e25da4c552c99ccba219ccb92aa97c3352b835b9c2bc84b70e",
      "available": true,
      "public_path": null,
      "pages": 138,
@@ -15424,8 +15424,8 @@
      "kind": "cover",
      "name": "cover_vol044_aesop_kr.png",
      "workspace_path": "deliverables/classics-100/vol044-aesop/extracted/cover_vol044_aesop_kr.png",
-     "bytes": 548295,
-     "sha256": "aa6e45aa4a679ffe394b46ed0872770919bae028707b22fb4d3880eea080af2c",
+     "bytes": 567599,
+     "sha256": "1da97d60520d25bfeee4608ce74dcbf3063a6bd0de2828d0aa8d9570cc2fe7ae",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -15453,7 +15453,7 @@
       "이솝_우화_완역_해설_60선.pdf",
       "cover_vol044_aesop_kr.png"
      ],
-     "note": "국문 PDF 138쪽(2,777,292 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 138쪽(3,811,793 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol044-aesop-en",
@@ -15665,15 +15665,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 118쪽 · 2,094,717 B · sha256 07855513c83dba36… · 추출 53,610자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 118쪽 · 3,938,221 B · sha256 3aa650aa5f21813d… · 추출 53,610자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 3,938,221 B · 표지 905,308 B (쪽수 동일).",
    "page_count_verified": 118,
    "files": [
     {
      "kind": "pdf",
      "name": "classic-vol046-balzac-zola-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol046-balzac-zola/extracted/classic-vol046-balzac-zola-kr.pdf",
-     "bytes": 2094717,
-     "sha256": "07855513c83dba36b2fc580e0f043768f63fbfbee2dd08db7d73d32d3db8c8d9",
+     "bytes": 3938221,
+     "sha256": "3aa650aa5f21813d66a62cc769cb5bb459a87256dbc7ab50d7c605828e6582ff",
      "available": true,
      "public_path": null,
      "pages": 118,
@@ -15684,8 +15684,8 @@
      "kind": "cover",
      "name": "classic-vol046-cover.png",
      "workspace_path": "deliverables/classics-100/vol046-balzac-zola/extracted/classic-vol046-cover.png",
-     "bytes": 850667,
-     "sha256": "d37fc82b880973e1b009453c1ec9fbefa22cf785add4a230f36ec83b688a2093",
+     "bytes": 905308,
+     "sha256": "496c7c9cbf4bfcd3e65be5ee8b1637514c787f4102116fdf17d6ace0a9f9fc70",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -15713,7 +15713,7 @@
       "classic-vol046-balzac-zola-kr.pdf",
       "classic-vol046-cover.png"
      ],
-     "note": "국문 PDF 118쪽(2,094,717 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 118쪽(3,938,221 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol046-balzac-zola-en",
@@ -15913,15 +15913,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 132쪽 · 1,815,595 B · sha256 2373063f9125b9b0… · 추출 118,049자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 132쪽 · 2,338,057 B · sha256 1d2fded4f6b6aedb… · 추출 118,049자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,338,057 B · 표지 402,638 B (쪽수 동일).",
    "page_count_verified": 132,
    "files": [
     {
      "kind": "pdf",
      "name": "classic-vol047-bunin-kuprin-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol047-bunin-kuprin/extracted/classic-vol047-bunin-kuprin-kr.pdf",
-     "bytes": 1815595,
-     "sha256": "2373063f9125b9b024ef31ffe154fbb2dc8c19f38474479779f9bf2d4de94d66",
+     "bytes": 2338057,
+     "sha256": "1d2fded4f6b6aedb463c957b6e56d9f2f57aa345d97aa19aefd84838c3485b51",
      "available": true,
      "public_path": null,
      "pages": 132,
@@ -15932,8 +15932,8 @@
      "kind": "cover",
      "name": "cover_vol047_bunin_kuprin.png",
      "workspace_path": "deliverables/classics-100/vol047-bunin-kuprin/extracted/cover_vol047_bunin_kuprin.png",
-     "bytes": 350402,
-     "sha256": "8bd068ba31ffb21dadcc03204426547ad6308e46ccbdf4d154f1d2501b6fec82",
+     "bytes": 402638,
+     "sha256": "d0691ee080a4c6390479e89038ebb47f07135e07d9fece58c0837c34168ab5fe",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -15961,7 +15961,7 @@
       "classic-vol047-bunin-kuprin-kr.pdf",
       "cover_vol047_bunin_kuprin.png"
      ],
-     "note": "국문 PDF 132쪽(1,815,595 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 132쪽(2,338,057 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol047-bunin-kuprin-en",
@@ -16156,15 +16156,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 109쪽 · 1,982,273 B · sha256 e0dc1daf71ac38ac… · 추출 71,122자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 109쪽 · 1,955,056 B · sha256 08b1bdc653c598fe… · 추출 71,122자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 1,955,056 B · 표지 324,104 B (쪽수 동일).",
    "page_count_verified": 109,
    "files": [
     {
      "kind": "pdf",
      "name": "virginia_woolf_early_short_stories_vol048.pdf",
      "workspace_path": "deliverables/classics-100/vol048-woolf/extracted/virginia_woolf_early_short_stories_vol048.pdf",
-     "bytes": 1982273,
-     "sha256": "e0dc1daf71ac38ac0fc3f1813d3d330547b76840f238e243d6cb6d12c055dfd4",
+     "bytes": 1955056,
+     "sha256": "08b1bdc653c598fe05608b582302b47fbe9aa0043912d32c1c4ffb8f9df79632",
      "available": true,
      "public_path": null,
      "pages": 109,
@@ -16175,8 +16175,8 @@
      "kind": "cover",
      "name": "virginia_woolf_early_short_stories_vol048_cover_300dpi.png",
      "workspace_path": "deliverables/classics-100/vol048-woolf/extracted/virginia_woolf_early_short_stories_vol048_cover_300dpi.png",
-     "bytes": 318910,
-     "sha256": "d6f2432eebda7fd5dfc475a071f824c22795fef60d28f941e7d989d569518d0a",
+     "bytes": 324104,
+     "sha256": "73c547b9f330628cd6a1cca55d9985197aabedc0a9649ae655128aa26d6aeb1b",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -16204,7 +16204,7 @@
       "virginia_woolf_early_short_stories_vol048.pdf",
       "virginia_woolf_early_short_stories_vol048_cover_300dpi.png"
      ],
-     "note": "국문 PDF 109쪽(1,982,273 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 109쪽(1,955,056 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol048-woolf-en",
@@ -16433,15 +16433,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 151쪽 · 3,146,131 B · sha256 a21480ab385f6bba… · 추출 121,831자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 151쪽 · 7,078,390 B · sha256 145da805a6b507fe… · 추출 121,831자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 7,078,390 B · 표지 3,345,947 B (쪽수 동일).",
    "page_count_verified": 151,
    "files": [
     {
      "kind": "pdf",
      "name": "classic-vol049-lawrence-hardy-kr.pdf",
      "workspace_path": "deliverables/classics-100/vol049-lawrence-hardy/extracted/classic-vol049-lawrence-hardy-kr.pdf",
-     "bytes": 3146131,
-     "sha256": "a21480ab385f6bbaf91bdcfc17c3b6c7422ce607191600c88e6c46edf4570cda",
+     "bytes": 7078390,
+     "sha256": "145da805a6b507fe6c4b849c379837f9fc5e9c65f7c57f64927f81c91c559b66",
      "available": true,
      "public_path": null,
      "pages": 151,
@@ -16452,8 +16452,8 @@
      "kind": "cover",
      "name": "classic-vol049-lawrence-hardy-kr-cover.png",
      "workspace_path": "deliverables/classics-100/vol049-lawrence-hardy/extracted/classic-vol049-lawrence-hardy-kr-cover.png",
-     "bytes": 1607830,
-     "sha256": "cfb42fdfaa7588db0ae804aab6011a19e65f3a7669aa11969fce66aebac895e0",
+     "bytes": 3345947,
+     "sha256": "bfe9ee9509b7ea972343c4813042d3b9da4ee3c243bcf39b3ef220ed38840dc8",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -16481,7 +16481,7 @@
       "classic-vol049-lawrence-hardy-kr.pdf",
       "classic-vol049-lawrence-hardy-kr-cover.png"
      ],
-     "note": "국문 PDF 151쪽(3,146,131 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "국문 PDF 151쪽(7,078,390 B) + 표지 PNG. 실측 재검수 PASS."
     },
     {
      "edition_id": "vol049-lawrence-hardy-en",

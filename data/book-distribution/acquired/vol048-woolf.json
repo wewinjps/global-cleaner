@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 109쪽 · 1,982,273 B · sha256 e0dc1daf71ac38ac… · 추출 71,122자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 109쪽 · 1,955,056 B · sha256 08b1bdc653c598fe… · 추출 71,122자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 1,955,056 B · 표지 324,104 B (쪽수 동일).",
  "page_count_verified": 109,
  "files": [
   {
    "kind": "pdf",
    "name": "virginia_woolf_early_short_stories_vol048.pdf",
    "workspace_path": "deliverables/classics-100/vol048-woolf/extracted/virginia_woolf_early_short_stories_vol048.pdf",
-   "bytes": 1982273,
-   "sha256": "e0dc1daf71ac38ac0fc3f1813d3d330547b76840f238e243d6cb6d12c055dfd4",
+   "bytes": 1955056,
+   "sha256": "08b1bdc653c598fe05608b582302b47fbe9aa0043912d32c1c4ffb8f9df79632",
    "available": true,
    "public_path": null,
    "pages": 109,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "virginia_woolf_early_short_stories_vol048_cover_300dpi.png",
    "workspace_path": "deliverables/classics-100/vol048-woolf/extracted/virginia_woolf_early_short_stories_vol048_cover_300dpi.png",
-   "bytes": 318910,
-   "sha256": "d6f2432eebda7fd5dfc475a071f824c22795fef60d28f941e7d989d569518d0a",
+   "bytes": 324104,
+   "sha256": "73c547b9f330628cd6a1cca55d9985197aabedc0a9649ae655128aa26d6aeb1b",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "virginia_woolf_early_short_stories_vol048.pdf",
     "virginia_woolf_early_short_stories_vol048_cover_300dpi.png"
    ],
-   "note": "국문 PDF 109쪽(1,982,273 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 109쪽(1,955,056 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol048-woolf-en",

@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 151쪽 · 3,146,131 B · sha256 a21480ab385f6bba… · 추출 121,831자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 151쪽 · 7,078,390 B · sha256 145da805a6b507fe… · 추출 121,831자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 7,078,390 B · 표지 3,345,947 B (쪽수 동일).",
  "page_count_verified": 151,
  "files": [
   {
    "kind": "pdf",
    "name": "classic-vol049-lawrence-hardy-kr.pdf",
    "workspace_path": "deliverables/classics-100/vol049-lawrence-hardy/extracted/classic-vol049-lawrence-hardy-kr.pdf",
-   "bytes": 3146131,
-   "sha256": "a21480ab385f6bbaf91bdcfc17c3b6c7422ce607191600c88e6c46edf4570cda",
+   "bytes": 7078390,
+   "sha256": "145da805a6b507fe6c4b849c379837f9fc5e9c65f7c57f64927f81c91c559b66",
    "available": true,
    "public_path": null,
    "pages": 151,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "classic-vol049-lawrence-hardy-kr-cover.png",
    "workspace_path": "deliverables/classics-100/vol049-lawrence-hardy/extracted/classic-vol049-lawrence-hardy-kr-cover.png",
-   "bytes": 1607830,
-   "sha256": "cfb42fdfaa7588db0ae804aab6011a19e65f3a7669aa11969fce66aebac895e0",
+   "bytes": 3345947,
+   "sha256": "bfe9ee9509b7ea972343c4813042d3b9da4ee3c243bcf39b3ef220ed38840dc8",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "classic-vol049-lawrence-hardy-kr.pdf",
     "classic-vol049-lawrence-hardy-kr-cover.png"
    ],
-   "note": "국문 PDF 151쪽(3,146,131 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 151쪽(7,078,390 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol049-lawrence-hardy-en",

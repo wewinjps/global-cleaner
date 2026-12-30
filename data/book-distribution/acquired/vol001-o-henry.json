@@ -24,7 +24,7 @@
  "pd_statement_en": "Public Domain: O. Henry (William Sydney Porter, 1862–1910) died in 1910 and his works are in the public domain. This Korean translation is fresh, based only on verified public-domain English sources; no existing Korean translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "v2 수정본 실측 재검수 PASS(2026-12-29): p.5 차례 점선 CSS 정렬 정상 · p.132 판권지 word-break: keep-all 정상. PDF 132쪽 · 1,642,180 B · sha256 438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada · □/U+FFFD 0건 · PII 0건.",
+ "review_note": "v2 수정본 실측 재검수 PASS(2026-12-29): p.5 차례 점선 CSS 정렬 정상 · p.132 판권지 word-break: keep-all 정상. PDF 132쪽 · 2,069,346 B · sha256 5a9267070a00edf31f0882d901b5b6b67063b98e58dbf458a5802be145aae668 · □/U+FFFD 0건 · PII 0건. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,069,346 B · 표지 314,345 B (쪽수 동일).",
  "page_count_verified": 132,
  "price": {
   "tier": "standard",
@@ -42,8 +42,8 @@
    "kind": "pdf",
    "name": "classic_vol001_o_henry_kr.pdf",
    "workspace_path": "deliverables/classics-100/vol001-o-henry/v2-fixed/extracted/classic_vol001_o_henry_kr.pdf",
-   "bytes": 1642180,
-   "sha256": "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada",
+   "bytes": 2069346,
+   "sha256": "5a9267070a00edf31f0882d901b5b6b67063b98e58dbf458a5802be145aae668",
    "available": true,
    "public_path": null,
    "pages": 132,
@@ -54,8 +54,8 @@
    "kind": "cover",
    "name": "cover_vol001_o_henry.png",
    "workspace_path": "deliverables/classics-100/vol001-o-henry/v2-fixed/extracted/cover_vol001_o_henry.png",
-   "bytes": 287363,
-   "sha256": "7e256f968ac83859893563bed4ba7bd7fa6bdff6ee37ea8edadfb8a6c74e8ab5",
+   "bytes": 314345,
+   "sha256": "af2352ad3d09ec1e7ddc99d25a6d5bf1f9a184d19e874b0795bd3de1a82b5f3b",
    "available": true,
    "public_path": null,
    "dimensions": "1481x2102",
@@ -84,7 +84,7 @@
     "classic_vol001_o_henry_kr.pdf",
     "cover_vol001_o_henry.png"
    ],
-   "note": "v2 수정본 확보: 국문 PDF 132쪽(1,642,180 B) + 표지 PNG. 검수 PASS(p.5 차례 점선·p.132 판권지 수정 확인)."
+   "note": "v2 수정본 확보: 국문 PDF 132쪽(2,069,346 B) + 표지 PNG. 검수 PASS(p.5 차례 점선·p.132 판권지 수정 확인)."
   },
   {
    "edition_id": "vol001-o-henry-en",

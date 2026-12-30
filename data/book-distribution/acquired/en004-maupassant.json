@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 121쪽 · 1,277,536 B · sha256 99aefbb529ae90a5… · 추출 156,497자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 121쪽 · 2,009,317 B · sha256 8431aa5e7e2400c2… · 추출 156,497자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,009,317 B · 표지 472,941 B (쪽수 동일).",
  "page_count_verified": 121,
  "files": [
   {
    "kind": "pdf",
    "name": "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
    "workspace_path": "deliverables/classics-100/en004-maupassant/extracted/World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
-   "bytes": 1277536,
-   "sha256": "99aefbb529ae90a5c5e948ab437f2c2b47adb3dc259d8e592086f216bef6ba57",
+   "bytes": 2009317,
+   "sha256": "8431aa5e7e2400c24d578400ef13681ae89f849ceb838837bbeb3eaf8fd0b41f",
    "available": true,
    "public_path": null,
    "pages": 121,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "cover_en_vol004_maupassant.png",
    "workspace_path": "deliverables/classics-100/en004-maupassant/extracted/cover_en_vol004_maupassant.png",
-   "bytes": 471495,
-   "sha256": "7087a5484d4925f5566a887653b1a826ab19c1505fbd72cf91d3bf27c345224c",
+   "bytes": 472941,
+   "sha256": "7945d6e46ae2d1f22fd7a6c303c94ddf23535c27d17b3dd5a7c087cb5a10dea8",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
     "cover_en_vol004_maupassant.png"
    ],
-   "note": "영문 PDF 121쪽(1,277,536 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "영문 PDF 121쪽(2,009,317 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "en004-maupassant-audio",

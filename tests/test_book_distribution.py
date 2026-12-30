@@ -58,36 +58,55 @@ class StoresTest(unittest.TestCase):
     def test_stores_shape_and_status_counts(self):
         stores, _, _, _ = load_all()
         slist = stores["stores"]
-        self.assertEqual(len(slist), 175)
+        self.assertEqual(len(slist), 185)
         self.assertEqual(stores["source"]["pack_rows"], 84)
-        self.assertEqual(len({s["id"] for s in slist}), 175)
+        self.assertEqual(len({s["id"] for s in slist}), 185)
         c = stores["counts"]
-        self.assertEqual(c["total"], 175)
+        self.assertEqual(c["total"], 185)
         self.assertEqual(c["merged_from_192"], 90)
-        # 2026-12-30 wave2 개통: BOOTH LIVE(+1) · Fourthwall·Buy Me a Coffee 1회인증(+2) · note 차단(+1)
-        self.assertEqual(c["by_status"]["live_ready"], 7)
-        self.assertEqual(c["by_status"]["forbidden"], 7)
+        self.assertEqual(c["wave5_new"], 10)
+        # 2026-12-30 wave2 개통(BOOTH·Fourthwall·BMC·note) + wave4 개통(XinXii·Notion Press·BCCKS·Pubu·Readmoo·e-Sentral·Meb·DLsite)
+        # + wave5 개통(Systeme.io·Portaly·포스타입·Creem·Polar·Whop·Stuvia·Classful·RedCircle·pixivFANBOX)
+        self.assertEqual(c["by_status"]["live_ready"], 12)
+        self.assertEqual(c["by_status"]["forbidden"], 8)
         self.assertEqual(c["by_status"]["original_only"], 1)
-        self.assertEqual(c["by_status"]["needs_1time_action"], 13)
-        self.assertEqual(c["by_status"]["blocked_or_paid"], 34)
+        self.assertEqual(c["by_status"]["needs_1time_action"], 22)
+        self.assertEqual(c["by_status"]["blocked_or_paid"], 37)
         self.assertEqual(c["by_status"]["via_aggregator"], 75)
-        self.assertEqual(c["by_status"]["not_started"], 14)
+        self.assertEqual(c["by_status"]["not_started"], 6)
         self.assertEqual(c["by_status"]["needs_verification"], 24)
-        self.assertEqual(sum(c["by_status"].values()), 175)
-        self.assertEqual(c["needs_1time_action_accounts"], 8)
-        self.assertEqual(c["needs_1time_action_rows"], 13)
-        self.assertEqual(c["forbidden_rows"], 7)
+        self.assertEqual(sum(c["by_status"].values()), 185)
+        self.assertEqual(c["needs_1time_action_accounts"], 17)
+        self.assertEqual(c["needs_1time_action_rows"], 22)
+        self.assertEqual(c["forbidden_rows"], 8)
+        self.assertEqual(c["queue_eligible_rows"], 34)
         self.assertIn("needs_verification", stores["statuses"])
 
     def test_expected_sets(self):
         stores, _, _, _ = load_all()
         by = {s["id"]: s for s in stores["stores"]}
         live = {i for i, s in by.items() if s["status"] == "live_ready"}
-        self.assertEqual(live, {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee", "booth"})
+        self.assertEqual(live, {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee", "booth",
+                                "xinxii", "notion-press", "systeme-io", "portaly", "postype"})
         forb = {i for i, s in by.items() if s["status"] == "forbidden"}
         self.assertEqual(forb, {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it",
-                               "lemon-squeezy", "okadabooks"})
-        self.assertEqual(len(forb), 7)
+                               "lemon-squeezy", "okadabooks", "pixivfanbox"})
+        self.assertEqual(len(forb), 8)
+        # 2026-12-30 wave4·wave5 개통 결과
+        for sid in ("systeme-io", "portaly", "postype"):
+            self.assertEqual(by[sid]["status"], "live_ready", sid)
+        for sid in ("pubu", "readmoo", "e-sentral", "ookbee-meb", "dlsite", "creem", "polar-sh", "whop", "stuvia"):
+            self.assertEqual(by[sid]["status"], "needs_1time_action", sid)
+            self.assertTrue(by[sid]["one_time_action"], sid)
+        for sid in ("bccks", "classful", "redcircle"):
+            self.assertEqual(by[sid]["status"], "blocked_or_paid", sid)
+            self.assertEqual(by[sid]["block_code"], "payout_block", sid)
+        self.assertIn("일본 국내은행", by["bccks"]["status_reason"])
+        self.assertIn("US based Stripe", by["classful"]["status_reason"])
+        self.assertIn("Stripe Express", by["redcircle"]["status_reason"])
+        self.assertEqual(by["pixivfanbox"]["bulk_risk"], "forbidden")
+        self.assertEqual(by["pixivfanbox"]["daily_upload_cap"], 0)
+        self.assertIn("AI", by["pixivfanbox"]["status_reason"])
         self.assertEqual(by["voices-by-inaudio"]["status"], "original_only")
         self.assertFalse(by["voices-by-inaudio"]["pd_allowed"])
         for sid in forb:
@@ -281,8 +300,8 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(v1["review_status"], "passed")
         self.assertEqual(v1["review_issues"], [])
         pdf = next(f for f in v1["files"] if f["kind"] == "pdf")
-        self.assertEqual(pdf["bytes"], 1642180)
-        self.assertEqual(pdf["sha256"], "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada")
+        self.assertEqual(pdf["bytes"], 2069346)
+        self.assertEqual(pdf["sha256"], "5a9267070a00edf31f0882d901b5b6b67063b98e58dbf458a5802be145aae668")
         self.assertIn("v2-fixed", pdf["workspace_path"])
         ko = next(e for e in v1["editions"] if e["edition_id"] == "vol001-o-henry-ko")
         self.assertEqual(ko["status"], "ready")
@@ -314,9 +333,9 @@ class QueueTest(unittest.TestCase):
         stores, cat, queue, _ = load_all()
         by = {s["id"]: s for s in stores["stores"]}
         items = queue["items"]
-        self.assertEqual(len(items), 620)
+        self.assertEqual(len(items), 1248)
         self.assertEqual(queue["counts"]["by_upload_mode"],
-                         {"api_ready": 45, "browser_queue": 264, "needs_1time_auth": 311, "blocked": 0})
+                         {"api_ready": 45, "browser_queue": 487, "needs_1time_auth": 716, "blocked": 0})
         # 2026-12-30 BOOTH·Payhip·Ko-fi LIVE 3건 추가 → 4건 (gumroad + 3)
         self.assertEqual(queue["counts"]["uploaded"], 4)
         self.assertEqual(queue["counts"]["by_queue_state"].get("submitted_review"), 2)
@@ -362,7 +381,8 @@ class QueueTest(unittest.TestCase):
         self.assertNotIn("voices-by-inaudio", ids)     # ORIGINAL_ONLY
         self.assertIn("lulu", ids)                     # 직판 전용 실측 편입
         self.assertEqual(sorted(i for i in ids if by[i]["status"] == "live_ready"),
-                         ["bookk", "booth", "ctee", "gumroad", "jakkawa", "kofi", "payhip"])
+                         ["bookk", "booth", "ctee", "gumroad", "jakkawa", "kofi", "notion-press",
+                          "payhip", "portaly", "postype", "systeme-io", "xinxii"])
         # 2026-12-30 BOOTH·Fourthwall·Buy Me a Coffee 각 45권 추가(485 → 620)
         for sid in ("booth", "fourthwall", "buymeacoffee"):
             self.assertEqual(sum(1 for it in items if it["store_id"] == sid), 45, sid)
@@ -371,8 +391,8 @@ class QueueTest(unittest.TestCase):
         self.assertIn("건너뛰기", by_key["vol003-sherlock-ko__gumroad"]["notes"])
         # vol001 LIVE 업로드 1 · Gumroad ready_for_next_day 43(기존 18 + 신규 KR 23 + EN 2) · vol010 미리보기는 needs_review_fix 12(기존 9 + 신규 3)
         self.assertEqual(queue["counts"]["by_queue_state"], {
-            "ready_for_api": 0, "ready_for_next_day": 43, "queued_browser": 253, "needs_1time_auth": 218,
-            "waiting_asset": 88, "needs_review_fix": 12, "uploaded": 4, "submitted_review": 2, "failed": 0, "blocked": 0})
+            "ready_for_api": 0, "ready_for_next_day": 43, "queued_browser": 387, "needs_1time_auth": 404,
+            "waiting_asset": 389, "needs_review_fix": 19, "uploaded": 4, "submitted_review": 2, "failed": 0, "blocked": 0})
 
     def test_ready_for_next_day_schedule(self):
         """2026-12-29 Gumroad 상한(1건/일)+쿨다운 1440분 도달 → 통과 18권은 내일 대기열로 정렬(2026-12-30~2027-01-16)."""
@@ -410,9 +430,9 @@ class QueueTest(unittest.TestCase):
             self.assertIsNone(it["platform_product_id"])
         # 미리보기(fix_needed) vol010 은 어떤 판매처에도 업로드 가능 상태로 없어야 한다
         v10 = [it for it in queue["items"] if it["book_id"] == "vol010-kim-yujeong"]
-        self.assertEqual(len(v10), 14)
+        self.assertEqual(len(v10), 28)
         self.assertTrue(all(it["queue_state"] in ("needs_review_fix", "waiting_asset") for it in v10))
-        self.assertEqual(sum(1 for it in v10 if it["queue_state"] == "needs_review_fix"), 12)
+        self.assertEqual(sum(1 for it in v10 if it["queue_state"] == "needs_review_fix"), 19)
 
     def test_edition_levels(self):
         _, _, queue, _ = load_all()
@@ -531,10 +551,10 @@ class VerifyTest(unittest.TestCase):
         res = bd.verify_all()
         self.assertTrue(res["ok"], res["errors"][:10])
         self.assertEqual(res["errors"], [])
-        self.assertEqual(res["checked"]["stores"], 175)
+        self.assertEqual(res["checked"]["stores"], 185)
         self.assertEqual(res["checked"]["catalog_books"], 100)
         self.assertEqual(res["checked"]["acquired_books"], 45)
-        self.assertEqual(res["checked"]["queue_items"], 620)
+        self.assertEqual(res["checked"]["queue_items"], 1248)
 
     def test_verify_detects_forbidden_store_in_queue(self):
         with temp_dist() as dst:

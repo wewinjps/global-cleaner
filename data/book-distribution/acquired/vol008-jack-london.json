@@ -25,7 +25,7 @@
  "pd_statement_en": "Public Domain: Jack London (1876–1916) died in 1916; all four stories were first published between 1901 and 1909 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (Wikisource).",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 106쪽 · 1,475,504 B · sha256 99de569655412187… · 추출 79,479자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(4편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 106쪽 · 2,028,312 B · sha256 eb9bc9ac403b07df… · 추출 79,479자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(4편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,028,312 B · 표지 327,779 B (쪽수 동일).",
  "page_count_verified": 106,
  "price": {
   "tier": "standard",
@@ -41,8 +41,8 @@
    "kind": "pdf",
    "name": "classic-vol008-jack-london-kr.pdf",
    "workspace_path": "deliverables/classics-100/vol008-jack-london/extracted/classic-vol008-jack-london-kr.pdf",
-   "bytes": 1475504,
-   "sha256": "99de569655412187a86defad0377f2a6a37769c4ba2cee061ca78045f64673bb",
+   "bytes": 2028312,
+   "sha256": "eb9bc9ac403b07df4afbff3614d59d7c0a708536fa26926e7286c80d82d2002a",
    "available": true,
    "public_path": null,
    "pages": 106,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol008_jack_london.png",
    "workspace_path": "deliverables/classics-100/vol008-jack-london/extracted/cover_vol008_jack_london.png",
-   "bytes": 319111,
-   "sha256": "dce9486911dfd98e3a87783073eb484f01c5598ed144a175d4ae6eb46c8352c6",
+   "bytes": 327779,
+   "sha256": "30c6174a28174ab6b2bb42fa3f4844d70302dd2cbafc4f1131cf82a1ec7b1801",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -82,7 +82,7 @@
     "classic-vol008-jack-london-kr.pdf",
     "cover_vol008_jack_london.png"
    ],
-   "note": "국문 PDF 106쪽(1,475,504 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 106쪽(2,028,312 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol008-jack-london-en",

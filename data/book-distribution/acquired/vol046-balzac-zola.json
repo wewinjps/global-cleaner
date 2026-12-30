@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 118쪽 · 2,094,717 B · sha256 07855513c83dba36… · 추출 53,610자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 118쪽 · 3,938,221 B · sha256 3aa650aa5f21813d… · 추출 53,610자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 3,938,221 B · 표지 905,308 B (쪽수 동일).",
  "page_count_verified": 118,
  "files": [
   {
    "kind": "pdf",
    "name": "classic-vol046-balzac-zola-kr.pdf",
    "workspace_path": "deliverables/classics-100/vol046-balzac-zola/extracted/classic-vol046-balzac-zola-kr.pdf",
-   "bytes": 2094717,
-   "sha256": "07855513c83dba36b2fc580e0f043768f63fbfbee2dd08db7d73d32d3db8c8d9",
+   "bytes": 3938221,
+   "sha256": "3aa650aa5f21813d66a62cc769cb5bb459a87256dbc7ab50d7c605828e6582ff",
    "available": true,
    "public_path": null,
    "pages": 118,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "classic-vol046-cover.png",
    "workspace_path": "deliverables/classics-100/vol046-balzac-zola/extracted/classic-vol046-cover.png",
-   "bytes": 850667,
-   "sha256": "d37fc82b880973e1b009453c1ec9fbefa22cf785add4a230f36ec83b688a2093",
+   "bytes": 905308,
+   "sha256": "496c7c9cbf4bfcd3e65be5ee8b1637514c787f4102116fdf17d6ace0a9f9fc70",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "classic-vol046-balzac-zola-kr.pdf",
     "classic-vol046-cover.png"
    ],
-   "note": "국문 PDF 118쪽(2,094,717 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 118쪽(3,938,221 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol046-balzac-zola-en",

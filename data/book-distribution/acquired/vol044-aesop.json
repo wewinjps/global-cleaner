@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 138쪽 · 2,777,292 B · sha256 1fba11243555c2e5… · 추출 71,219자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 138쪽 · 3,811,793 B · sha256 dae167ae540420e2… · 추출 71,219자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 3,811,793 B · 표지 567,599 B (쪽수 동일).",
  "page_count_verified": 138,
  "files": [
   {
    "kind": "pdf",
    "name": "이솝_우화_완역_해설_60선.pdf",
    "workspace_path": "deliverables/classics-100/vol044-aesop/extracted/이솝_우화_완역_해설_60선.pdf",
-   "bytes": 2777292,
-   "sha256": "1fba11243555c2e542ea1d54994accd24b36ed39c53afba49a10c548539c8efc",
+   "bytes": 3811793,
+   "sha256": "dae167ae540420e25da4c552c99ccba219ccb92aa97c3352b835b9c2bc84b70e",
    "available": true,
    "public_path": null,
    "pages": 138,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "cover_vol044_aesop_kr.png",
    "workspace_path": "deliverables/classics-100/vol044-aesop/extracted/cover_vol044_aesop_kr.png",
-   "bytes": 548295,
-   "sha256": "aa6e45aa4a679ffe394b46ed0872770919bae028707b22fb4d3880eea080af2c",
+   "bytes": 567599,
+   "sha256": "1da97d60520d25bfeee4608ce74dcbf3063a6bd0de2828d0aa8d9570cc2fe7ae",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "이솝_우화_완역_해설_60선.pdf",
     "cover_vol044_aesop_kr.png"
    ],
-   "note": "국문 PDF 138쪽(2,777,292 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 138쪽(3,811,793 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol044-aesop-en",

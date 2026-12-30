@@ -25,7 +25,7 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 117쪽 · 4,010,709 B · sha256 6273ce2a81c339f1… · 추출 84,368자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(17항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 117쪽 · 4,949,817 B · sha256 cb2358f2e5044a37… · 추출 84,368자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(17항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 4,949,817 B · 표지 3,051,663 B (쪽수 동일).",
  "page_count_verified": 117,
  "price": {
   "tier": "standard",
@@ -41,8 +41,8 @@
    "kind": "pdf",
    "name": "classic_vol017_akutagawa_kr.pdf",
    "workspace_path": "deliverables/classics-100/vol017-akutagawa/extracted/classic_vol017_akutagawa_kr.pdf",
-   "bytes": 4010709,
-   "sha256": "6273ce2a81c339f1e1983cbb2519640ea92e4cab1d7acf080be6737caa969ace",
+   "bytes": 4949817,
+   "sha256": "cb2358f2e5044a378dd7aaa4cb318814cd2e6f26ae5517ef4e4a8c0300fff280",
    "available": true,
    "public_path": null,
    "pages": 117,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol017_akutagawa.png",
    "workspace_path": "deliverables/classics-100/vol017-akutagawa/extracted/cover_vol017_akutagawa.png",
-   "bytes": 2953446,
-   "sha256": "588c61010523f07710abc6221160ef10c5efb4bb6f97e178ca7dad0a167402fd",
+   "bytes": 3051663,
+   "sha256": "ec1c15b22501b220164b99179948b9f3df5bafaa27b5f6362552b93b2936a17e",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -82,7 +82,7 @@
     "classic_vol017_akutagawa_kr.pdf",
     "cover_vol017_akutagawa.png"
    ],
-   "note": "국문 PDF 117쪽(4,010,709 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 117쪽(4,949,817 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol017-akutagawa-en",

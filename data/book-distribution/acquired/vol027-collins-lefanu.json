@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 120쪽 · 1,192,856 B · sha256 2c2a26156074bbac… · 추출 55,761자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 120쪽 · 2,630,338 B · sha256 a713883325e2c8d1… · 추출 55,761자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,630,338 B · 표지 836,293 B (쪽수 동일).",
  "page_count_verified": 120,
  "files": [
   {
    "kind": "pdf",
    "name": "classic-vol027-collins-lefanu-kr.pdf",
    "workspace_path": "deliverables/classics-100/vol027-collins-lefanu/extracted/classic-vol027-collins-lefanu-kr.pdf",
-   "bytes": 1192856,
-   "sha256": "2c2a26156074bbac34f51db2056a24e0a80a05176708a3cb0e1fbf3977647269",
+   "bytes": 2630338,
+   "sha256": "a713883325e2c8d1f5209fd4be4b896a0512d594b590ff75fa2f7bc03b010ab0",
    "available": true,
    "public_path": null,
    "pages": 120,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "cover_vol027.png",
    "workspace_path": "deliverables/classics-100/vol027-collins-lefanu/extracted/cover_vol027.png",
-   "bytes": 775045,
-   "sha256": "f68cc9846a8ecaf860d76d0e5099bedc03a23a272a902492a863868015262cad",
+   "bytes": 836293,
+   "sha256": "e0750d5ae1122fbab43c81197f9438b14742e5d19e6b11e739fc3d22c422ede6",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "classic-vol027-collins-lefanu-kr.pdf",
     "cover_vol027.png"
    ],
-   "note": "국문 PDF 120쪽(1,192,856 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 120쪽(2,630,338 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol027-collins-lefanu-en",

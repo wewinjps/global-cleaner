@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 119쪽 · 1,568,475 B · sha256 a8328a446d34e265… · 추출 76,857자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 119쪽 · 2,318,355 B · sha256 17318fb38381e8a7… · 추출 76,857자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,318,355 B · 표지 522,390 B (쪽수 동일).",
  "page_count_verified": 119,
  "files": [
   {
    "kind": "pdf",
    "name": "고전명작043_타고르_인도서정단편선.pdf",
    "workspace_path": "deliverables/classics-100/vol043-tagore/extracted/고전명작043_타고르_인도서정단편선.pdf",
-   "bytes": 1568475,
-   "sha256": "a8328a446d34e265c6369eb0261d80b0fc7b982582261199c38eda452f1b5400",
+   "bytes": 2318355,
+   "sha256": "17318fb38381e8a773c2f19b15070185917fa1ac21a317bf95b02fe2aac903f1",
    "available": true,
    "public_path": null,
    "pages": 119,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "고전명작043_타고르_인도서정단편선_cover.png",
    "workspace_path": "deliverables/classics-100/vol043-tagore/extracted/고전명작043_타고르_인도서정단편선_cover.png",
-   "bytes": 462309,
-   "sha256": "dd00625bb9e60b94f90ec02c3923282bf83cab9050e964ba2c2caa9c56847697",
+   "bytes": 522390,
+   "sha256": "7aaa67c4af3c95d7199421996e154867e6dc04b121137cbea0e8e068c0fb9634",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "고전명작043_타고르_인도서정단편선.pdf",
     "고전명작043_타고르_인도서정단편선_cover.png"
    ],
-   "note": "국문 PDF 119쪽(1,568,475 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 119쪽(2,318,355 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol043-tagore-en",

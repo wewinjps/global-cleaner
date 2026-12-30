@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 113쪽 · 2,309,640 B · sha256 446fd7969539942f… · 추출 48,842자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. [참고] p.5 차례는 이미지(래스터) 페이지로 텍스트 추출 0자 — 육안 확인 결과 8편 목차·쪽번호 정상, 본문 페이지 번호 1:1 일치(비차단 메모).",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 113쪽 · 2,613,670 B · sha256 78c9fa43dc93958a… · 추출 48,842자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. [참고] p.5 차례는 이미지(래스터) 페이지로 텍스트 추출 0자 — 육안 확인 결과 8편 목차·쪽번호 정상, 본문 페이지 번호 1:1 일치(비차단 메모). · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,613,670 B · 표지 350,303 B (쪽수 동일).",
  "page_count_verified": 113,
  "files": [
   {
    "kind": "pdf",
-   "name": "grimm_vol032_webtoolmarket.pdf",
-   "workspace_path": "deliverables/classics-100/vol032-grimm/extracted/grimm_vol032_webtoolmarket.pdf",
-   "bytes": 2309640,
-   "sha256": "446fd7969539942fb641d4216f0d1bb30c870af113ba77c60843384ca6e9a84e",
+   "name": "grimm_vol032_haebom.pdf",
+   "workspace_path": "deliverables/classics-100/vol032-grimm/extracted/grimm_vol032_haebom.pdf",
+   "bytes": 2613670,
+   "sha256": "78c9fa43dc93958a16845e7645f60c319c78217a8e541a64b04cf578ac33f455",
    "available": true,
    "public_path": null,
    "pages": 113,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "cover_vol032_grimm_300dpi.png",
    "workspace_path": "deliverables/classics-100/vol032-grimm/extracted/cover_vol032_grimm_300dpi.png",
-   "bytes": 308297,
-   "sha256": "aeaeb38c315ed0ec5fed6a60aab668c042ac8272db2390f36cbc99d789a368cd",
+   "bytes": 350303,
+   "sha256": "f81b802b77ebdafb4c7dfec18922ec63a9c01a62067a33bff820e8416adebf1a",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -61,7 +61,7 @@
    "note": "등록 원고·플랫폼 리스팅 초안(내부) — 공개 리스팅은 해봄 규칙으로 재작성"
   }
  ],
- "primary_pdf": "grimm_vol032_webtoolmarket.pdf",
+ "primary_pdf": "grimm_vol032_haebom.pdf",
  "cover": "cover_vol032_grimm_300dpi.png",
  "editions": [
   {
@@ -70,10 +70,10 @@
    "format": "ebook",
    "status": "ready",
    "files": [
-    "grimm_vol032_webtoolmarket.pdf",
+    "grimm_vol032_haebom.pdf",
     "cover_vol032_grimm_300dpi.png"
    ],
-   "note": "국문 PDF 113쪽(2,309,640 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 113쪽(2,613,670 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol032-grimm-en",

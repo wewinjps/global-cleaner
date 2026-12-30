@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 111쪽 · 2,006,629 B · sha256 3077438aaad6be7e… · 추출 55,012자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 111쪽 · 2,985,723 B · sha256 0eff2ea1194ec941… · 추출 55,012자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,985,723 B · 표지 771,157 B (쪽수 동일).",
  "page_count_verified": 111,
  "files": [
   {
    "kind": "pdf",
    "name": "classic_vol029_kleist_hoffmann_kr.pdf",
    "workspace_path": "deliverables/classics-100/vol029-kleist-hoffmann/extracted/classic_vol029_kleist_hoffmann_kr.pdf",
-   "bytes": 2006629,
-   "sha256": "3077438aaad6be7ec3288436c2023a71e3212636900d70cc1f96e4a1a2b3dd6c",
+   "bytes": 2985723,
+   "sha256": "0eff2ea1194ec9417e335f2be989ad0f53caabe7625a84a6891cbebb42f7767e",
    "available": true,
    "public_path": null,
    "pages": 111,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "cover_vol029_a5_300dpi.png",
    "workspace_path": "deliverables/classics-100/vol029-kleist-hoffmann/extracted/cover_vol029_a5_300dpi.png",
-   "bytes": 714336,
-   "sha256": "e3f84ad1236aee49f6bfcd51cf973b834be86d0b147273e083aa033e2e562079",
+   "bytes": 771157,
+   "sha256": "80c04f2892b6ed0afcfe99f6e685c6abf5e6f2e8868c0ac00ffd15d36e71b7b6",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "classic_vol029_kleist_hoffmann_kr.pdf",
     "cover_vol029_a5_300dpi.png"
    ],
-   "note": "국문 PDF 111쪽(2,006,629 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 111쪽(2,985,723 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol029-kleist-hoffmann-en",

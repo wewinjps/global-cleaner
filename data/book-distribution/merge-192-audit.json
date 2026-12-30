@@ -43,7 +43,7 @@
    "ebook_upload_api": 2
   },
   "corrections_vs_gemini_count": 42,
-  "status_snapshot_note": "status_after_merge 는 2026-12-30 wave2 개통(Lulu·Fourthwall·BMC·BOOTH·note) 반영 현재 상태 스냅샷"
+  "status_snapshot_note": "status_after_merge 는 2026-12-30 wave2 개통(Lulu·Fourthwall·BMC·BOOTH·note) 반영 현재 상태 스냅샷 · 2026-12-30 wave4·wave5 개통 반영은 stores.json counts(185곳) 참조 — audit 병합 스냅샷은 175곳 유지"
  },
  "matched_existing": [
   {
@@ -2199,6 +2199,62 @@
    "to": "blocked_or_paid",
    "at": "2026-12-30",
    "why": "수익 지급은 일본 국내 은행 계좌만 — 한국 거주자 정산 불가(help-note 2026-12-24)"
+  },
+  {
+   "store_id": "xinxii",
+   "from": "not_started",
+   "to": "live_ready",
+   "at": "2026-12-30",
+   "why": "wave4 — 가입·주소 2단계 완료·로그인 확인(무료·로열티 70%·PayPal €20)"
+  },
+  {
+   "store_id": "notion-press",
+   "from": "not_started",
+   "to": "live_ready",
+   "at": "2026-12-30",
+   "why": "wave4 — 가입·Author Dashboard 로그인 확인(Xpress 무료·로열티 최대 80%)"
+  },
+  {
+   "store_id": "bccks",
+   "from": "not_started",
+   "to": "blocked_or_paid",
+   "at": "2026-12-30",
+   "why": "wave4 — 계정 개통됐으나 印税振込先이 일본 국내은행 양식만(한국 계좌·PayPal 없음)"
+  },
+  {
+   "store_id": "pubu",
+   "from": "not_started",
+   "to": "needs_1time_action",
+   "at": "2026-12-30",
+   "why": "wave4 — 가입·이메일 인증 완료, 휴대폰 SMS 인증만 남음"
+  },
+  {
+   "store_id": "readmoo",
+   "from": "not_started",
+   "to": "needs_1time_action",
+   "at": "2026-12-30",
+   "why": "wave4 — 계정·mooPub 1~2단계 저장, 여권 사진·은행 정보 남음"
+  },
+  {
+   "store_id": "e-sentral",
+   "from": "not_started",
+   "to": "needs_1time_action",
+   "at": "2026-12-30",
+   "why": "wave4 — 가입 폼 전체 입력, CAPTCHA·메일 활성화 남음"
+  },
+  {
+   "store_id": "ookbee-meb",
+   "from": "not_started",
+   "to": "needs_1time_action",
+   "at": "2026-12-30",
+   "why": "wave4 — 1/5단계 입력, 신분증 번호·사진 남음"
+  },
+  {
+   "store_id": "dlsite",
+   "from": "not_started",
+   "to": "needs_1time_action",
+   "at": "2026-12-30",
+   "why": "wave4 — viviON ID 등록, 서클 등록·본인확인서류 남음"
   }
  ]
 }

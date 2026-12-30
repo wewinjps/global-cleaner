@@ -8,23 +8,23 @@
 | 주체 | 맡은 일 | 어디에 있나 |
 |---|---|---|
 | **제미나이** | 책 제작 — 원고·번역·PDF/EPUB·표지·오디오북 → 인테이크 JSON 전달 | `acquired/{book_id}.json` 로 들어옴 (`--ingest`) |
-| **피클** | 전 세계 판매처 계속 연결·개통·신규 발굴 — 175곳 DB 갱신, W-8BEN 등 1회 인증 안내, 신규 0원 판매처 7항목 검증 | `stores.json` · `storefront-discovery-log.json` (`--add-store`) |
+| **피클** | 전 세계 판매처 계속 연결·개통·신규 발굴 — 185곳 DB 갱신, W-8BEN 등 1회 인증 안내, 신규 0원 판매처 7항목 검증 | `stores.json` · `storefront-discovery-log.json` (`--add-store`) |
 | **세계 K2 앱** | 각 사이트 업로드 실행·큐 관리·결과 추적 — 상한·쿨다운 하드가드로 계정 정지 0건 | `upload-queue.json` · `listings/` · `scripts/upload_dispatcher.py` · `books.html` |
 
 ## 현재 실측 상태 (2026-12-30)
 
-- **판매처 175곳** = 기존 85곳 정본(84곳 팩 + 작가와 보완 1곳) + **192곳 통합 DB 병합 90곳** (2026-12-29).
+- **판매처 185곳** = 기존 85곳 정본(84곳 팩 + 작가와 보완 1곳) + **192곳 통합 DB 병합 90곳** (2026-12-29) + **2026-12-30 wave5 신규 10곳**(Systeme.io·Portaly·포스타입·Creem·Polar.sh·Whop·Stuvia·Classful·RedCircle·pixivFANBOX).
   192행 중 기존 매칭 84 · 내부 중복 정리 18행 · 신규 편입 90곳 — 상세 감사는 `merge-192-audit.json`.
   그중 CSV 36번 Lulu 행은 2026 공식 도움말 실측(**Lulu Bookstore 직판 전용** — 90% 로열티·상품 수 무제한·PD 직판 허용·NEEDS_1TIME_ACTION)으로 승격했습니다.
   **2026-12-30 wave2 실측 개통**: Lulu 계정·이메일 인증 완료(Payee는 첫 프로젝트에서) · Fourthwall 샵 `haebom-shop.fourthwall.com`(Coming soon) + Open API 발급·200(Stripe 온보딩 대기) · Buy Me a Coffee `buymeacoffee.com/haebombooks` 개명·Stripe 연결(Shop KYC 대기) · BOOTH `haebom-books.booth.pm` LIVE(PayPal) · note 한국 정산 불가 BLOCKED. 판매처 표시명은 `해봄 (Haebom)`(저자=원작 고전 작가, 편집·번역=Haebom). 2026-12-30 06:00 표기 통일: BOOTH·Buy Me a Coffee·Fourthwall 숍 표시명에서 '출판사' 병기 제거 → **`해봄 (Haebom)` / `Haebom`**(공개 페이지 실측).
-  - `LIVE_READY` **7곳**: Gumroad · Payhip · Ko-fi · 작가와 · 부크크 · 크티 · **BOOTH**(2026-12-30 개통 · haebom-books.booth.pm · PayPal 정산)
-  - `NEEDS_1TIME_ACTION` **13행 / 8계정**: 유페이퍼 · Amazon KDP(US·JP·IN·BR·MX 5행 통합) · Apple Books(US·JP 2행 통합) · Author's Republic · Spotify for Authors · **Lulu Bookstore(직판 전용)** · **Fourthwall**(샵·Open API 개통 · Stripe Connect 온보딩 대기) · **Buy Me a Coffee**(페이지 개명·Stripe 연결 · Shop KYC 대기)
+  - `LIVE_READY` **12곳**: Gumroad · Payhip · Ko-fi · 작가와 · 부크크 · 크티 · **BOOTH**(2026-12-30 개통 · haebom-books.booth.pm · PayPal 정산) · **XinXii**(wave4 · 무료·로열티 70%·PayPal €20) · **Notion Press**(wave4 · Xpress 무료·로열티 최대 80%) · **Systeme.io**(wave5 · PayPal Connected·0%) · **Portaly**(wave5 · portaly.cc/haebom · PayPal) · **포스타입**(wave5 · postype.com/@haebom-books)
+  - `NEEDS_1TIME_ACTION` **22행 / 17계정**: 유페이퍼 · Amazon KDP(US·JP·IN·BR·MX 5행 통합) · Apple Books(US·JP 2행 통합) · Author's Republic · Spotify for Authors(결제 프로필 주민등록번호 대기) · **Lulu Bookstore(직판 전용 · draft 57mzez6 · Payee 폼 입력 완료·미제출)** · **Fourthwall**(샵·Open API 개통 · Stripe Connect 온보딩 대기) · **Buy Me a Coffee**(페이지 개명·Stripe 연결 · Shop KYC 대기) · **Pubu**(SMS 인증) · **Readmoo/mooPub**(여권·은행) · **e-Sentral**(CAPTCHA·메일 활성화) · **Ookbee/Meb**(신분증 번호·사진) · **DLsite**(서클 등록·본인확인서류) · **Creem**(KYC·출금계좌) · **Polar.sh**(Stripe hCaptcha·계좌) · **Whop**(Sumsub 신분증·셀피) · **Stuvia**(프로필 모달)
   - `NEEDS_VERIFICATION` **24곳(신규 0원 후보·업로드 대상 아님)**: Patreon · Beacons · Itch.io(프로젝트 한도 ticket #434436) · 프드프 · 팟빵 · Mixam·Gelato·Printify·BookVault·Peecho(pod_order_api) 등 (Fourthwall·Buy Me a Coffee는 2026-12-30 실측 개통으로 NEEDS_1TIME_ACTION 승격)
   - `ORIGINAL_ONLY` **1곳**: Voices by INaudio (PD 전면 금지)
-  - `FORBIDDEN` **7곳(하드차단)**: Barnes & Noble Press · audiobook.jp · ACX/Audible 직접 · StreetLib One · StreetLib IT · **Lemon Squeezy**(2027-03-31 종료) · **OkadaBooks**(2023-11-30 종료)
-  - `BLOCKED_OR_PAID` **34곳**: **note**(2026-12-30 실측: 수익 지급은 일본 국내 은행 계좌만 — 한국 거주자 정산 불가) · Google Play Books(비승인) · Kobo Writing Life 계열(PD 금지) · Draft2Digital · PublishDrive(2026-12 무료 플랜 폐지, $16.99/월~) · Soundwise($47/월~) · Substack(한국 Stripe 정산 불가) · Shopify·WooCommerce·Etsy·Podia·Sellfy·Stan Store·Kajabi·Teachable(유료) · 네이버 오디오클립(2025-12-31 종료) 등
-  - `VIA_AGGREGATOR` **75곳** · `NOT_STARTED` **14곳**
-  - **API 구분(`api_kind`)**: `ebook_upload_api` 2곳(Gumroad·Fourthwall) · `pod_order_api` 6곳(Mixam·Gelato·Printify·BookVault·Peecho·Lulu Direct) · `no_public_product_api` 167곳
+  - `FORBIDDEN` **8곳(하드차단)**: Barnes & Noble Press · audiobook.jp · ACX/Audible 직접 · StreetLib One · StreetLib IT · **Lemon Squeezy**(2027-03-31 종료) · **OkadaBooks**(2023-11-30 종료) · **pixivFANBOX**(wave5 · AI 생성 콘텐츠 업로드 금지 필수 서약)
+  - `BLOCKED_OR_PAID` **37곳**: **note**(2026-12-30 실측: 수익 지급은 일본 국내 은행 계좌만 — 한국 거주자 정산 불가) · **BCCKS**(wave4 · 계정 개통·일본 국내은행 계좌 전용) · **Classful**(wave5 · 미국 Stripe 전용) · **RedCircle**(wave5 · Stripe Express 한국 미지원) · Google Play Books(비승인) · Kobo Writing Life 계열(PD 금지) · Draft2Digital · PublishDrive(2026-12 무료 플랜 폐지, $16.99/월~) · Soundwise($47/월~) · Substack(한국 Stripe 정산 불가) · Shopify·WooCommerce·Etsy·Podia·Sellfy·Stan Store·Kajabi·Teachable(유료) · 네이버 오디오클립(2025-12-31 종료) 등
+  - `VIA_AGGREGATOR` **75곳** · `NOT_STARTED` **6곳**
+  - **API 구분(`api_kind`)**: `ebook_upload_api` 2곳(Gumroad·Fourthwall) · `pod_order_api` 6곳(Mixam·Gelato·Printify·BookVault·Peecho·Lulu Direct) · `no_public_product_api` 177곳
 - **카탈로그**: 고전 명작 100권 마스터(`#001~#100`, Batch_01~10) + **실제 확보 책 45권** — `vol001-o-henry`~`vol020-saki-mansfield`(20권) + **2026-12-30 신규 25권**(국문 23권 `vol021`~`vol049` + 영문 2권 `en004-maupassant`·`en005-kafka`)
   - `passed` 44권: 기존 19권(vol001~009·vol011~020) + **2026-12-30 신규 25권** — ① 뮤즈 102권 완전 비겹침 `unique_vs_muse` 18권(vol021 체스터턴 · vol022 르블랑 · vol023 올컷·버넷 · vol024 트웨인 · vol027 콜린스·르 파뉘 · vol028 헨리 제임스 · vol029 클라이스트·호프만 · vol030 M. R. 제임스·블랙우드 · vol037 도데·메리메 · vol038 어빙·헤일 · vol040 나쓰메 소세키 · vol042 안드레예프·고리키 · vol043 타고르 · vol044 이솝 우화 60선 · vol046 발자크·졸라 · vol047 부닌·쿠프린 · vol048 버지니아 울프 · vol049 로렌스·하디) · ② 부분 겹침·신규 비중 뚜렷 `unique_vs_muse` 5권(vol026 시튼·키플링[리키 티키 타비·모글리의 형제들↔뮤즈 #87 정글북 선집, 면적 25%] · vol032 그림 형제[백설공주·헨젤과 그레텔↔#30·#37, 35%] · vol033 비어스·제이컵스[아울크릭 다리·원숭이 손↔#8·#5, 37%] · vol039 워튼·쇼팽[한 시간의 이야기↔#7, 4%] · vol041 길먼·주잇[노란 벽지↔#9, 21%]) · ③ 영문판 `muse_kr_exists_en_new` 2권(en004 기 드 모파상 Selected Stories 121쪽 · en005 프란츠 카프카 Selected Stories 120쪽 — 영문 신역·global-cleaner 영문판 중복 0건). 전 권 실측 검수 PASS(PDF 쪽수·글자 수·`U+FFFD`/`□` 0·PII 0·차례 대조·육안 4컷·KR/US PD 확인)
   - `fix_needed` 1권: **vol010(김유정)** — 제출 PDF가 14쪽 `layout_preview`(8편 본문 ‘원문 삽입 위치’ 플레이스홀더·차례 ‘—’)라 업로드 보류. 미국 95년 룰(초판 1933~1937 → 2029~2033 US PD) 주의 메모 `pd_notes` 포함
@@ -32,10 +32,11 @@
   - `fix_needed` 2026-12-30 추가 4권(큐 미적재): **vol035 현진건** — 원문 본문 없이 해설·강독 가이드만(원문은 위키문헌 URL·로컬 빌더로 대체, ‘완역’ 미충족) · **en001 오 헨리** 21쪽 증명용 PDF(8편 본문 슬롯) · **en002 포** 52쪽(7편 중 4편만 본문·3편 슬롯) · **en003 셜록** 19쪽 에디토리얼만(본문 0편)
   - 뮤즈 102권 대조 플래그: 기존 등록분 vol001~020 중 11권에 `muse_dedup` 필드만 부착(`partial_overlap` vol002·003·006·014 + `partial_overlap_minor` vol001·004·005·007·011·017·020) · 삭제 없음 · 신규 25권은 모두 `muse_dedup.status` 기록
   - **출판사·작가 임프린트(2026-12-30 확정·전권 일괄)**: 출판사·번역·편집 = **`해봄`**(국문) / **`Haebom`**(영문) — 전 45권 `publisher_brand`·`translator_kr`·`translator_en` 반영 완료. 구 브랜드명·구 스튜디오명 표기 전면 금지(허용 브랜드 = `해봄`, `Haebom` 뿐). 잔존 구 계정 URL(불변)만 남음.
+  - **44종 해봄(Haebom) 리브랜드 반영(2026-12-30)**: PDF·표지에서 구 브랜드 '웹툴마켓'을 '해봄'으로 교체한 44종(국문 42·영문 2)의 `files[]` sha256·bytes와 `review_note`·에디션 note를 새 값으로 갱신(원작자 `author_kr/author_en` 유지, FAIL 16건은 미변경). 파일명에 구 브랜드가 있던 vol007·vol032 2종은 `*_해봄.pdf`·`*_haebom.pdf`로 rename.
   - 플래그: US 95년 룰 확인 `#062 · #091 · #092` / 오 헨리 중복 정리 `#021~#025`
-- **업로드 대기열 620건** (해외 6곳×45 + 국내 5곳×43 = 485 + **2026-12-30 BOOTH·Fourthwall·Buy Me a Coffee 각 45 = 135**): `api_ready` 45 (Gumroad 45) · `browser_queue` 264 · `needs_1time_auth` 311 · `blocked` 0
-  - 채널별 14곳: Gumroad·Payhip·Ko-fi·Amazon KDP·Author's Republic·Lulu·**BOOTH**·**Fourthwall**·**Buy Me a Coffee** 각 45 · 유페이퍼·부크크·크티·Apple Books·작까와 각 43
-  - 현재 `queue_state`: `uploaded` 1(vol001 Gumroad, 2026-12-29) · **`ready_for_next_day` 43**(Gumroad, `next_day_order` 1~43 · `scheduled_for` 2026-12-30~2027-02-10: 1 en004 2026-12-30 · 2 en005 2026-12-31 · 3~20 기존 vol002~020 2027-01-01~18 · 21~43 신규 국문 23권 2027-01-19~02-10) · `queued_browser` 258 · `needs_1time_auth` 218 · `waiting_asset` 88 · `needs_review_fix` 12(vol010 국문판 12채널) · `uploaded` 1
+- **업로드 대기열 1248건** (28채널 = LIVE 12 + 1회인증 16): `api_ready` 45 (Gumroad 45) · `browser_queue` 487 · `needs_1time_auth` 716 · `blocked` 0
+  - 채널별 28곳: 45건 채널 = Gumroad·Payhip·Ko-fi·Amazon KDP·Author's Republic·Lulu·BOOTH·Fourthwall·Buy Me a Coffee·XinXii·Notion Press·Systeme.io·Portaly·Creem·Polar.sh·Whop·Stuvia·Pubu·Readmoo·e-Sentral·Ookbee/Meb·DLsite · 43건 채널 = 유페이퍼·부크크·크티·Apple Books·작까와·포스타입
+  - 현재 `queue_state`: **`uploaded` 4**(vol001 Gumroad 2026-12-29 · en004 BOOTH·Payhip·Ko-fi 2026-12-30) · **`submitted_review` 2**(vol001 부크크·작가와) · **`ready_for_next_day` 43**(Gumroad, `next_day_order` 1~43 · `scheduled_for` 2026-12-30~2027-02-10: 1 en004 2026-12-30 · 2 en005 2026-12-31 · 3~20 기존 vol002~020 2027-01-01~18 · 21~43 신규 국문 23권 2027-01-19~02-10) · `queued_browser` 387 · `needs_1time_auth` 404 · `waiting_asset` 389 · `needs_review_fix` 19(vol010 미리보기 19채널)
   - **BOOTH 수수료 근사 한계(정직 메모)**: BOOTH는 실제 표시·정산가가 **JPY**(서비스이용료 5.6% + 45엔)지만, 기존 스키마를 바꾸지 않고 USD 환산 근사치(`0.944P − $0.30`, 45엔≈$0.30 가정)로 실수령을 계산합니다. 실제 등록·정산은 JPY 기준으로 확인해야 합니다. 각 리스팅 `store_rules`·`fee_model.label`에 동일 명시.
   - **기발행 중복 주의 유지**: `vol003-sherlock` Gumroad는 기발행 동일 선집(셜록 홈즈 선집)·뮤즈 102권 5편 중 3편 겹침으로 **Gumroad 자동발행 건너뛰기 대상**, `vol014-stevenson` Gumroad는 지킬 박사와 하이드(60쪽) 부분 중복 주의 — 두 항목 모두 큐 `notes`와 `deliverables/classics-100/live_store_dedup_2026-12-30.md`에 표시합니다(명단·스케줄 규칙 불변).
 - **가격(장수×퀄리티 차등)**: 표준(100~159쪽) 4,900원/$3.99 = vol001·vol002·vol005·vol006·vol007·vol008·vol009·vol011~vol020 · 장편(160~239쪽) 6,900원/$4.99 = vol003·vol004 · 경량(30~99쪽) 2,900원/$2.99 = vol010(미리보기 임시, 완성본 재산정). 전 채널 실수령 1,000원 이상 검산 PASS(`price-check.json`). 2026-12-30 신규 25권은 전권 100~159쪽 표준(4,900원/$3.99).
@@ -44,12 +45,12 @@
 
 | 파일 | 내용 |
 |---|---|
-| `stores.json` | 175곳 정본 DB. 상태·수수료·PD 정책·AI 고지·정산·상한/쿨다운·7항목 체크리스트·`api_kind` |
+| `stores.json` | 185곳 정본 DB. 상태·수수료·PD 정책·AI 고지·정산·상한/쿨다운·7항목 체크리스트·`api_kind` |
 | `merge-192-audit.json` | 192곳 통합 DB 병합 감사 — 기존 매칭 84 · 내부 중복 18 · 신규 90 · 제미나이 오표기 정정 · 원문 검증 근거 |
 | `catalog.json` | 고전 100권 마스터 + 확보 책 레코드(현재 100권 ≈ 100KB) |
 | `catalog/index.json` + `catalog/batch_01..10.json` | **샤딩**: 배치별 10권 샤드(≈8~9KB). `books.html` 은 선택 배치 1개만 지연 로드 |
 | `acquired/vol001..vol020.json` | 실제 확보 책 20권 파일 레코드(SHA-256·검수 이슈·pd_notes·가격·에디션·리스팅 원문). 상품 파일 PDF 는 **저장소에 넣지 않음**(공개 다운로드 방지, `public_path: null`) |
-| `upload-queue.json` | 실제 확보 책 기준 **컴팩트 큐** (책×판매처, 620행) + 샤딩 규칙 + `ready_for_next_day` 순번(`next_available_at`·`scheduled_for`·`next_day_order`) |
+| `upload-queue.json` | 실제 확보 책 기준 **컴팩트 큐** (책×판매처, 1248행) + 샤딩 규칙 + `ready_for_next_day` 순번(`next_available_at`·`scheduled_for`·`next_day_order`) |
 | `listings/index.json` + `listings/{book_id}.json` | 책별 복붙 리스팅 초안 (언어별 도서 소개 1회 + 채널별 등록 카드) |
 | `price-check.json` | 장수×퀄리티 차등가 + 플랫폼별 실수령 검산 (1,000원 미달 시 자동 상향) |
 | `storefront-discovery-log.json` | 기존 DB 밖 발굴 후보·검증 편입(Lulu)·제외·7항목 체크리스트·`--add-store` 접수 로그 |

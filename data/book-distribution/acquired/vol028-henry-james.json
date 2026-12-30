@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 108쪽 · 2,089,397 B · sha256 5beb75f40211531e… · 추출 52,699자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 108쪽 · 2,456,167 B · sha256 fbfe9d9c022e676d… · 추출 52,699자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,456,167 B · 표지 164,914 B (쪽수 동일).",
  "page_count_verified": 108,
  "files": [
   {
    "kind": "pdf",
    "name": "고전명작_028권_헨리제임스_심리고스트단편선.pdf",
    "workspace_path": "deliverables/classics-100/vol028-henry-james/extracted/고전명작_028권_헨리제임스_심리고스트단편선.pdf",
-   "bytes": 2089397,
-   "sha256": "5beb75f40211531e7f2bf3bc09736b0872502fb43d6106c9740d09daf47fd097",
+   "bytes": 2456167,
+   "sha256": "fbfe9d9c022e676df57c513284c236a032dd121a5f33c1475c138424b6b7bec6",
    "available": true,
    "public_path": null,
    "pages": 108,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "고전명작_028권_헨리제임스_표지.png",
    "workspace_path": "deliverables/classics-100/vol028-henry-james/extracted/고전명작_028권_헨리제임스_표지.png",
-   "bytes": 152178,
-   "sha256": "f90afeecb070f36a43fcf4997cc2908b18819298c68f5a8adff5b4caa1c9888a",
+   "bytes": 164914,
+   "sha256": "48b4e02f59de4f2108e42a4765ffc3bb53c68957b1f779a0bb56fd0f4ee1ad02",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "고전명작_028권_헨리제임스_심리고스트단편선.pdf",
     "고전명작_028권_헨리제임스_표지.png"
    ],
-   "note": "국문 PDF 108쪽(2,089,397 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 108쪽(2,456,167 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol028-henry-james-en",

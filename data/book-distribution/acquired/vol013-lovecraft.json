@@ -25,7 +25,7 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 114쪽 · 2,604,179 B · sha256 b748a09f2ec0a0ce… · 추출 107,644자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(10항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 114쪽 · 2,761,949 B · sha256 9199e0d9d310f703… · 추출 107,644자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(10항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,761,949 B · 표지 217,483 B (쪽수 동일).",
  "page_count_verified": 114,
  "price": {
   "tier": "standard",
@@ -41,8 +41,8 @@
    "kind": "pdf",
    "name": "classic_vol013_lovecraft_kr.pdf",
    "workspace_path": "deliverables/classics-100/vol013-lovecraft/extracted/classic_vol013_lovecraft_kr.pdf",
-   "bytes": 2604179,
-   "sha256": "b748a09f2ec0a0ce7a6da17d1d951d83607a8f0e731f54ce4a67f4485b9b3148",
+   "bytes": 2761949,
+   "sha256": "9199e0d9d310f70346c4e01992ba039acea6c08fca29df7a9a9e29ff321e987e",
    "available": true,
    "public_path": null,
    "pages": 114,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol013_lovecraft.png",
    "workspace_path": "deliverables/classics-100/vol013-lovecraft/extracted/cover_vol013_lovecraft.png",
-   "bytes": 200132,
-   "sha256": "e100dbf869f72d083c06f66038fbd44cce75ec5cbe1cadecb14bb1908dc2506f",
+   "bytes": 217483,
+   "sha256": "e7591128baf558fc75e1811a3f2407e66d8886f06b44a1501dd406ff44b750f7",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -82,7 +82,7 @@
     "classic_vol013_lovecraft_kr.pdf",
     "cover_vol013_lovecraft.png"
    ],
-   "note": "국문 PDF 114쪽(2,604,179 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 114쪽(2,761,949 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol013-lovecraft-en",

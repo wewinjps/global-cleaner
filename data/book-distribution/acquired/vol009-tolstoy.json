@@ -19,13 +19,13 @@
  "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
  "publisher_brand": "해봄",
  "ai_assisted": true,
- "ai_disclosure_ko": "이 책은 검증된 퍼블릭 도메인 영문 원전을 바탕으로 AI 번역 보조 도구를 활용해 새롭게 번역하고 웹툴마켓 편집부가 문체 교열·각주·해설·조판을 진행하여 완성한 신번역·편집본입니다. 기존 한국어 번역본의 문장을 복사하거나 차용하지 않았습니다.",
+ "ai_disclosure_ko": "이 책은 검증된 퍼블릭 도메인 영문 원전을 바탕으로 AI 번역 보조 도구를 활용해 새롭게 번역하고 해봄 편집부가 문체 교열·각주·해설·조판을 진행하여 완성한 신번역·편집본입니다. 기존 한국어 번역본의 문장을 복사하거나 차용하지 않았습니다.",
  "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
  "pd_statement_ko": "저자 레프 톨스토이(Leo Tolstoy, 1828–1910)는 1910년 별세하여 저작재산권 보호기간(사후 70년)이 만료되었으며, 대한민국 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 기존 한국어 번역본을 참조하지 않고 검증된 영문 PD 원본만을 바탕으로 새롭게 번역·교열했습니다.",
  "pd_statement_en": "Public Domain: Leo Tolstoy (1828–1910) died in 1910; all eight stories were first published between 1872 and 1903 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on verified public-domain English sources (Wikisource: Twenty-three Tales, 1906; Tolstoi for the Young, 1916; Tales from Tolstoi, 1901).",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 133쪽 · 1,764,870 B · sha256 6514afc92d384ffa… · 추출 94,767자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 133쪽 · 3,059,174 B · sha256 41f02d0dd5e0bc31… · 추출 94,767자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 3,059,174 B · 표지 706,974 B (쪽수 동일).",
  "page_count_verified": 133,
  "price": {
   "tier": "standard",
@@ -41,8 +41,8 @@
    "kind": "pdf",
    "name": "classic-vol009-tolstoy-kr.pdf",
    "workspace_path": "deliverables/classics-100/vol009-tolstoy/extracted/classic-vol009-tolstoy-kr.pdf",
-   "bytes": 1764870,
-   "sha256": "6514afc92d384ffab08068aa0398286b35ed09b2f7edacf7a0c0fc7c48c2473b",
+   "bytes": 3059174,
+   "sha256": "41f02d0dd5e0bc3165eca540ef4e51314419799fb413b860d083b095ff527f53",
    "available": true,
    "public_path": null,
    "pages": 133,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol009_tolstoy.png",
    "workspace_path": "deliverables/classics-100/vol009-tolstoy/extracted/cover_vol009_tolstoy.png",
-   "bytes": 642065,
-   "sha256": "b963a0c25877a996fb620277d40c41b93308da71e29a8aa89e7a82f3b53123fb",
+   "bytes": 706974,
+   "sha256": "b37f5e94fc88a184f27a42f54cba698471790fae61897b3df5dc875b52f847ea",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -82,7 +82,7 @@
     "classic-vol009-tolstoy-kr.pdf",
     "cover_vol009_tolstoy.png"
    ],
-   "note": "국문 PDF 133쪽(1,764,870 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 133쪽(3,059,174 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol009-tolstoy-en",

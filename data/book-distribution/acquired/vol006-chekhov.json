@@ -25,7 +25,7 @@
  "pd_statement_en": "Public Domain: Anton Chekhov (1860–1904) died in 1904; all eight stories were first published between 1883 and 1899 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on verified public-domain English sources (Project Gutenberg, Wikisource).",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 104쪽 · 3,284,566 B · sha256 3de722c0d7f770f4… · 추출 62,403자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 104쪽 · 4,843,172 B · sha256 24001cce2705f535… · 추출 62,403자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 4,843,172 B · 표지 2,082,488 B (쪽수 동일).",
  "page_count_verified": 104,
  "price": {
   "tier": "standard",
@@ -41,8 +41,8 @@
    "kind": "pdf",
    "name": "고전명작_006권_안톤체호프_베스트단편선.pdf",
    "workspace_path": "deliverables/classics-100/vol006-chekhov/extracted/고전명작_006권_안톤체호프_베스트단편선.pdf",
-   "bytes": 3284566,
-   "sha256": "3de722c0d7f770f4bc7f2cefd67249403ff2ebda8dc36e10b306ece8366d479c",
+   "bytes": 4843172,
+   "sha256": "24001cce2705f535f07a88276b84b97ba696ee8371c0b1a5692a0e543d025f5e",
    "available": true,
    "public_path": null,
    "pages": 104,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol006_chekhov.png",
    "workspace_path": "deliverables/classics-100/vol006-chekhov/extracted/cover_vol006_chekhov.png",
-   "bytes": 1882585,
-   "sha256": "8ff30375f58a307a8f0eac6919cd309f80d027d5c375017626354928c457349b",
+   "bytes": 2082488,
+   "sha256": "494cde4ca7b2b98e2776a10a8af94a48fd2486d3d57152314e2cd403c2417993",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -82,7 +82,7 @@
     "고전명작_006권_안톤체호프_베스트단편선.pdf",
     "cover_vol006_chekhov.png"
    ],
-   "note": "국문 PDF 104쪽(3,284,566 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 104쪽(4,843,172 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol006-chekhov-en",

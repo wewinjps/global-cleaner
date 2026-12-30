@@ -25,7 +25,7 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 118쪽 · 2,860,940 B · sha256 a6f6b16ec58aa83f… · 추출 105,042자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(16항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 118쪽 · 3,408,305 B · sha256 b4f1a6e29d56295f… · 추출 105,042자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(16항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 3,408,305 B · 표지 630,772 B (쪽수 동일).",
  "page_count_verified": 118,
  "price": {
   "tier": "standard",
@@ -41,8 +41,8 @@
    "kind": "pdf",
    "name": "classic_vol012_hgwells_kr.pdf",
    "workspace_path": "deliverables/classics-100/vol012-wells/extracted/classic_vol012_hgwells_kr.pdf",
-   "bytes": 2860940,
-   "sha256": "a6f6b16ec58aa83f736bdc806cdd7fcda54a5fec221b168215303849646b2a5b",
+   "bytes": 3408305,
+   "sha256": "b4f1a6e29d56295f534f0a5f6f7e6c3a02cbde8eaf9f963e252092fa18693987",
    "available": true,
    "public_path": null,
    "pages": 118,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol012_hgwells.png",
    "workspace_path": "deliverables/classics-100/vol012-wells/extracted/cover_vol012_hgwells.png",
-   "bytes": 551886,
-   "sha256": "12bc5f36ab2a01543ff14e9eb82adf87af6bb670084abe8b9cb44dd7ec0e5678",
+   "bytes": 630772,
+   "sha256": "b445aaa1e4777f6043ec51716d3b9bdf1e678c372d72c4d74691546828631da7",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -82,7 +82,7 @@
     "classic_vol012_hgwells_kr.pdf",
     "cover_vol012_hgwells.png"
    ],
-   "note": "국문 PDF 118쪽(2,860,940 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 118쪽(3,408,305 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol012-wells-en",

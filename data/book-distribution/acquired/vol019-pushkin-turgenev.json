@@ -25,7 +25,7 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 112쪽 · 3,699,294 B · sha256 fcef4e12c2464e9a… · 추출 46,848자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(19항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 112쪽 · 6,630,295 B · sha256 c4ee73e0f3a3b1c1… · 추출 46,848자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(19항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 6,630,295 B · 표지 2,368,664 B (쪽수 동일).",
  "page_count_verified": 112,
  "price": {
   "tier": "standard",
@@ -41,8 +41,8 @@
    "kind": "pdf",
    "name": "classic_vol019_pushkin_turgenev_kr.pdf",
    "workspace_path": "deliverables/classics-100/vol019-pushkin-turgenev/extracted/classic_vol019_pushkin_turgenev_kr.pdf",
-   "bytes": 3699294,
-   "sha256": "fcef4e12c2464e9afcb0d78c204ce77ec3a291d88ef7ee6af850a38ff0da37e5",
+   "bytes": 6630295,
+   "sha256": "c4ee73e0f3a3b1c14316a5fe427ce2bf84400394ca2a30badb6451ab327d5832",
    "available": true,
    "public_path": null,
    "pages": 112,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol019_pushkin_turgenev.png",
    "workspace_path": "deliverables/classics-100/vol019-pushkin-turgenev/extracted/cover_vol019_pushkin_turgenev.png",
-   "bytes": 2182125,
-   "sha256": "2c802ec6dcfcb7fae2081b28388a2406209f02c3ded39a826637258960225794",
+   "bytes": 2368664,
+   "sha256": "42520404a95c3f5fffcb3a6bdd2f8abc3b5fb7e130057823e826e1b602259139",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -82,7 +82,7 @@
     "classic_vol019_pushkin_turgenev_kr.pdf",
     "cover_vol019_pushkin_turgenev.png"
    ],
-   "note": "국문 PDF 112쪽(3,699,294 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 112쪽(6,630,295 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol019-pushkin-turgenev-en",

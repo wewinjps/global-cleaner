@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 145쪽 · 1,647,964 B · sha256 709da1911cb0061c… · 추출 92,756자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 145쪽 · 2,546,998 B · sha256 d71d463cb667fd6f… · 추출 92,756자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,546,998 B · 표지 519,488 B (쪽수 동일).",
  "page_count_verified": 145,
  "files": [
   {
    "kind": "pdf",
    "name": "classic-vol022-leblanc-kr.pdf",
    "workspace_path": "deliverables/classics-100/vol022-leblanc/extracted/classic-vol022-leblanc-kr.pdf",
-   "bytes": 1647964,
-   "sha256": "709da1911cb0061cbd39deabb4d6c90ff75d6a8b78d290986785ab59434fe5a3",
+   "bytes": 2546998,
+   "sha256": "d71d463cb667fd6fc136f300b56472709aaaa6d0a879c13086e259ee6feeecc0",
    "available": true,
    "public_path": null,
    "pages": 145,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "classic-vol022-leblanc-kr-cover.png",
    "workspace_path": "deliverables/classics-100/vol022-leblanc/extracted/classic-vol022-leblanc-kr-cover.png",
-   "bytes": 468741,
-   "sha256": "c71a971341d519758e2478bf3449428540e55e100677d73f348c914c783199b7",
+   "bytes": 519488,
+   "sha256": "3bb2a3bde608cc9175a27c29f35a6fd62351e148fe6aedcdb4cab5510c28e1df",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "classic-vol022-leblanc-kr.pdf",
     "classic-vol022-leblanc-kr-cover.png"
    ],
-   "note": "국문 PDF 145쪽(1,647,964 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 145쪽(2,546,998 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol022-leblanc-en",

@@ -19,13 +19,13 @@
  "trim_size": "A5 / 신국판 상당 (148 × 210 mm)",
  "publisher_brand": "해봄",
  "ai_assisted": true,
- "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 영문 퍼블릭 도메인 원문과의 철저한 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 웹툴마켓에서 제작했습니다.",
+ "ai_disclosure_ko": "이 도서의 신규 한국어 번역 및 교정·편집 과정에는 AI 언어 도구의 보조가 활용되었으며, 영문 퍼블릭 도메인 원문과의 철저한 대조와 자연스러운 현대 한국어 문체 다듬기를 거쳐 해봄에서 제작했습니다.",
  "ai_disclosure_en": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
  "pd_statement_ko": "원작자 에드거 앨런 포(Edgar Allan Poe, 1809–1849)는 1849년 별세하여 대한민국 저작권법 및 주요국 기준 보호기간이 만료된 공공저작물(Public Domain)입니다. 검증된 영문 PD 원문만을 기초로 새로 번역·편집했으며 기존 한국어 번역본은 일체 참조·인용하지 않았습니다.",
  "pd_statement_en": "Public Domain: Edgar Allan Poe (1809–1849) died in 1849; all eight stories were first published between 1839 and 1846 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (Wikisource); no existing Korean translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 136쪽 · 1,876,493 B · sha256 7ce3887bd1b514f9… · 추출 86,067자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 136쪽 · 2,480,842 B · sha256 320309556a80b5a0… · 추출 86,067자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(8편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,480,842 B · 표지 432,785 B (쪽수 동일).",
  "page_count_verified": 136,
  "price": {
   "tier": "standard",
@@ -41,8 +41,8 @@
    "kind": "pdf",
    "name": "classic_vol002_poe_kr.pdf",
    "workspace_path": "deliverables/classics-100/vol002-poe/extracted/classic_vol002_poe_kr.pdf",
-   "bytes": 1876493,
-   "sha256": "7ce3887bd1b514f9d95b199f7223f5ae7865dfbbef4766f4656daeb2d037c774",
+   "bytes": 2480842,
+   "sha256": "320309556a80b5a01a208b0dc829f57a44e4b3a2bac23d2dcefb3d7a93d2f9e4",
    "available": true,
    "public_path": null,
    "pages": 136,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol002_poe.png",
    "workspace_path": "deliverables/classics-100/vol002-poe/extracted/cover_vol002_poe.png",
-   "bytes": 404293,
-   "sha256": "f46c568edef9691f73aed17e3fdb9fe337f1c70a52ef82f5834a6b7650c6f471",
+   "bytes": 432785,
+   "sha256": "511c9aef23461a8b82e35ebea3fd0d4ddb5139ecd05dc44bc5de19067a0124f1",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -82,7 +82,7 @@
     "classic_vol002_poe_kr.pdf",
     "cover_vol002_poe.png"
    ],
-   "note": "국문 PDF 136쪽(1,876,493 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 136쪽(2,480,842 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol002-poe-en",

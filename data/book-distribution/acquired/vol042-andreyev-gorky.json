@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 117쪽 · 2,440,773 B · sha256 a6968dcfe9a119b7… · 추출 61,952자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 117쪽 · 6,251,156 B · sha256 dde45e1b981050f9… · 추출 61,952자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 6,251,156 B · 표지 581,566 B (쪽수 동일).",
  "page_count_verified": 117,
  "files": [
   {
    "kind": "pdf",
    "name": "classic_vol042_andreyev_gorky_kr.pdf",
    "workspace_path": "deliverables/classics-100/vol042-andreyev-gorky/extracted/classic_vol042_andreyev_gorky_kr.pdf",
-   "bytes": 2440773,
-   "sha256": "a6968dcfe9a119b76ed82fc546939ff457b9417c995a971b41f5cc1a62d976ce",
+   "bytes": 6251156,
+   "sha256": "dde45e1b981050f97ce5ea9b93cf801b16c313217671142159cfb92f93326469",
    "available": true,
    "public_path": null,
    "pages": 117,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "cover_vol042_andreyev_gorky_a5_300dpi.png",
    "workspace_path": "deliverables/classics-100/vol042-andreyev-gorky/extracted/cover_vol042_andreyev_gorky_a5_300dpi.png",
-   "bytes": 498763,
-   "sha256": "31216747d96dde3f77435644e1bf12962a44039da439bc460ad8b1f42da02131",
+   "bytes": 581566,
+   "sha256": "7e64247d5d8e351c9491ec852e0d00634730e9ce9667af79944b8c07db8d3c61",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "classic_vol042_andreyev_gorky_kr.pdf",
     "cover_vol042_andreyev_gorky_a5_300dpi.png"
    ],
-   "note": "국문 PDF 117쪽(2,440,773 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 117쪽(6,251,156 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol042-andreyev-gorky-en",

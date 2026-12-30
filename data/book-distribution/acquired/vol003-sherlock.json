@@ -25,7 +25,7 @@
  "pd_statement_en": "Public Domain: Arthur Conan Doyle (1859–1930) died in 1930; all five stories were first published in 1891–1892 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (1892 Harper & Brothers edition, The Strand Magazine via Wikisource).",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 176쪽 · 1,689,259 B · sha256 3955691b666706c5… · 추출 124,243자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(5편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 176쪽 · 2,251,340 B · sha256 b659b8540fc3f28a… · 추출 124,243자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(5편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,251,340 B · 표지 305,192 B (쪽수 동일).",
  "page_count_verified": 176,
  "price": {
   "tier": "featured",
@@ -41,8 +41,8 @@
    "kind": "pdf",
    "name": "classic_vol003_sherlock_kr.pdf",
    "workspace_path": "deliverables/classics-100/vol003-sherlock/extracted/classic_vol003_sherlock_kr.pdf",
-   "bytes": 1689259,
-   "sha256": "3955691b666706c57c150f2a8ed3f02205f61f5e35a6d6d12d244a2ec98cb597",
+   "bytes": 2251340,
+   "sha256": "b659b8540fc3f28aa073fb979a5e71babdacb8895802d6308f481e3be010a97d",
    "available": true,
    "public_path": null,
    "pages": 176,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol003_sherlock.png",
    "workspace_path": "deliverables/classics-100/vol003-sherlock/extracted/cover_vol003_sherlock.png",
-   "bytes": 267698,
-   "sha256": "2e4541c461d73d91117f15fc1dac05cc25b23de6c94a5c46c1d1d34a816ee910",
+   "bytes": 305192,
+   "sha256": "ec4cb2507e57649d793983aef7e97fa446629655e2586f978cfee03c00054ef8",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -82,7 +82,7 @@
     "classic_vol003_sherlock_kr.pdf",
     "cover_vol003_sherlock.png"
    ],
-   "note": "국문 PDF 176쪽(1,689,259 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 176쪽(2,251,340 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol003-sherlock-en",

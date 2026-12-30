@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 104쪽 · 1,172,580 B · sha256 ddbf3f5a30eb5ee2… · 추출 49,507자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 104쪽 · 1,498,849 B · sha256 e4f8d711cfd6b6d7… · 추출 49,507자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 1,498,849 B · 표지 172,298 B (쪽수 동일).",
  "page_count_verified": 104,
  "files": [
   {
    "kind": "pdf",
    "name": "고전명작_038권_어빙헤일_미국초기고전단편선.pdf",
    "workspace_path": "deliverables/classics-100/vol038-irving-hale/extracted/고전명작_038권_어빙헤일_미국초기고전단편선.pdf",
-   "bytes": 1172580,
-   "sha256": "ddbf3f5a30eb5ee24a80b2ad4f91afd10ac73fe45e149bf3e3288e36ffbae283",
+   "bytes": 1498849,
+   "sha256": "e4f8d711cfd6b6d7ccbf34f7acd5865e26e9b40cff66dee6a22dacec7e74a001",
    "available": true,
    "public_path": null,
    "pages": 104,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "cover_vol038_irving_hale.png",
    "workspace_path": "deliverables/classics-100/vol038-irving-hale/extracted/cover_vol038_irving_hale.png",
-   "bytes": 164606,
-   "sha256": "61b455fa81ce6fc93fc67471403b5635b89f70ba028d9203d468ecd44adc835b",
+   "bytes": 172298,
+   "sha256": "6e08bf06f3f0b92303b757432fba787b9cf0b1819faa84f4b6f0d037c913cb2d",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "고전명작_038권_어빙헤일_미국초기고전단편선.pdf",
     "cover_vol038_irving_hale.png"
    ],
-   "note": "국문 PDF 104쪽(1,172,580 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 104쪽(1,498,849 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol038-irving-hale-en",

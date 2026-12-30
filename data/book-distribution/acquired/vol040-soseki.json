@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 111쪽 · 1,162,437 B · sha256 42b3011757827bf3… · 추출 36,950자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 111쪽 · 2,108,358 B · sha256 f1be82deee1d69cc… · 추출 36,950자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,108,358 B · 표지 459,664 B (쪽수 동일).",
  "page_count_verified": 111,
  "files": [
   {
    "kind": "pdf",
    "name": "classic-vol040-soseki-kr.pdf",
    "workspace_path": "deliverables/classics-100/vol040-soseki/extracted/classic-vol040-soseki-kr.pdf",
-   "bytes": 1162437,
-   "sha256": "42b3011757827bf393164913df9ae547a2b2e98ab5c81486801cbda989c59034",
+   "bytes": 2108358,
+   "sha256": "f1be82deee1d69cc88c636491f8533b611f5c08db14ba9b090f7a52d98323f7f",
    "available": true,
    "public_path": null,
    "pages": 111,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "classic-vol040-soseki-kr-cover.png",
    "workspace_path": "deliverables/classics-100/vol040-soseki/extracted/classic-vol040-soseki-kr-cover.png",
-   "bytes": 443328,
-   "sha256": "91b5ab1918b0ba70d2025c981ef509836554cf54e14840f7df6d2a42edfd346c",
+   "bytes": 459664,
+   "sha256": "8cff87fccdcc00d5fca1518b61109710fa6004e00e71c71ff9fe251f3ec250ab",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "classic-vol040-soseki-kr.pdf",
     "classic-vol040-soseki-kr-cover.png"
    ],
-   "note": "국문 PDF 111쪽(1,162,437 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 111쪽(2,108,358 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol040-soseki-en",

@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 109쪽 · 2,177,210 B · sha256 4d4166432f152867… · 추출 57,408자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 109쪽 · 2,927,139 B · sha256 8124789cbf129cca… · 추출 57,408자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,927,139 B · 표지 503,705 B (쪽수 동일).",
  "page_count_verified": 109,
  "files": [
   {
    "kind": "pdf",
    "name": "classic-vol026-seton-kipling-kr.pdf",
    "workspace_path": "deliverables/classics-100/vol026-seton-kipling/extracted/classic-vol026-seton-kipling-kr.pdf",
-   "bytes": 2177210,
-   "sha256": "4d4166432f15286775e419a2516936ebdc5beae114bcbd6185d9d29c3c62b0ad",
+   "bytes": 2927139,
+   "sha256": "8124789cbf129cca0dec0748e5878b9cc83e24eb529eb5b288753cb7f5c2d4f4",
    "available": true,
    "public_path": null,
    "pages": 109,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "classic-vol026-seton-kipling-kr-cover.png",
    "workspace_path": "deliverables/classics-100/vol026-seton-kipling/extracted/classic-vol026-seton-kipling-kr-cover.png",
-   "bytes": 483560,
-   "sha256": "ed01cdc8e3344747664c709f9c98566e614c78561606774bd96f0126bce992b4",
+   "bytes": 503705,
+   "sha256": "0201ebe4244878191981cc879387bf0fc5c2cd3584fa832ef677ee662e5c232a",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "classic-vol026-seton-kipling-kr.pdf",
     "classic-vol026-seton-kipling-kr-cover.png"
    ],
-   "note": "국문 PDF 109쪽(2,177,210 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 109쪽(2,927,139 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol026-seton-kipling-en",

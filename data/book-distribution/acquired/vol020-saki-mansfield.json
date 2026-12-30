@@ -25,7 +25,7 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 138쪽 · 4,261,748 B · sha256 1d8ed3b3c2992acc… · 추출 93,872자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(17항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 138쪽 · 5,782,409 B · sha256 053a6d09572cafc4… · 추출 93,872자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(17항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 5,782,409 B · 표지 1,656,100 B (쪽수 동일).",
  "page_count_verified": 138,
  "price": {
   "tier": "standard",
@@ -41,8 +41,8 @@
    "kind": "pdf",
    "name": "classic_vol020_saki_mansfield_kr.pdf",
    "workspace_path": "deliverables/classics-100/vol020-saki-mansfield/extracted/classic_vol020_saki_mansfield_kr.pdf",
-   "bytes": 4261748,
-   "sha256": "1d8ed3b3c2992accd05276b94db8ca7ea81bd5b1baaec3f8ec13b7a3d6dc99e7",
+   "bytes": 5782409,
+   "sha256": "053a6d09572cafc4584fcefde5ef6ffeead479cc5b3daf52371771787a5a2036",
    "available": true,
    "public_path": null,
    "pages": 138,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol020_saki_mansfield.png",
    "workspace_path": "deliverables/classics-100/vol020-saki-mansfield/extracted/cover_vol020_saki_mansfield.png",
-   "bytes": 1659672,
-   "sha256": "ed180b5e506edd77d156b106715405f04e922eaa49b77c5d78b2bd79a2c9c69e",
+   "bytes": 1656100,
+   "sha256": "dbeec76096a958e40dbbf963254b541175d0cac5280fcaa399012cfd18c358b0",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -82,7 +82,7 @@
     "classic_vol020_saki_mansfield_kr.pdf",
     "cover_vol020_saki_mansfield.png"
    ],
-   "note": "국문 PDF 138쪽(4,261,748 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 138쪽(5,782,409 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol020-saki-mansfield-en",

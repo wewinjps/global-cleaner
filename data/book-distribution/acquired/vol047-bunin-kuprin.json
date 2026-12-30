@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 132쪽 · 1,815,595 B · sha256 2373063f9125b9b0… · 추출 118,049자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 132쪽 · 2,338,057 B · sha256 1d2fded4f6b6aedb… · 추출 118,049자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,338,057 B · 표지 402,638 B (쪽수 동일).",
  "page_count_verified": 132,
  "files": [
   {
    "kind": "pdf",
    "name": "classic-vol047-bunin-kuprin-kr.pdf",
    "workspace_path": "deliverables/classics-100/vol047-bunin-kuprin/extracted/classic-vol047-bunin-kuprin-kr.pdf",
-   "bytes": 1815595,
-   "sha256": "2373063f9125b9b024ef31ffe154fbb2dc8c19f38474479779f9bf2d4de94d66",
+   "bytes": 2338057,
+   "sha256": "1d2fded4f6b6aedb463c957b6e56d9f2f57aa345d97aa19aefd84838c3485b51",
    "available": true,
    "public_path": null,
    "pages": 132,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "cover_vol047_bunin_kuprin.png",
    "workspace_path": "deliverables/classics-100/vol047-bunin-kuprin/extracted/cover_vol047_bunin_kuprin.png",
-   "bytes": 350402,
-   "sha256": "8bd068ba31ffb21dadcc03204426547ad6308e46ccbdf4d154f1d2501b6fec82",
+   "bytes": 402638,
+   "sha256": "d0691ee080a4c6390479e89038ebb47f07135e07d9fece58c0837c34168ab5fe",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "classic-vol047-bunin-kuprin-kr.pdf",
     "cover_vol047_bunin_kuprin.png"
    ],
-   "note": "국문 PDF 132쪽(1,815,595 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 132쪽(2,338,057 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol047-bunin-kuprin-en",

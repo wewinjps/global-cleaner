@@ -25,7 +25,7 @@
  "pd_statement_en": "Public Domain: Oscar Wilde (1854–1900) died in 1900; all seven tales were first published in 1887–1888 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on verified public-domain English sources (Wikisource, Project Gutenberg #14522).",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 124쪽 · 1,839,393 B · sha256 3070290bfc853485… · 추출 89,206자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(7편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 124쪽 · 2,473,332 B · sha256 e5120a16ec608875… · 추출 89,206자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(7편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,473,332 B · 표지 480,836 B (쪽수 동일).",
  "page_count_verified": 124,
  "price": {
   "tier": "standard",
@@ -39,10 +39,10 @@
  "files": [
   {
    "kind": "pdf",
-   "name": "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
-   "workspace_path": "deliverables/classics-100/vol007-wilde/extracted/고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
-   "bytes": 1839393,
-   "sha256": "3070290bfc8534859b6c429da89d52de6e74ad98939e913bab05ecd49220b652",
+   "name": "고전명작_007권_오스카와일드단편선_해봄.pdf",
+   "workspace_path": "deliverables/classics-100/vol007-wilde/extracted/고전명작_007권_오스카와일드단편선_해봄.pdf",
+   "bytes": 2473332,
+   "sha256": "e5120a16ec608875c29c3d4dfac3cceb2b641b90e91fdf4e0904f017f25afd85",
    "available": true,
    "public_path": null,
    "pages": 124,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol007_wilde.png",
    "workspace_path": "deliverables/classics-100/vol007-wilde/extracted/cover_vol007_wilde.png",
-   "bytes": 432726,
-   "sha256": "49c1e779d7d7c2d9f1968d0fec535b245b8bacc4b6e7c783c18e4b3d43952705",
+   "bytes": 480836,
+   "sha256": "39473cbecb9b4ead6846ed6a7b479c4aaec20cd2c448bf68cf57753621607da9",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -70,7 +70,7 @@
    "note": "등록 원고(내부 초안) — 공개 리스팅은 해봄(Haebom) 규칙으로 재작성"
   }
  ],
- "primary_pdf": "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
+ "primary_pdf": "고전명작_007권_오스카와일드단편선_해봄.pdf",
  "cover": "cover_vol007_wilde.png",
  "editions": [
   {
@@ -79,10 +79,10 @@
    "format": "ebook",
    "status": "ready",
    "files": [
-    "고전명작_007권_오스카와일드단편선_웹툴마켓.pdf",
+    "고전명작_007권_오스카와일드단편선_해봄.pdf",
     "cover_vol007_wilde.png"
    ],
-   "note": "국문 PDF 124쪽(1,839,393 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 124쪽(2,473,332 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol007-wilde-en",

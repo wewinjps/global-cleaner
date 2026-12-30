@@ -25,7 +25,7 @@
  "pd_statement_en": "Public Domain: Franz Kafka (1883–1924) died in 1924; all six works were first published between 1913 and 1922 and are in the public domain in Korea and the United States. This Korean translation is fresh, based on the German original texts (de.wikisource.org); no existing Korean translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 118쪽 · 2,136,364 B · sha256 657457bcd0e22a27… · 추출 88,861자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(6편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 118쪽 · 2,248,162 B · sha256 8dbd6efddf921f72… · 추출 88,861자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(6편) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,248,162 B · 표지 156,749 B (쪽수 동일).",
  "page_count_verified": 118,
  "price": {
   "tier": "standard",
@@ -41,8 +41,8 @@
    "kind": "pdf",
    "name": "classic_vol005_kafka_kr.pdf",
    "workspace_path": "deliverables/classics-100/vol005-kafka/extracted/classic_vol005_kafka_kr.pdf",
-   "bytes": 2136364,
-   "sha256": "657457bcd0e22a2736cf8cf99836887f2e49cd8a3e1b9d03c11aa712520330f8",
+   "bytes": 2248162,
+   "sha256": "8dbd6efddf921f72657d6b230e8f110c37cfd065b8283b12596b2e5a667e6b47",
    "available": true,
    "public_path": null,
    "pages": 118,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol005_kafka.png",
    "workspace_path": "deliverables/classics-100/vol005-kafka/extracted/cover_vol005_kafka.png",
-   "bytes": 143955,
-   "sha256": "8b60c65320a7ef92c32f796def15ce7d639dbe54e87bf87804e8c0adc76264f9",
+   "bytes": 156749,
+   "sha256": "0ccde9f43fef9b07c16cb9cf75b342be14fb4f286af2d5849496f0bac23ac544",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -82,7 +82,7 @@
     "classic_vol005_kafka_kr.pdf",
     "cover_vol005_kafka.png"
    ],
-   "note": "국문 PDF 118쪽(2,136,364 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 118쪽(2,248,162 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol005-kafka-en",

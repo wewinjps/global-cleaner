@@ -68,21 +68,21 @@ QUEUE_STATES = ("ready_for_api", "ready_for_next_day", "queued_browser", "needs_
 # 2026-12-29 제미나이 제출 9권 실측 검수 고정값 (vol002~vol010)
 NEW_ACQUIRED_20261229 = {
     "vol002-poe": {"pages": 136, "review_status": "passed", "krw": 4900, "usd": 3.99,
-                   "pdf_bytes": 1876493, "pdf_sha256": "7ce3887bd1b514f9d95b199f7223f5ae7865dfbbef4766f4656daeb2d037c774"},
+                   "pdf_bytes": 2480842, "pdf_sha256": "320309556a80b5a01a208b0dc829f57a44e4b3a2bac23d2dcefb3d7a93d2f9e4"},
     "vol003-sherlock": {"pages": 176, "review_status": "passed", "krw": 6900, "usd": 4.99,
-                        "pdf_bytes": 1689259, "pdf_sha256": "3955691b666706c57c150f2a8ed3f02205f61f5e35a6d6d12d244a2ec98cb597"},
+                        "pdf_bytes": 2251340, "pdf_sha256": "b659b8540fc3f28aa073fb979a5e71babdacb8895802d6308f481e3be010a97d"},
     "vol004-maupassant": {"pages": 163, "review_status": "passed", "krw": 6900, "usd": 4.99,
-                          "pdf_bytes": 3522456, "pdf_sha256": "cc000488bf6a1f4b3d62bfd6a7f0e19144f2fec13abd74b637ca6b1dd25b2f47"},
+                          "pdf_bytes": 4371167, "pdf_sha256": "a4ef194d0a2c20042d59cb91e87e833d575e7679bf8edb2096fcd65442f9c5e3"},
     "vol005-kafka": {"pages": 118, "review_status": "passed", "krw": 4900, "usd": 3.99,
-                     "pdf_bytes": 2136364, "pdf_sha256": "657457bcd0e22a2736cf8cf99836887f2e49cd8a3e1b9d03c11aa712520330f8"},
+                     "pdf_bytes": 2248162, "pdf_sha256": "8dbd6efddf921f72657d6b230e8f110c37cfd065b8283b12596b2e5a667e6b47"},
     "vol006-chekhov": {"pages": 104, "review_status": "passed", "krw": 4900, "usd": 3.99,
-                       "pdf_bytes": 3284566, "pdf_sha256": "3de722c0d7f770f4bc7f2cefd67249403ff2ebda8dc36e10b306ece8366d479c"},
+                       "pdf_bytes": 4843172, "pdf_sha256": "24001cce2705f535f07a88276b84b97ba696ee8371c0b1a5692a0e543d025f5e"},
     "vol007-wilde": {"pages": 124, "review_status": "passed", "krw": 4900, "usd": 3.99,
-                     "pdf_bytes": 1839393, "pdf_sha256": "3070290bfc8534859b6c429da89d52de6e74ad98939e913bab05ecd49220b652"},
+                     "pdf_bytes": 2473332, "pdf_sha256": "e5120a16ec608875c29c3d4dfac3cceb2b641b90e91fdf4e0904f017f25afd85"},
     "vol008-jack-london": {"pages": 106, "review_status": "passed", "krw": 4900, "usd": 3.99,
-                           "pdf_bytes": 1475504, "pdf_sha256": "99de569655412187a86defad0377f2a6a37769c4ba2cee061ca78045f64673bb"},
+                           "pdf_bytes": 2028312, "pdf_sha256": "eb9bc9ac403b07df4afbff3614d59d7c0a708536fa26926e7286c80d82d2002a"},
     "vol009-tolstoy": {"pages": 133, "review_status": "passed", "krw": 4900, "usd": 3.99,
-                       "pdf_bytes": 1764870, "pdf_sha256": "6514afc92d384ffab08068aa0398286b35ed09b2f7edacf7a0c0fc7c48c2473b"},
+                       "pdf_bytes": 3059174, "pdf_sha256": "41f02d0dd5e0bc3165eca540ef4e51314419799fb413b860d083b095ff527f53"},
     "vol010-kim-yujeong": {"pages": 14, "review_status": "fix_needed", "krw": 2900, "usd": 2.99,
                             "pdf_bytes": 1135317, "pdf_sha256": "12159e6bef3d44cf11bf49ebbf24b2ee2282e0cd800d6995b73925edfd757043"},
 }
@@ -214,6 +214,8 @@ def scan_pii(text, label="", limit=20):
 
 def scan_forbidden_terms(text, label=""):
     hits = []
+    # SHA-256 hex digest 안에 우연히 들어가는 'd2d' 같은 문자열은 브랜드가 아니므로 제외
+    text = re.sub(r"\b[0-9a-f]{64}\b", "sha256", text)
     low = text.lower()
     for term in FORBIDDEN_BRAND_TERMS:
         if term.lower() in low:
@@ -708,7 +710,7 @@ def build_queue_doc(stores, catalog):
             "by_queue_state": {s: by_state.get(s, 0) for s in QUEUE_STATES},
         },
         "exclusion_summary": {
-            "note": "175곳 중 아래 상태는 큐에 절대 들어오지 않는다 (하드게이트).",
+            "note": f"{len(store_list)}곳 중 아래 상태는 큐에 절대 들어오지 않는다 (하드게이트).",
             "by_reason_this_build": dict(exclusions),
             "examples": exclusion_examples,
             "by_store_status": dict(Counter(s["status"] for s in store_list)),
@@ -720,7 +722,7 @@ def build_queue_doc(stores, catalog):
             "shard_size": 2000,
             "archive_dir": "data/book-distribution/queue/archive/",
             "rule": "활성 큐는 최대 2,000행(≈1.8MB) 유지. 초과분은 queue/shard_NNN.json 으로 분할, uploaded 완료분은 queue/archive/YYYY-MM.jsonl 로 이동.",
-            "scale_math": f"10,000권 × 큐 대상 {queueable_stores}판매처 ≈ {scale_rows:,}행 → 2,000행 샤드 {scale_shards}개(각 ≈1.8MB). 175곳 전체(1,750,000행)를 한 파일에 쌓지 않는다.",
+            "scale_math": f"10,000권 × 큐 대상 {queueable_stores}판매처 ≈ {scale_rows:,}행 → 2,000행 샤드 {scale_shards}개(각 ≈1.8MB). {len(store_list)}곳 전체({10000 * len(store_list):,}행)를 한 파일에 쌓지 않는다.",
         },
         "items": items,
     }
@@ -1195,7 +1197,7 @@ def verify_all(strict_html=True):
         if not v1_pdf:
             err("acquired[vol001-o-henry]: PDF 파일 레코드 없음")
         else:
-            if v1_pdf.get("bytes") != 1642180 or v1_pdf.get("sha256") != "438d3215972d6475e08275851c0feab0be72bff22f338053bf49954072957ada":
+            if v1_pdf.get("bytes") != 2069346 or v1_pdf.get("sha256") != "5a9267070a00edf31f0882d901b5b6b67063b98e58dbf458a5802be145aae668":
                 err("acquired[vol001-o-henry]: v2 PDF bytes/sha256 불일치")
             if "v2-fixed" not in str(v1_pdf.get("workspace_path", "")):
                 err("acquired[vol001-o-henry]: v2 PDF workspace_path 불일치")
@@ -1423,8 +1425,10 @@ def verify_all(strict_html=True):
                 err(f"audit: matched+deduped+new = {parts} != 192")
             if su.get("total_after_merge", 0) > len(slist):
                 err(f"audit: total_after_merge {su.get('total_after_merge')} > stores {len(slist)}")
-            if su.get("forbidden_after") != 7:
+            if su.get("forbidden_after") != 7 and len(slist) == su.get("total_after_merge"):
                 err(f"audit: forbidden_after {su.get('forbidden_after')} != 7")
+            if su.get("forbidden_after", 0) > bc.get("forbidden", 0):
+                err(f"audit: forbidden_after {su.get('forbidden_after')} > 현재 forbidden {bc.get('forbidden', 0)}")
             if len(slist) == su.get("total_after_merge") and su.get("status_after_merge") != bc:
                 err("audit: status_after_merge 불일치")
             pids = [x.get("platform_id") for k in ("matched_existing", "deduped_internal") for x in au.get(k, [])]

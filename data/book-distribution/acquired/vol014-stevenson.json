@@ -25,7 +25,7 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this Korean translation is fresh, based only on verified public-domain sources. No existing Korean translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 126쪽 · 1,565,018 B · sha256 e48e39bd8f863a3a… · 추출 51,917자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(27항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK.",
+ "review_note": "2026-12-29 피클 실측 검수 PASS: PDF 126쪽 · 2,078,400 B · sha256 85d9b65a18235bbe… · 추출 51,917자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK(27항목) · 표지/차례/본문/판권지 육안 OK · PD KR/US OK. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,078,400 B · 표지 315,918 B (쪽수 동일).",
  "page_count_verified": 126,
  "price": {
   "tier": "standard",
@@ -41,8 +41,8 @@
    "kind": "pdf",
    "name": "classic_vol014_stevenson_kr.pdf",
    "workspace_path": "deliverables/classics-100/vol014-stevenson/extracted/classic_vol014_stevenson_kr.pdf",
-   "bytes": 1565018,
-   "sha256": "e48e39bd8f863a3aac59656e7c423a596973d5c2abcf569aa4c2e0556fe9eb08",
+   "bytes": 2078400,
+   "sha256": "85d9b65a18235bbec2d896353e5dd21dc90b079c735cd48521a4c2d432d7f92d",
    "available": true,
    "public_path": null,
    "pages": 126,
@@ -53,8 +53,8 @@
    "kind": "cover",
    "name": "cover_vol014_stevenson.png",
    "workspace_path": "deliverables/classics-100/vol014-stevenson/extracted/cover_vol014_stevenson.png",
-   "bytes": 288597,
-   "sha256": "aea7c0ea34f1311bf6d8da196dcc7738c37068daa180dd42f8539bd0778fac6f",
+   "bytes": 315918,
+   "sha256": "cc3b6eb55dfedf72095051ccf414c8fc5e8016b772d419f826714e05a1201cdf",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -82,7 +82,7 @@
     "classic_vol014_stevenson_kr.pdf",
     "cover_vol014_stevenson.png"
    ],
-   "note": "국문 PDF 126쪽(1,565,018 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 126쪽(2,078,400 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol014-stevenson-en",

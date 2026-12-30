@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 132쪽 · 2,347,994 B · sha256 3d6c0f4b45648c62… · 추출 117,014자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse.",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 132쪽 · 2,488,129 B · sha256 a8bb0d29abdd1152… · 추출 117,014자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 unique_vs_muse. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,488,129 B · 표지 190,129 B (쪽수 동일).",
  "page_count_verified": 132,
  "files": [
   {
    "kind": "pdf",
    "name": "classic-vol021-chesterton-kr.pdf",
    "workspace_path": "deliverables/classics-100/vol021-chesterton/extracted/classic-vol021-chesterton-kr.pdf",
-   "bytes": 2347994,
-   "sha256": "3d6c0f4b45648c6218b9f8ee81447d576752118d5669689795411720c546b079",
+   "bytes": 2488129,
+   "sha256": "a8bb0d29abdd1152e278396822038e677e9f64e603831f75bbf768dbae117956",
    "available": true,
    "public_path": null,
    "pages": 132,
@@ -44,8 +44,8 @@
    "kind": "cover",
    "name": "classic-vol021-chesterton-kr-cover.png",
    "workspace_path": "deliverables/classics-100/vol021-chesterton/extracted/classic-vol021-chesterton-kr-cover.png",
-   "bytes": 184394,
-   "sha256": "4493f49804463fb2fca68bf06603498a6edecd2868d5f7aab7a67d0ab7e4c9a4",
+   "bytes": 190129,
+   "sha256": "f7ab917ac66d1677e891100bae2b91542b23c1edbc049bb5286a547105c78b4d",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "classic-vol021-chesterton-kr.pdf",
     "classic-vol021-chesterton-kr-cover.png"
    ],
-   "note": "국문 PDF 132쪽(2,347,994 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "국문 PDF 132쪽(2,488,129 B) + 표지 PNG. 실측 재검수 PASS."
   },
   {
    "edition_id": "vol021-chesterton-en",
