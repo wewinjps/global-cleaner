@@ -67,19 +67,20 @@ class StoresTest(unittest.TestCase):
         self.assertEqual(c["wave5_new"], 10)
         # 2026-12-30 wave2 개통(BOOTH·Fourthwall·BMC·note) + wave4 개통(XinXii·Notion Press·BCCKS·Pubu·Readmoo·e-Sentral·Meb·DLsite)
         # + wave5 개통(Systeme.io·Portaly·포스타입·Creem·Polar·Whop·Stuvia·Classful·RedCircle·pixivFANBOX)
+        # + wave6(Lulu→live_ready 승격 · Notion Press→blocked_or_paid 강등)
         self.assertEqual(c["by_status"]["live_ready"], 12)
         self.assertEqual(c["by_status"]["forbidden"], 8)
         self.assertEqual(c["by_status"]["original_only"], 1)
-        self.assertEqual(c["by_status"]["needs_1time_action"], 22)
-        self.assertEqual(c["by_status"]["blocked_or_paid"], 37)
+        self.assertEqual(c["by_status"]["needs_1time_action"], 21)
+        self.assertEqual(c["by_status"]["blocked_or_paid"], 38)
         self.assertEqual(c["by_status"]["via_aggregator"], 75)
         self.assertEqual(c["by_status"]["not_started"], 6)
         self.assertEqual(c["by_status"]["needs_verification"], 24)
         self.assertEqual(sum(c["by_status"].values()), 185)
-        self.assertEqual(c["needs_1time_action_accounts"], 17)
-        self.assertEqual(c["needs_1time_action_rows"], 22)
+        self.assertEqual(c["needs_1time_action_accounts"], 16)
+        self.assertEqual(c["needs_1time_action_rows"], 21)
         self.assertEqual(c["forbidden_rows"], 8)
-        self.assertEqual(c["queue_eligible_rows"], 34)
+        self.assertEqual(c["queue_eligible_rows"], 33)
         self.assertIn("needs_verification", stores["statuses"])
 
     def test_expected_sets(self):
@@ -87,7 +88,7 @@ class StoresTest(unittest.TestCase):
         by = {s["id"]: s for s in stores["stores"]}
         live = {i for i, s in by.items() if s["status"] == "live_ready"}
         self.assertEqual(live, {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee", "booth",
-                                "xinxii", "notion-press", "systeme-io", "portaly", "postype"})
+                                "xinxii", "lulu", "systeme-io", "portaly", "postype"})
         forb = {i for i, s in by.items() if s["status"] == "forbidden"}
         self.assertEqual(forb, {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it",
                                "lemon-squeezy", "okadabooks", "pixivfanbox"})
@@ -101,6 +102,12 @@ class StoresTest(unittest.TestCase):
         for sid in ("bccks", "classful", "redcircle"):
             self.assertEqual(by[sid]["status"], "blocked_or_paid", sid)
             self.assertEqual(by[sid]["block_code"], "payout_block", sid)
+        # 2026-12-30 wave6: Lulu Bookstore 직판 LIVE 승격 · Notion Press eBook 유료(Rs.5,000+GST) 확인 → blocked_or_paid
+        self.assertEqual(by["lulu"]["status"], "live_ready")
+        self.assertEqual(by["notion-press"]["status"], "blocked_or_paid")
+        self.assertEqual(by["notion-press"]["block_code"], "paid")
+        self.assertIn("Rs.5,000", by["notion-press"]["status_reason"])
+        self.assertFalse(by["notion-press"]["verification_checklist"]["cost_zero"])
         self.assertIn("일본 국내은행", by["bccks"]["status_reason"])
         self.assertIn("US based Stripe", by["classful"]["status_reason"])
         self.assertIn("Stripe Express", by["redcircle"]["status_reason"])
@@ -185,7 +192,7 @@ class StoresTest(unittest.TestCase):
     def test_lulu_direct_only(self):
         stores, _, _, _ = load_all()
         lulu = next(s for s in stores["stores"] if s["id"] == "lulu")
-        self.assertEqual(lulu["status"], "needs_1time_action")
+        self.assertEqual(lulu["status"], "live_ready")
         self.assertEqual(lulu["pd_policy"], "allowed_direct_only")
         self.assertTrue(lulu["pd_allowed"])
         self.assertTrue(lulu["direct_sale_only"])
@@ -195,7 +202,7 @@ class StoresTest(unittest.TestCase):
         self.assertEqual(lulu["language_support"], ["all"])
         self.assertEqual(lulu["api_kind"], "pod_order_api")
         self.assertIn("전자책 자동 업로드 API 아님", lulu["api_kind_note"])
-        self.assertEqual(ud.upload_mode_for(lulu), "needs_1time_auth")
+        self.assertEqual(ud.upload_mode_for(lulu), "browser_queue")
 
     def test_api_kind_every_store_and_groups(self):
         stores, _, _, _ = load_all()
@@ -333,11 +340,11 @@ class QueueTest(unittest.TestCase):
         stores, cat, queue, _ = load_all()
         by = {s["id"]: s for s in stores["stores"]}
         items = queue["items"]
-        self.assertEqual(len(items), 1248)
+        self.assertEqual(len(items), 1203)   # 1248 − Notion Press 45(blocked_or_paid 강등으로 큐 제외)
         self.assertEqual(queue["counts"]["by_upload_mode"],
-                         {"api_ready": 45, "browser_queue": 487, "needs_1time_auth": 716, "blocked": 0})
-        # 2026-12-30 BOOTH·Payhip·Ko-fi LIVE 3건 추가 → 4건 (gumroad + 3)
-        self.assertEqual(queue["counts"]["uploaded"], 4)
+                         {"api_ready": 45, "browser_queue": 487, "needs_1time_auth": 671, "blocked": 0})
+        # 2026-12-30 BOOTH·Payhip·Ko-fi LIVE 3건 → 4건 · wave6 LIVE 9건 추가 → 13건
+        self.assertEqual(queue["counts"]["uploaded"], 13)
         self.assertEqual(queue["counts"]["by_queue_state"].get("submitted_review"), 2)
         for it in items:
             s = by[it["store_id"]]
@@ -362,6 +369,17 @@ class QueueTest(unittest.TestCase):
                 self.assertTrue(it["live_url"].startswith("https://"))
                 self.assertTrue(it["platform_product_id"])
                 self.assertTrue(it["last_attempt_at"])
+            elif it["id"] in ("en004-maupassant-en__xinxii", "en004-maupassant-en__portaly",
+                              "en004-maupassant-en__systeme-io", "en004-maupassant-en__lulu",
+                              "en005-kafka-en__booth", "en005-kafka-en__payhip", "en005-kafka-en__kofi",
+                              "vol001-o-henry-ko__ctee", "vol001-o-henry-ko__postype"):
+                # 2026-12-30 wave6 LIVE 발행 완료
+                # (XinXii 542124 · Portaly 1c7C0AB… · Systeme.io 3538390 · Lulu 57mzez6 · BOOTH 9570706
+                #  · Payhip 7kM1Q · Ko-fi 04eb8b45dc · 크티 147445 · 포스타입 24056813)
+                self.assertEqual(it["queue_state"], "uploaded")
+                self.assertTrue(it["live_url"].startswith("https://"))
+                self.assertTrue(it["platform_product_id"])
+                self.assertTrue(it["last_attempt_at"])
             elif it["id"] in ("vol001-o-henry-ko__bookk", "vol001-o-henry-ko__jakkawa"):
                 # 심사·검토 제출(submitted_review) — 공개 판매 아님(uploaded 아님), live_url/platform_product_id 없음
                 self.assertEqual(it["queue_state"], "submitted_review")
@@ -381,7 +399,7 @@ class QueueTest(unittest.TestCase):
         self.assertNotIn("voices-by-inaudio", ids)     # ORIGINAL_ONLY
         self.assertIn("lulu", ids)                     # 직판 전용 실측 편입
         self.assertEqual(sorted(i for i in ids if by[i]["status"] == "live_ready"),
-                         ["bookk", "booth", "ctee", "gumroad", "jakkawa", "kofi", "notion-press",
+                         ["bookk", "booth", "ctee", "gumroad", "jakkawa", "kofi", "lulu",
                           "payhip", "portaly", "postype", "systeme-io", "xinxii"])
         # 2026-12-30 BOOTH·Fourthwall·Buy Me a Coffee 각 45권 추가(485 → 620)
         for sid in ("booth", "fourthwall", "buymeacoffee"):
@@ -391,8 +409,8 @@ class QueueTest(unittest.TestCase):
         self.assertIn("건너뛰기", by_key["vol003-sherlock-ko__gumroad"]["notes"])
         # vol001 LIVE 업로드 1 · Gumroad ready_for_next_day 43(기존 18 + 신규 KR 23 + EN 2) · vol010 미리보기는 needs_review_fix 12(기존 9 + 신규 3)
         self.assertEqual(queue["counts"]["by_queue_state"], {
-            "ready_for_api": 0, "ready_for_next_day": 43, "queued_browser": 387, "needs_1time_auth": 404,
-            "waiting_asset": 389, "needs_review_fix": 19, "uploaded": 4, "submitted_review": 2, "failed": 0, "blocked": 0})
+            "ready_for_api": 0, "ready_for_next_day": 43, "queued_browser": 420, "needs_1time_auth": 360,
+            "waiting_asset": 346, "needs_review_fix": 19, "uploaded": 13, "submitted_review": 2, "failed": 0, "blocked": 0})
 
     def test_ready_for_next_day_schedule(self):
         """2026-12-29 Gumroad 상한(1건/일)+쿨다운 1440분 도달 → 통과 18권은 내일 대기열로 정렬(2026-12-30~2027-01-16)."""
@@ -430,7 +448,7 @@ class QueueTest(unittest.TestCase):
             self.assertIsNone(it["platform_product_id"])
         # 미리보기(fix_needed) vol010 은 어떤 판매처에도 업로드 가능 상태로 없어야 한다
         v10 = [it for it in queue["items"] if it["book_id"] == "vol010-kim-yujeong"]
-        self.assertEqual(len(v10), 28)
+        self.assertEqual(len(v10), 27)   # Notion Press 제외(2026-12-30 blocked_or_paid)
         self.assertTrue(all(it["queue_state"] in ("needs_review_fix", "waiting_asset") for it in v10))
         self.assertEqual(sum(1 for it in v10 if it["queue_state"] == "needs_review_fix"), 19)
 
@@ -440,7 +458,7 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(by_id["vol001-o-henry-ko__gumroad"]["upload_mode"], "api_ready")
         self.assertEqual(by_id["vol001-o-henry-ko__gumroad"]["queue_state"], "uploaded")
         self.assertTrue(by_id["vol001-o-henry-ko__gumroad"]["live_url"].startswith("https://"))
-        self.assertEqual(by_id["vol001-o-henry-ko__lulu"]["upload_mode"], "needs_1time_auth")
+        self.assertEqual(by_id["vol001-o-henry-ko__lulu"]["upload_mode"], "browser_queue")   # 2026-12-30 live_ready 승격
         self.assertEqual(by_id["vol001-o-henry-ko__upaper"]["upload_mode"], "needs_1time_auth")
         kdp = by_id["vol001-o-henry-en__amazon-kdp"]
         self.assertEqual(kdp["queue_state"], "waiting_asset")
@@ -554,7 +572,7 @@ class VerifyTest(unittest.TestCase):
         self.assertEqual(res["checked"]["stores"], 185)
         self.assertEqual(res["checked"]["catalog_books"], 100)
         self.assertEqual(res["checked"]["acquired_books"], 45)
-        self.assertEqual(res["checked"]["queue_items"], 1248)
+        self.assertEqual(res["checked"]["queue_items"], 1203)
 
     def test_verify_detects_forbidden_store_in_queue(self):
         with temp_dist() as dst:
@@ -878,7 +896,7 @@ class DispatcherTest(unittest.TestCase):
         self.assertEqual(ud.upload_mode_for(self.by["amazon-kdp"]), "needs_1time_auth")
         self.assertEqual(ud.upload_mode_for(self.by["authors-republic"]), "needs_1time_auth")
         self.assertEqual(ud.upload_mode_for(self.by["apple-books"]), "needs_1time_auth")
-        self.assertEqual(ud.upload_mode_for(self.by["lulu"]), "needs_1time_auth")
+        self.assertEqual(ud.upload_mode_for(self.by["lulu"]), "browser_queue")
         self.assertEqual(ud.upload_mode_for(self.by["bn-press"]), "blocked")
         self.assertEqual(ud.upload_mode_for(self.by["voices-by-inaudio"]), "blocked")
 

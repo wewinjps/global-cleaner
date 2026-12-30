@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-30T09:07:40+09:00",
+ "updated_at": "2026-12-30T13:18:55+09:00",
  "note": "실제 업로드 시도(--execute)만 기록. dry-run 0건. daily_upload_cap·쿨다운 하드가드 계산용.",
  "days": {
   "2026-12-29": {
@@ -12,22 +12,22 @@
   },
   "2026-12-30": {
    "booth": {
-    "attempts": 1,
-    "uploaded": 1,
-    "last_at": "2026-12-30T08:06:21+09:00",
-    "note": "BOOTH LIVE — en004-maupassant-en · 9567316"
+    "attempts": 2,
+    "uploaded": 2,
+    "last_at": "2026-12-30T13:12:52+09:00",
+    "note": "BOOTH LIVE — en004-maupassant-en · 9567316 (08:06) · en005-kafka-en · 9570706 (13:12)"
    },
    "payhip": {
-    "attempts": 1,
-    "uploaded": 1,
-    "last_at": "2026-12-30T08:13:40+09:00",
-    "note": "Payhip LIVE — en004-maupassant-en · qLrhR"
+    "attempts": 2,
+    "uploaded": 2,
+    "last_at": "2026-12-30T13:15:50+09:00",
+    "note": "Payhip LIVE — en004-maupassant-en · qLrhR (08:13) · en005-kafka-en · 7kM1Q (13:15)"
    },
    "kofi": {
-    "attempts": 1,
-    "uploaded": 1,
-    "last_at": "2026-12-30T08:22:15+09:00",
-    "note": "Ko-fi LIVE — en004-maupassant-en · fca2f62cdc"
+    "attempts": 2,
+    "uploaded": 2,
+    "last_at": "2026-12-30T13:18:55+09:00",
+    "note": "Ko-fi LIVE — en004-maupassant-en · fca2f62cdc (08:22) · en005-kafka-en · 04eb8b45dc (13:18)"
    },
    "bookk": {
     "attempts": 1,
@@ -40,15 +40,57 @@
     "uploaded": 0,
     "last_at": "2026-12-30T09:07:40+09:00",
     "note": "작가와 출판 신청(submitted_review) — vol001-o-henry-ko · 접수 0d6907b8"
+   },
+   "lulu": {
+    "attempts": 1,
+    "uploaded": 1,
+    "last_at": "2026-12-30T11:27:00+09:00",
+    "note": "Lulu Bookstore 직판 LIVE — en004-maupassant-en · 57mzez6 · $3.99 · PayPal Payee 5v77wg · Retail Distribution 미사용"
+   },
+   "systeme-io": {
+    "attempts": 1,
+    "uploaded": 1,
+    "last_at": "2026-12-30T12:21:00+09:00",
+    "note": "Systeme.io LIVE — en004-maupassant-en · $3.99 · maupassant-selected-stories (funnel 7946281 · order form 48245382 · product 3538390) · 템플릿 더미 정리 완료"
+   },
+   "portaly": {
+    "attempts": 1,
+    "uploaded": 1,
+    "last_at": "2026-12-30T12:29:00+09:00",
+    "note": "Portaly LIVE — en004-maupassant-en · $5 · portaly.cc/haebom (납품 PDF Google Drive 1c7C0AByFYoMnZPOoRLAz5AiX0xyPRlu6)"
+   },
+   "postype": {
+    "attempts": 1,
+    "uploaded": 1,
+    "last_at": "2026-12-30T12:42:00+09:00",
+    "note": "포스타입 LIVE 홍보글 — vol001-o-henry-ko · post 24056813 (유료 판매글 아님)"
+   },
+   "xinxii": {
+    "attempts": 1,
+    "uploaded": 1,
+    "last_at": "2026-12-30T12:50:00+09:00",
+    "note": "XinXii LIVE — en004-maupassant-en · €3.99 · product 542124"
+   },
+   "ctee": {
+    "attempts": 1,
+    "uploaded": 1,
+    "last_at": "2026-12-30T13:00:00+09:00",
+    "note": "크티 LIVE — vol001-o-henry-ko · 4,900원 · item 147445"
    }
   }
  },
  "store_last_attempt_at": {
   "gumroad": "2026-12-29T14:43:33+09:00",
-  "booth": "2026-12-30T08:06:21+09:00",
-  "payhip": "2026-12-30T08:13:40+09:00",
-  "kofi": "2026-12-30T08:22:15+09:00",
+  "booth": "2026-12-30T13:12:52+09:00",
+  "payhip": "2026-12-30T13:15:50+09:00",
+  "kofi": "2026-12-30T13:18:55+09:00",
   "bookk": "2026-12-30T08:54:50+09:00",
-  "jakkawa": "2026-12-30T09:07:40+09:00"
+  "jakkawa": "2026-12-30T09:07:40+09:00",
+  "lulu": "2026-12-30T11:27:00+09:00",
+  "systeme-io": "2026-12-30T12:21:00+09:00",
+  "portaly": "2026-12-30T12:29:00+09:00",
+  "postype": "2026-12-30T12:42:00+09:00",
+  "xinxii": "2026-12-30T12:50:00+09:00",
+  "ctee": "2026-12-30T13:00:00+09:00"
  }
 }

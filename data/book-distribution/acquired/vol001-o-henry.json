@@ -300,12 +300,16 @@
  },
  "upload_status": "uploaded",
  "live_urls": {
-  "gumroad": "https://moneyarchivelab.gumroad.com/l/o-henry-selected-stories-kr"
+  "gumroad": "https://moneyarchivelab.gumroad.com/l/o-henry-selected-stories-kr",
+  "ctee": "https://ctee.kr/item/store/147445",
+  "postype": "https://www.postype.com/@haebom-books/post/24056813"
  },
  "platform_product_ids": {
-  "gumroad": "802mcS8l_OcrKInVKS0vcw=="
+  "gumroad": "802mcS8l_OcrKInVKS0vcw==",
+  "ctee": "147445",
+  "postype": "24056813"
  },
- "last_attempt_at": "2026-12-30T09:07:40+09:00",
+ "last_attempt_at": "2026-12-30T13:00:00+09:00",
  "review_passed_at": "2026-12-29",
  "muse_dedup": {
   "status": "partial_overlap",

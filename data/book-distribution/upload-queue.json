@@ -20,23 +20,23 @@
   ]
  },
  "counts": {
-  "total": 1248,
-  "uploaded": 4,
-  "not_uploaded": 1244,
+  "total": 1203,
+  "uploaded": 13,
+  "not_uploaded": 1190,
   "by_upload_mode": {
    "api_ready": 45,
    "browser_queue": 487,
-   "needs_1time_auth": 716,
+   "needs_1time_auth": 671,
    "blocked": 0
   },
   "by_queue_state": {
    "ready_for_api": 0,
    "ready_for_next_day": 43,
-   "queued_browser": 387,
-   "needs_1time_auth": 404,
-   "waiting_asset": 389,
+   "queued_browser": 420,
+   "needs_1time_auth": 360,
+   "waiting_asset": 346,
    "needs_review_fix": 19,
-   "uploaded": 4,
+   "uploaded": 13,
    "submitted_review": 2,
    "failed": 0,
    "blocked": 0
@@ -45,9 +45,9 @@
  "exclusion_summary": {
   "note": "185곳 중 아래 상태는 큐에 절대 들어오지 않는다 (하드게이트).",
   "by_reason_this_build": {
-   "language_mismatch": 356,
+   "language_mismatch": 313,
    "format_mismatch": 90,
-   "planned_edition_not_target": 2118,
+   "planned_edition_not_target": 2073,
    "pd_policy_not_allowed": 45
   },
   "examples": {
@@ -57,11 +57,11 @@
    "pd_policy_not_allowed": "spotify-for-authors"
   },
   "by_store_status": {
-   "needs_1time_action": 22,
+   "needs_1time_action": 21,
    "live_ready": 12,
    "not_started": 6,
    "via_aggregator": 75,
-   "blocked_or_paid": 37,
+   "blocked_or_paid": 38,
    "forbidden": 8,
    "original_only": 1,
    "needs_verification": 24
@@ -74,7 +74,7 @@
   "shard_size": 2000,
   "archive_dir": "data/book-distribution/queue/archive/",
   "rule": "활성 큐는 최대 2,000행(≈1.8MB) 유지. 초과분은 queue/shard_NNN.json 으로 분할, uploaded 완료분은 queue/archive/YYYY-MM.jsonl 로 이동.",
-  "scale_math": "10,000권 × 큐 대상 28판매처 ≈ 280,000행 → 2,000행 샤드 140개(각 ≈1.8MB). 185곳 전체(1,850,000행)를 한 파일에 쌓지 않는다."
+  "scale_math": "10,000권 × 큐 대상 27판매처 ≈ 270,000행 → 2,000행 샤드 135개(각 ≈1.8MB). 185곳 전체(1,850,000행)를 한 파일에 쌓지 않는다."
  },
  "items": [
   {
@@ -239,7 +239,7 @@
    "account_group": "ctee",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "queued_browser",
+   "queue_state": "uploaded",
    "blockers": [],
    "price": {
     "currency": "KRW",
@@ -278,9 +278,9 @@
     "bulk_risk": "low",
     "cap_note": "공식 상한 미확인 — 검증 필요"
    },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
+   "last_attempt_at": "2026-12-30T13:00:00+09:00",
+   "live_url": "https://ctee.kr/item/store/147445",
+   "platform_product_id": "147445",
    "listing_ref": "data/book-distribution/listings/vol001-o-henry.json#channels.ctee",
    "notes": null,
    "muse_dedup": {
@@ -518,11 +518,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -564,7 +562,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol001-o-henry.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "partial_overlap",
     "overlap_stories": [
@@ -1167,7 +1165,7 @@
    "account_group": "postype",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "queued_browser",
+   "queue_state": "uploaded",
    "blockers": [],
    "price": {
     "currency": "KRW",
@@ -1206,9 +1204,9 @@
     "bulk_risk": "medium",
     "cap_note": "공식 상한 미확인 — 검증 필요"
    },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
+   "last_attempt_at": "2026-12-30T12:42:00+09:00",
+   "live_url": "https://www.postype.com/@haebom-books/post/24056813",
+   "platform_product_id": "24056813",
    "listing_ref": "data/book-distribution/listings/vol001-o-henry.json#channels.postype",
    "notes": null,
    "muse_dedup": {
@@ -1729,76 +1727,6 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol001-o-henry.json#channels.xinxii",
-   "notes": null,
-   "muse_dedup": {
-    "status": "partial_overlap",
-    "overlap_stories": [
-     "동방박사의 선물 (뮤즈 #1)",
-     "마지막 잎새 (뮤즈 #4)",
-     "붉은 추장의 몸값 (뮤즈 #11)"
-    ],
-    "note": "10편 중 3편이 뮤즈 102권과 겹침 — 7편 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
-   "id": "vol001-o-henry-en__notion-press",
-   "book_id": "vol001-o-henry",
-   "edition_id": "vol001-o-henry-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol001-o-henry.json#channels.notion-press",
    "notes": null,
    "muse_dedup": {
     "status": "partial_overlap",
@@ -2552,11 +2480,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -2598,7 +2524,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol002-poe.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "partial_overlap",
     "overlap_stories": [
@@ -3796,77 +3722,6 @@
    }
   },
   {
-   "id": "vol002-poe-en__notion-press",
-   "book_id": "vol002-poe",
-   "edition_id": "vol002-poe-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol002-poe.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "partial_overlap",
-    "overlap_stories": [
-     "고자질하는 심장 (뮤즈 #3)",
-     "붉은 죽음의 가면무도회 (뮤즈 #21)",
-     "아몬티야도 술통 (뮤즈 #28)",
-     "어셔 가의 몰락 (뮤즈 #38)"
-    ],
-    "note": "8편 중 4편이 뮤즈 102권과 겹침(50%) — 기존 등록분, 대표 판단용 플래그",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol002-poe-en__e-sentral",
    "book_id": "vol002-poe",
    "edition_id": "vol002-poe-en",
@@ -4604,11 +4459,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 4.99
@@ -4650,7 +4503,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol003-sherlock.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "partial_overlap",
     "overlap_stories": [
@@ -5831,76 +5684,6 @@
    }
   },
   {
-   "id": "vol003-sherlock-en__notion-press",
-   "book_id": "vol003-sherlock",
-   "edition_id": "vol003-sherlock-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 4.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.99,
-      "net_krw": 4192,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 4192,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol003-sherlock.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "partial_overlap",
-    "overlap_stories": [
-     "푸른 석류석 사건 (뮤즈 #10 · 푸른 카벙클의 모험)",
-     "보헤미아 스캔들 (뮤즈 #24)",
-     "얼룩 끈 사건 (뮤즈 #26)"
-    ],
-    "note": "5편 중 3편이 뮤즈 102권과 겹침 — 기존 등록분, 대표 판단용 플래그",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol003-sherlock-en__e-sentral",
    "book_id": "vol003-sherlock",
    "edition_id": "vol003-sherlock-en",
@@ -6622,11 +6405,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 4.99
@@ -6668,7 +6449,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol004-maupassant.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "partial_overlap_minor",
     "overlap_stories": [
@@ -7815,74 +7596,6 @@
    }
   },
   {
-   "id": "vol004-maupassant-en__notion-press",
-   "book_id": "vol004-maupassant",
-   "edition_id": "vol004-maupassant-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 4.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.99,
-      "net_krw": 4192,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 4192,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol004-maupassant.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "partial_overlap_minor",
-    "overlap_stories": [
-     "목걸이 (뮤즈 #17)"
-    ],
-    "note": "7편 중 1편(목걸이)만 뮤즈 102권과 겹침",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol004-maupassant-en__e-sentral",
    "book_id": "vol004-maupassant",
    "edition_id": "vol004-maupassant-en",
@@ -8596,11 +8309,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -8642,7 +8353,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol005-kafka.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "partial_overlap_minor",
     "overlap_stories": [
@@ -9789,74 +9500,6 @@
    }
   },
   {
-   "id": "vol005-kafka-en__notion-press",
-   "book_id": "vol005-kafka",
-   "edition_id": "vol005-kafka-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol005-kafka.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "partial_overlap_minor",
-    "overlap_stories": [
-     "변신 (뮤즈 #33)"
-    ],
-    "note": "6편 중 1편(변신)만 뮤즈 102권과 겹침",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol005-kafka-en__e-sentral",
    "book_id": "vol005-kafka",
    "edition_id": "vol005-kafka-en",
@@ -10576,11 +10219,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -10622,7 +10263,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol006-chekhov.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "partial_overlap_minor",
     "overlap_stories": [
@@ -11786,75 +11427,6 @@
    }
   },
   {
-   "id": "vol006-chekhov-en__notion-press",
-   "book_id": "vol006-chekhov",
-   "edition_id": "vol006-chekhov-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol006-chekhov.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "partial_overlap_minor",
-    "overlap_stories": [
-     "내기 (뮤즈 #15)",
-     "개를 데리고 다니는 여인 (뮤즈 #27)"
-    ],
-    "note": "8편 중 2편만 뮤즈 102권과 겹침",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol006-chekhov-en__e-sentral",
    "book_id": "vol006-chekhov",
    "edition_id": "vol006-chekhov-en",
@@ -12572,11 +12144,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -12618,7 +12188,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol007-wilde.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "partial_overlap_minor",
     "overlap_stories": [
@@ -13765,74 +13335,6 @@
    }
   },
   {
-   "id": "vol007-wilde-en__notion-press",
-   "book_id": "vol007-wilde",
-   "edition_id": "vol007-wilde-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol007-wilde.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "partial_overlap_minor",
-    "overlap_stories": [
-     "행복한 왕자 (뮤즈 #2)"
-    ],
-    "note": "7편 중 1편(행복한 왕자)만 뮤즈 102권과 겹침",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol007-wilde-en__e-sentral",
    "book_id": "vol007-wilde",
    "edition_id": "vol007-wilde-en",
@@ -14534,11 +14036,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -14580,7 +14080,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol008-jack-london.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -15693,72 +15193,6 @@
    }
   },
   {
-   "id": "vol008-jack-london-en__notion-press",
-   "book_id": "vol008-jack-london",
-   "edition_id": "vol008-jack-london-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol008-jack-london.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 102권과 겹치는 수록작 0편",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol008-jack-london-en__e-sentral",
    "book_id": "vol008-jack-london",
    "edition_id": "vol008-jack-london-en",
@@ -16452,11 +15886,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -16498,7 +15930,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol009-tolstoy.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -17611,72 +17043,6 @@
    }
   },
   {
-   "id": "vol009-tolstoy-en__notion-press",
-   "book_id": "vol009-tolstoy",
-   "edition_id": "vol009-tolstoy-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol009-tolstoy.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 102권과 겹치는 수록작 0편(뮤즈 #51 이반 일리치의 죽음은 미수록)",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol009-tolstoy-en__e-sentral",
    "book_id": "vol009-tolstoy",
    "edition_id": "vol009-tolstoy-en",
@@ -18379,11 +17745,10 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
+   "upload_mode": "browser_queue",
    "queue_state": "needs_review_fix",
    "blockers": [
-    "review_fix_needed",
-    "one_time_auth_needed"
+    "review_fix_needed"
    ],
    "price": {
     "currency": "USD",
@@ -18426,7 +17791,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol010-kim-yujeong.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -19553,72 +18918,6 @@
    }
   },
   {
-   "id": "vol010-kim-yujeong-en__notion-press",
-   "book_id": "vol010-kim-yujeong",
-   "edition_id": "vol010-kim-yujeong-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 2.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 1.79,
-      "net_krw": 2512,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 2512,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": false,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol010-kim-yujeong.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 102권과 겹치는 수록작 0편(fix_needed 미리보기 — 발행 보류 유지)",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol010-kim-yujeong-en__e-sentral",
    "book_id": "vol010-kim-yujeong",
    "edition_id": "vol010-kim-yujeong-en",
@@ -20324,11 +19623,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -20370,7 +19667,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol011-dostoevsky.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "partial_overlap_minor",
     "overlap_stories": [
@@ -21517,74 +20814,6 @@
    }
   },
   {
-   "id": "vol011-dostoevsky-en__notion-press",
-   "book_id": "vol011-dostoevsky",
-   "edition_id": "vol011-dostoevsky-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol011-dostoevsky.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "partial_overlap_minor",
-    "overlap_stories": [
-     "백야 (뮤즈 #52)"
-    ],
-    "note": "5편 중 1편(백야)만 뮤즈 102권과 겹침",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol011-dostoevsky-en__e-sentral",
    "book_id": "vol011-dostoevsky",
    "edition_id": "vol011-dostoevsky-en",
@@ -22286,11 +21515,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -22332,7 +21559,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol012-wells.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -23445,72 +22672,6 @@
    }
   },
   {
-   "id": "vol012-wells-en__notion-press",
-   "book_id": "vol012-wells",
-   "edition_id": "vol012-wells-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol012-wells.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 102권과 겹치는 수록작 0편(뮤즈 #54 타임머신·#79 우주전쟁은 미수록)",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol012-wells-en__e-sentral",
    "book_id": "vol012-wells",
    "edition_id": "vol012-wells-en",
@@ -24204,11 +23365,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -24250,7 +23409,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol013-lovecraft.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -25363,72 +24522,6 @@
    }
   },
   {
-   "id": "vol013-lovecraft-en__notion-press",
-   "book_id": "vol013-lovecraft",
-   "edition_id": "vol013-lovecraft-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol013-lovecraft.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 102권과 겹치는 수록작 0편",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol013-lovecraft-en__e-sentral",
    "book_id": "vol013-lovecraft",
    "edition_id": "vol013-lovecraft-en",
@@ -26134,11 +25227,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -26180,7 +25271,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol014-stevenson.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "partial_overlap",
     "overlap_stories": [
@@ -27327,74 +26418,6 @@
    }
   },
   {
-   "id": "vol014-stevenson-en__notion-press",
-   "book_id": "vol014-stevenson",
-   "edition_id": "vol014-stevenson-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol014-stevenson.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "partial_overlap",
-    "overlap_stories": [
-     "지킬 박사와 하이드 (뮤즈 #53)"
-    ],
-    "note": "4편 중 1편(지킬 박사와 하이드 — 60쪽 상당)이 뮤즈 102권과 겹침",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol014-stevenson-en__e-sentral",
    "book_id": "vol014-stevenson",
    "edition_id": "vol014-stevenson-en",
@@ -28096,11 +27119,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -28142,7 +27163,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol015-hawthorne.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -29255,72 +28276,6 @@
    }
   },
   {
-   "id": "vol015-hawthorne-en__notion-press",
-   "book_id": "vol015-hawthorne",
-   "edition_id": "vol015-hawthorne-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol015-hawthorne.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 102권과 겹치는 수록작 0편",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol015-hawthorne-en__e-sentral",
    "book_id": "vol015-hawthorne",
    "edition_id": "vol015-hawthorne-en",
@@ -30014,11 +28969,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -30060,7 +29013,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol016-verne.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -31173,72 +30126,6 @@
    }
   },
   {
-   "id": "vol016-verne-en__notion-press",
-   "book_id": "vol016-verne",
-   "edition_id": "vol016-verne-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol016-verne.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 102권과 겹치는 수록작 0편",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol016-verne-en__e-sentral",
    "book_id": "vol016-verne",
    "edition_id": "vol016-verne-en",
@@ -31950,11 +30837,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -31996,7 +30881,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol017-akutagawa.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "partial_overlap_minor",
     "overlap_stories": [
@@ -33160,75 +32045,6 @@
    }
   },
   {
-   "id": "vol017-akutagawa-en__notion-press",
-   "book_id": "vol017-akutagawa",
-   "edition_id": "vol017-akutagawa-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol017-akutagawa.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "partial_overlap_minor",
-    "overlap_stories": [
-     "라쇼몬 (뮤즈 #18)",
-     "덤불 속 (뮤즈 #22)"
-    ],
-    "note": "6편 중 2편이 뮤즈 102권과 겹침",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol017-akutagawa-en__e-sentral",
    "book_id": "vol017-akutagawa",
    "edition_id": "vol017-akutagawa-en",
@@ -33934,11 +32750,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -33980,7 +32794,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol018-gogol.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -35093,72 +33907,6 @@
    }
   },
   {
-   "id": "vol018-gogol-en__notion-press",
-   "book_id": "vol018-gogol",
-   "edition_id": "vol018-gogol-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol018-gogol.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 102권과 겹치는 수록작 0편",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol018-gogol-en__e-sentral",
    "book_id": "vol018-gogol",
    "edition_id": "vol018-gogol-en",
@@ -35852,11 +34600,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -35898,7 +34644,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol019-pushkin-turgenev.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -37011,72 +35757,6 @@
    }
   },
   {
-   "id": "vol019-pushkin-turgenev-en__notion-press",
-   "book_id": "vol019-pushkin-turgenev",
-   "edition_id": "vol019-pushkin-turgenev-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol019-pushkin-turgenev.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 102권과 겹치는 수록작 0편",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol019-pushkin-turgenev-en__e-sentral",
    "book_id": "vol019-pushkin-turgenev",
    "edition_id": "vol019-pushkin-turgenev-en",
@@ -37782,11 +36462,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -37828,7 +36506,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol020-saki-mansfield.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "partial_overlap_minor",
     "overlap_stories": [
@@ -38975,74 +37653,6 @@
    }
   },
   {
-   "id": "vol020-saki-mansfield-en__notion-press",
-   "book_id": "vol020-saki-mansfield",
-   "edition_id": "vol020-saki-mansfield-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol020-saki-mansfield.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "partial_overlap_minor",
-    "overlap_stories": [
-     "열린 창문 (뮤즈 #6)"
-    ],
-    "note": "10편 중 1편(열린 창문)만 뮤즈 102권과 겹침",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
-    "flagged_at": "2026-12-30"
-   }
-  },
-  {
    "id": "vol020-saki-mansfield-en__e-sentral",
    "book_id": "vol020-saki-mansfield",
    "edition_id": "vol020-saki-mansfield-en",
@@ -39669,11 +38279,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "uploaded",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -39711,11 +38319,11 @@
     "bulk_risk": "medium",
     "cap_note": "공식 상품 수 무제한(no restrictions on the number of projects) · 일일 업로드 상한은 미확인 → '검증 필요', 하드가드 보수 1건/일"
    },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
+   "last_attempt_at": "2026-12-30T11:27:00+09:00",
+   "live_url": "https://www.lulu.com/shop/guy-de-maupassant/guy-de-maupassant-selected-stories-english-edition-121-pages-7-complete-stories/ebook/product-57mzez6.html",
+   "platform_product_id": "57mzez6",
    "listing_ref": "data/book-distribution/listings/en004-maupassant.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "muse_kr_exists_en_new",
     "overlap_stories": [],
@@ -39943,7 +38551,7 @@
    "account_group": "xinxii",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "queued_browser",
+   "queue_state": "uploaded",
    "blockers": [],
    "price": {
     "currency": "USD",
@@ -39982,72 +38590,10 @@
     "bulk_risk": "medium",
     "cap_note": "공식 상한 미확인 — 검증 필요"
    },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
+   "last_attempt_at": "2026-12-30T12:50:00+09:00",
+   "live_url": "https://www.xinxii.com/fiction-literature-1/short-stories-10?product_id=542124",
+   "platform_product_id": "542124",
    "listing_ref": "data/book-distribution/listings/en004-maupassant.json#channels.xinxii",
-   "notes": null,
-   "muse_dedup": {
-    "status": "muse_kr_exists_en_new",
-    "overlap_stories": [],
-    "note": "한국어판(목걸이 등)이 뮤즈 102권에 존재하나 본 책은 영어 원서 신규 에디션 — global-cleaner/upload-ledger 영문판 중복 0건",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
-   "id": "en004-maupassant-en__notion-press",
-   "book_id": "en004-maupassant",
-   "edition_id": "en004-maupassant-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "queued_browser",
-   "blockers": [],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": true,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/en004-maupassant.json#channels.notion-press",
    "notes": null,
    "muse_dedup": {
     "status": "muse_kr_exists_en_new",
@@ -40323,7 +38869,7 @@
    "account_group": "systeme-io",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "queued_browser",
+   "queue_state": "uploaded",
    "blockers": [],
    "price": {
     "currency": "USD",
@@ -40368,9 +38914,9 @@
     "bulk_risk": "medium",
     "cap_note": "공식 상한 미확인 — 검증 필요"
    },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
+   "last_attempt_at": "2026-12-30T12:21:00+09:00",
+   "live_url": "https://wewinjps.systeme.io/maupassant-selected-stories",
+   "platform_product_id": "3538390",
    "listing_ref": "data/book-distribution/listings/en004-maupassant.json#channels.systeme-io",
    "notes": null,
    "muse_dedup": {
@@ -40391,7 +38937,7 @@
    "account_group": "portaly",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "queued_browser",
+   "queue_state": "uploaded",
    "blockers": [],
    "price": {
     "currency": "USD",
@@ -40436,9 +38982,9 @@
     "bulk_risk": "medium",
     "cap_note": "공식 상한 미확인 — 검증 필요"
    },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
+   "last_attempt_at": "2026-12-30T12:29:00+09:00",
+   "live_url": "https://portaly.cc/haebom",
+   "platform_product_id": "1c7C0AByFYoMnZPOoRLAz5AiX0xyPRlu6",
    "listing_ref": "data/book-distribution/listings/en004-maupassant.json#channels.portaly",
    "notes": null,
    "muse_dedup": {
@@ -40812,7 +39358,7 @@
    "account_group": "booth",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "queued_browser",
+   "queue_state": "uploaded",
    "blockers": [],
    "price": {
     "currency": "USD",
@@ -40851,9 +39397,9 @@
     "bulk_risk": "medium",
     "cap_note": "공식 일일 상한 미확인 — 검증 필요 · BOOTH 대량·연속 출품 규제 공지(2023/2025) → 하드가드 1건/일"
    },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
+   "last_attempt_at": "2026-12-30T13:12:52+09:00",
+   "live_url": "https://haebom-books.booth.pm/items/9570706",
+   "platform_product_id": "9570706",
    "listing_ref": "data/book-distribution/listings/en005-kafka.json#channels.booth",
    "notes": null,
    "muse_dedup": {
@@ -41140,11 +39686,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -41186,7 +39730,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/en005-kafka.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "muse_kr_exists_en_new",
     "overlap_stories": [],
@@ -41278,7 +39822,7 @@
    "account_group": "payhip",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "queued_browser",
+   "queue_state": "uploaded",
    "blockers": [],
    "price": {
     "currency": "USD",
@@ -41323,9 +39867,9 @@
     "bulk_risk": "low",
     "cap_note": "공식 상한 미확인 — 검증 필요"
    },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
+   "last_attempt_at": "2026-12-30T13:15:50+09:00",
+   "live_url": "https://payhip.com/b/7kM1Q",
+   "platform_product_id": "7kM1Q",
    "listing_ref": "data/book-distribution/listings/en005-kafka.json#channels.payhip",
    "notes": null,
    "muse_dedup": {
@@ -41346,7 +39890,7 @@
    "account_group": "kofi",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "queued_browser",
+   "queue_state": "uploaded",
    "blockers": [],
    "price": {
     "currency": "USD",
@@ -41391,9 +39935,9 @@
     "bulk_risk": "low",
     "cap_note": "공식 상한 미확인 — 검증 필요"
    },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
+   "last_attempt_at": "2026-12-30T13:18:55+09:00",
+   "live_url": "https://ko-fi.com/s/04eb8b45dc",
+   "platform_product_id": "04eb8b45dc",
    "listing_ref": "data/book-distribution/listings/en005-kafka.json#channels.kofi",
    "notes": null,
    "muse_dedup": {
@@ -41457,68 +40001,6 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/en005-kafka.json#channels.xinxii",
-   "notes": null,
-   "muse_dedup": {
-    "status": "muse_kr_exists_en_new",
-    "overlap_stories": [],
-    "note": "한국어판(변신)이 뮤즈 102권에 존재하나 본 책은 영어 원서 신규 에디션 — global-cleaner/upload-ledger 영문판 중복 0건",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
-   "id": "en005-kafka-en__notion-press",
-   "book_id": "en005-kafka",
-   "edition_id": "en005-kafka-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "queued_browser",
-   "blockers": [],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": true,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/en005-kafka.json#channels.notion-press",
    "notes": null,
    "muse_dedup": {
     "status": "muse_kr_exists_en_new",
@@ -42680,11 +41162,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -42726,7 +41206,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol021-chesterton.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -43822,71 +42302,6 @@
    }
   },
   {
-   "id": "vol021-chesterton-en__notion-press",
-   "book_id": "vol021-chesterton",
-   "edition_id": "vol021-chesterton-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol021-chesterton.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol021-chesterton-en__e-sentral",
    "book_id": "vol021-chesterton",
    "edition_id": "vol021-chesterton-en",
@@ -44570,11 +42985,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -44616,7 +43029,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol022-leblanc.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -45712,71 +44125,6 @@
    }
   },
   {
-   "id": "vol022-leblanc-en__notion-press",
-   "book_id": "vol022-leblanc",
-   "edition_id": "vol022-leblanc-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol022-leblanc.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol022-leblanc-en__e-sentral",
    "book_id": "vol022-leblanc",
    "edition_id": "vol022-leblanc-en",
@@ -46460,11 +44808,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -46506,7 +44852,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol023-alcott-burnett.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -47602,71 +45948,6 @@
    }
   },
   {
-   "id": "vol023-alcott-burnett-en__notion-press",
-   "book_id": "vol023-alcott-burnett",
-   "edition_id": "vol023-alcott-burnett-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol023-alcott-burnett.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "수록 5편 모두 뮤즈 102권 비겹침 — 완전 신규(작가의 장편 『작은 아씨들』·『비밀의 화원』은 뮤즈 선집에 있으나 수록작과 무관)",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol023-alcott-burnett-en__e-sentral",
    "book_id": "vol023-alcott-burnett",
    "edition_id": "vol023-alcott-burnett-en",
@@ -48350,11 +46631,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -48396,7 +46675,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol024-twain.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -49492,71 +47771,6 @@
    }
   },
   {
-   "id": "vol024-twain-en__notion-press",
-   "book_id": "vol024-twain",
-   "edition_id": "vol024-twain-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol024-twain.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "수록 5편 모두 뮤즈 102권 비겹침 — 완전 신규(뮤즈 #97 『허클베리 핀의 모험』은 장편으로 수록작 아님)",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol024-twain-en__e-sentral",
    "book_id": "vol024-twain",
    "edition_id": "vol024-twain-en",
@@ -50258,11 +48472,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -50304,7 +48516,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol026-seton-kipling.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [
@@ -51451,74 +49663,6 @@
    }
   },
   {
-   "id": "vol026-seton-kipling-en__notion-press",
-   "book_id": "vol026-seton-kipling",
-   "edition_id": "vol026-seton-kipling-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol026-seton-kipling.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [
-     "리키 티키 타비 (뮤즈 #87 정글북 선집 수록 추정)",
-     "모글리의 형제들 (뮤즈 #87 정글북 선집 수록 추정)"
-    ],
-    "note": "6편 중 2편(리키 티키 타비·모글리의 형제들)이 뮤즈 #87 정글북 선집과 겹칠 수 있음(면적 약 25%) — 시튼 3편+왕이 되려던 사나이 등 신규 4편(75%) 비중 뚜렷 → unique_vs_muse 부분 겹침",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol026-seton-kipling-en__e-sentral",
    "book_id": "vol026-seton-kipling",
    "edition_id": "vol026-seton-kipling-en",
@@ -52214,11 +50358,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -52260,7 +50402,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol027-collins-lefanu.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -53356,71 +51498,6 @@
    }
   },
   {
-   "id": "vol027-collins-lefanu-en__notion-press",
-   "book_id": "vol027-collins-lefanu",
-   "edition_id": "vol027-collins-lefanu-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol027-collins-lefanu.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol027-collins-lefanu-en__e-sentral",
    "book_id": "vol027-collins-lefanu",
    "edition_id": "vol027-collins-lefanu-en",
@@ -54104,11 +52181,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -54150,7 +52225,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol028-henry-james.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -55246,71 +53321,6 @@
    }
   },
   {
-   "id": "vol028-henry-james-en__notion-press",
-   "book_id": "vol028-henry-james",
-   "edition_id": "vol028-henry-james-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol028-henry-james.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol028-henry-james-en__e-sentral",
    "book_id": "vol028-henry-james",
    "edition_id": "vol028-henry-james-en",
@@ -55994,11 +54004,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -56040,7 +54048,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol029-kleist-hoffmann.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -57136,71 +55144,6 @@
    }
   },
   {
-   "id": "vol029-kleist-hoffmann-en__notion-press",
-   "book_id": "vol029-kleist-hoffmann",
-   "edition_id": "vol029-kleist-hoffmann-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol029-kleist-hoffmann.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol029-kleist-hoffmann-en__e-sentral",
    "book_id": "vol029-kleist-hoffmann",
    "edition_id": "vol029-kleist-hoffmann-en",
@@ -57884,11 +55827,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -57930,7 +55871,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol030-james-blackwood.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -59026,71 +56967,6 @@
    }
   },
   {
-   "id": "vol030-james-blackwood-en__notion-press",
-   "book_id": "vol030-james-blackwood",
-   "edition_id": "vol030-james-blackwood-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol030-james-blackwood.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol030-james-blackwood-en__e-sentral",
    "book_id": "vol030-james-blackwood",
    "edition_id": "vol030-james-blackwood-en",
@@ -59792,11 +57668,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -59838,7 +57712,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol032-grimm.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [
@@ -60985,74 +58859,6 @@
    }
   },
   {
-   "id": "vol032-grimm-en__notion-press",
-   "book_id": "vol032-grimm",
-   "edition_id": "vol032-grimm-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol032-grimm.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [
-     "백설공주 (뮤즈 #30)",
-     "헨젤과 그레텔 (뮤즈 #37)"
-    ],
-    "note": "8편 중 2편(백설공주·헨젤과 그레텔)이 뮤즈 102권과 겹침(수록작 25%·면적 약 35%) — 신규 6편 비중 뚜렷 → unique_vs_muse 부분 겹침",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol032-grimm-en__e-sentral",
    "book_id": "vol032-grimm",
    "edition_id": "vol032-grimm-en",
@@ -61766,11 +59572,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -61812,7 +59616,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol033-bierce-jacobs.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [
@@ -62959,74 +60763,6 @@
    }
   },
   {
-   "id": "vol033-bierce-jacobs-en__notion-press",
-   "book_id": "vol033-bierce-jacobs",
-   "edition_id": "vol033-bierce-jacobs-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol033-bierce-jacobs.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [
-     "아울크릭 다리에서 일어난 일 (뮤즈 #8 올 크릭 다리에서 일어난 일)",
-     "원숭이 손 (뮤즈 #5 원숭이의 손)"
-    ],
-    "note": "6편 중 2편(아울크릭 다리·원숭이 손)이 뮤즈 102권과 겹침(수록작 33%·면적 약 37%) — 신규 4편(치카모가·저주받은 것·판자로 막힌 창문·통행료 징수소) 비중 뚜렷 → unique_vs_muse 부분 겹침",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol033-bierce-jacobs-en__e-sentral",
    "book_id": "vol033-bierce-jacobs",
    "edition_id": "vol033-bierce-jacobs-en",
@@ -63722,11 +61458,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -63768,7 +61502,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol037-daudet-merimee.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -64864,71 +62598,6 @@
    }
   },
   {
-   "id": "vol037-daudet-merimee-en__notion-press",
-   "book_id": "vol037-daudet-merimee",
-   "edition_id": "vol037-daudet-merimee-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol037-daudet-merimee.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol037-daudet-merimee-en__e-sentral",
    "book_id": "vol037-daudet-merimee",
    "edition_id": "vol037-daudet-merimee-en",
@@ -65612,11 +63281,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -65658,7 +63325,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol038-irving-hale.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -66754,71 +64421,6 @@
    }
   },
   {
-   "id": "vol038-irving-hale-en__notion-press",
-   "book_id": "vol038-irving-hale",
-   "edition_id": "vol038-irving-hale-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol038-irving-hale.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol038-irving-hale-en__e-sentral",
    "book_id": "vol038-irving-hale",
    "edition_id": "vol038-irving-hale-en",
@@ -67514,11 +65116,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -67560,7 +65160,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol039-wharton-chopin.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [
@@ -68690,73 +66290,6 @@
    }
   },
   {
-   "id": "vol039-wharton-chopin-en__notion-press",
-   "book_id": "vol039-wharton-chopin",
-   "edition_id": "vol039-wharton-chopin-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol039-wharton-chopin.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [
-     "한 시간의 이야기 (뮤즈 #7)"
-    ],
-    "note": "7편 중 1편(한 시간의 이야기, 5쪽)만 뮤즈 102권과 겹침(면적 약 4%) — 신규 6편 비중 뚜렷 → unique_vs_muse 부분 겹침",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol039-wharton-chopin-en__e-sentral",
    "book_id": "vol039-wharton-chopin",
    "edition_id": "vol039-wharton-chopin-en",
@@ -69448,11 +66981,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -69494,7 +67025,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol040-soseki.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -70590,71 +68121,6 @@
    }
   },
   {
-   "id": "vol040-soseki-en__notion-press",
-   "book_id": "vol040-soseki",
-   "edition_id": "vol040-soseki-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol040-soseki.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 #80 도련님·#84 마음과는 다른 작품 — 수록 4편 모두 뮤즈 102권 비겹침 → 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol040-soseki-en__e-sentral",
    "book_id": "vol040-soseki",
    "edition_id": "vol040-soseki-en",
@@ -71350,11 +68816,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -71396,7 +68860,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol041-gilman-jewett.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [
@@ -72526,73 +69990,6 @@
    }
   },
   {
-   "id": "vol041-gilman-jewett-en__notion-press",
-   "book_id": "vol041-gilman-jewett",
-   "edition_id": "vol041-gilman-jewett-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol041-gilman-jewett.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [
-     "노란 벽지 (뮤즈 #9)"
-    ],
-    "note": "6편 중 1편(노란 벽지, 30쪽)만 뮤즈 102권과 겹침(면적 약 21%) — 신규 5편 비중 뚜렷 → unique_vs_muse 부분 겹침",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol041-gilman-jewett-en__e-sentral",
    "book_id": "vol041-gilman-jewett",
    "edition_id": "vol041-gilman-jewett-en",
@@ -73284,11 +70681,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -73330,7 +70725,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol042-andreyev-gorky.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -74426,71 +71821,6 @@
    }
   },
   {
-   "id": "vol042-andreyev-gorky-en__notion-press",
-   "book_id": "vol042-andreyev-gorky",
-   "edition_id": "vol042-andreyev-gorky-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol042-andreyev-gorky.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol042-andreyev-gorky-en__e-sentral",
    "book_id": "vol042-andreyev-gorky",
    "edition_id": "vol042-andreyev-gorky-en",
@@ -75174,11 +72504,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -75220,7 +72548,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol043-tagore.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -76316,71 +73644,6 @@
    }
   },
   {
-   "id": "vol043-tagore-en__notion-press",
-   "book_id": "vol043-tagore",
-   "edition_id": "vol043-tagore-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol043-tagore.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 #48 기탄잘리(시집)과는 다른 작품 — 수록 6편 모두 뮤즈 102권 비겹침 → 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol043-tagore-en__e-sentral",
    "book_id": "vol043-tagore",
    "edition_id": "vol043-tagore-en",
@@ -77064,11 +74327,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -77110,7 +74371,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol044-aesop.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -78206,71 +75467,6 @@
    }
   },
   {
-   "id": "vol044-aesop-en__notion-press",
-   "book_id": "vol044-aesop",
-   "edition_id": "vol044-aesop-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol044-aesop.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol044-aesop-en__e-sentral",
    "book_id": "vol044-aesop",
    "edition_id": "vol044-aesop-en",
@@ -78954,11 +76150,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -79000,7 +76194,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol046-balzac-zola.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -80096,71 +77290,6 @@
    }
   },
   {
-   "id": "vol046-balzac-zola-en__notion-press",
-   "book_id": "vol046-balzac-zola",
-   "edition_id": "vol046-balzac-zola-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol046-balzac-zola.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol046-balzac-zola-en__e-sentral",
    "book_id": "vol046-balzac-zola",
    "edition_id": "vol046-balzac-zola-en",
@@ -80844,11 +77973,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -80890,7 +78017,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol047-bunin-kuprin.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -81986,71 +79113,6 @@
    }
   },
   {
-   "id": "vol047-bunin-kuprin-en__notion-press",
-   "book_id": "vol047-bunin-kuprin",
-   "edition_id": "vol047-bunin-kuprin-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol047-bunin-kuprin.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol047-bunin-kuprin-en__e-sentral",
    "book_id": "vol047-bunin-kuprin",
    "edition_id": "vol047-bunin-kuprin-en",
@@ -82734,11 +79796,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -82780,7 +79840,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol048-woolf.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -83876,71 +80936,6 @@
    }
   },
   {
-   "id": "vol048-woolf-en__notion-press",
-   "book_id": "vol048-woolf",
-   "edition_id": "vol048-woolf-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol048-woolf.json#channels.notion-press",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
    "id": "vol048-woolf-en__e-sentral",
    "book_id": "vol048-woolf",
    "edition_id": "vol048-woolf-en",
@@ -84624,11 +81619,9 @@
    "store_name": "Lulu Bookstore (직판 전용)",
    "account_group": "lulu",
    "market_variants": [],
-   "upload_mode": "needs_1time_auth",
-   "queue_state": "needs_1time_auth",
-   "blockers": [
-    "one_time_auth_needed"
-   ],
+   "upload_mode": "browser_queue",
+   "queue_state": "queued_browser",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -84670,7 +81663,7 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol049-lawrence-hardy.json#channels.lulu",
-   "notes": "https://www.lulu.com/account/wizard/57mzez6/pricing → Pricing & Payees에서 'Create and Add Payee' 클릭(Payee 폼은 PayPal USD로 이미 입력됨 — 미제출) → Final Review → 발행. Retail Distribution 절대 금지 — Lulu Bookstore 직판만.",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
@@ -85757,71 +82750,6 @@
    "live_url": null,
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/vol049-lawrence-hardy.json#channels.xinxii",
-   "notes": null,
-   "muse_dedup": {
-    "status": "unique_vs_muse",
-    "overlap_stories": [],
-    "note": "뮤즈 AI 102권과 겹치는 수록작 0편 — 완전 신규",
-    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
-   }
-  },
-  {
-   "id": "vol049-lawrence-hardy-en__notion-press",
-   "book_id": "vol049-lawrence-hardy",
-   "edition_id": "vol049-lawrence-hardy-en",
-   "language": "en",
-   "format": "ebook",
-   "store_id": "notion-press",
-   "store_name": "Notion Press",
-   "account_group": "notion-press",
-   "market_variants": [],
-   "upload_mode": "browser_queue",
-   "queue_state": "waiting_asset",
-   "blockers": [
-    "asset_missing",
-    "english_edition_missing"
-   ],
-   "price": {
-    "currency": "USD",
-    "amount": 3.99
-   },
-   "price_auto_adjusted": false,
-   "net": {
-    "scenarios": [
-     {
-      "name": "standard",
-      "net_usd": 2.39,
-      "net_krw": 3352,
-      "note": "수수료·결제비 공제"
-     }
-    ],
-    "gate_net_krw": 3352,
-    "passes_min_net": true
-   },
-   "hard_gate": {
-    "forbidden_brand": "pass",
-    "pii_clean": "pass",
-    "pd_allowed": "pass",
-    "ai_disclosure_present": "pass",
-    "net_ge_1000": "passed",
-    "review_passed": true,
-    "asset_ready": false,
-    "bulk_risk": "medium",
-    "daily_upload_cap": null,
-    "daily_upload_cap_effective": 1,
-    "upload_cooldown_minutes": 1440,
-    "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일"
-   },
-   "upload_guard": {
-    "effective_daily_cap": 1,
-    "cooldown_minutes": 1440,
-    "bulk_risk": "medium",
-    "cap_note": "공식 상한 미확인 — 검증 필요"
-   },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
-   "listing_ref": "data/book-distribution/listings/vol049-lawrence-hardy.json#channels.notion-press",
    "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",

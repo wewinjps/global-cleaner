@@ -98,11 +98,12 @@ DEDUP_CAUTIONS = {
     ("vol014-stevenson", "gumroad"): "⚠ Gumroad 기발행 부분 중복 주의 — 지킬 박사와 하이드(60쪽) 기발행(live_store_dedup_2026-12-30.md)",
 }
 
-EXPECTED_LIVE = {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee"}
+EXPECTED_LIVE = {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee", "booth",
+                 "xinxii", "systeme-io", "portaly", "postype", "lulu"}
 EXPECTED_FORBIDDEN = {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it",
                       "lemon-squeezy", "okadabooks"}
 EXPECTED_ORIGINAL_ONLY = {"voices-by-inaudio"}
-EXPECTED_NEEDS_ACCOUNTS = {"upaper", "amazon-kdp", "apple-books", "authors-republic", "spotify-for-authors", "lulu"}
+EXPECTED_NEEDS_ACCOUNTS = {"upaper", "amazon-kdp", "apple-books", "authors-republic", "spotify-for-authors"}
 API_CAPABLE_STORES = {"gumroad"}
 
 # 금지 브랜드 — 업로드 큐·리스팅·페이로드에 절대 등장하면 안 된다 (하드게이트)
@@ -1097,7 +1098,7 @@ def verify_all(strict_html=True):
         if s.get("id") == "lulu":
             if not s.get("direct_sale_only") or "Retail Distribution" not in " ".join(s.get("blocked_features", [])):
                 err("stores[lulu]: 직판 전용·Retail Distribution 금지 플래그 누락")
-            if s.get("status") != "needs_1time_action" or s.get("pd_policy") != "allowed_direct_only":
+            if s.get("status") != "live_ready" or s.get("pd_policy") != "allowed_direct_only":
                 err("stores[lulu]: 상태/PD 정책 불일치")
         if s.get("id") in ("payhip", "kofi", "gumroad") and "product_limit" not in s:
             err(f"stores[{s.get('id')}]: product_limit 누락")
@@ -1120,7 +1121,7 @@ def verify_all(strict_html=True):
                 err(f"stores[{s['id']}]: 업로드 대상인데 bulk_risk=forbidden")
     live = {s["id"] for s in slist if s.get("status") == "live_ready"}
     if EXPECTED_LIVE - live:
-        err(f"stores: live_ready 필수 6곳 누락 {sorted(EXPECTED_LIVE - live)}")
+        err(f"stores: live_ready 필수 {len(EXPECTED_LIVE)}곳 누락 {sorted(EXPECTED_LIVE - live)}")
     forb = {s["id"] for s in slist if s.get("status") == "forbidden"}
     if EXPECTED_FORBIDDEN - forb:
         err(f"stores: forbidden 필수 7곳 누락 {sorted(EXPECTED_FORBIDDEN - forb)}")

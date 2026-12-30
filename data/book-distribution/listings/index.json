@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T11:05:46+09:00",
+ "generated_at": "2026-12-30T11:05:44+09:00",
  "books": [
   {
    "book_id": "vol001-o-henry",
@@ -22,7 +22,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -36,7 +35,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol002-poe",
@@ -58,7 +57,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -72,7 +70,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol003-sherlock",
@@ -94,7 +92,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -108,7 +105,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol004-maupassant",
@@ -130,7 +127,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -144,7 +140,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol005-kafka",
@@ -166,7 +162,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -180,7 +175,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol006-chekhov",
@@ -202,7 +197,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -216,7 +210,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol007-wilde",
@@ -238,7 +232,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -252,7 +245,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol008-jack-london",
@@ -274,7 +267,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -288,7 +280,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol009-tolstoy",
@@ -310,7 +302,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -324,7 +315,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol010-kim-yujeong",
@@ -346,7 +337,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -360,7 +350,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol011-dostoevsky",
@@ -382,7 +372,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -396,7 +385,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol012-wells",
@@ -418,7 +407,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -432,7 +420,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol013-lovecraft",
@@ -454,7 +442,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -468,7 +455,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol014-stevenson",
@@ -490,7 +477,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -504,7 +490,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol015-hawthorne",
@@ -526,7 +512,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -540,7 +525,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol016-verne",
@@ -562,7 +547,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -576,7 +560,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol017-akutagawa",
@@ -598,7 +582,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -612,7 +595,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol018-gogol",
@@ -634,7 +617,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -648,7 +630,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol019-pushkin-turgenev",
@@ -670,7 +652,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -684,7 +665,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol020-saki-mansfield",
@@ -706,7 +687,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -720,7 +700,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "en004-maupassant",
@@ -738,7 +718,6 @@
     "gumroad",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -750,7 +729,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 22
+   "count": 21
   },
   {
    "book_id": "en005-kafka",
@@ -768,7 +747,6 @@
     "gumroad",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -780,7 +758,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 22
+   "count": 21
   },
   {
    "book_id": "vol021-chesterton",
@@ -802,7 +780,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -816,7 +793,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol022-leblanc",
@@ -838,7 +815,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -852,7 +828,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol023-alcott-burnett",
@@ -874,7 +850,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -888,7 +863,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol024-twain",
@@ -910,7 +885,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -924,7 +898,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol026-seton-kipling",
@@ -946,7 +920,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -960,7 +933,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol027-collins-lefanu",
@@ -982,7 +955,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -996,7 +968,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol028-henry-james",
@@ -1018,7 +990,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1032,7 +1003,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol029-kleist-hoffmann",
@@ -1054,7 +1025,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1068,7 +1038,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol030-james-blackwood",
@@ -1090,7 +1060,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1104,7 +1073,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol032-grimm",
@@ -1126,7 +1095,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1140,7 +1108,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol033-bierce-jacobs",
@@ -1162,7 +1130,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1176,7 +1143,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol037-daudet-merimee",
@@ -1198,7 +1165,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1212,7 +1178,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol038-irving-hale",
@@ -1234,7 +1200,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1248,7 +1213,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol039-wharton-chopin",
@@ -1270,7 +1235,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1284,7 +1248,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol040-soseki",
@@ -1306,7 +1270,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1320,7 +1283,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol041-gilman-jewett",
@@ -1342,7 +1305,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1356,7 +1318,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol042-andreyev-gorky",
@@ -1378,7 +1340,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1392,7 +1353,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol043-tagore",
@@ -1414,7 +1375,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1428,7 +1388,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol044-aesop",
@@ -1450,7 +1410,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1464,7 +1423,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol046-balzac-zola",
@@ -1486,7 +1445,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1500,7 +1458,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol047-bunin-kuprin",
@@ -1522,7 +1480,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1536,7 +1493,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol048-woolf",
@@ -1558,7 +1515,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1572,7 +1528,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol049-lawrence-hardy",
@@ -1594,7 +1550,6 @@
     "jakkawa",
     "kofi",
     "lulu",
-    "notion-press",
     "ookbee-meb",
     "payhip",
     "polar-sh",
@@ -1608,7 +1563,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   }
  ]
 }

@@ -211,7 +211,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -626,27 +626,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -904,7 +883,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -1319,27 +1298,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -1597,7 +1555,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 4.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -2012,27 +1970,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 4.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 4192,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.99,
-       "net_krw": 4192,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -2290,7 +2227,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 4.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -2705,27 +2642,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 4.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 4192,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.99,
-       "net_krw": 4192,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -2983,7 +2899,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -3398,27 +3314,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -3676,7 +3571,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -4091,27 +3986,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -4369,7 +4243,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -4784,27 +4658,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -5062,7 +4915,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -5477,27 +5330,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -5755,7 +5587,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -6170,27 +6002,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -6448,7 +6259,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 2.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -6863,27 +6674,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 2.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 2512,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 1.79,
-       "net_krw": 2512,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -7141,7 +6931,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -7556,27 +7346,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -7834,7 +7603,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -8249,27 +8018,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -8527,7 +8275,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -8942,27 +8690,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -9220,7 +8947,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -9635,27 +9362,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -9913,7 +9619,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -10328,27 +10034,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -10606,7 +10291,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -11021,27 +10706,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -11299,7 +10963,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -11714,27 +11378,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -11992,7 +11635,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -12407,27 +12050,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -12685,7 +12307,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -13100,27 +12722,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -13378,7 +12979,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -13793,27 +13394,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -14038,7 +13618,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -14153,27 +13733,6 @@
        "name": "standard",
        "net_usd": 2.79,
        "net_krw": 3910,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
        "note": "수수료·결제비 공제"
       }
      ],
@@ -14581,7 +14140,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -14696,27 +14255,6 @@
        "name": "standard",
        "net_usd": 2.79,
        "net_krw": 3910,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
        "note": "수수료·결제비 공제"
       }
      ],
@@ -15157,7 +14695,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -15572,27 +15110,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -15850,7 +15367,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -16265,27 +15782,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -16543,7 +16039,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -16958,27 +16454,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -17236,7 +16711,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -17651,27 +17126,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -17929,7 +17383,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -18344,27 +17798,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -18622,7 +18055,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -19037,27 +18470,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -19315,7 +18727,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -19730,27 +19142,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -20008,7 +19399,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -20423,27 +19814,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -20701,7 +20071,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -21116,27 +20486,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -21394,7 +20743,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -21809,27 +21158,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -22087,7 +21415,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -22502,27 +21830,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -22780,7 +22087,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -23195,27 +22502,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -23473,7 +22759,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -23888,27 +23174,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -24166,7 +23431,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -24581,27 +23846,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -24859,7 +24103,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -25274,27 +24518,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -25552,7 +24775,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -25967,27 +25190,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -26245,7 +25447,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -26660,27 +25862,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -26938,7 +26119,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -27353,27 +26534,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -27631,7 +26791,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -28046,27 +27206,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -28324,7 +27463,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -28739,27 +27878,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -29017,7 +28135,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -29432,27 +28550,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -29710,7 +28807,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -30125,27 +29222,6 @@
      "auto_raise": null
     },
     {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
      "store_id": "e-sentral",
      "store_name": "e-Sentral",
      "upload_mode": "needs_1time_auth",
@@ -30403,7 +29479,7 @@
     {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "전자책 로열티 90% 창작자(10% Lulu) · IRS 원천징수 없음(Lulu ISBN 미사용 시) · PayPal 월 $5 이상",
@@ -30812,27 +29888,6 @@
        "name": "standard",
        "net_usd": 2.79,
        "net_krw": 3910,
-       "note": "수수료·결제비 공제"
-      }
-     ],
-     "auto_raise": null
-    },
-    {
-     "store_id": "notion-press",
-     "store_name": "Notion Press",
-     "upload_mode": "browser_queue",
-     "currency": "USD",
-     "list_price": 3.99,
-     "fee_label": "net profit 최대 80%(Global/India)·60%(Basic) — 보수 60% · 해외계좌 ₹10,000 임계",
-     "fee_verified": true,
-     "gate_net_krw": 3352,
-     "min_net_krw": 1000,
-     "passes": true,
-     "scenarios": [
-      {
-       "name": "standard",
-       "net_usd": 2.39,
-       "net_krw": 3352,
        "note": "수수료·결제비 공제"
       }
      ],

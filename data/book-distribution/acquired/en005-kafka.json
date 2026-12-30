@@ -231,10 +231,18 @@
   "received": "2026-12-30",
   "verified_by": "피클 실측 검수 (2026-12-30)"
  },
- "upload_status": "not_uploaded",
- "live_urls": {},
- "platform_product_ids": {},
- "last_attempt_at": null,
+ "upload_status": "uploaded",
+ "live_urls": {
+  "booth": "https://haebom-books.booth.pm/items/9570706",
+  "payhip": "https://payhip.com/b/7kM1Q",
+  "kofi": "https://ko-fi.com/s/04eb8b45dc"
+ },
+ "platform_product_ids": {
+  "booth": "9570706",
+  "payhip": "7kM1Q",
+  "kofi": "04eb8b45dc"
+ },
+ "last_attempt_at": "2026-12-30T13:18:55+09:00",
  "review_passed_at": "2026-12-30",
  "price": {
   "tier": "standard",

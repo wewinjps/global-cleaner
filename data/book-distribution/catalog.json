@@ -3715,12 +3715,16 @@
    },
    "upload_status": "uploaded",
    "live_urls": {
-    "gumroad": "https://moneyarchivelab.gumroad.com/l/o-henry-selected-stories-kr"
+    "gumroad": "https://moneyarchivelab.gumroad.com/l/o-henry-selected-stories-kr",
+    "ctee": "https://ctee.kr/item/store/147445",
+    "postype": "https://www.postype.com/@haebom-books/post/24056813"
    },
    "platform_product_ids": {
-    "gumroad": "802mcS8l_OcrKInVKS0vcw=="
+    "gumroad": "802mcS8l_OcrKInVKS0vcw==",
+    "ctee": "147445",
+    "postype": "24056813"
    },
-   "last_attempt_at": "2026-12-30T09:07:40+09:00",
+   "last_attempt_at": "2026-12-30T13:00:00+09:00",
    "review_passed_at": "2026-12-29",
    "muse_dedup": {
     "status": "partial_overlap",
@@ -10512,14 +10516,22 @@
    "live_urls": {
     "booth": "https://haebom-books.booth.pm/items/9567316",
     "payhip": "https://payhip.com/b/qLrhR",
-    "kofi": "https://ko-fi.com/s/fca2f62cdc"
+    "kofi": "https://ko-fi.com/s/fca2f62cdc",
+    "xinxii": "https://www.xinxii.com/fiction-literature-1/short-stories-10?product_id=542124",
+    "portaly": "https://portaly.cc/haebom",
+    "systeme-io": "https://wewinjps.systeme.io/maupassant-selected-stories",
+    "lulu": "https://www.lulu.com/shop/guy-de-maupassant/guy-de-maupassant-selected-stories-english-edition-121-pages-7-complete-stories/ebook/product-57mzez6.html"
    },
    "platform_product_ids": {
     "booth": "9567316",
     "payhip": "qLrhR",
-    "kofi": "fca2f62cdc"
+    "kofi": "fca2f62cdc",
+    "xinxii": "542124",
+    "portaly": "1c7C0AByFYoMnZPOoRLAz5AiX0xyPRlu6",
+    "systeme-io": "3538390",
+    "lulu": "57mzez6"
    },
-   "last_attempt_at": "2026-12-30T08:22:15+09:00",
+   "last_attempt_at": "2026-12-30T12:50:00+09:00",
    "review_passed_at": "2026-12-30",
    "price": {
     "tier": "standard",
@@ -10766,10 +10778,18 @@
     "received": "2026-12-30",
     "verified_by": "피클 실측 검수 (2026-12-30)"
    },
-   "upload_status": "not_uploaded",
-   "live_urls": {},
-   "platform_product_ids": {},
-   "last_attempt_at": null,
+   "upload_status": "uploaded",
+   "live_urls": {
+    "booth": "https://haebom-books.booth.pm/items/9570706",
+    "payhip": "https://payhip.com/b/7kM1Q",
+    "kofi": "https://ko-fi.com/s/04eb8b45dc"
+   },
+   "platform_product_ids": {
+    "booth": "9570706",
+    "payhip": "7kM1Q",
+    "kofi": "04eb8b45dc"
+   },
+   "last_attempt_at": "2026-12-30T13:18:55+09:00",
    "review_passed_at": "2026-12-30",
    "price": {
     "tier": "standard",
