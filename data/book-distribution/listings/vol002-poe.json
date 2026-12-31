@@ -2036,7 +2036,7 @@
    "cover": null,
    "ai_disclosure": "AI disclosure: This Korean translation was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking and style editing.",
    "pd_statement": "Public Domain: Edgar Allan Poe (1809–1849) died in 1849; all eight stories were first published between 1839 and 1846 and are in the public domain in Korea and the United States. This Korean translation is fresh, based only on verified public-domain English sources (Wikisource); no existing Korean translation was consulted.",
-   "store_rules": "LIVE — 가입·주소 2단계 입력·로그인 확인(2026-12-30). 무료 가입·출판·호스팅, 로열티 70%(>€2.94), PayPal 정산(최소 €20). 사이트 응답이 느림(페이지당 30~60초). 2026-12-30 en004-maupassant 영문판 LIVE €3.99 (product 542124).",
+   "store_rules": "LIVE — 가입·주소 2단계 입력·로그인 확인(2026-12-30). 무료 가입·출판·호스팅, 로열티 70%(>€2.94), PayPal 정산(최소 €20). 사이트 응답이 느림(페이지당 30~60초). 2026-12-30 en004-maupassant 영문판 LIVE €3.99 (product 542124). 2026-12-31 en005-kafka 영문판 LIVE €3.99 (product 542388).",
    "market_variants": [],
    "checklist": [
     "영문판 표지·원고 확보",
@@ -2054,7 +2054,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# XinXii — 업로드 준비 카드 (파일 확보 후 확정)\n\n- 도서: 에드거 앨런 포 미스터리·공포 단편선 / Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)\n- 상태: **파일 미확보 (waiting_asset)** — 영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드.\n- 예정가: 3.99 USD · 예상 실수령 3910원\n- 업로드 모드: browser_queue (waiting_asset)\n- 판매처 규칙: LIVE — 가입·주소 2단계 입력·로그인 확인(2026-12-30). 무료 가입·출판·호스팅, 로열티 70%(>€2.94), PayPal 정산(최소 €20). 사이트 응답이 느림(페이지당 30~60초). 2026-12-30 en004-maupassant 영문판 LIVE €3.99 (product 542124).\n- 체크리스트:\n  - [ ] 영문판 표지·원고 확보\n  - [ ] 영문판 PDF/EPUB·MP3 확보\n  - [ ] 제목·소개·카테고리·태그 붙여넣기\n  - [ ] 가격 3.99 USD 설정\n  - [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n  - [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n  - [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# XinXii — 업로드 준비 카드 (파일 확보 후 확정)\n\n- 도서: 에드거 앨런 포 미스터리·공포 단편선 / Tales of Mystery & Terror — Selected Stories of Edgar Allan Poe (Korean Edition)\n- 상태: **파일 미확보 (waiting_asset)** — 영문판 번역·조판 미제작 — 준비 후 Amazon KDP(US·JP·IN 통합) 업로드.\n- 예정가: 3.99 USD · 예상 실수령 3910원\n- 업로드 모드: browser_queue (waiting_asset)\n- 판매처 규칙: LIVE — 가입·주소 2단계 입력·로그인 확인(2026-12-30). 무료 가입·출판·호스팅, 로열티 70%(>€2.94), PayPal 정산(최소 €20). 사이트 응답이 느림(페이지당 30~60초). 2026-12-30 en004-maupassant 영문판 LIVE €3.99 (product 542124). 2026-12-31 en005-kafka 영문판 LIVE €3.99 (product 542388).\n- 체크리스트:\n  - [ ] 영문판 표지·원고 확보\n  - [ ] 영문판 PDF/EPUB·MP3 확보\n  - [ ] 제목·소개·카테고리·태그 붙여넣기\n  - [ ] 가격 3.99 USD 설정\n  - [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n  - [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n  - [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "e-sentral": {
    "store_id": "e-sentral",

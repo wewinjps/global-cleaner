@@ -21,8 +21,8 @@
  },
  "counts": {
   "total": 1203,
-  "uploaded": 13,
-  "not_uploaded": 1190,
+  "uploaded": 15,
+  "not_uploaded": 1188,
   "by_upload_mode": {
    "api_ready": 45,
    "browser_queue": 487,
@@ -32,11 +32,11 @@
   "by_queue_state": {
    "ready_for_api": 0,
    "ready_for_next_day": 43,
-   "queued_browser": 420,
+   "queued_browser": 418,
    "needs_1time_auth": 360,
    "waiting_asset": 346,
    "needs_review_fix": 19,
-   "uploaded": 13,
+   "uploaded": 15,
    "submitted_review": 2,
    "failed": 0,
    "blocked": 0
@@ -39687,7 +39687,7 @@
    "account_group": "lulu",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "queued_browser",
+   "queue_state": "uploaded",
    "blockers": [],
    "price": {
     "currency": "USD",
@@ -39726,9 +39726,9 @@
     "bulk_risk": "medium",
     "cap_note": "공식 상품 수 무제한(no restrictions on the number of projects) · 일일 업로드 상한은 미확인 → '검증 필요', 하드가드 보수 1건/일"
    },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
+   "last_attempt_at": "2026-12-31T07:10:00+09:00",
+   "live_url": "https://www.lulu.com/shop/franz-kafka/franz-kafka-selected-stories-english-edition-120-pages-5-complete-stories/ebook/product-95rnz9w.html",
+   "platform_product_id": "95rnz9w",
    "listing_ref": "data/book-distribution/listings/en005-kafka.json#channels.lulu",
    "notes": null,
    "muse_dedup": {
@@ -39958,7 +39958,7 @@
    "account_group": "xinxii",
    "market_variants": [],
    "upload_mode": "browser_queue",
-   "queue_state": "queued_browser",
+   "queue_state": "uploaded",
    "blockers": [],
    "price": {
     "currency": "USD",
@@ -39997,9 +39997,9 @@
     "bulk_risk": "medium",
     "cap_note": "공식 상한 미확인 — 검증 필요"
    },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
+   "last_attempt_at": "2026-12-31T07:18:00+09:00",
+   "live_url": "https://www.xinxii.com/franz-kafka-selected-stories-english-edition-542388",
+   "platform_product_id": "542388",
    "listing_ref": "data/book-distribution/listings/en005-kafka.json#channels.xinxii",
    "notes": null,
    "muse_dedup": {

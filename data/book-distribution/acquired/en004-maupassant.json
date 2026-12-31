@@ -25,7 +25,7 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 121쪽 · 2,009,317 B · sha256 8431aa5e7e2400c2… · 추출 156,497자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,009,317 B · 표지 472,941 B (쪽수 동일).",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 121쪽 · 2,009,317 B · sha256 8431aa5e7e2400c2… · 추출 156,497자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,009,317 B · 표지 472,941 B (쪽수 동일). 2026-12-31 Wave7A: Lulu 57mzez6 설명문 마크다운 '##' 마커·'---' 제거 후 Version 3 재발행(가격 USD 3.99·파일 불변).",
  "page_count_verified": 121,
  "files": [
   {

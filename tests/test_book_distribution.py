@@ -343,8 +343,8 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(len(items), 1203)   # 1248 − Notion Press 45(blocked_or_paid 강등으로 큐 제외)
         self.assertEqual(queue["counts"]["by_upload_mode"],
                          {"api_ready": 45, "browser_queue": 487, "needs_1time_auth": 671, "blocked": 0})
-        # 2026-12-30 BOOTH·Payhip·Ko-fi LIVE 3건 → 4건 · wave6 LIVE 9건 추가 → 13건
-        self.assertEqual(queue["counts"]["uploaded"], 13)
+        # 2026-12-30 BOOTH·Payhip·Ko-fi LIVE 3건 → 4건 · wave6 LIVE 9건 → 13건 · 2026-12-31 wave7A en005 Lulu·XinXii 2건 → 15건
+        self.assertEqual(queue["counts"]["uploaded"], 15)
         self.assertEqual(queue["counts"]["by_queue_state"].get("submitted_review"), 2)
         for it in items:
             s = by[it["store_id"]]
@@ -372,10 +372,12 @@ class QueueTest(unittest.TestCase):
             elif it["id"] in ("en004-maupassant-en__xinxii", "en004-maupassant-en__portaly",
                               "en004-maupassant-en__systeme-io", "en004-maupassant-en__lulu",
                               "en005-kafka-en__booth", "en005-kafka-en__payhip", "en005-kafka-en__kofi",
+                              "en005-kafka-en__lulu", "en005-kafka-en__xinxii",
                               "vol001-o-henry-ko__ctee", "vol001-o-henry-ko__postype"):
                 # 2026-12-30 wave6 LIVE 발행 완료
                 # (XinXii 542124 · Portaly 1c7C0AB… · Systeme.io 3538390 · Lulu 57mzez6 · BOOTH 9570706
                 #  · Payhip 7kM1Q · Ko-fi 04eb8b45dc · 크티 147445 · 포스타입 24056813)
+                # 2026-12-31 wave7A: en005-kafka 영문판 Lulu 95rnz9w($3.99) · XinXii 542388(€3.99)
                 self.assertEqual(it["queue_state"], "uploaded")
                 self.assertTrue(it["live_url"].startswith("https://"))
                 self.assertTrue(it["platform_product_id"])
@@ -409,8 +411,8 @@ class QueueTest(unittest.TestCase):
         self.assertIn("건너뛰기", by_key["vol003-sherlock-ko__gumroad"]["notes"])
         # vol001 LIVE 업로드 1 · Gumroad ready_for_next_day 43(기존 18 + 신규 KR 23 + EN 2) · vol010 미리보기는 needs_review_fix 12(기존 9 + 신규 3)
         self.assertEqual(queue["counts"]["by_queue_state"], {
-            "ready_for_api": 0, "ready_for_next_day": 43, "queued_browser": 420, "needs_1time_auth": 360,
-            "waiting_asset": 346, "needs_review_fix": 19, "uploaded": 13, "submitted_review": 2, "failed": 0, "blocked": 0})
+            "ready_for_api": 0, "ready_for_next_day": 43, "queued_browser": 418, "needs_1time_auth": 360,
+            "waiting_asset": 346, "needs_review_fix": 19, "uploaded": 15, "submitted_review": 2, "failed": 0, "blocked": 0})
 
     def test_ready_for_next_day_schedule(self):
         """2026-12-29 Gumroad 상한(1건/일)+쿨다운 1440분 도달 → 통과 18권은 내일 대기열로 정렬(2026-12-30~2027-01-16)."""

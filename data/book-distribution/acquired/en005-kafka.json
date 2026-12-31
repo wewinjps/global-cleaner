@@ -235,14 +235,18 @@
  "live_urls": {
   "booth": "https://haebom-books.booth.pm/items/9570706",
   "payhip": "https://payhip.com/b/7kM1Q",
-  "kofi": "https://ko-fi.com/s/04eb8b45dc"
+  "kofi": "https://ko-fi.com/s/04eb8b45dc",
+  "lulu": "https://www.lulu.com/shop/franz-kafka/franz-kafka-selected-stories-english-edition-120-pages-5-complete-stories/ebook/product-95rnz9w.html",
+  "xinxii": "https://www.xinxii.com/franz-kafka-selected-stories-english-edition-542388"
  },
  "platform_product_ids": {
   "booth": "9570706",
   "payhip": "7kM1Q",
-  "kofi": "04eb8b45dc"
+  "kofi": "04eb8b45dc",
+  "lulu": "95rnz9w",
+  "xinxii": "542388"
  },
- "last_attempt_at": "2026-12-30T13:18:55+09:00",
+ "last_attempt_at": "2026-12-31T07:18:00+09:00",
  "review_passed_at": "2026-12-30",
  "price": {
   "tier": "standard",
