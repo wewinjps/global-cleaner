@@ -605,6 +605,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -670,25 +697,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -697,7 +724,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -1277,6 +1304,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -1342,25 +1396,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -1369,7 +1423,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -1949,6 +2003,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 4.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 5226,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 4.15,
+       "net_krw": 5807,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 3.73,
+       "net_krw": 5226,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -2014,25 +2095,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 4.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 4401,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 2377,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 3.49,
-       "net_krw": 4890,
+       "net_usd": 1.89,
+       "net_krw": 2641,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 3.14,
-       "net_krw": 4401,
+       "net_usd": 1.7,
+       "net_krw": 2377,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -2041,7 +2122,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 4.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -2621,6 +2702,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 4.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 5226,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 4.15,
+       "net_krw": 5807,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 3.73,
+       "net_krw": 5226,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -2686,25 +2794,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 4.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 4401,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 2377,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 3.49,
-       "net_krw": 4890,
+       "net_usd": 1.89,
+       "net_krw": 2641,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 3.14,
-       "net_krw": 4401,
+       "net_usd": 1.7,
+       "net_krw": 2377,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -2713,7 +2821,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 4.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -3293,6 +3401,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -3358,25 +3493,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -3385,7 +3520,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -3965,6 +4100,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -4030,25 +4192,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -4057,7 +4219,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -4637,6 +4799,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -4702,25 +4891,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -4729,7 +4918,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -5309,6 +5498,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -5374,25 +5590,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -5401,7 +5617,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -5981,6 +6197,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -6046,25 +6289,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -6073,7 +6316,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -6653,6 +6896,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 2.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 3132,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.49,
+       "net_krw": 3480,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.24,
+       "net_krw": 3132,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -6718,25 +6988,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 2.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 2637,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1424,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.09,
-       "net_krw": 2930,
+       "net_usd": 1.13,
+       "net_krw": 1582,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 1.88,
-       "net_krw": 2637,
+       "net_usd": 1.02,
+       "net_krw": 1424,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -6745,7 +7015,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 2.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -7325,6 +7595,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -7390,25 +7687,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -7417,7 +7714,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -7997,6 +8294,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -8062,25 +8386,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -8089,7 +8413,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -8669,6 +8993,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -8734,25 +9085,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -8761,7 +9112,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -9341,6 +9692,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -9406,25 +9784,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -9433,7 +9811,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -10013,6 +10391,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -10078,25 +10483,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -10105,7 +10510,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -10685,6 +11090,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -10750,25 +11182,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -10777,7 +11209,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -11357,6 +11789,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -11422,25 +11881,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -11449,7 +11908,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -12029,6 +12488,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -12094,25 +12580,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -12121,7 +12607,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -12701,6 +13187,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -12766,25 +13279,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -12793,7 +13306,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -13373,6 +13886,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -13438,25 +13978,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -13465,7 +14005,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -13616,6 +14156,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
      "upload_mode": "browser_queue",
@@ -13960,25 +14527,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -13987,7 +14554,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -14138,6 +14705,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "lulu",
      "store_name": "Lulu Bookstore (직판 전용)",
      "upload_mode": "browser_queue",
@@ -14482,25 +15076,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -14509,7 +15103,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -15089,6 +15683,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -15154,25 +15775,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -15181,7 +15802,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -15761,6 +16382,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -15826,25 +16474,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -15853,7 +16501,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -16433,6 +17081,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -16498,25 +17173,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -16525,7 +17200,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -17105,6 +17780,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -17170,25 +17872,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -17197,7 +17899,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -17777,6 +18479,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -17842,25 +18571,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -17869,7 +18598,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -18449,6 +19178,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -18514,25 +19270,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -18541,7 +19297,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -19121,6 +19877,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -19186,25 +19969,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -19213,7 +19996,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -19793,6 +20576,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -19858,25 +20668,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -19885,7 +20695,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -20465,6 +21275,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -20530,25 +21367,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -20557,7 +21394,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -21137,6 +21974,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -21202,25 +22066,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -21229,7 +22093,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -21809,6 +22673,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -21874,25 +22765,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -21901,7 +22792,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -22481,6 +23372,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -22546,25 +23464,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -22573,7 +23491,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -23153,6 +24071,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -23218,25 +24163,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -23245,7 +24190,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -23825,6 +24770,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -23890,25 +24862,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -23917,7 +24889,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -24497,6 +25469,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -24562,25 +25561,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -24589,7 +25588,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -25169,6 +26168,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -25234,25 +26260,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -25261,7 +26287,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -25841,6 +26867,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -25906,25 +26959,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -25933,7 +26986,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -26513,6 +27566,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -26578,25 +27658,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -26605,7 +27685,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -27185,6 +28265,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -27250,25 +28357,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -27277,7 +28384,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -27857,6 +28964,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -27922,25 +29056,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -27949,7 +29083,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -28529,6 +29663,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -28594,25 +29755,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -28621,7 +29782,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -29201,6 +30362,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -29266,25 +30454,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -29293,7 +30481,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",
@@ -29873,6 +31061,33 @@
      "auto_raise": null
     },
     {
+     "store_id": "ingramspark",
+     "store_name": "IngramSpark",
+     "upload_mode": "needs_1time_auth",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "전자책 85% − 글로벌 배포 수수료 1.875% (보수 83.1%) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 4179,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 3.32,
+       "net_krw": 4643,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.99,
+       "net_krw": 4179,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
+    },
+    {
      "store_id": "xinxii",
      "store_name": "XinXii",
      "upload_mode": "browser_queue",
@@ -29938,25 +31153,25 @@
     {
      "store_id": "stuvia",
      "store_name": "Stuvia",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
-     "fee_label": "수수료율 미확인 — 보수 30% 가정 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
-     "fee_verified": false,
-     "gate_net_krw": 3519,
+     "fee_label": "실측 3.99→$1.51(≈37.8%)·10→$4.51 · 구매자 표시 $4.98 · Tipalti 정산(최소 $10) · W-8BEN 10% 보수",
+     "fee_verified": true,
+     "gate_net_krw": 1900,
      "min_net_krw": 1000,
      "passes": true,
      "scenarios": [
       {
        "name": "standard",
-       "net_usd": 2.79,
-       "net_krw": 3910,
+       "net_usd": 1.51,
+       "net_krw": 2112,
        "note": "수수료·결제비 공제"
       },
       {
        "name": "conservative_w8ben",
-       "net_usd": 2.51,
-       "net_krw": 3519,
+       "net_usd": 1.36,
+       "net_krw": 1900,
        "note": "W-8BEN 10% 보수 차감"
       }
      ],
@@ -29965,7 +31180,7 @@
     {
      "store_id": "authors-republic",
      "store_name": "Author's Republic",
-     "upload_mode": "needs_1time_auth",
+     "upload_mode": "browser_queue",
      "currency": "USD",
      "list_price": 3.99,
      "fee_label": "로열티 80% · W-8BEN 10% 보수 · 월 $10 이상 지급",

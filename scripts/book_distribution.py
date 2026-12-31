@@ -99,11 +99,12 @@ DEDUP_CAUTIONS = {
 }
 
 EXPECTED_LIVE = {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee", "booth",
-                 "xinxii", "systeme-io", "portaly", "postype", "lulu"}
+                 "xinxii", "systeme-io", "portaly", "postype", "lulu",
+                 "authors-republic", "stuvia"}
 EXPECTED_FORBIDDEN = {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it",
                       "lemon-squeezy", "okadabooks"}
 EXPECTED_ORIGINAL_ONLY = {"voices-by-inaudio"}
-EXPECTED_NEEDS_ACCOUNTS = {"upaper", "amazon-kdp", "apple-books", "authors-republic", "spotify-for-authors"}
+EXPECTED_NEEDS_ACCOUNTS = {"upaper", "amazon-kdp", "apple-books", "spotify-for-authors"}
 API_CAPABLE_STORES = {"gumroad"}
 
 # 금지 브랜드 — 업로드 큐·리스팅·페이로드에 절대 등장하면 안 된다 (하드게이트)
