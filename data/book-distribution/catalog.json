@@ -10293,15 +10293,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 121쪽 · 2,009,317 B · sha256 8431aa5e7e2400c2… · 추출 156,497자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,009,317 B · 표지 472,941 B (쪽수 동일). 2026-12-31 Wave7A: Lulu 57mzez6 설명문 마크다운 '##' 마커·'---' 제거 후 Version 3 재발행(가격 USD 3.99·파일 불변). 2026-12-31 Wave8: Stuvia Study guide LIVE $3.99 (doc 13898838 · 121쪽 · 구매자 $4.98 · 수익 $1.51) — https://www.stuvia.com/doc/13898838/guy-de-maupassant-selected-stories-annotated-study-guide-7-stories-121-pages",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 121쪽 · 2,009,317 B · sha256 8431aa5e7e2400c2… · 추출 156,497자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,009,317 B · 표지 472,941 B (쪽수 동일). 2026-12-31 Wave7A: Lulu 57mzez6 설명문 마크다운 '##' 마커·'---' 제거 후 Version 3 재발행(가격 USD 3.99·파일 불변). 2026-12-31 Wave8: Stuvia Study guide LIVE $3.99 (doc 13898838 · 121쪽 · 구매자 $4.98 · 수익 $1.51) — https://www.stuvia.com/doc/13898838/guy-de-maupassant-selected-stories-annotated-study-guide-7-stories-121-pages 2026-12-31 Wave15: 아트표지(PDF 2,550,276 B · 표지 2,885,890 B · 1600×2400)로 5곳 교체 — Payhip qLrhR · Ko-fi fca2f62cdc · BOOTH 9567316 · Lulu 57mzez6 Version 4 · XinXii 542124. 2026-12-31 Wave13: Trinity Waves LIVE — EN_004 · p0014 · TB-P0014-EN · ¥600(스토어 $4.49) · 121쪽 · https://trinity-waves.com/en/books/p0014-en/",
    "page_count_verified": 121,
    "files": [
     {
      "kind": "pdf",
      "name": "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
      "workspace_path": "deliverables/classics-100/en004-maupassant/extracted/World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
-     "bytes": 2009317,
-     "sha256": "8431aa5e7e2400c24d578400ef13681ae89f849ceb838837bbeb3eaf8fd0b41f",
+     "bytes": 2550276,
+     "sha256": "776d07a3e2cbac4b24a36f77dbe0e975169dead3ce24338250954385ac55fb09",
      "available": true,
      "public_path": null,
      "pages": 121,
@@ -10311,9 +10311,9 @@
     {
      "kind": "cover",
      "name": "cover_en_vol004_maupassant.png",
-     "workspace_path": "deliverables/classics-100/en004-maupassant/extracted/cover_en_vol004_maupassant.png",
-     "bytes": 472941,
-     "sha256": "7945d6e46ae2d1f22fd7a6c303c94ddf23535c27d17b3dd5a7c087cb5a10dea8",
+     "workspace_path": "deliverables/classics-en-batch-016-100/art_covers/final/EN_004_cover_art_final.png",
+     "bytes": 2885890,
+     "sha256": "27f4ab25cdb5777290edfae63e20734b46755ca07a6a31d30c7226267da2aa65",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -10341,7 +10341,7 @@
       "World_Classic_Short_Stories_Vol004_Maupassant_EN_Master.pdf",
       "cover_en_vol004_maupassant.png"
      ],
-     "note": "영문 PDF 121쪽(2,009,317 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "영문 PDF 121쪽(2,550,276 B · 아트표지 v2) + 아트표지 PNG(2,885,890 B · 1600×2400). 2026-12-31 wave15 5곳 교체 LIVE."
     },
     {
      "edition_id": "en004-maupassant-audio",
@@ -10517,11 +10517,12 @@
     "booth": "https://haebom-books.booth.pm/items/9567316",
     "payhip": "https://payhip.com/b/qLrhR",
     "kofi": "https://ko-fi.com/s/fca2f62cdc",
-    "xinxii": "https://www.xinxii.com/fiction-literature-1/short-stories-10?product_id=542124",
+    "xinxii": "https://www.xinxii.com/fiction-literature-1/short-stories-10/guy-de-maupassant-selected-stories-english-edition-542124",
     "portaly": "https://portaly.cc/haebom",
     "systeme-io": "https://wewinjps.systeme.io/maupassant-selected-stories",
     "lulu": "https://www.lulu.com/shop/guy-de-maupassant/guy-de-maupassant-selected-stories-english-edition-121-pages-7-complete-stories/ebook/product-57mzez6.html",
-    "stuvia": "https://www.stuvia.com/doc/13898838/guy-de-maupassant-selected-stories-annotated-study-guide-7-stories-121-pages"
+    "stuvia": "https://www.stuvia.com/doc/13898838/guy-de-maupassant-selected-stories-annotated-study-guide-7-stories-121-pages",
+    "trinity-waves": "https://trinity-waves.com/en/books/p0014-en/"
    },
    "platform_product_ids": {
     "booth": "9567316",
@@ -10531,7 +10532,8 @@
     "portaly": "1c7C0AByFYoMnZPOoRLAz5AiX0xyPRlu6",
     "systeme-io": "3538390",
     "lulu": "57mzez6",
-    "stuvia": "13898838"
+    "stuvia": "13898838",
+    "trinity-waves": "p0014"
    },
    "last_attempt_at": "2026-12-31T10:12:00+09:00",
    "review_passed_at": "2026-12-30",
@@ -10574,15 +10576,15 @@
    "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
    "review_status": "passed",
    "review_issues": [],
-   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 120쪽 · 2,067,753 B · sha256 6ed9624d422bb248… · 추출 135,404자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,067,753 B · 표지 549,722 B (쪽수 동일).",
+   "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 120쪽 · 2,067,753 B · sha256 6ed9624d422bb248… · 추출 135,404자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,067,753 B · 표지 549,722 B (쪽수 동일). 2026-12-31 Wave12: 클린 v2 PDF(3,022,231 B · sha256 79ef4ccc… · 120쪽 · 27 책갈피 · p4 $3.99 · 금지표기 0) + 아트표지(3,020,628 B)로 5곳 교체 — Payhip 7kM1Q · Ko-fi 04eb8b45dc · BOOTH 9570706 · Lulu 95rnz9w Version 3 · XinXii 542388.",
    "page_count_verified": 120,
    "files": [
     {
      "kind": "pdf",
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
-     "workspace_path": "deliverables/classics-100/en005-kafka/extracted/Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca",
+     "workspace_path": "deliverables/global-publishing-84/en001-015-audit-and-hydrate-20261231/en005_kafka_clean_v2.pdf",
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c",
      "available": true,
      "public_path": null,
      "pages": 120,
@@ -10592,9 +10594,9 @@
     {
      "kind": "cover",
      "name": "cover_en_vol005_kafka.png",
-     "workspace_path": "deliverables/classics-100/en005-kafka/extracted/cover_en_vol005_kafka.png",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e",
+     "workspace_path": "deliverables/classics-en-batch-016-100/art_covers/final/EN_005_cover_art_final.png",
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e",
      "available": true,
      "public_path": null,
      "mime": "image/png"
@@ -10622,7 +10624,7 @@
       "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
       "cover_en_vol005_kafka.png"
      ],
-     "note": "영문 PDF 120쪽(2,067,753 B) + 표지 PNG. 실측 재검수 PASS."
+     "note": "영문 PDF 120쪽 v2 클린본(3,022,231 B · 아트표지 · 목차 27) + 아트표지 PNG(3,020,628 B · 1600×2400). 2026-12-31 wave12 5곳 교체 LIVE."
     },
     {
      "edition_id": "en005-kafka-audio",

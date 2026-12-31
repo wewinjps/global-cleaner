@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-31T18:09:01+09:00",
+ "generated_at": "2026-12-31T19:43:41+09:00",
  "book_id": "en005-kafka",
  "title_kr": "프란츠 카프카 선집 — 영문판 (English Edition)",
  "publisher_brand": "Haebom",
@@ -56,14 +56,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -93,7 +93,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# BOOTH 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4853원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nBOOTH 다운로드 상품 — 서비스이용료 5.6% + 45엔(JPY 표기, PayPal 출금 0엔). 큐의 USD 가격·실수령은 0.944P−$0.30 근사치(수수료 45엔을 ≈$0.30으로 환산한 참고값 — 실제 정산·표시가는 JPY 기준) · 대량·연속 출품 시 검색 제외 위험 → 하루 1건 하드가드. 저자=원작 고전 작가, 편집·번역=Haebom, 출판사=해봄 (Haebom).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# BOOTH 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4853원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nBOOTH 다운로드 상품 — 서비스이용료 5.6% + 45엔(JPY 표기, PayPal 출금 0엔). 큐의 USD 가격·실수령은 0.944P−$0.30 근사치(수수료 45엔을 ≈$0.30으로 환산한 참고값 — 실제 정산·표시가는 JPY 기준) · 대량·연속 출품 시 검색 제외 위험 → 하루 1건 하드가드. 저자=원작 고전 작가, 편집·번역=Haebom, 출판사=해봄 (Haebom).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "dlsite": {
    "store_id": "dlsite",
@@ -139,14 +139,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -176,7 +176,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# DLsite 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3352원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nviviON ID·DLsite 유저 등록 완료(2026-12-30). 남은 1회: 서클(판매자) 등록 폼(외국인용) + 本人確認書類(여권 등) 사진 업로드 + 해외송금 서비스 계정. AI 신고 의무·AI生成作品 월 3작품 제한 주의.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# DLsite 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3352원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nviviON ID·DLsite 유저 등록 완료(2026-12-30). 남은 1회: 서클(판매자) 등록 폼(외국인용) + 本人確認書類(여권 등) 사진 업로드 + 해외송금 서비스 계정. AI 신고 의무·AI生成作品 월 3작품 제한 주의.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "readmoo": {
    "store_id": "readmoo",
@@ -222,14 +222,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -259,7 +259,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Readmoo (讀墨) 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 2653원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nReadmoo 계정 생성·mooPub 등록 1~2단계(해외 개인·공급자 정보·국가 韓國·생년월일) 저장(2026-12-30). 남은 1회: ③ 所得人 여권/운전면허증 사진 업로드(JPG/PNG ≤10MB) → ④ 은행 정보(SWIFT) → ⑤ 제출·수동 심사 7~10일.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Readmoo (讀墨) 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 2653원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nReadmoo 계정 생성·mooPub 등록 1~2단계(해외 개인·공급자 정보·국가 韓國·생년월일) 저장(2026-12-30). 남은 1회: ③ 所得人 여권/운전면허증 사진 업로드(JPG/PNG ≤10MB) → ④ 은행 정보(SWIFT) → ⑤ 제출·수동 심사 7~10일.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "pubu": {
    "store_id": "pubu",
@@ -305,14 +305,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -342,7 +342,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Pubu (飽讀電子書) 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3631원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\n계정·이메일 인증·출판 약관 동의 완료(2026-12-30). 남은 1회: 휴대폰 SMS 인증(출판 필수) https://www.pubu.com.tw/user/mobile/change — 국가 South Korea(+82) 선택 → 번호 입력 → 문자 6자리 코드.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Pubu (飽讀電子書) 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3631원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\n계정·이메일 인증·출판 약관 동의 완료(2026-12-30). 남은 1회: 휴대폰 SMS 인증(출판 필수) https://www.pubu.com.tw/user/mobile/change — 국가 South Korea(+82) 선택 → 번호 입력 → 문자 6자리 코드.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "amazon-kdp": {
    "store_id": "amazon-kdp",
@@ -394,14 +394,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -436,7 +436,7 @@
     "cap_verification": "KDP 공식 정책(2023-09) — 계정당 1일 3 titles",
     "product_limit": null
    },
-   "listing_card_md": "# Amazon KDP 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 1760원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\n영문 판본만(한국어 미지원). AI 생성 콘텐츠 의무 신고. PD 차별화 없으면 35% 상한·Select 불가. W-8BEN 1회 후. 1일 3권 공식 상한.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Amazon KDP 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 1760원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\n영문 판본만(한국어 미지원). AI 생성 콘텐츠 의무 신고. PD 차별화 없으면 35% 상한·Select 불가. W-8BEN 1회 후. 1일 3권 공식 상한.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "lulu": {
    "store_id": "lulu",
@@ -482,14 +482,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -519,7 +519,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": "unlimited"
    },
-   "listing_card_md": "# Lulu Bookstore (직판 전용) 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 5027원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nLulu Bookstore 직판 전용 — 전자책 로열티 90%·상품 수 무제한·PD 직판 허용. ⚠ 외부 Retail Distribution($4.99 유료·PD 금지) 절대 금지. 무료 계정+PayPal 수령 설정 1회 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Lulu Bookstore (직판 전용) 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 5027원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nLulu Bookstore 직판 전용 — 전자책 로열티 90%·상품 수 무제한·PD 직판 허용. ⚠ 외부 Retail Distribution($4.99 유료·PD 금지) 절대 금지. 무료 계정+PayPal 수령 설정 1회 후.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "gumroad": {
    "store_id": "gumroad",
@@ -571,14 +571,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -608,7 +608,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Gumroad 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3371원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nGumroad API v2 자동 업로드 대상 — GUMROAD_ACCESS_TOKEN 환경변수 + --execute 일 때만 실제 호출. 기본은 dry-run(페이로드만 출력).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Gumroad 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3371원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nGumroad API v2 자동 업로드 대상 — GUMROAD_ACCESS_TOKEN 환경변수 + --execute 일 때만 실제 호출. 기본은 dry-run(페이로드만 출력).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "payhip": {
    "store_id": "payhip",
@@ -660,14 +660,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -697,7 +697,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": "unlimited"
    },
-   "listing_card_md": "# Payhip 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\n무료 플랜 5% + PayPal 수수료. VAT·판매세 자동 처리. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Payhip 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\n무료 플랜 5% + PayPal 수수료. VAT·판매세 자동 처리. API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "kofi": {
    "store_id": "kofi",
@@ -749,14 +749,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -786,7 +786,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": 600
    },
-   "listing_card_md": "# Ko-fi 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nKo-fi Shop 상품 등록 — PayPal 연결 완료(12-24). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Ko-fi 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4177원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nKo-fi Shop 상품 등록 — PayPal 연결 완료(12-24). API 없음 → 브라우저 업로드 대기.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "xinxii": {
    "store_id": "xinxii",
@@ -832,14 +832,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -851,7 +851,7 @@
    "cover": "cover_en_vol005_kafka.png",
    "ai_disclosure": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
    "pd_statement": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
-   "store_rules": "LIVE — 가입·주소 2단계 입력·로그인 확인(2026-12-30). 무료 가입·출판·호스팅, 로열티 70%(>€2.94), PayPal 정산(최소 €20). 사이트 응답이 느림(페이지당 30~60초). 2026-12-30 en004-maupassant 영문판 LIVE €3.99 (product 542124). 2026-12-31 en005-kafka 영문판 LIVE €3.99 (product 542388).",
+   "store_rules": "LIVE — 가입·주소 2단계 입력·로그인 확인(2026-12-30). 무료 가입·출판·호스팅, 로열티 70%(>€2.94), PayPal 정산(최소 €20). 사이트 응답이 느림(페이지당 30~60초). 2026-12-30 en004-maupassant 영문판 LIVE €3.99 (product 542124). 2026-12-31 en005-kafka 영문판 LIVE €3.99 (product 542388). 2026-12-31 wave12·wave15 파일·표지 교체 LIVE — en005 542388(v2 3,022,231 B) · en004 542124(아트표지 2,885,890 B). 공개 메타데이터(제목·부제·설명)는 사이트 측 독일어 로컬라이즈 상태(영어 제목 복원 미결정).",
    "market_variants": [],
    "checklist": [
     "표지 이미지 업로드",
@@ -869,7 +869,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# XinXii 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3910원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nLIVE — 가입·주소 2단계 입력·로그인 확인(2026-12-30). 무료 가입·출판·호스팅, 로열티 70%(>€2.94), PayPal 정산(최소 €20). 사이트 응답이 느림(페이지당 30~60초). 2026-12-30 en004-maupassant 영문판 LIVE €3.99 (product 542124). 2026-12-31 en005-kafka 영문판 LIVE €3.99 (product 542388).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# XinXii 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3910원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nLIVE — 가입·주소 2단계 입력·로그인 확인(2026-12-30). 무료 가입·출판·호스팅, 로열티 70%(>€2.94), PayPal 정산(최소 €20). 사이트 응답이 느림(페이지당 30~60초). 2026-12-30 en004-maupassant 영문판 LIVE €3.99 (product 542124). 2026-12-31 en005-kafka 영문판 LIVE €3.99 (product 542388). 2026-12-31 wave12·wave15 파일·표지 교체 LIVE — en005 542388(v2 3,022,231 B) · en004 542124(아트표지 2,885,890 B). 공개 메타데이터(제목·부제·설명)는 사이트 측 독일어 로컬라이즈 상태(영어 제목 복원 미결정).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "e-sentral": {
    "store_id": "e-sentral",
@@ -915,14 +915,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -952,7 +952,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": 25
    },
-   "listing_card_md": "# e-Sentral 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 2793원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\n가입 미완(계정 미생성) — 2026-12-31 vault 로그인(haebom) 'Incorrect login'. 남은 것: https://publisher.e-sentral.com/auth/register_self_publisher 이미지 CAPTCHA 'Confirmation code'(200×50 jpg · 60초 대기 후에도 그대로) 입력 → 제출 → 메일 활성화 링크(48시간 유효).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# e-Sentral 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 2793원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\n가입 미완(계정 미생성) — 2026-12-31 vault 로그인(haebom) 'Incorrect login'. 남은 것: https://publisher.e-sentral.com/auth/register_self_publisher 이미지 CAPTCHA 'Confirmation code'(200×50 jpg · 60초 대기 후에도 그대로) 입력 → 제출 → 메일 활성화 링크(48시간 유효).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "ookbee-meb": {
    "store_id": "ookbee-meb",
@@ -998,14 +998,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -1035,7 +1035,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Ookbee / Meb 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3910원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\n1/5단계 입력·외국인/개인 선택(2026-12-30 · kakkhai(개인)). 남은 1회: 2/5단계 รหัสประจำตัวประชาชน(신분증 번호)+รูปบัตรประชาชน(신분증 사진 업로드) → 3~5단계(주소·정산계좌) → 약관 → 제출 → 1영업일 승인.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Ookbee / Meb 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3910원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\n1/5단계 입력·외국인/개인 선택(2026-12-30 · kakkhai(개인)). 남은 1회: 2/5단계 รหัสประจำตัวประชาชน(신분증 번호)+รูปบัตรประชาชน(신분증 사진 업로드) → 3~5단계(주소·정산계좌) → 약관 → 제출 → 1영업일 승인.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "fourthwall": {
    "store_id": "fourthwall",
@@ -1081,14 +1081,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -1118,7 +1118,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": 50
    },
-   "listing_card_md": "# Fourthwall 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4669원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nFourthwall Shop(Free $0 플랜·상품 50개) — 디지털 5% + 국제카드 3.9% + $0.30. Open API 자격증명은 vault 보관(rate limit 5 req/min/shop). 남은 1회: Settings → Billing and payouts → Set up Stripe payouts(본인 입력). 샵은 Coming soon 유지 — 첫 상품 등록·디자인 세팅 후 Site design → Live 전환. 디지털 상품은 Fourthwall 파일 전달만(외부 링크 배달 금지).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Fourthwall 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4669원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nFourthwall Shop(Free $0 플랜·상품 50개) — 디지털 5% + 국제카드 3.9% + $0.30. Open API 자격증명은 vault 보관(rate limit 5 req/min/shop). 남은 1회: Settings → Billing and payouts → Set up Stripe payouts(본인 입력). 샵은 Coming soon 유지 — 첫 상품 등록·디자인 세팅 후 Site design → Live 전환. 디지털 상품은 Fourthwall 파일 전달만(외부 링크 배달 금지).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "buymeacoffee": {
    "store_id": "buymeacoffee",
@@ -1164,14 +1164,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -1201,7 +1201,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": "unlimited"
    },
-   "listing_card_md": "# Buy Me a Coffee 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4619원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nBuy Me a Coffee Shop — 거래 5% + Stripe 국제 3.9% + $0.30 + payout 0.5%. Stripe Express 연결 완료. 남은 1회: Studio → Shop → Complete verification(본인 KYC) 완료 전까지 Shop 비공개(unlisted). 자체 번역·편집 에디션만 판매(타인 제작 전자책 재판매 금지).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Buy Me a Coffee 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4619원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nBuy Me a Coffee Shop — 거래 5% + Stripe 국제 3.9% + $0.30 + payout 0.5%. Stripe Express 연결 완료. 남은 1회: Studio → Shop → Complete verification(본인 KYC) 완료 전까지 Shop 비공개(unlisted). 자체 번역·편집 에디션만 판매(타인 제작 전자책 재판매 금지).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "systeme-io": {
    "store_id": "systeme-io",
@@ -1253,14 +1253,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -1290,7 +1290,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Systeme.io 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4428원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nLIVE — 기존 계정 로그인·관리자명 Haebom 개명·PayPal 비즈니스(Haebom) 결제 게이트웨이 Connected 확인(2026-12-30). Free 플랜 0% 플랫폼 수수료. 상품 등록 화면은 다음 단계. 2026-12-30 en004-maupassant 영문판 LIVE $3.99 — 주문페이지 템플릿 더미(반지 사진·가짜 리뷰 123건·더미 전화번호·기본 로고·FREE DELIVERY 블록) 삭제 완료. https://wewinjps.systeme.io/maupassant-selected-stories\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Systeme.io 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4428원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nLIVE — 기존 계정 로그인·관리자명 Haebom 개명·PayPal 비즈니스(Haebom) 결제 게이트웨이 Connected 확인(2026-12-30). Free 플랜 0% 플랫폼 수수료. 상품 등록 화면은 다음 단계. 2026-12-30 en004-maupassant 영문판 LIVE $3.99 — 주문페이지 템플릿 더미(반지 사진·가짜 리뷰 123건·더미 전화번호·기본 로고·FREE DELIVERY 블록) 삭제 완료. https://wewinjps.systeme.io/maupassant-selected-stories\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "portaly": {
    "store_id": "portaly",
@@ -1342,14 +1342,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -1379,7 +1379,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Portaly 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3925원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nLIVE — portaly.cc/haebom 페이지 개설·공개(2026-12-30 · 이메일 PIN 인증 완료). International Version(PayPal 결제·정산) 확정. 관리자 상품 등록 화면·PayPal 지급 설정은 로딩 지연으로 미확인. 2026-12-30 en004-maupassant 영문판 LIVE $5 (디지털 상품 · 납품 PDF Google Drive 1c7C0AByFYoMnZPOoRLAz5AiX0xyPRlu6).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Portaly 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 3925원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nLIVE — portaly.cc/haebom 페이지 개설·공개(2026-12-30 · 이메일 PIN 인증 완료). International Version(PayPal 결제·정산) 확정. 관리자 상품 등록 화면·PayPal 지급 설정은 로딩 지연으로 미확인. 2026-12-30 en004-maupassant 영문판 LIVE $5 (디지털 상품 · 납품 PDF Google Drive 1c7C0AByFYoMnZPOoRLAz5AiX0xyPRlu6).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "creem": {
    "store_id": "creem",
@@ -1431,14 +1431,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -1468,7 +1468,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Creem 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4327원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\n스토어 Haebom 공개 LIVE(creem.io/stores/haebom · 테스트 모드). 남은 1회: KYC(신분증)·한국 은행 출금계좌 등록 → CREEM 팀 승인 → 라이브 전환. 사업 세부정보 저장·공개 상점 ON 완료.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Creem 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4327원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\n스토어 Haebom 공개 LIVE(creem.io/stores/haebom · 테스트 모드). 남은 1회: KYC(신분증)·한국 은행 출금계좌 등록 → CREEM 팀 승인 → 라이브 전환. 사업 세부정보 저장·공개 상점 ON 완료.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "polar-sh": {
    "store_id": "polar-sh",
@@ -1520,14 +1520,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -1557,7 +1557,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Polar.sh 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4146원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nGoogle OAuth 가입·조직 Haebom 생성·Stripe Connect Express 계정 생성(acct_1UsAvORd8Wsv9Rbv) 완료. 남은 1회: Stripe Connect 온보딩(hCaptcha → 신분증 → 한국 은행 계좌) + Polar 계정 리뷰. 통과 전에는 무료 상품만 판매 가능.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Polar.sh 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4146원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nGoogle OAuth 가입·조직 Haebom 생성·Stripe Connect Express 계정 생성(acct_1UsAvORd8Wsv9Rbv) 완료. 남은 1회: Stripe Connect 온보딩(hCaptcha → 신분증 → 한국 은행 계좌) + Polar 계정 리뷰. 통과 전에는 무료 상품만 판매 가능.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "whop": {
    "store_id": "whop",
@@ -1609,14 +1609,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -1646,7 +1646,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Whop 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4514원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nGoogle OAuth 가입·비즈니스 Haebom(biz_xg9iQenSaEbHS0) 생성·KYC 정보 입력 완료. 남은 1회: Sumsub 신분증+셀피 인증 → 대시보드에서 정산 계좌/PayPal 연결.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Whop 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 4514원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nGoogle OAuth 가입·비즈니스 Haebom(biz_xg9iQenSaEbHS0) 생성·KYC 정보 입력 완료. 남은 1회: Sumsub 신분증+셀피 인증 → 대시보드에서 정산 계좌/PayPal 연결.\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "stuvia": {
    "store_id": "stuvia",
@@ -1698,14 +1698,14 @@
     {
      "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
      "kind": "pdf",
-     "bytes": 2067753,
-     "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca"
+     "bytes": 3022231,
+     "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c"
     },
     {
      "name": "cover_en_vol005_kafka.png",
      "kind": "cover",
-     "bytes": 549722,
-     "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e"
+     "bytes": 3020628,
+     "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e"
     },
     {
      "name": "01_global_platform_listing_en.md",
@@ -1717,7 +1717,7 @@
    "cover": "cover_en_vol005_kafka.png",
    "ai_disclosure": "AI disclosure: This edition was produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing, and layout verification.",
    "pd_statement": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
-   "store_rules": "LIVE — 2026-12-31 프로필 저장 오류 해소(달력 위젯으로 시험일 선택 → 숨은 studyExamDate 설정) → 'Your profile is ready!'. en004-maupassant 영문판 121쪽 Study guide 업로드·발행 LIVE $3.99(구매자 표시 $4.98 · 판매 1건당 수익 $1.51 · document 13898838 · https://www.stuvia.com/doc/13898838/guy-de-maupassant-selected-stories-annotated-study-guide-7-stories-121-pages). 신규 과목 'World Classic Literature'(한국) 추가, 정산 은행 국가 대한민국 선택(Tipalti 출금 시 KYC·계좌 필요).",
+   "store_rules": "LIVE — 2026-12-31 프로필 저장 오류 해소(달력 위젯으로 시험일 선택 → 숨은 studyExamDate 설정) → 'Your profile is ready!'. en004-maupassant 영문판 121쪽 Study guide 업로드·발행 LIVE $3.99(구매자 표시 $4.98 · 판매 1건당 수익 $1.51 · document 13898838 · https://www.stuvia.com/doc/13898838/guy-de-maupassant-selected-stories-annotated-study-guide-7-stories-121-pages). 신규 과목 'World Classic Literature'(한국) 추가, 정산 은행 국가 대한민국 선택(Tipalti 출금 시 KYC·계좌 필요). 2026-12-31 wave14 LIVE 3건 추가 — en006 doc 13902297 ($3.99 · 구매자 $4.98 · 수익 $1.51 · 129쪽) · en007 doc 13902333 ($2.99 · 구매자 $3.98 · 수익 $1.01 · 95쪽) · en010 doc 13902368 ($3.99 · 구매자 $4.98 · 수익 $1.51 · 131쪽).",
    "market_variants": [],
    "checklist": [
     "표지 이미지 업로드",
@@ -1735,7 +1735,7 @@
     "cap_verification": "검증 필요 — 보수 권고 1~2건/일, 하드가드 기본 1건/일",
     "product_limit": null
    },
-   "listing_card_md": "# Stuvia 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 1900원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (2,067,753 B), cover_en_vol005_kafka.png (549,722 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nLIVE — 2026-12-31 프로필 저장 오류 해소(달력 위젯으로 시험일 선택 → 숨은 studyExamDate 설정) → 'Your profile is ready!'. en004-maupassant 영문판 121쪽 Study guide 업로드·발행 LIVE $3.99(구매자 표시 $4.98 · 판매 1건당 수익 $1.51 · document 13898838 · https://www.stuvia.com/doc/13898838/guy-de-maupassant-selected-stories-annotated-study-guide-7-stories-121-pages). 신규 과목 'World Classic Literature'(한국) 추가, 정산 은행 국가 대한민국 선택(Tipalti 출금 시 KYC·계좌 필요).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
+   "listing_card_md": "# Stuvia 등록 카드 — 프란츠 카프카 선집 — 영문판 (English Edition)\n\n## 제목\nFranz Kafka: Selected Stories (English Edition) — 5 stories, 120 pages, PDF\n\n## 가격\n3.99 USD (예상 실수령 1900원 / 하한 1,000원)\n\n## 카테고리\nFiction > World Literature / German Literature / Short Stories\n\n## 태그\nFranz Kafka, The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law, English edition, public domain, Haebom\n\n## 본문 파일\nFranz_Kafka_Selected_Stories_EN_Vol005.pdf (3,022,231 B), cover_en_vol005_kafka.png (3,020,628 B), 01_global_platform_listing_en.md (7,849 B)\n\n## 표지\ncover_en_vol005_kafka.png\n\n## 판매처 규칙\nLIVE — 2026-12-31 프로필 저장 오류 해소(달력 위젯으로 시험일 선택 → 숨은 studyExamDate 설정) → 'Your profile is ready!'. en004-maupassant 영문판 121쪽 Study guide 업로드·발행 LIVE $3.99(구매자 표시 $4.98 · 판매 1건당 수익 $1.51 · document 13898838 · https://www.stuvia.com/doc/13898838/guy-de-maupassant-selected-stories-annotated-study-guide-7-stories-121-pages). 신규 과목 'World Classic Literature'(한국) 추가, 정산 은행 국가 대한민국 선택(Tipalti 출금 시 KYC·계좌 필요). 2026-12-31 wave14 LIVE 3건 추가 — en006 doc 13902297 ($3.99 · 구매자 $4.98 · 수익 $1.51 · 129쪽) · en007 doc 13902333 ($2.99 · 구매자 $3.98 · 수익 $1.01 · 95쪽) · en010 doc 13902368 ($3.99 · 구매자 $4.98 · 수익 $1.51 · 131쪽).\n\n## 체크리스트\n- [ ] 표지 이미지 업로드\n- [ ] 본문 파일 업로드 (PDF)\n- [ ] 제목·소개·카테고리·태그 붙여넣기\n- [ ] 가격 3.99 USD 설정\n- [ ] AI 보조 번역 고지·퍼블릭 도메인 안내 포함 확인\n- [ ] 심사·게시 완료 후 live_url·platform_product_id 를 upload-queue.json 에 기록\n- [ ] 업로드 전 daily_upload_cap·쿨다운 하드가드 확인 (upload_dispatcher.py)\n"
   },
   "authors-republic": {
    "store_id": "authors-republic",

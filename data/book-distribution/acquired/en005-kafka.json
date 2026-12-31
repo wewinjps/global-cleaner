@@ -25,15 +25,15 @@
  "pd_statement_en": "Public Domain: the original works were first published before 1931 and the authors died more than 70 years ago; this translation is fresh, based only on verified public-domain sources. No existing translation was consulted.",
  "review_status": "passed",
  "review_issues": [],
- "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 120쪽 · 2,067,753 B · sha256 6ed9624d422bb248… · 추출 135,404자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,067,753 B · 표지 549,722 B (쪽수 동일).",
+ "review_note": "2026-12-30 피클 실측 검수 PASS: PDF 120쪽 · 2,067,753 B · sha256 6ed9624d422bb248… · 추출 135,404자 · U+FFFD/□ 0건 · PII 0건 · 차례 페이지 대조 OK · 표지/차례/본문/판권지 육안 OK · PD KR/US OK · 뮤즈 102권 대조 muse_kr_exists_en_new. · 2026-12-30 구 브랜드→해봄(Haebom) 리브랜드 교체본 반영: PDF 2,067,753 B · 표지 549,722 B (쪽수 동일). 2026-12-31 Wave12: 클린 v2 PDF(3,022,231 B · sha256 79ef4ccc… · 120쪽 · 27 책갈피 · p4 $3.99 · 금지표기 0) + 아트표지(3,020,628 B)로 5곳 교체 — Payhip 7kM1Q · Ko-fi 04eb8b45dc · BOOTH 9570706 · Lulu 95rnz9w Version 3 · XinXii 542388.",
  "page_count_verified": 120,
  "files": [
   {
    "kind": "pdf",
    "name": "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
-   "workspace_path": "deliverables/classics-100/en005-kafka/extracted/Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
-   "bytes": 2067753,
-   "sha256": "6ed9624d422bb24848a5edd408757d1153cdebd992eb9f6a33dcac7fd689cfca",
+   "workspace_path": "deliverables/global-publishing-84/en001-015-audit-and-hydrate-20261231/en005_kafka_clean_v2.pdf",
+   "bytes": 3022231,
+   "sha256": "79ef4cccb9d1c685d06137d583c8b376ade3cab616ffd76435390024d98c0a9c",
    "available": true,
    "public_path": null,
    "pages": 120,
@@ -43,9 +43,9 @@
   {
    "kind": "cover",
    "name": "cover_en_vol005_kafka.png",
-   "workspace_path": "deliverables/classics-100/en005-kafka/extracted/cover_en_vol005_kafka.png",
-   "bytes": 549722,
-   "sha256": "07701549e235e95cf78940a4ecdebd9dbab16e5fecded0a3867461af98aebe6e",
+   "workspace_path": "deliverables/classics-en-batch-016-100/art_covers/final/EN_005_cover_art_final.png",
+   "bytes": 3020628,
+   "sha256": "073951d07661fa618c6d1933b0800e49a537ee2e5c2b82e4ed4ed0efa520ec3e",
    "available": true,
    "public_path": null,
    "mime": "image/png"
@@ -73,7 +73,7 @@
     "Franz_Kafka_Selected_Stories_EN_Vol005.pdf",
     "cover_en_vol005_kafka.png"
    ],
-   "note": "영문 PDF 120쪽(2,067,753 B) + 표지 PNG. 실측 재검수 PASS."
+   "note": "영문 PDF 120쪽 v2 클린본(3,022,231 B · 아트표지 · 목차 27) + 아트표지 PNG(3,020,628 B · 1600×2400). 2026-12-31 wave12 5곳 교체 LIVE."
   },
   {
    "edition_id": "en005-kafka-audio",

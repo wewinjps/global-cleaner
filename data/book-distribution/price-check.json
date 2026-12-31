@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-31T18:08:06+09:00",
+ "generated_at": "2026-12-31T19:41:48+09:00",
  "usd_krw": 1400,
  "min_net_krw": 1000,
  "rule": "플랫폼 수수료 + 결제수수료 + W-8BEN 10%(보수) + KDP 전송비($0.15/MB) 공제 후 실수령 1,000원 이상. 미달 시 자동 상향.",
@@ -13502,7 +13502,7 @@
     "krw": 4900,
     "usd": 3.99
    },
-   "file_mb": 1.92,
+   "file_mb": 2.43,
    "channels": [
     {
      "store_id": "booth",
@@ -13602,9 +13602,9 @@
      "scenarios": [
       {
        "name": "royalty_70",
-       "net_usd": 2.25,
-       "net_krw": 3156,
-       "note": "70% − 전송비 $0.29 − W-8BEN 10% 보수"
+       "net_usd": 2.19,
+       "net_krw": 3060,
+       "note": "70% − 전송비 $0.36 − W-8BEN 10% 보수"
       },
       {
        "name": "pd_cap_35",
@@ -14010,6 +14010,33 @@
       }
      ],
      "auto_raise": null
+    },
+    {
+     "store_id": "trinity-waves",
+     "store_name": "Trinity Waves (트리니티 웨이브스) — Partner",
+     "upload_mode": "browser_queue",
+     "currency": "USD",
+     "list_price": 3.99,
+     "fee_label": "기본 70%(월 판매구간 최대 90%) × PayPal 송금수수료 2% 공제(보수 68.6%) · 페이지읽기 수익 별도",
+     "fee_verified": true,
+     "gate_net_krw": 3449,
+     "min_net_krw": 1000,
+     "passes": true,
+     "scenarios": [
+      {
+       "name": "standard",
+       "net_usd": 2.74,
+       "net_krw": 3832,
+       "note": "수수료·결제비 공제"
+      },
+      {
+       "name": "conservative_w8ben",
+       "net_usd": 2.46,
+       "net_krw": 3449,
+       "note": "W-8BEN 10% 보수 차감"
+      }
+     ],
+     "auto_raise": null
     }
    ],
    "all_pass": true
@@ -14024,7 +14051,7 @@
     "krw": 4900,
     "usd": 3.99
    },
-   "file_mb": 1.97,
+   "file_mb": 2.88,
    "channels": [
     {
      "store_id": "booth",
@@ -14124,9 +14151,9 @@
      "scenarios": [
       {
        "name": "royalty_70",
-       "net_usd": 2.25,
-       "net_krw": 3147,
-       "note": "70% − 전송비 $0.3 − W-8BEN 10% 보수"
+       "net_usd": 2.12,
+       "net_krw": 2975,
+       "note": "70% − 전송비 $0.43 − W-8BEN 10% 보수"
       },
       {
        "name": "pd_cap_35",

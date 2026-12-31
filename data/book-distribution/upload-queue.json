@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-31T18:08:06+09:00",
+ "generated_at": "2026-12-31T19:41:43+09:00",
  "book": "세계 K2 — 도서 업로드 대기열 (실제 확보 책 기준 컴팩트 큐)",
  "division": {
   "제미나이": "책 제작 — 인테이크 JSON 전달",
@@ -20,12 +20,12 @@
   ]
  },
  "counts": {
-  "total": 1203,
-  "uploaded": 16,
+  "total": 1204,
+  "uploaded": 17,
   "not_uploaded": 1187,
   "by_upload_mode": {
    "api_ready": 45,
-   "browser_queue": 577,
+   "browser_queue": 578,
    "needs_1time_auth": 581,
    "blocked": 0
   },
@@ -36,7 +36,7 @@
    "needs_1time_auth": 358,
    "waiting_asset": 346,
    "needs_review_fix": 19,
-   "uploaded": 16,
+   "uploaded": 17,
    "submitted_review": 2,
    "failed": 0,
    "blocked": 0
@@ -39297,6 +39297,74 @@
    "platform_product_id": null,
    "listing_ref": "data/book-distribution/listings/en004-maupassant.json#channels.authors-republic",
    "notes": null,
+   "muse_dedup": {
+    "status": "muse_kr_exists_en_new",
+    "overlap_stories": [],
+    "note": "한국어판(목걸이 등)이 뮤즈 102권에 존재하나 본 책은 영어 원서 신규 에디션 — global-cleaner/upload-ledger 영문판 중복 0건",
+    "list": "deliverables/classics-100/muse_ai_102_dedup_list.md"
+   }
+  },
+  {
+   "id": "en004-maupassant-en__trinity-waves",
+   "book_id": "en004-maupassant",
+   "edition_id": "en004-maupassant-en",
+   "language": "en",
+   "format": "ebook",
+   "store_id": "trinity-waves",
+   "store_name": "Trinity Waves (트리니티 웨이브스) — Partner",
+   "account_group": "trinity-waves",
+   "market_variants": [],
+   "upload_mode": "browser_queue",
+   "queue_state": "uploaded",
+   "blockers": [],
+   "price": {
+    "currency": "USD",
+    "amount": 3.99
+   },
+   "price_auto_adjusted": false,
+   "net": {
+    "scenarios": [
+     {
+      "name": "standard",
+      "net_usd": 2.74,
+      "net_krw": 3832,
+      "note": "수수료·결제비 공제"
+     },
+     {
+      "name": "conservative_w8ben",
+      "net_usd": 2.46,
+      "net_krw": 3449,
+      "note": "W-8BEN 10% 보수 차감"
+     }
+    ],
+    "gate_net_krw": 3449,
+    "passes_min_net": true
+   },
+   "hard_gate": {
+    "forbidden_brand": "pass",
+    "pii_clean": "pass",
+    "pd_allowed": "pass",
+    "ai_disclosure_present": "pass",
+    "net_ge_1000": "passed",
+    "review_passed": true,
+    "asset_ready": true,
+    "bulk_risk": "medium",
+    "daily_upload_cap": 20,
+    "daily_upload_cap_effective": 20,
+    "upload_cooldown_minutes": 72,
+    "cap_verification": "공식·실측"
+   },
+   "upload_guard": {
+    "effective_daily_cap": 20,
+    "cooldown_minutes": 72,
+    "bulk_risk": "medium",
+    "cap_note": "Publishing Terms 상한: 새 책 생성 20권/일(일본시간) · 파일 업로드 60건/시간 · 게시/재게시 200건/일"
+   },
+   "last_attempt_at": "2026-12-31T18:27:00+09:00",
+   "live_url": "https://trinity-waves.com/en/books/p0014-en/",
+   "platform_product_id": "p0014",
+   "listing_ref": "data/book-distribution/listings/en004-maupassant.json#channels.trinity-waves",
+   "notes": "2026-12-31 wave13 LIVE — EN_004 Selected Stories (The Necklace) · p0014 · TB-P0014-EN · ¥600(스토어 $4.49) · 121쪽 · AI 고지 Text·Cover picture",
    "muse_dedup": {
     "status": "muse_kr_exists_en_new",
     "overlap_stories": [],

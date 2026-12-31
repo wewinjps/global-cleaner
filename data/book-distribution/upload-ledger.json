@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-31T10:12:00+09:00",
+ "updated_at": "2026-12-31T19:30:05+09:00",
  "note": "실제 업로드 시도(--execute)만 기록. dry-run 0건. daily_upload_cap·쿨다운 하드가드 계산용.",
  "days": {
   "2026-12-29": {
@@ -80,38 +80,63 @@
   },
   "2026-12-31": {
    "lulu": {
-    "attempts": 1,
-    "uploaded": 1,
-    "last_at": "2026-12-31T07:10:00+09:00",
-    "note": "Lulu Bookstore 직판 LIVE — en005-kafka-en · 95rnz9w · $3.99 · 120쪽 (같은 세션에서 en004 57mzez6 설명문 v3 정비)"
+    "attempts": 3,
+    "uploaded": 3,
+    "last_at": "2026-12-31T19:05:00+09:00",
+    "note": "Lulu Bookstore 직판 LIVE — 신규 1: en005 95rnz9w $3.99(07:10) + 교체 2(무료 개정·Retail Distribution 미사용): en005 95rnz9w Version 3 v2 아트표지(wave12 · 18:24 확인) · en004 57mzez6 Version 4 아트표지(wave15 · 19:05 전후) · wave15 시각은 실행창 기준"
    },
    "xinxii": {
-    "attempts": 1,
-    "uploaded": 1,
-    "last_at": "2026-12-31T07:18:00+09:00",
-    "note": "XinXii LIVE — en005-kafka-en · €3.99 · product 542388"
+    "attempts": 3,
+    "uploaded": 3,
+    "last_at": "2026-12-31T19:04:09+09:00",
+    "note": "XinXii LIVE — 신규 1: en005 542388 €3.99(07:18) + 교체 2: en005 542388 v2 PDF(3,022,231 B·아트표지 · wave12) · en004 542124 아트표지(2,885,890 B · wave15 · 증빙 HTML 19:04:09)"
    },
    "stuvia": {
-    "attempts": 1,
-    "uploaded": 1,
-    "last_at": "2026-12-31T10:12:00+09:00",
-    "note": "Stuvia LIVE — en004-maupassant-en · $3.99 · doc 13898838 · 121쪽(프로필 완성 후 업로드)"
+    "attempts": 4,
+    "uploaded": 4,
+    "last_at": "2026-12-31T18:43:30+09:00",
+    "note": "Stuvia LIVE(Study guide · World Classic Literature) — en004 13898838 $3.99(10:12) · en006 13902297 $3.99(18:40경) · en007 13902333 $2.99 · en010 13902368 $3.99(18:43:30 LIVE)"
+   },
+   "booth": {
+    "attempts": 7,
+    "uploaded": 7,
+    "last_at": "2026-12-31T19:17:51+09:00",
+    "note": "BOOTH LIVE — 신규 5: en006 9589809 ¥600(18:56:42) · en010 9589837 ¥600(18:59:19) · en007 9589963 ¥400(19:12:28) · en008 9589993 ¥600(19:15:13) · en009 9590017 ¥600(19:17:51) + 교체 2: en005 9570706 v2(wave12) · en004 9567316 아트표지(wave15)"
+   },
+   "payhip": {
+    "attempts": 7,
+    "uploaded": 7,
+    "last_at": "2026-12-31T19:23:28+09:00",
+    "note": "Payhip LIVE — 신규 5: en006 X9U0e $3.99 · en010 0iz8D $3.99 · en007 u68qH $2.99 · en008 XfCku $3.99 · en009 SLK6y $3.99 + 교체 2: en005 7kM1Q v2(wave12) · en004 qLrhR 아트표지(wave15) · 시각은 상품 추가 스크린샷 기준"
+   },
+   "kofi": {
+    "attempts": 7,
+    "uploaded": 7,
+    "last_at": "2026-12-31T19:30:05+09:00",
+    "note": "Ko-fi LIVE(고정가·PWYW OFF) — 신규 5: en006 c86faaab78 $3.99 · en010 5d08de56fa $3.99 · en007 94d160efda $2.99 · en008 2bbb9390f7 $3.99 · en009 b79114a868 $3.99 + 교체 2: en005 04eb8b45dc v2(wave12) · en004 fca2f62cdc 아트표지(wave15) · 시각은 게시 스크린샷 기준"
+   },
+   "trinity-waves": {
+    "attempts": 3,
+    "uploaded": 3,
+    "last_at": "2026-12-31T18:51:00+09:00",
+    "note": "Trinity Waves LIVE(¥600 → 스토어 $4.49) — EN_004 p0014 TB-P0014-EN(18:27) · EN_100 p0015 TB-P0015-EN(18:42 · A5 392쪽) · EN_098 p0016 TB-P0016-EN(18:51 · A5 268쪽)"
    }
   }
  },
  "store_last_attempt_at": {
   "gumroad": "2026-12-29T14:43:33+09:00",
-  "booth": "2026-12-30T13:12:52+09:00",
-  "payhip": "2026-12-30T13:15:50+09:00",
-  "kofi": "2026-12-30T13:18:55+09:00",
+  "booth": "2026-12-31T19:17:51+09:00",
+  "payhip": "2026-12-31T19:23:28+09:00",
+  "kofi": "2026-12-31T19:30:05+09:00",
   "bookk": "2026-12-30T08:54:50+09:00",
   "jakkawa": "2026-12-30T09:07:40+09:00",
-  "lulu": "2026-12-31T07:10:00+09:00",
+  "lulu": "2026-12-31T19:05:00+09:00",
   "systeme-io": "2026-12-30T12:21:00+09:00",
   "portaly": "2026-12-30T12:29:00+09:00",
   "postype": "2026-12-30T12:42:00+09:00",
-  "xinxii": "2026-12-31T07:18:00+09:00",
+  "xinxii": "2026-12-31T19:04:09+09:00",
   "ctee": "2026-12-30T13:00:00+09:00",
-  "stuvia": "2026-12-31T10:12:00+09:00"
+  "stuvia": "2026-12-31T18:43:30+09:00",
+  "trinity-waves": "2026-12-31T18:51:00+09:00"
  }
 }
