@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T11:05:44+09:00",
+ "generated_at": "2026-12-31T18:09:01+09:00",
  "books": [
   {
    "book_id": "vol001-o-henry",
@@ -19,7 +19,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -36,7 +35,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol002-poe",
@@ -55,7 +54,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -72,7 +70,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol003-sherlock",
@@ -91,7 +89,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -108,7 +105,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol004-maupassant",
@@ -127,7 +124,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -144,7 +140,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol005-kafka",
@@ -163,7 +159,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -180,7 +175,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol006-chekhov",
@@ -199,7 +194,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -216,7 +210,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol007-wilde",
@@ -235,7 +229,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -252,7 +245,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol008-jack-london",
@@ -271,7 +264,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -288,7 +280,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol009-tolstoy",
@@ -307,7 +299,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -324,7 +315,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol010-kim-yujeong",
@@ -343,7 +334,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -360,7 +350,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol011-dostoevsky",
@@ -379,7 +369,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -396,7 +385,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol012-wells",
@@ -415,7 +404,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -432,7 +420,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol013-lovecraft",
@@ -451,7 +439,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -468,7 +455,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol014-stevenson",
@@ -487,7 +474,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -504,7 +490,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol015-hawthorne",
@@ -523,7 +509,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -540,7 +525,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol016-verne",
@@ -559,7 +544,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -576,7 +560,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol017-akutagawa",
@@ -595,7 +579,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -612,7 +595,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol018-gogol",
@@ -631,7 +614,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -648,7 +630,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol019-pushkin-turgenev",
@@ -667,7 +649,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -684,7 +665,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol020-saki-mansfield",
@@ -703,7 +684,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -720,7 +700,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "en004-maupassant",
@@ -736,7 +716,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "kofi",
     "lulu",
     "ookbee-meb",
@@ -750,7 +729,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 22
+   "count": 21
   },
   {
    "book_id": "en005-kafka",
@@ -766,7 +745,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "kofi",
     "lulu",
     "ookbee-meb",
@@ -780,7 +758,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 22
+   "count": 21
   },
   {
    "book_id": "vol021-chesterton",
@@ -799,7 +777,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -816,7 +793,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol022-leblanc",
@@ -835,7 +812,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -852,7 +828,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol023-alcott-burnett",
@@ -871,7 +847,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -888,7 +863,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol024-twain",
@@ -907,7 +882,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -924,7 +898,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol026-seton-kipling",
@@ -943,7 +917,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -960,7 +933,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol027-collins-lefanu",
@@ -979,7 +952,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -996,7 +968,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol028-henry-james",
@@ -1015,7 +987,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1032,7 +1003,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol029-kleist-hoffmann",
@@ -1051,7 +1022,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1068,7 +1038,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol030-james-blackwood",
@@ -1087,7 +1057,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1104,7 +1073,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol032-grimm",
@@ -1123,7 +1092,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1140,7 +1108,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol033-bierce-jacobs",
@@ -1159,7 +1127,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1176,7 +1143,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol037-daudet-merimee",
@@ -1195,7 +1162,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1212,7 +1178,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol038-irving-hale",
@@ -1231,7 +1197,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1248,7 +1213,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol039-wharton-chopin",
@@ -1267,7 +1232,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1284,7 +1248,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol040-soseki",
@@ -1303,7 +1267,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1320,7 +1283,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol041-gilman-jewett",
@@ -1339,7 +1302,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1356,7 +1318,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol042-andreyev-gorky",
@@ -1375,7 +1337,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1392,7 +1353,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol043-tagore",
@@ -1411,7 +1372,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1428,7 +1388,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol044-aesop",
@@ -1447,7 +1407,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1464,7 +1423,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol046-balzac-zola",
@@ -1483,7 +1442,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1500,7 +1458,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol047-bunin-kuprin",
@@ -1519,7 +1477,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1536,7 +1493,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol048-woolf",
@@ -1555,7 +1512,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1572,7 +1528,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "book_id": "vol049-lawrence-hardy",
@@ -1591,7 +1547,6 @@
     "e-sentral",
     "fourthwall",
     "gumroad",
-    "ingramspark",
     "jakkawa",
     "kofi",
     "lulu",
@@ -1608,7 +1563,7 @@
     "whop",
     "xinxii"
    ],
-   "count": 28
+   "count": 27
   }
  ]
 }

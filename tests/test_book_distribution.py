@@ -58,30 +58,32 @@ class StoresTest(unittest.TestCase):
     def test_stores_shape_and_status_counts(self):
         stores, _, _, _ = load_all()
         slist = stores["stores"]
-        self.assertEqual(len(slist), 185)
+        self.assertEqual(len(slist), 192)
         self.assertEqual(stores["source"]["pack_rows"], 84)
-        self.assertEqual(len({s["id"] for s in slist}), 185)
+        self.assertEqual(len({s["id"] for s in slist}), 192)
         c = stores["counts"]
-        self.assertEqual(c["total"], 185)
+        self.assertEqual(c["total"], 192)
         self.assertEqual(c["merged_from_192"], 90)
         self.assertEqual(c["wave5_new"], 10)
         # 2026-12-30 wave2 개통(BOOTH·Fourthwall·BMC·note) + wave4 개통(XinXii·Notion Press·BCCKS·Pubu·Readmoo·e-Sentral·Meb·DLsite)
         # + wave5 개통(Systeme.io·Portaly·포스타입·Creem·Polar·Whop·Stuvia·Classful·RedCircle·pixivFANBOX)
         # + wave6(Lulu→live_ready 승격 · Notion Press→blocked_or_paid 강등)
         # + wave8(Author's Republic·Stuvia→live_ready 승격 · IngramSpark 무료 개통→needs_1time_action)
-        self.assertEqual(c["by_status"]["live_ready"], 14)
-        self.assertEqual(c["by_status"]["forbidden"], 8)
-        self.assertEqual(c["by_status"]["original_only"], 1)
+        # + wave11(Trinity Waves 가입→live_ready · eKtab 가입→needs_1time_action · A-Square/3H/Spaaij/FactFinder needs_verification +4
+        #          · myebooksbuy original_only +1 · IngramSpark blocked_or_paid · Google Play Books 2행 forbidden)
+        self.assertEqual(c["by_status"]["live_ready"], 15)
+        self.assertEqual(c["by_status"]["forbidden"], 10)
+        self.assertEqual(c["by_status"]["original_only"], 2)
         self.assertEqual(c["by_status"]["needs_1time_action"], 20)
-        self.assertEqual(c["by_status"]["blocked_or_paid"], 38)
+        self.assertEqual(c["by_status"]["blocked_or_paid"], 37)
         self.assertEqual(c["by_status"]["via_aggregator"], 75)
         self.assertEqual(c["by_status"]["not_started"], 5)
-        self.assertEqual(c["by_status"]["needs_verification"], 24)
-        self.assertEqual(sum(c["by_status"].values()), 185)
+        self.assertEqual(c["by_status"]["needs_verification"], 28)
+        self.assertEqual(sum(c["by_status"].values()), 192)
         self.assertEqual(c["needs_1time_action_accounts"], 15)
         self.assertEqual(c["needs_1time_action_rows"], 20)
-        self.assertEqual(c["forbidden_rows"], 8)
-        self.assertEqual(c["queue_eligible_rows"], 34)
+        self.assertEqual(c["forbidden_rows"], 10)
+        self.assertEqual(c["queue_eligible_rows"], 35)
         self.assertIn("needs_verification", stores["statuses"])
 
     def test_expected_sets(self):
@@ -90,17 +92,32 @@ class StoresTest(unittest.TestCase):
         live = {i for i, s in by.items() if s["status"] == "live_ready"}
         self.assertEqual(live, {"gumroad", "payhip", "kofi", "jakkawa", "bookk", "ctee", "booth",
                                 "xinxii", "lulu", "systeme-io", "portaly", "postype",
-                                "authors-republic", "stuvia"})
+                                "authors-republic", "stuvia", "trinity-waves"})
         forb = {i for i, s in by.items() if s["status"] == "forbidden"}
         self.assertEqual(forb, {"bn-press", "audiobook-jp", "acx-audible", "streetlib-one", "streetlib-it",
-                               "lemon-squeezy", "okadabooks", "pixivfanbox"})
-        self.assertEqual(len(forb), 8)
+                               "lemon-squeezy", "okadabooks", "pixivfanbox",
+                               "google-play-books", "google-play-books-jp"})
+        self.assertEqual(len(forb), 10)
         # 2026-12-30 wave4·wave5 개통 결과
         for sid in ("systeme-io", "portaly", "postype"):
             self.assertEqual(by[sid]["status"], "live_ready", sid)
-        for sid in ("pubu", "readmoo", "e-sentral", "ookbee-meb", "dlsite", "creem", "polar-sh", "whop", "ingramspark"):
+        for sid in ("pubu", "readmoo", "e-sentral", "ookbee-meb", "dlsite", "creem", "polar-sh", "whop", "ektab"):
             self.assertEqual(by[sid]["status"], "needs_1time_action", sid)
             self.assertTrue(by[sid]["one_time_action"], sid)
+        # 2026-12-31 wave11: IngramSpark 한국 전자책 지역 제한+카드 필수 → blocked_or_paid · Google Play Books 이의신청 최종 거절 → forbidden
+        self.assertEqual(by["ingramspark"]["status"], "blocked_or_paid")
+        self.assertEqual(by["ingramspark"]["block_code"], "blocked_region_or_card_required")
+        for sid in ("google-play-books", "google-play-books-jp"):
+            self.assertEqual(by[sid]["status"], "forbidden", sid)
+            self.assertIn("reinstate", by[sid]["status_reason"], sid)
+        self.assertEqual(by["trinity-waves"]["status"], "live_ready")
+        self.assertEqual(by["trinity-waves"]["daily_upload_cap"], 20)
+        self.assertEqual(by["myebooksbuy"]["status"], "original_only")
+        self.assertFalse(by["myebooksbuy"]["pd_allowed"])
+        self.assertEqual(by["myebooksbuy"]["policy_tag"], "pd_forbidden_original_ai_only")
+        for sid in ("asquare-publisher", "3h-ebook-store", "spaaij-digital-publishing", "factfinder-books"):
+            self.assertEqual(by[sid]["status"], "needs_verification", sid)
+            self.assertEqual(by[sid]["source"], "wave11_20261231", sid)
         # 2026-12-31 wave8: W-8BEN 완료 → Author's Republic·Stuvia LIVE 승격 · KDP 5개국 W-8BEN 완료
         for sid in ("authors-republic", "stuvia"):
             self.assertEqual(by[sid]["status"], "live_ready", sid)
@@ -133,8 +150,9 @@ class StoresTest(unittest.TestCase):
         self.assertIn("2023-11-30", by["okadabooks"]["status_reason"])
         # 신규 후보 24곳은 needs_verification 이고 업로드 대상이 아님
         # (Fourthwall·Buy Me a Coffee는 2026-12-30 실측 개통으로 needs_1time_action 승격)
+        # 2026-12-31 wave11: A-Square·3H·Spaaij·FactFinder 4곳 추가 → 28곳
         nv = {i for i, s in by.items() if s["status"] == "needs_verification"}
-        self.assertEqual(len(nv), 24)
+        self.assertEqual(len(nv), 28)
         self.assertTrue({"patreon", "beacons", "itch-io", "pudufu",
                          "mixam-pod", "peecho", "class101"} <= nv)
         for sid in ("fourthwall", "buymeacoffee"):
@@ -142,12 +160,20 @@ class StoresTest(unittest.TestCase):
             self.assertTrue(by[sid]["pd_allowed"], sid)
         self.assertEqual(by["booth"]["status"], "live_ready")
         self.assertEqual(by["note"]["status"], "blocked_or_paid")
+        legacy_nv = {i for i in nv if by[i].get("source") == "mega_192_merge_20261229"}
+        self.assertEqual(len(legacy_nv), 24)
         for sid in nv:
             self.assertEqual(ud.upload_mode_for(by[sid]), "blocked", sid)
+        for sid in legacy_nv:
             self.assertFalse(by[sid]["pd_allowed"], sid)
-            self.assertEqual(by[sid]["source"], "mega_192_merge_20261229")
             if "미검증" in by[sid]["upfront_cost"] or "주장" in by[sid]["upfront_cost"]:
                 self.assertIsNone(by[sid]["verification_checklist"]["cost_zero"], sid)
+        # wave11 4곳 — 약관 실측 3곳(0원) + FactFinder 접속불가(미검증)
+        self.assertTrue({"asquare-publisher", "3h-ebook-store", "spaaij-digital-publishing", "factfinder-books"} <= nv)
+        self.assertTrue(by["asquare-publisher"]["verification_checklist"]["cost_zero"])
+        self.assertTrue(by["spaaij-digital-publishing"]["verification_checklist"]["cost_zero"])
+        self.assertTrue(by["3h-ebook-store"]["verification_checklist"]["cost_zero"])
+        self.assertIsNone(by["factfinder-books"]["verification_checklist"]["cost_zero"])
         # 제미나이 오표기 정정 대표 사례
         self.assertEqual(by["publishdrive"]["status"], "blocked_or_paid")
         self.assertFalse(by["publishdrive"]["free_entry"])
@@ -282,7 +308,8 @@ class StoresTest(unittest.TestCase):
         self.assertEqual(by["payhip"]["status"], "live_ready")
         self.assertEqual(by["kofi"]["status"], "live_ready")
         self.assertEqual(by["voices-by-inaudio"]["status"], "original_only")
-        self.assertEqual(by["google-play-books"]["status"], "blocked_or_paid")
+        # 2026-12-31 wave11: Google Play Books 이의신청 최종 거절 → forbidden(하드차단)
+        self.assertEqual(by["google-play-books"]["status"], "forbidden")
         self.assertEqual(by["amazon-kdp"]["status"], "needs_1time_action")
         # 시장 변형 KDP 브라질·멕시코 — 같은 amazon-kdp 계정에 통합
         for sid in ("amazon-kdp-br", "amazon-kdp-mx"):
@@ -348,9 +375,10 @@ class QueueTest(unittest.TestCase):
         by = {s["id"]: s for s in stores["stores"]}
         items = queue["items"]
         # 2026-12-31 wave8: Stuvia·Author's Republic live_ready 승격(−90 needs_1time_auth, +90 browser_queue) · IngramSpark 개통(+45 needs_1time_auth) → 1248
-        self.assertEqual(len(items), 1248)
+        # 2026-12-31 wave11: IngramSpark blocked_or_paid 강등 → 큐 45건 제거(1248 → 1203)
+        self.assertEqual(len(items), 1203)
         self.assertEqual(queue["counts"]["by_upload_mode"],
-                         {"api_ready": 45, "browser_queue": 577, "needs_1time_auth": 626, "blocked": 0})
+                         {"api_ready": 45, "browser_queue": 577, "needs_1time_auth": 581, "blocked": 0})
         # 2026-12-30 BOOTH·Payhip·Ko-fi LIVE 3건 → 4건 · wave6 LIVE 9건 → 13건 · 2026-12-31 wave7A en005 Lulu·XinXii 2건 → 15건 · wave8 en004 Stuvia 1건 → 16건
         self.assertEqual(queue["counts"]["uploaded"], 16)
         self.assertEqual(queue["counts"]["by_queue_state"].get("submitted_review"), 2)
@@ -420,8 +448,8 @@ class QueueTest(unittest.TestCase):
         self.assertIn("건너뛰기", by_key["vol003-sherlock-ko__gumroad"]["notes"])
         # vol001 LIVE 업로드 1 · Gumroad ready_for_next_day 43(기존 18 + 신규 KR 23 + EN 2) · vol010 미리보기는 needs_review_fix 12(기존 9 + 신규 3)
         self.assertEqual(queue["counts"]["by_queue_state"], {
-            "ready_for_api": 0, "ready_for_next_day": 43, "queued_browser": 419, "needs_1time_auth": 360,
-            "waiting_asset": 389, "needs_review_fix": 19, "uploaded": 16, "submitted_review": 2, "failed": 0, "blocked": 0})
+            "ready_for_api": 0, "ready_for_next_day": 43, "queued_browser": 419, "needs_1time_auth": 358,
+            "waiting_asset": 346, "needs_review_fix": 19, "uploaded": 16, "submitted_review": 2, "failed": 0, "blocked": 0})
 
     def test_ready_for_next_day_schedule(self):
         """2026-12-29 Gumroad 상한(1건/일)+쿨다운 1440분 도달 → 통과 18권은 내일 대기열로 정렬(2026-12-30~2027-01-16)."""
@@ -459,7 +487,7 @@ class QueueTest(unittest.TestCase):
             self.assertIsNone(it["platform_product_id"])
         # 미리보기(fix_needed) vol010 은 어떤 판매처에도 업로드 가능 상태로 없어야 한다
         v10 = [it for it in queue["items"] if it["book_id"] == "vol010-kim-yujeong"]
-        self.assertEqual(len(v10), 28)   # Notion Press 제외(2026-12-30 blocked_or_paid) · wave8 IngramSpark +1
+        self.assertEqual(len(v10), 27)   # Notion Press 제외(2026-12-30 blocked_or_paid) · wave8 IngramSpark +1 → wave11 IngramSpark 차단으로 −1
         self.assertTrue(all(it["queue_state"] in ("needs_review_fix", "waiting_asset") for it in v10))
         self.assertEqual(sum(1 for it in v10 if it["queue_state"] == "needs_review_fix"), 19)
 
@@ -580,10 +608,10 @@ class VerifyTest(unittest.TestCase):
         res = bd.verify_all()
         self.assertTrue(res["ok"], res["errors"][:10])
         self.assertEqual(res["errors"], [])
-        self.assertEqual(res["checked"]["stores"], 185)
+        self.assertEqual(res["checked"]["stores"], 192)
         self.assertEqual(res["checked"]["catalog_books"], 100)
         self.assertEqual(res["checked"]["acquired_books"], 45)
-        self.assertEqual(res["checked"]["queue_items"], 1248)
+        self.assertEqual(res["checked"]["queue_items"], 1203)
 
     def test_verify_detects_forbidden_store_in_queue(self):
         with temp_dist() as dst:

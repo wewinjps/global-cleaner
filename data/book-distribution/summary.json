@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-31T10:26:01+09:00",
- "updated_at_kst": "2026-12-31 10:26 KST",
+ "generated_at": "2026-12-31T18:08:20+09:00",
+ "updated_at_kst": "2026-12-31 18:08 KST",
  "app": "세계 (글로벌클리너) — K2 도서 판매처·입점 전담 파이프",
  "public_url": "https://wewinjps.github.io/global-cleaner/books.html",
  "division_of_labor": [
@@ -13,7 +13,7 @@
   {
    "who": "피클",
    "role": "전 세계 판매처 계속 연결·개통·신규 발굴",
-   "desc": "185곳 DB 갱신(192곳 병합 포함), W-8BEN 등 1회 인증 안내, 신규 0원 판매처 발굴 → 7항목 검증 후 --add-store 편입"
+   "desc": "192곳 DB 갱신(192곳 병합 포함), W-8BEN 등 1회 인증 안내, 신규 0원 판매처 발굴 → 7항목 검증 후 --add-store 편입"
   },
   {
    "who": "세계 K2 앱",
@@ -35,19 +35,19 @@
  "kpi": {
   "acquired_books": 45,
   "catalog_master": 100,
-  "storefronts_total": 185,
-  "live_storefronts": 14,
+  "storefronts_total": 192,
+  "live_storefronts": 15,
   "needs_1time_action_accounts": 15,
   "needs_1time_action_storefronts": 20,
-  "upload_queue_total": 1248,
+  "upload_queue_total": 1203,
   "upload_queue_uploaded": 16,
-  "upload_queue_not_uploaded": 1232,
-  "forbidden_hard_blocked": 8,
-  "blocked_or_paid": 38,
-  "original_only": 1,
+  "upload_queue_not_uploaded": 1187,
+  "forbidden_hard_blocked": 10,
+  "blocked_or_paid": 37,
+  "original_only": 2,
   "via_aggregator": 75,
   "not_started": 5,
-  "needs_verification": 24,
+  "needs_verification": 28,
   "merged_from_192": 90,
   "ebook_upload_api_stores": 2,
   "pod_order_api_stores": 6
@@ -68,15 +68,15 @@
   "by_upload_mode": {
    "api_ready": 45,
    "browser_queue": 577,
-   "needs_1time_auth": 626,
+   "needs_1time_auth": 581,
    "blocked": 0
   },
   "by_queue_state": {
    "ready_for_api": 0,
    "ready_for_next_day": 43,
    "queued_browser": 419,
-   "needs_1time_auth": 360,
-   "waiting_asset": 389,
+   "needs_1time_auth": 358,
+   "waiting_asset": 346,
    "needs_review_fix": 19,
    "uploaded": 16,
    "submitted_review": 2,
@@ -86,25 +86,25 @@
  },
  "stores_by_status": {
   "needs_1time_action": 20,
-  "live_ready": 14,
+  "live_ready": 15,
   "not_started": 5,
   "via_aggregator": 75,
-  "blocked_or_paid": 38,
-  "forbidden": 8,
-  "original_only": 1,
-  "needs_verification": 24
+  "blocked_or_paid": 37,
+  "forbidden": 10,
+  "original_only": 2,
+  "needs_verification": 28
  },
  "stores_by_region": {
   "KR": 21,
-  "JP": 19,
+  "JP": 20,
   "CN_TW": 11,
-  "NA": 30,
+  "NA": 31,
   "UK_AU_NZ": 10,
-  "EU": 28,
+  "EU": 29,
   "NORDICS_EE": 15,
-  "LATAM_ME_IN_SEA": 21,
+  "LATAM_ME_IN_SEA": 24,
   "LIBRARY": 9,
-  "GLOBAL": 21
+  "GLOBAL": 22
  },
  "store_status_labels": {
   "live_ready": "LIVE — 계정 개통·무료·PD 허용. 즉시 업로드 가능",
@@ -1557,14 +1557,14 @@
  },
  "scale_plan": {
   "target_books": 10000,
-  "queueable_stores_per_book": 28,
+  "queueable_stores_per_book": 27,
   "math": {
-   "all_store_combos_10000x85": 1850000,
-   "queueable_combos_10000x11": 280000,
+   "all_store_combos_10000x85": 1920000,
+   "queueable_combos_10000x11": 270000,
    "catalog_shards_at_10000": "100 files × 100 books (≈80~100KB each) + index.json",
-   "queue_shards_at_10000": "140 files × 2,000 items (≈1.8MB each)",
+   "queue_shards_at_10000": "135 files × 2,000 items (≈1.8MB each)",
    "listings_at_10000": "10,000 files × ≈45~55KB ≈ 450MB — 활성 큐 책만 생성·지연 로드, 100권 단위 샤드로 묶으면 ≈100파일",
-   "stores_json": "185 → ≤300 rows (≈0.6MB max)",
+   "stores_json": "192 → ≤300 rows (≈0.6MB max)",
    "page_initial_load": "summary.json + stores.json + upload-queue.json(현재 1샤드) — 카탈로그·리스팅은 지연 로드"
   },
   "shard_rule": "catalog/index.json + catalog/batch_XX.json / 큐 2,000행 샤드 / 완료분 queue/archive/YYYY-MM.jsonl"
