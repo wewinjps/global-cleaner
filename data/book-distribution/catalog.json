@@ -5681,10 +5681,14 @@
     "received": "2026-12-29",
     "verified_by": "피클 실측 검수 (2026-12-29)"
    },
-   "upload_status": "not_uploaded",
-   "live_urls": {},
-   "platform_product_ids": {},
-   "last_attempt_at": null,
+   "upload_status": "uploaded",
+   "live_urls": {
+    "gumroad": "https://moneyarchivelab.gumroad.com/l/best-short-stories-of-jack-london-korean-edition-ko"
+   },
+   "platform_product_ids": {
+    "gumroad": "jh27D_p-g8M6SMFUI0-J_Q=="
+   },
+   "last_attempt_at": "2027-01-01T14:59:12+09:00",
    "review_passed_at": "2026-12-29",
    "muse_dedup": {
     "status": "unique_vs_muse",

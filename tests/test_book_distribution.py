@@ -382,11 +382,12 @@ class QueueTest(unittest.TestCase):
         # 2026-12-31 wave8: Stuvia·Author's Republic live_ready 승격(−90 needs_1time_auth, +90 browser_queue) · IngramSpark 개통(+45 needs_1time_auth) → 1248
         # 2026-12-31 wave11: IngramSpark blocked_or_paid 강등 → 큐 45건 제거(1248 → 1203)
         # 2026-12-31 wave19: en004-maupassant-en__trinity-waves 1건 추가(LIVE · p0014) → 1204 (그 외 큐 무변경 · Gumroad 43건 스케줄 보존)
+        # 2027-01-01: vol008-jack-london-ko__gumroad LIVE 발행(uploaded 17→18 · ready_for_next_day 43→42 · 큐 총 1204 불변)
         self.assertEqual(len(items), 1204)
         self.assertEqual(queue["counts"]["by_upload_mode"],
                          {"api_ready": 45, "browser_queue": 578, "needs_1time_auth": 581, "blocked": 0})
-        # 2026-12-30 BOOTH·Payhip·Ko-fi LIVE 3건 → 4건 · wave6 LIVE 9건 → 13건 · 2026-12-31 wave7A en005 Lulu·XinXii 2건 → 15건 · wave8 en004 Stuvia 1건 → 16건 · wave19 en004 Trinity Waves 1건 → 17건
-        self.assertEqual(queue["counts"]["uploaded"], 17)
+        # 2026-12-30 BOOTH·Payhip·Ko-fi LIVE 3건 → 4건 · wave6 LIVE 9건 → 13건 · 2026-12-31 wave7A en005 Lulu·XinXii 2건 → 15건 · wave8 en004 Stuvia 1건 → 16건 · wave19 en004 Trinity Waves 1건 → 17건 · 2027-01-01 vol008 Gumroad 1건 → 18건
+        self.assertEqual(queue["counts"]["uploaded"], 18)
         self.assertEqual(queue["counts"]["by_queue_state"].get("submitted_review"), 2)
         for it in items:
             s = by[it["store_id"]]
@@ -399,7 +400,7 @@ class QueueTest(unittest.TestCase):
             self.assertIn(it["queue_state"], bd.QUEUE_STATES)
             for k in ("last_attempt_at", "live_url", "platform_product_id"):
                 self.assertIn(k, it)
-            if it["id"] == "vol001-o-henry-ko__gumroad":
+            if it["id"] in ("vol001-o-henry-ko__gumroad", "vol008-jack-london-ko__gumroad"):
                 # 실제 LIVE 발행 완료(Gumroad API v2) — live_url·product_id 둘 다 있을 때만 uploaded
                 self.assertEqual(it["queue_state"], "uploaded")
                 self.assertTrue(it["live_url"])
@@ -455,18 +456,19 @@ class QueueTest(unittest.TestCase):
         self.assertIn("건너뛰기", by_key["vol003-sherlock-ko__gumroad"]["notes"])
         # vol001 LIVE 업로드 1 · Gumroad ready_for_next_day 43(기존 18 + 신규 KR 23 + EN 2) · vol010 미리보기는 needs_review_fix 12(기존 9 + 신규 3)
         self.assertEqual(queue["counts"]["by_queue_state"], {
-            "ready_for_api": 0, "ready_for_next_day": 43, "queued_browser": 419, "needs_1time_auth": 358,
-            "waiting_asset": 346, "needs_review_fix": 19, "uploaded": 17, "submitted_review": 2, "failed": 0, "blocked": 0})
+            "ready_for_api": 0, "ready_for_next_day": 42, "queued_browser": 419, "needs_1time_auth": 358,
+            "waiting_asset": 346, "needs_review_fix": 19, "uploaded": 18, "submitted_review": 2, "failed": 0, "blocked": 0})
 
     def test_ready_for_next_day_schedule(self):
         """2026-12-29 Gumroad 상한(1건/일)+쿨다운 1440분 도달 → 통과 18권은 내일 대기열로 정렬(2026-12-30~2027-01-16)."""
         _, _, queue, _ = load_all()
         nd = sorted([it for it in queue["items"] if it["queue_state"] == "ready_for_next_day"],
                     key=lambda x: x["next_day_order"])
-        self.assertEqual(len(nd), 43)
+        # 2027-01-01 vol008-jack-london Gumroad LIVE 발행 → 대기열 43 → 42 (순번 9 제거, 나머지 순번 유지)
+        self.assertEqual(len(nd), 42)
         self.assertEqual([it["book_id"] for it in nd],
                          ["en004-maupassant", "en005-kafka", "vol002-poe", "vol003-sherlock", "vol004-maupassant", "vol005-kafka",
-                          "vol006-chekhov", "vol007-wilde", "vol008-jack-london", "vol009-tolstoy",
+                          "vol006-chekhov", "vol007-wilde", "vol009-tolstoy",
                           "vol011-dostoevsky", "vol012-wells", "vol013-lovecraft", "vol014-stevenson",
                           "vol015-hawthorne", "vol016-verne", "vol017-akutagawa", "vol018-gogol",
                           "vol019-pushkin-turgenev", "vol020-saki-mansfield",
@@ -476,12 +478,12 @@ class QueueTest(unittest.TestCase):
                           "vol039-wharton-chopin", "vol040-soseki", "vol041-gilman-jewett", "vol042-andreyev-gorky",
                           "vol043-tagore", "vol044-aesop", "vol046-balzac-zola", "vol047-bunin-kuprin",
                           "vol048-woolf", "vol049-lawrence-hardy"])
-        self.assertEqual([it["next_day_order"] for it in nd], list(range(1, 44)))
+        self.assertEqual([it["next_day_order"] for it in nd], [i for i in range(1, 44) if i != 9])
         self.assertTrue(all(it["store_id"] == "gumroad" and it["upload_mode"] == "api_ready" for it in nd))
         self.assertTrue(all(it["next_available_at"] == "2026-12-30T14:43:33+09:00" for it in nd))
         self.assertEqual([it["scheduled_for"] for it in nd], [
             "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02", "2027-01-03", "2027-01-04",
-            "2027-01-05", "2027-01-06", "2027-01-07", "2027-01-08", "2027-01-09", "2027-01-10",
+            "2027-01-05", "2027-01-06", "2027-01-08", "2027-01-09", "2027-01-10",
             "2027-01-11", "2027-01-12", "2027-01-13", "2027-01-14", "2027-01-15", "2027-01-16",
             "2027-01-17", "2027-01-18", "2027-01-19", "2027-01-20", "2027-01-21", "2027-01-22",
             "2027-01-23", "2027-01-24", "2027-01-25", "2027-01-26", "2027-01-27", "2027-01-28",

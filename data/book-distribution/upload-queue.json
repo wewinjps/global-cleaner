@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-31T19:41:43+09:00",
+ "generated_at": "2027-01-01T14:59:12+09:00",
  "book": "세계 K2 — 도서 업로드 대기열 (실제 확보 책 기준 컴팩트 큐)",
  "division": {
   "제미나이": "책 제작 — 인테이크 JSON 전달",
@@ -21,8 +21,8 @@
  },
  "counts": {
   "total": 1204,
-  "uploaded": 17,
-  "not_uploaded": 1187,
+  "uploaded": 18,
+  "not_uploaded": 1186,
   "by_upload_mode": {
    "api_ready": 45,
    "browser_queue": 578,
@@ -31,12 +31,12 @@
   },
   "by_queue_state": {
    "ready_for_api": 0,
-   "ready_for_next_day": 43,
+   "ready_for_next_day": 42,
    "queued_browser": 419,
    "needs_1time_auth": 358,
    "waiting_asset": 346,
    "needs_review_fix": 19,
-   "uploaded": 17,
+   "uploaded": 18,
    "submitted_review": 2,
    "failed": 0,
    "blocked": 0
@@ -14086,10 +14086,8 @@
    "account_group": "gumroad",
    "market_variants": [],
    "upload_mode": "api_ready",
-   "queue_state": "ready_for_next_day",
-   "blockers": [
-    "cooldown_active"
-   ],
+   "queue_state": "uploaded",
+   "blockers": [],
    "price": {
     "currency": "USD",
     "amount": 3.99
@@ -14133,21 +14131,18 @@
     "bulk_risk": "low",
     "cap_note": "공식 상한 미확인 — 검증 필요"
    },
-   "last_attempt_at": null,
-   "live_url": null,
-   "platform_product_id": null,
+   "last_attempt_at": "2027-01-01T14:59:12+09:00",
+   "live_url": "https://moneyarchivelab.gumroad.com/l/best-short-stories-of-jack-london-korean-edition-ko",
+   "platform_product_id": "jh27D_p-g8M6SMFUI0-J_Q==",
    "listing_ref": "data/book-distribution/listings/vol008-jack-london.json#channels.gumroad",
-   "notes": "오늘(2026-12-30) 일일 상한·쿨다운 도달 → 2026-12-30 14:43 KST 이후 가능 · 하루 1건 안전선 · 순번 9",
+   "notes": null,
    "muse_dedup": {
     "status": "unique_vs_muse",
     "overlap_stories": [],
     "note": "뮤즈 102권과 겹치는 수록작 0편",
     "list": "deliverables/classics-100/muse_ai_102_dedup_list.md",
     "flagged_at": "2026-12-30"
-   },
-   "next_available_at": "2026-12-30T14:43:33+09:00",
-   "next_day_order": 9,
-   "scheduled_for": "2027-01-07"
+   }
   },
   {
    "id": "vol008-jack-london-ko__payhip",
